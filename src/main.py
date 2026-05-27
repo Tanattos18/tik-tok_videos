@@ -1,16 +1,9 @@
+import argparse
 import logging
-import os
-import shutil
-import time
+import sys
 
-from config import ASSETS_DIR, OUTPUT_DIR, load_config
+from config import load_config
 from exceptions import PipelineError
-from utils.edit import merge_assets
-from utils.images import generate_image
-from utils.script_generator import generate_script
-from utils.upload import post_to_tiktok
-from utils.video import generate_clip
-from utils.voice import generate_voice
 
 logging.basicConfig(
     level=logging.INFO,
@@ -18,102 +11,55 @@ logging.basicConfig(
 )
 log = logging.getLogger(__name__)
 
-MAX_RETRIES = 3
-RETRY_DELAY = 30
-POST_DELAY = 7200
 
-
-def clean_assets() -> None:
-    if os.path.isdir(ASSETS_DIR):
-        shutil.rmtree(ASSETS_DIR)
-    os.makedirs(ASSETS_DIR, exist_ok=True)
-
-
-def _retry(func, *args, **kwargs):
-    for attempt in range(1, MAX_RETRIES + 1):
-        try:
-            return func(*args, **kwargs)
-        except PipelineError:
-            raise
-        except Exception as exc:
-            log.warning(
-                "Tentativa %d/%d falhou: %s",
-                attempt, MAX_RETRIES, exc
-            )
-            if attempt < MAX_RETRIES:
-                time.sleep(RETRY_DELAY)
-            else:
-                raise PipelineError(
-                    f"Falha após {MAX_RETRIES} tentativas em {func.__name__}"
-                ) from exc
-
-
-def process_nicho(nicho: str, cfg: dict) -> None:
-    tier = cfg["tiers"]["free"]
-
-    log.info("=== Processando nicho: %s ===", nicho)
-    clean_assets()
-
-    roteiro = _retry(generate_script, nicho)
-    log.info("Roteiro: %s", roteiro.get("title"))
-
-    voice_path = _retry(
-        generate_voice, roteiro["script"], tier["voice_api"]
+def main() -> None:
+    parser = argparse.ArgumentParser(
+        description="TikTok Viral Pipeline"
     )
-    log.info("Voz salva em: %s", voice_path)
-
-    img_path = _retry(
-        generate_image,
-        f"{roteiro['title']} cinematic",
-        tier.get("img_api", "pollinations")
+    parser.add_argument(
+        "--mode", "-m",
+        choices=["zero", "free", "paid"],
+        help="Modo de execução (default: lido do config.json)"
     )
-    log.info("Thumbnail salva em: %s", img_path)
-
-    clip_path = _retry(
-        generate_clip,
-        img_path,
-        roteiro["prompt_video"],
-        tier.get("video_api", "runway")
+    parser.add_argument(
+        "--nichos", "-n",
+        nargs="+",
+        default=[
+            "psicologia humana",
+            "IA comportamental",
+            "furtos de sinais em empresas"
+        ],
+        help="Lista de nichos para processar"
     )
-    log.info("Clip salvo em: %s", clip_path)
+    args = parser.parse_args()
 
-    video_path = _retry(
-        merge_assets,
-        img_path, voice_path, clip_path, roteiro["duration"]
-    )
-    log.info("Vídeo final: %s", video_path)
+    cfg = load_config()
 
-    _retry(
-        post_to_tiktok,
-        video_path,
-        roteiro["hashtags"],
-        roteiro["caption"],
-        cfg["tiktok"]["email"],
-        cfg["tiktok"]["password"]
-    )
-    log.info("Postado com sucesso!")
+    if args.mode:
+        cfg["tier"] = args.mode
 
+    tier_key = cfg.get("tier", "zero")
+    tier = cfg["tiers"].get(tier_key)
 
-def run_pipeline(nichos: list, cfg: dict) -> None:
-    for i, nicho in enumerate(nichos):
-        try:
-            process_nicho(nicho, cfg)
-        except PipelineError as exc:
-            log.error("Erro no nicho '%s': %s", nicho, exc)
-            continue
+    if not tier:
+        log.error("Tier '%s' não encontrado no config.json", tier_key)
+        sys.exit(1)
 
-        if i < len(nichos) - 1:
-            log.info(
-                "Aguardando %d min para próximo post...", POST_DELAY // 60
-            )
-            time.sleep(POST_DELAY)
+    post_delay = cfg.get("post_delay_hours", 2)
+
+    log.info("Modo: %s (%s)", tier_key, tier["name"])
+
+    if tier["upload"] == "auto":
+        from modes.auto import run
+    else:
+        from modes.zero import run
+
+    try:
+        run(cfg, args.nichos, post_delay)
+    except PipelineError as exc:
+        log.error("Pipeline interrompido: %s", exc)
+        sys.exit(1)
 
 
 if __name__ == "__main__":
-    cfg = load_config()
-    nichos = [
-        "psicologia humana",
-        "IA comportamental",
-        "furtos de sinais em empresas"
-    ]
-    run_pipeline(nichos, cfg)
+    main()

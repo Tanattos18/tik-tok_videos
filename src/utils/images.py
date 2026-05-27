@@ -43,4 +43,51 @@ def generate_image(prompt: str, method: str = "pollinations") -> str:
             f.write(r.content)
         return out
 
+    elif method == "leonardo":
+        api_key = os.getenv("LEONARDO_KEY")
+        if not api_key:
+            raise PipelineError(
+                "LEONARDO_KEY não definida no .env. "
+                "Crie conta em https://leonardo.ai (150 imagens/dia grátis)"
+            )
+        r = requests.post(
+            "https://cloud.leonardo.ai/api/rest/v1/generations",
+            json={
+                "prompt": prompt,
+                "modelId": "e316348f-7773-490e-adcd-4676179fe2c6",
+                "width": 1024,
+                "height": 1024,
+                "num_images": 1,
+                "presetStyle": "CINEMATIC"
+            },
+            headers={
+                "Authorization": f"Bearer {api_key}",
+                "Accept": "application/json"
+            },
+            timeout=30
+        )
+        r.raise_for_status()
+        gen_data = r.json()
+        gen_id = gen_data["sdGenerationJob"]["generationId"]
+
+        import time
+        for _ in range(30):
+            r2 = requests.get(
+                f"https://cloud.leonardo.ai/api/rest/v1/generations/{gen_id}",
+                headers={"Authorization": f"Bearer {api_key}"},
+                timeout=30
+            )
+            r2.raise_for_status()
+            images = r2.json()["generations_by_pk"]["generated_images"]
+            if images and images[0].get("url"):
+                img_url = images[0]["url"]
+                img_data = requests.get(img_url, timeout=60).content
+                out = os.path.join(ASSETS_DIR, "image.png")
+                with open(out, "wb") as f:
+                    f.write(img_data)
+                return out
+            time.sleep(3)
+
+        raise PipelineError("Leonardo.AI: timeout ao gerar imagem")
+
     raise PipelineError(f"Unknown image method: {method}")
