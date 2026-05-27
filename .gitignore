@@ -1,0 +1,12 @@
+__pycache__/
+*.pyc
+.env
+assets/*
+!assets/.gitkeep
+output/*
+!output/.gitkeep
+models/*
+!models/.gitkeep
+*.mp4
+*.mp3
+*.png

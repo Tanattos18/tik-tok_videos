@@ -1,0 +1,10 @@
+services:
+  pipeline:
+    build: .
+    container_name: tk-pipeline
+    env_file:
+      - .env
+    volumes:
+      - ./output:/app/output
+      - ./src/config.json:/app/src/config.json
+    restart: unless-stopped

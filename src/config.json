@@ -1,0 +1,22 @@
+{
+  "tier": "free",
+  "tiers": {
+    "free": {
+      "voice_api": "elevenlabs",
+      "img_api": "pollinations",
+      "video_api": "runway"
+    },
+    "paid": {
+      "voice_api": "elevenlabs",
+      "img_api": "stable_diffusion_local",
+      "video_api": "stable_video_diffusion",
+      "tools": ["canvas_api", "google_trends"]
+    }
+  },
+  "tiktok": {
+    "email": "",
+    "password": "",
+    "device_id": ""
+  },
+  "ffmpeg": "ffmpeg"
+}
