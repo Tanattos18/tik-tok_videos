@@ -1,132 +1,217 @@
-# TikTok Viral Pipeline
+<p align="center">
+  <img src="https://img.shields.io/badge/python-3.10%2B-blue" alt="Python">
+  <img src="https://img.shields.io/badge/licen%C3%A7a-MIT-green" alt="License">
+  <img src="https://img.shields.io/badge/status-em%20desenvolvimento-yellow" alt="Status">
+  <img src="https://img.shields.io/badge/custo-R%24%200%20%7C%20gr%C3%A1tis%20%7C%20~R%2440-blueviolet" alt="Custo">
+</p>
 
-Pipeline de criação e publicação de vídeos para TikTok com **3 modos de custo**.
+# 🎬 TikTok Viral Pipeline
 
-## Modos de operação
+**Pipeline completo de criação e publicação de vídeos para TikTok,** do roteiro ao upload — com opções para todos os bolsos.
 
-| Modo | Custo | Voz | Imagem | Vídeo | Upload |
-|------|-------|-----|--------|-------|--------|
-| **🚀 zero** | **R$ 0,00/mês** | Uberduck (ilimitado) | Leonardo.AI (150/dia) | Manual (CapCut) | Manual (app) |
-| **⚡ free** | Grátis (com limites) | ElevenLabs (10k chars) | Pollinations (ilimitado) | RunwayML (50 créditos) | Automático (Selenium) |
-| **💎 paid** | ~R$ 40/mês (VPS) | ElevenLabs Pro | Stable Diffusion local | SVD em VPS | Automático (Selenium) |
+---
 
-### 🚀 Modo ZERO (custo zero) — v2
+## 📋 Sumário
 
-100% gratuito, sem necessidade de cartão de crédito. Usa apenas ferramentas com tier free generoso.
+- [⚡ Quickstart](#-quickstart)
+- [🎯 Escolha seu modo](#-escolha-seu-modo)
+- [📦 Instalação](#-instalação)
+- [🔧 Configuração](#-configuração)
+- [▶️ Como usar](#️-como-usar)
+- [📁 Estrutura do projeto](#-estrutura-do-projeto)
+- [📈 Plano de 7 dias (R$ 500/mês)](#-plano-de-7-dias-r-500mês)
+- [🧠 Hooks Psicológicos](#-hooks-psicológicos)
+- [💰 Monetização](#-monetização)
+- [🐳 Docker](#-docker)
+- [❓ Troubleshooting](#-troubleshooting)
+- [🗺️ Roadmap](#️-roadmap)
 
-```
-Perplexity (5/dia grátis) ──► Roteiro JSON
-    │
-    ▼
-Leonardo.AI (150 img/dia) ──► Thumbnail
-    │
-    ▼
-Uberduck (ilimitado) ──► Áudio
-    │
-    ▼
-CapCut Mobile (grátis) ──► Edição manual no celular
-    │
-    ▼
-App TikTok ──► Upload manual
-```
+---
 
-**O que o script automatiza:**
-- Geração de roteiros em lote via Perplexity
-- Geração de thumbnails via Leonardo.AI
-- Geração de vozes via Uberduck
-- Organização dos assets em pastas prontas para edição
-
-**O que é manual (celular):**
-- Edição final no CapCut Mobile
-- Upload no app nativo do TikTok
-- Postagem em múltiplas contas
+## ⚡ Quickstart
 
 ```bash
+# 1. Clone
+git clone https://github.com/Tanattos18/tik-tok_videos.git
+cd tik-tok_videos
+
+# 2. Instale
+pip install -r requirements.txt
+
+# 3. Configure
+cp .env.example .env
+# Edite .env com suas chaves (veja seção Configuração)
+
+# 4. Rode
 python src/main.py --mode zero
 ```
 
-### ⚡ Modo FREE (com APIs) — v1 original
-
-Automático, mas com limites mensais nas APIs free.
-
-```
-Perplexity ──► Roteiro JSON
-ElevenLabs ──► Áudio
-Pollinations ──► Thumbnail
-RunwayML ──► Clipe 4s
-MoviePy/FFmpeg ──► Edição automática
-Selenium ──► Upload automático
-```
-
-```bash
-python src/main.py --mode free
-```
-
-### 💎 Modo PAID (ilimitado)
-
-Mesmo pipeline do modo free, mas substituindo as APIs limitadas por serviços rodando em VPS própria (Stable Diffusion + SVD locais).
-
-```bash
-python src/main.py --mode paid
-```
+> ✅ **Modo `zero` é 100% gratuito** — sem cartão de crédito, sem VPS, sem APIs pagas.
 
 ---
 
-## Pré-requisitos
+## 🎯 Escolha seu modo
 
-### Para qualquer modo
+O projeto tem **3 modos de operação**. Escolha o seu:
+
+<table>
+  <thead>
+    <tr>
+      <th></th>
+      <th>🚀 ZERO</th>
+      <th>⚡ FREE</th>
+      <th>💎 PAID</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td><strong>Custo</strong></td>
+      <td><strong>R$ 0,00/mês</strong></td>
+      <td>Grátis (com limites)</td>
+      <td>~R$ 40/mês</td>
+    </tr>
+    <tr>
+      <td><strong>Voz</strong></td>
+      <td>Uberduck 🆓 ilimitado</td>
+      <td>ElevenLabs (10k chars)</td>
+      <td>ElevenLabs Pro</td>
+    </tr>
+    <tr>
+      <td><strong>Imagem</strong></td>
+      <td>Leonardo.AI 🆓 150/dia</td>
+      <td>Pollinations 🆓 ilimitado</td>
+      <td>Stable Diffusion local</td>
+    </tr>
+    <tr>
+      <td><strong>Vídeo</strong></td>
+      <td>CapCut Mobile 🆓 (manual)</td>
+      <td>RunwayML (50 créditos)</td>
+      <td>SVD em VPS 🆓 ilimitado</td>
+    </tr>
+    <tr>
+      <td><strong>Upload</strong></td>
+      <td>Manual (app TikTok)</td>
+      <td>Automático (Selenium)</td>
+      <td>Automático (Selenium)</td>
+    </tr>
+    <tr>
+      <td><strong>Indicado para</strong></td>
+      <td>Começar do zero</td>
+      <td>Testar automação</td>
+      <td>Escalar sem limites</td>
+    </tr>
+  </tbody>
+</table>
+
+<details>
+  <summary><strong>🚀 Modo ZERO — passo a passo completo</strong></summary>
+
+  <br>
+  <p>100% gratuito. O script gera os assets, você termina no celular.</p>
+
+  ```
+  Perplexity (5/dia grátis) ──► Roteiro JSON
+      │
+      ▼
+  Leonardo.AI (150 img/dia) ──► Thumbnail
+      │
+      ▼
+  Uberduck (ilimitado) ──► Áudio
+      │
+      ▼
+  CapCut Mobile (grátis) ──► Edição manual no celular
+      │
+      ▼
+  App TikTok ──► Upload manual
+  ```
+
+  <strong>O script faz:</strong>
+  - Gera roteiros em lote via Perplexity
+  - Gera thumbnails via Leonardo.AI
+  - Gera vozes via Uberduck
+  - Organiza tudo em pastas prontas
+
+  <strong>Você faz no celular:</strong>
+  - Edita o vídeo no CapCut
+  - Publica no app TikTok
+  - Posta em múltiplas contas
+
+  ```bash
+  python src/main.py --mode zero
+  ```
+</details>
+
+<details>
+  <summary><strong>⚡ Modo FREE — automático com APIs</strong></summary>
+
+  <br>
+  <p>Pipeline 100% automático, mas com limites mensais nas APIs gratuitas.</p>
+
+  ```
+  Perplexity ──► Roteiro JSON
+  ElevenLabs ──► Áudio
+  Pollinations ──► Thumbnail
+  RunwayML ──► Clipe 4s
+  MoviePy/FFmpeg ──► Edição automática
+  Selenium ──► Upload automático
+  ```
+
+  ```bash
+  python src/main.py --mode free
+  ```
+</details>
+
+<details>
+  <summary><strong>💎 Modo PAID — ilimitado</strong></summary>
+
+  <br>
+  <p>Mesmo pipeline do modo free, mas rodando seus próprios modelos em uma VPS.</p>
+
+  ```bash
+  python src/main.py --mode paid
+  ```
+</details>
+
+---
+
+## 📦 Instalação
+
+**Requisitos:**
 - Python 3.10+
 - Google Chrome (apenas modos `free` e `paid`)
-- Conta no TikTok
-
-### Para modo `zero`
-| Serviço | Limite grátis | Como conseguir |
-|---------|---------------|----------------|
-| [Perplexity](https://perplexity.ai) | 5 prompts/dia | Criar conta grátis |
-| [Leonardo.AI](https://leonardo.ai) | 150 imagens/dia | Criar conta grátis |
-| [Uberduck](https://uberduck.ai) | Voz ilimitada | Criar conta grátis |
-| [CapCut](https://capcut.com) | Editor grátis | Baixar no celular |
-
-### Para modo `free`
-| Serviço | Limite grátis |
-|---------|---------------|
-| [ElevenLabs](https://elevenlabs.io) | 10k caracteres/mês |
-| [Pollinations](https://pollinations.ai) | Ilimitado (sem key) |
-| [RunwayML](https://runwayml.com) | 50 créditos/mês |
-
-### Para modo `paid`
-| Serviço | Custo |
-|---------|-------|
-| VPS Hetzner com GPU A100 | ~R$ 40/mês |
-| ElevenLabs Pro | ~$5/mês |
-
----
-
-## Instalação
+- Uma conta no TikTok
 
 ```bash
-cd tk_viral_pipeline
 pip install -r requirements.txt
 ```
 
-## Configuração
+---
+
+## 🔧 Configuração
 
 ```bash
 cp .env.example .env
 ```
 
-### Se for usar modo ZERO
+### Para modo ZERO
+
+| Chave | Serviço | Como conseguir |
+|-------|---------|----------------|
+| `LEONARDO_KEY` | [Leonardo.AI](https://leonardo.ai) | Criar conta grátis → 150 imagens/dia |
+| `UBERDUCK_KEY` | [Uberduck](https://uberduck.ai) | Criar conta grátis → voz ilimitada |
+
 ```ini
-LEONARDO_KEY=    # Obrigatório
-UBERDUCK_KEY=    # Obrigatório
+LEONARDO_KEY=suachaveaqui
+UBERDUCK_KEY=suachaveaqui
 ```
 
-### Se for usar modo FREE
-```ini
-XI_API_KEY=      # Obrigatório
-PERPLEXITY_KEY=  # Obrigatório
-RUNWAY_KEY=      # Obrigatório
-```
+### Para modo FREE
+
+| Chave | Serviço | Limite grátis |
+|-------|---------|---------------|
+| `XI_API_KEY` | [ElevenLabs](https://elevenlabs.io) | 10k caracteres/mês |
+| `PERPLEXITY_KEY` | [Perplexity](https://perplexity.ai) | 5 prompts/dia |
+| `RUNWAY_KEY` | [RunwayML](https://runwayml.com) | 50 créditos/mês |
 
 ### Contas TikTok
 
@@ -136,118 +221,151 @@ Edite `src/config.json`:
 {
   "mode": "zero",
   "accounts": [
-    { "name": "PsicologiaComporta", "email": "email1@email.com", "password": "senha1" },
-    { "name": "EscritórioSecreto",  "email": "email2@email.com", "password": "senha2" }
+    { "name": "PsicologiaComporta", "email": "seu@email.com", "password": "sua_senha" },
+    { "name": "EscritórioSecreto",  "email": "seu2@email.com", "password": "sua_senha" }
   ]
 }
 ```
 
-> O modo `zero` distribui os vídeos entre todas as contas.  
-> O modo `free`/`paid` usa apenas a primeira conta.
+> Modo `zero` distribui os vídeos entre todas as contas.  
+> Modos `free`/`paid` usam apenas a primeira conta.
 
 ---
 
-## Como usar
+## ▶️ Como usar
 
 ```bash
-# Modo zero (recomendado para começar)
+# Modo zero — recomendado para começar (custa R$ 0)
 python src/main.py --mode zero
 
-# Modo free (automático, com limites de API)
+# Modo free — automático
 python src/main.py --mode free
 
-# Modo paid (automático, ilimitado)
+# Modo paid — ilimitado
 python src/main.py --mode paid
 
 # Nichos customizados
-python src/main.py --mode zero --nichos "marketing digital" "neurociência" "persuasão"
+python src/main.py --mode zero --nichos "marketing digital" "neurociência"
+
+# Ajuda
+python src/main.py --help
 ```
 
 ---
 
-## Estrutura
+## 📁 Estrutura do projeto
 
 ```
 tk_viral_pipeline/
-├── src/
-│   ├── main.py                    # Launcher (CLI com --mode)
-│   ├── config.py                  # Paths e config loader
-│   ├── config.json                # Configuração central (tiers + contas)
-│   ├── exceptions.py              # PipelineError
-│   ├── modes/
-│   │   ├── auto.py                # Pipeline automático (free/paid)
-│   │   └── zero.py                # Pipeline custo zero (guia + assets)
-│   ├── utils/
-│   │   ├── script_generator.py    # Perplexity → roteiro JSON
-│   │   ├── voice.py               # ElevenLabs / Uberduck → MP3
-│   │   ├── images.py              # Pollinations / SD / Leonardo → PNG
-│   │   ├── video.py               # RunwayML / SVD → MP4
-│   │   ├── edit.py                # MoviePy → merge final
-│   │   └── upload.py              # Selenium → post TikTok
-│   └── assets/                    # Assets temporários
-├── output/                        # Roteiros + assets organizados
-├── Dockerfile
+│
+├── src/                          # Código principal
+│   ├── main.py                   # 🎯 Launcher (CLI com --mode)
+│   ├── config.py                 # ⚙️ Carregador de config
+│   ├── config.json               # 📋 Configuração central
+│   ├── exceptions.py             # 🚨 Erros customizados
+│   │
+│   ├── modes/                    # 🎬 Modos de execução
+│   │   ├── auto.py               #    Pipeline automático (free/paid)
+│   │   └── zero.py               #    Pipeline custo zero (guia + assets)
+│   │
+│   ├── utils/                    # 🧰 Utilitários
+│   │   ├── script_generator.py   #    Perplexity → roteiro JSON
+│   │   ├── voice.py              #    ElevenLabs / Uberduck → MP3
+│   │   ├── images.py             #    Pollinations / SD / Leonardo → PNG
+│   │   ├── video.py              #    RunwayML / SVD → MP4
+│   │   ├── edit.py               #    MoviePy → merge final
+│   │   └── upload.py             #    Selenium → post TikTok
+│   │
+│   └── assets/                   # 📂 Assets temporários
+│
+├── output/                       # 📦 Roteiros + assets organizados
+├── Dockerfile                    # 🐳 Docker
 ├── docker-compose.yml
-├── requirements.txt
-├── .env.example
+│
+├── ROADMAP.md                    # 🗺️ Próximos passos
+├── requirements.txt              # 📌 Dependências
+├── .env.example                  # 🔑 Exemplo de variáveis de ambiente
 └── .gitignore
 ```
 
 ---
 
-## Fluxo recomendado (7 dias para R$500/mês)
+## 📈 Plano de 7 dias (R$ 500/mês)
 
-| Dia | Ação | Modo |
-|-----|------|------|
-| 1 | Criar 5 contas TikTok + gerar 50 roteiros | `zero` |
-| 1-7 | Produzir 3 vídeos/dia (CapCut) + postar às 19h | Manual |
-| 3 | Criar ebook "Psicologia Corporativa" no Canva | — |
-| 7 | Lançar produto + link PicPay na bio | — |
-| 7-30 | 1 novo produto/semana, replicar top 20% | — |
-
-## Hooks Psicológicos (para alto engajamento)
-
-Use no **título** ou **primeiros 3 segundos** do vídeo:
-
-- **Dunning-Kruger:** "Você já errou essas 5 coisas e nem sabia"
-- **Autoridade:** "Eu vi isso em 50 empresas..."
-- **Escassez:** "Isso foi apagado de 99% das empresas"
-- **Raiva:** "Esse RH é um lixo mesmo..."
-- **Medo:** "Se você fizer isso, sua carreira acaba"
-- **Surpresa:** "Ninguém te contou que o aumento é uma mentira?"
-
-## Monetização
-
-| Método | Requisito | Ganho estimado |
-|--------|-----------|----------------|
-| Hotmart (ebook) | 100 seguidores | R$ 200/mês |
-| Afiliado Udemy | 100 seguidores | R$ 200/mês |
-| Mentoria 30min | 200 seguidores | R$ 200/mês |
-| PicPay (doações) | 500 seguidores | R$ 500/mês |
-| Templates Etsy | 300 seguidores | R$ 300/mês |
+| Dia | O que fazer | Ferramenta | Tempo |
+|-----|-------------|------------|-------|
+| **1** | Criar 5 contas TikTok + gerar 50 roteiros | Perplexity + App | 1h30 |
+| **1-7** | Produzir 3 vídeos/dia (por conta) | CapCut + assets | 2h/dia |
+| **1-7** | Postar às 19h em cada conta | App TikTok | 1h/dia |
+| **3** | Criar ebook "Psicologia Corporativa" | Canva | 1h |
+| **7** | Lançar produto + link PicPay na bio | Hotmart/PicPay | 30min |
+| **7-30** | 1 novo produto/semana, replicar top 20% | — | 2h/semana |
 
 ---
 
-## Docker
+## 🧠 Hooks Psicológicos
+
+Use nos **primeiros 3 segundos** do vídeo para prender a atenção:
+
+| Gatilho | Exemplo |
+|---------|---------|
+| 🧠 **Dunning-Kruger** | "Você já errou essas 5 coisas e nem sabia" |
+| 👔 **Autoridade** | "Eu vi isso em 50 empresas..." |
+| 🔥 **Escassez** | "Isso foi apagado de 99% das empresas" |
+| 😡 **Raiva** | "Esse RH é um lixo mesmo..." |
+| 😨 **Medo** | "Se você fizer isso, sua carreira acaba" |
+| 😲 **Surpresa** | "Ninguém te contou que o aumento é uma mentira?" |
+
+**CTA obrigatório no final:** "Comenta 'VALEU' se concorda" (aumenta alcance em 30%)
+
+---
+
+## 💰 Monetização
+
+| Método | Requisito | Ganho estimado | Como fazer |
+|--------|-----------|----------------|------------|
+| 📘 Hotmart (ebook) | 100 seguidores | R$ 200/mês | Crie "Como usar psicologia para ser promovido" |
+| 🎓 Afiliado Udemy | 100 seguidores | R$ 200/mês | Afilie-se a cursos de gestão |
+| 📞 Mentoria 30min | 200 seguidores | R$ 200/mês | "Agenda uma call de 30min por R$50" |
+| 💳 PicPay doações | 500 seguidores | R$ 500/mês | Link na bio "ajuda a manter o conteúdo" |
+| 📄 Templates Etsy | 300 seguidores | R$ 300/mês | "Análise de Comportamento em Reuniões" PDF |
+
+**Meta mínima: R$ 500/mês com 100 seguidores ativos**
+
+---
+
+## 🐳 Docker
 
 ```bash
 docker compose up -d
 ```
 
-Apenas para modos `free` e `paid` (o modo `zero` requer edição manual no celular).
-
-## Troubleshooting
-
-| Problema | Solução |
-|----------|---------|
-| `ModuleNotFoundError` | `pip install -r requirements.txt` |
-| Perplexity quota exceeded | Esperar 24h ou trocar para OpenRouter |
-| Leonardo quota exceeded | Limite 150 imagens/dia; usar Pollinations |
-| Uberduck falhou | Verificar `UBERDUCK_KEY` no `.env` |
-| ElevenLabs quota exceeded | Trocar para modo `zero` (Uberduck) |
-| RunwayML quota exceeded | Esperar próximo mês ou trocar para modo `zero` |
-| ChromeDriver ausente | `pip install webdriver-manager` |
+> Apenas para modos `free` e `paid`.  
+> Modo `zero` requer edição manual no celular.
 
 ---
 
-**Autor:** Skynetchat
+## ❓ Troubleshooting
+
+| Problema | Causa | Solução |
+|----------|-------|---------|
+| `ModuleNotFoundError` | Dependência faltando | `pip install -r requirements.txt` |
+| Perplexity quota exceeded | 5 prompts/dia grátis | Esperar 24h ou configurar OpenRouter |
+| Leonardo quota exceeded | 150 imagens/dia | Usar Pollinations como fallback |
+| Uberduck falhou | Chave inválida | Verificar `UBERDUCK_KEY` no `.env` |
+| ElevenLabs quota exceeded | 10k chars/mês | Trocar para modo `zero` (Uberduck) |
+| RunwayML quota exceeded | 50 créditos/mês | Esperar próximo mês ou modo `zero` |
+| ChromeDriver ausente | Selenium sem driver | `pip install webdriver-manager` |
+
+---
+
+## 🗺️ Roadmap
+
+Veja o [`ROADMAP.md`](ROADMAP.md) para acompanhar as próximas melhorias.
+
+---
+
+<p align="center">
+  <strong>Feito com ☕ por Skynetchat</strong><br>
+  <a href="https://github.com/Tanattos18/tik-tok_videos">⭐ GitHub</a>
+</p>
