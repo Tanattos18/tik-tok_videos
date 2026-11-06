@@ -70,6 +70,7 @@ A extensão só envia até 10 MB, então cada rede recebe o arquivo de um jeito.
 - Envio: `https://www.tiktok.com/tiktokstudio/upload`. Confira que é @akylla.studio.
 - **Arquivo:** a política de segurança do TikTok proíbe o caminho do servidor local, e não se contorna bloqueio de site. Use a janela "Abrir" do Windows:
   1. A janela só abre com a aba na frente e o Edge em primeiro plano. Rode `aba_frente.ps1 -Titulo "TikTok Studio"` e guarde o título em "Antes:"; se ele não achar a aba, peça ao usuário para clicar nela uma vez. Depois: `powershell -NoProfile -Command "(New-Object -ComObject WScript.Shell).AppActivate('TikTok Studio')"`. Sem isso, o clique não abre nada e as capturas de tela travam.
+     **Com o Windows bloqueado, a janela de arquivo não abre** e `aba_frente.ps1` não vê as abas: agende o YouTube, que funciona assim mesmo, e peça ao usuário para desbloquear. Não contorne o bloqueio.
   2. Em segundo plano: `powershell -NoProfile -ExecutionPolicy Bypass -File scripts/escolher_arquivo.ps1 -Arquivo renders/SLUG.mp4`
   3. **Espere a linha `PRONTO`** e clique em "Selecionar vídeo" por coordenada. O script confirma sozinho e termina com `OK`. Se der `ERRO`, a janela pode ter ficado aberta: confira antes de repetir.
   4. Rode `aba_frente.ps1` com o início do título anterior para devolver a tela do usuário.

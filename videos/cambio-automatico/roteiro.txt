@@ -1,0 +1,30 @@
+Num carro automático, ninguém pisa em embreagem
+E mesmo assim, a marcha troca sozinha
+Com o motor ligado e o carro parado, ele não morre
+O motivo está aqui dentro, e começa com dois ventiladores dentro de óleo
+Esse é o conversor de torque, entre o motor e o câmbio
+De um lado, uma turbina presa ao motor gira e joga óleo com força
+Do outro lado, uma segunda turbina recebe esse óleo e começa a girar
+As duas nunca se tocam
+Quem liga uma à outra é só o óleo
+Por isso, no sinal vermelho, o motor segue girando com as rodas paradas
+Agora vem a parte mais bonita: a engrenagem planetária
+No centro fica o sol
+Em volta dele, giram as planetárias, como planetas
+E tudo fica dentro de um anel, com dentes por dentro
+São só três partes, e elas fazem mágica
+Se você trava uma delas, as outras duas passam a girar numa relação diferente
+Trava o anel, e a saída gira bem devagar, com muita força: é a primeira marcha
+Trava o sol, e a saída gira mais rápido: é outra marcha
+Trava duas partes juntas, e o conjunto todo gira como uma peça só
+Trava o suporte das planetárias, e a saída inverte: é a ré
+Trocar de marcha, então, é só escolher o que travar
+Quem trava são embreagens, discos apertados por pressão de óleo
+Um labirinto de canais e válvulas decide para onde o óleo vai
+Nos carros atuais, um computador lê a velocidade e o acelerador, e comanda as válvulas
+Uma embreagem solta, enquanto a outra aperta, ao mesmo tempo
+E é por isso que a força quase não some na troca
+Combinando alguns conjuntos desses, o câmbio chega a dez marchas
+Em velocidade de estrada, uma embreagem ainda trava o conversor, para o óleo parar de patinar
+Tudo isso acontece sem você sentir
+Nenhum pedal, nenhuma alavanca: só óleo, pressão e três peças que se revezam
