@@ -71,7 +71,7 @@ A extensão só envia até 10 MB, então cada rede recebe o arquivo de um jeito.
 - **Arquivo:** a política de segurança do TikTok proíbe o caminho do servidor local, e não se contorna bloqueio de site. Use a janela "Abrir" do Windows:
   1. Em segundo plano: `powershell -NoProfile -ExecutionPolicy Bypass -File scripts/escolher_arquivo.ps1 -Arquivo renders/SLUG.mp4 -Segundos 900`
   2. Abra a tela de envio e peça ao usuário para clicar em **Selecionar vídeo**. O script preenche sozinho, termina com `OK` e a notificação avisa que o arquivo entrou.
-  3. O clique automático só abre a janela com o Edge como janela ativa do Windows, com a aba na frente e a tela desbloqueada, e o Windows não deixa um programa tomar o foco. Se o Edge já estiver ativo, tente uma vez o clique automático; se não abrir, peça o clique em vez de insistir. Não contorne o bloqueio de foco.
+  3. Em 06/11/2026 o clique automático funcionou com a aba numa janela própria do Edge, depois de `aba_frente.ps1` e `AppActivate('TikTok Studio')`: tente assim primeiro. Em geral, o clique automático só abre a janela com o Edge como janela ativa do Windows, com a aba na frente e a tela desbloqueada, e o Windows não deixa um programa tomar o foco. Se o Edge já estiver ativo, tente uma vez o clique automático; se não abrir, peça o clique em vez de insistir. Não contorne o bloqueio de foco.
 - O nome do arquivo vira a descrição: apague e escreva a certa.
 - Se aparecer "Um vídeo que você estava editando não foi salvo", ignore.
 - Quem pode ver: Todos. Rótulo de IA desligado, como no motor. Quando publicar: **Programar**; aceite "Permitir", que só guarda o vídeo até o horário. Fuso local, hora e minuto, e clique em **Agendar**. Confira em Publicações.
