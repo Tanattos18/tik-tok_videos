@@ -1,6 +1,6 @@
 [
 {"n":0,"slug":"motor-combustao","titulo":"Como funciona um motor por dentro","categoria":"maquina","angulo":"Câmera dentro do cilindro nos quatro tempos.","status":"publicado"},
-{"n":1,"slug":"turbina-aviao","titulo":"Como funciona uma turbina de avião por dentro","categoria":"aviacao","angulo":"Seguir uma porção de ar do fan até o bocal de saída.","status":"pendente"},
+{"n":1,"slug":"turbina-aviao","titulo":"Como funciona uma turbina de avião por dentro","categoria":"aviacao","angulo":"Seguir uma porção de ar do fan até o bocal de saída.","status":"agendado","agendado":"2026-11-06T19:00","youtube":"https://youtube.com/shorts/fL-0pBHmHwg","tiktok":"https://www.tiktok.com/@akylla.studio","gancho":"+1.500 °C: o metal vive num fogo acima do próprio ponto de fusão","cena":"Pá gigante no fogo; motor de pé em corte; compressor em corte de perto; pá oca com canais e película"},
 {"n":2,"slug":"geladeira","titulo":"Como funciona uma geladeira por dentro","categoria":"cotidiano","angulo":"A geladeira não cria frio: ela carrega o calor para fora.","status":"pendente"},
 {"n":3,"slug":"coracao","titulo":"Como funciona o coração por dentro","categoria":"corpo","angulo":"Viajar com uma gota de sangue pelas quatro câmaras e válvulas.","status":"pendente"},
 {"n":4,"slug":"submarino","titulo":"Como funciona um submarino por dentro","categoria":"transporte","angulo":"Tanques de lastro: como afundar e voltar de propósito.","status":"pendente"},

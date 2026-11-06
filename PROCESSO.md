@@ -18,7 +18,10 @@ Marque como `produzindo`: `node scripts/fila.mjs marcar SLUG produzindo`. Se já
 
 ## 2. Criar
 
-Copie `modelo/` para `videos/<slug>/` e troque o conteúdo. Ele é a referência técnica e visual; o vídeo final não pode parecer uma cópia do motor.
+Use como referência `videos/turbina-aviao/` (estilo atual) e `modelo/` (motor); o vídeo final não pode parecer cópia de nenhum dos dois.
+
+- **Estilo:** 3D colorido e bem iluminado, uma ideia por cena, número curioso na abertura. Em tela 9:16, peças compridas ficam de pé com a câmera girada. Dentro de lugares apertados, use corte de perto: câmera no meio das peças tapa a tela.
+- **Render de teste:** antes do render final, faça uma folha de fotos (`npx remotion bundle` e `still --scale=0.34`) e corrija; poupa render.
 
 - **Tempo:** 2 a 3 min, salvo pedido diferente.
 - **Roteiro:** siga o `angulo` do tema. Gancho de surpresa ou número nos primeiros 3 s, sem raiva, medo ou promessa falsa. Confira cada fato técnico em fontes antes de gravar; se algo for incerto (como a Pirâmide), diga no vídeo. Salve `roteiro.txt` e `narracao.txt`.
@@ -51,30 +54,29 @@ Use o Claude in Chrome (navegador do usuário, com os logins dele). Se a extens�
 
 - **Descrição:** `[pergunta que abre o vídeo]. Entre em [tema] e veja o que acontece lá dentro.` + `#comofunciona #pordentro #animacao3d #[tema]`
 
-### Entregar o arquivo (vale nas duas redes)
-
-A extensão só envia até 10 MB, então use a janela "Abrir" do Windows:
-
-1. Em segundo plano: `powershell -NoProfile -ExecutionPolicy Bypass -File scripts/escolher_arquivo.ps1 -Arquivo renders/SLUG.mp4`
-2. **Espere a linha `PRONTO`** na saída. Clicar antes faz o script ignorar a janela.
-3. Clique em "Selecionar" na página. O script confirma sozinho e termina com `OK`.
-4. Se der `ERRO`, a janela pode ter ficado aberta: confira antes de repetir.
-
-Não use `fetch` para `127.0.0.1` nem injete o arquivo pela página: o TikTok proíbe isso na política de segurança dele, e não se contorna bloqueio de site.
+A extensão só envia até 10 MB, então cada rede recebe o arquivo de um jeito. Os dois foram testados em 06/11/2026.
 
 ### YouTube
 
 - Envio: `https://studio.youtube.com/channel/UCsLzJpBfuXqzJ-TwVYfE5nw/videos/upload?d=ud`
 - **Confira o canal ativo: Akylla Studio.** O navegador também tem Tanattos Nerd e DKS GAMES; nunca mexa neles.
-- Não é para crianças; sem promoção paga; conteúdo alterado "Não" (animação 3D, não realista). Categoria Ciência e tecnologia, português (Brasil).
-- Espere a verificação, escolha **Programar** com o horário e guarde o link.
+- **Arquivo:** o Studio não abre a janela "Abrir" por clique automatizado. Em segundo plano, `node scripts/servir_arquivo.mjs renders/SLUG.mp4`, leia a URL na saída e, na página: `fetch(URL, {mode:'cors', targetAddressSpace:'loopback'})` → `blob` → `new File([blob], 'SLUG.mp4', {type:'video/mp4'})` → `DataTransfer` → `input[type=file].files` → evento `change`. Encerre o servidor depois.
+- Não é para crianças; sem promoção paga; conteúdo alterado "Não" (`tp-yt-paper-radio-button[name=VIDEO_HAS_ALTERED_CONTENT_NO]`; animação 3D, não realista). Categoria Ciência e tecnologia, português (Brasil).
+- Depois de digitar hashtags, clique fora para fechar as sugestões.
+- Visibilidade: abra **Programar**, escolha o dia, a hora e o fuso local (GMT-3), confirme e guarde o link.
 
 ### TikTok
 
 - Envio: `https://www.tiktok.com/tiktokstudio/upload`. Confira que é @akylla.studio.
+- **Arquivo:** a política de segurança do TikTok proíbe o caminho do servidor local, e não se contorna bloqueio de site. Use a janela "Abrir" do Windows:
+  1. `powershell -NoProfile -ExecutionPolicy Bypass -File scripts/aba_frente.ps1 -Titulo "TikTok Studio"`. A janela só abre na aba da frente. Guarde o título em "Antes:".
+  2. Em segundo plano: `powershell -NoProfile -ExecutionPolicy Bypass -File scripts/escolher_arquivo.ps1 -Arquivo renders/SLUG.mp4`
+  3. **Espere a linha `PRONTO`** e clique em "Selecionar vídeo" por coordenada. O script confirma sozinho e termina com `OK`. Se der `ERRO`, a janela pode ter ficado aberta: confira antes de repetir.
+  4. Rode `aba_frente.ps1` com o início do título anterior para devolver a tela do usuário.
 - O nome do arquivo vira a descrição: apague e escreva a certa.
 - Se aparecer "Um vídeo que você estava editando não foi salvo", ignore.
-- Quem pode ver: Todos. Rótulo de IA desligado, como no motor. Quando publicar: **Programar**.
+- Quem pode ver: Todos. Rótulo de IA desligado, como no motor. Quando publicar: **Programar**; aceite "Permitir", que só guarda o vídeo até o horário. Fuso local, hora e minuto, e clique em **Agendar**. Confira em Publicações.
+- O link individual só existe depois da publicação: até lá, registre o perfil `https://www.tiktok.com/@akylla.studio`.
 - A foto e a bio do perfil não gravam pela automação; não insista.
 
 ## 6. Fechar
