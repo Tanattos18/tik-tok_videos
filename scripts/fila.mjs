@@ -1,7 +1,7 @@
 // Fila de temas do canal. Uso (a partir da pasta canal/):
 //   node scripts/fila.mjs status                 resumo da fila
 //   node scripts/fila.mjs proximo                próximo tema, parecidos já feitos e aviso de reposição
-//   node scripts/fila.mjs horario                próximo horário livre de postagem (7h ou 19h)
+//   node scripts/fila.mjs horario                próximo horário livre de postagem
 //   node scripts/fila.mjs marcar SLUG STATUS [--agendado ISO] [--youtube URL] [--tiktok URL] [--gancho TXT] [--cena TXT]
 //   node scripts/fila.mjs adicionar ARQUIVO.json acrescenta temas; recusa repetidos
 //   node scripts/fila.mjs checar                 confere a fila inteira
@@ -11,7 +11,10 @@ import { fileURLToPath } from "node:url";
 
 const ARQUIVO = join(dirname(fileURLToPath(import.meta.url)), "..", "temas", "temas.json");
 const FALTANDO_PARA_REPOR = 2; // com 100 temas, o aviso aparece ao chegar no tema 98
-const HORAS = [7, 19];
+const HORAS_PADRAO = [7, 19];
+// Teste do fim de semana de 07-08/11/2026: 4 vídeos por dia. Ver temas/horarios.md.
+const HORAS_POR_DIA = { "2026-11-07": [9, 13, 18, 21], "2026-11-08": [9, 13, 18, 21] };
+const chaveDia = (d) => `${d.getFullYear()}-${String(d.getMonth() + 1).padStart(2, "0")}-${String(d.getDate()).padStart(2, "0")}`;
 const STATUS = ["pendente", "produzindo", "agendado", "publicado"];
 const SIMILAR = 0.6;
 const VAZIAS = new Set("como funciona funcionava por dentro de da do das dos um uma o a os as e em no na nos nas que para com sem seu sua voce ele ela foi sao ser fabricado fabricada construiram construido construida feito feita acontece".split(" "));
@@ -48,9 +51,12 @@ function proximoHorario(temas, agora = new Date()) {
   const usados = temas.map((t) => t.agendado && new Date(t.agendado)).filter(Boolean);
   let base = new Date(Math.max(agora.getTime() + 2 * 3600_000, ...usados.map((d) => d.getTime() + 60_000)));
   const dia = new Date(base.getFullYear(), base.getMonth(), base.getDate());
-  for (let d = 0; d < 400; d++) for (const h of HORAS) {
-    const c = new Date(dia.getFullYear(), dia.getMonth(), dia.getDate() + d, h);
-    if (c >= base) return c;
+  for (let d = 0; d < 400; d++) {
+    const data = new Date(dia.getFullYear(), dia.getMonth(), dia.getDate() + d);
+    for (const h of HORAS_POR_DIA[chaveDia(data)] ?? HORAS_PADRAO) {
+      const c = new Date(data.getFullYear(), data.getMonth(), data.getDate(), h);
+      if (c >= base) return c;
+    }
   }
 }
 const local = (d) => `${d.getFullYear()}-${String(d.getMonth() + 1).padStart(2, "0")}-${String(d.getDate()).padStart(2, "0")}T${String(d.getHours()).padStart(2, "0")}:00`;

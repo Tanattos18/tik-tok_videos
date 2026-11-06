@@ -48,7 +48,7 @@ ffmpeg -i renders/SLUG-bruto.mp4 -c:v copy -af loudnorm=I=-14:TP=-1.5:LRA=11 -ar
 
 ## 5. Agendar
 
-`node scripts/fila.mjs horario` dá o próximo horário livre (7h e 19h, 12 h de intervalo). Use o **mesmo horário nas duas redes**, com o agendamento da própria rede: assim ela publica mesmo com o computador desligado. Se o horário passar do limite de antecedência da rede, produza mais tarde.
+`node scripts/fila.mjs horario` dá o próximo horário livre (em `temas/horarios.md`). Use o **mesmo horário nas duas redes**, com o agendamento da própria rede: assim ela publica mesmo com o computador desligado. Se o horário passar do limite de antecedência da rede, produza mais tarde.
 
 Use o Claude in Chrome (navegador do usuário, com os logins dele). Se a extensão estiver desconectada ou o login tiver caído, avise: senha é com ele.
 
@@ -69,7 +69,7 @@ A extensão só envia até 10 MB, então cada rede recebe o arquivo de um jeito.
 
 - Envio: `https://www.tiktok.com/tiktokstudio/upload`. Confira que é @akylla.studio.
 - **Arquivo:** a política de segurança do TikTok proíbe o caminho do servidor local, e não se contorna bloqueio de site. Use a janela "Abrir" do Windows:
-  1. `powershell -NoProfile -ExecutionPolicy Bypass -File scripts/aba_frente.ps1 -Titulo "TikTok Studio"`. A janela só abre na aba da frente. Guarde o título em "Antes:".
+  1. A janela só abre com a aba na frente e o Edge em primeiro plano. Rode `aba_frente.ps1 -Titulo "TikTok Studio"` e guarde o título em "Antes:"; se ele não achar a aba, peça ao usuário para clicar nela uma vez. Depois: `powershell -NoProfile -Command "(New-Object -ComObject WScript.Shell).AppActivate('TikTok Studio')"`. Sem isso, o clique não abre nada e as capturas de tela travam.
   2. Em segundo plano: `powershell -NoProfile -ExecutionPolicy Bypass -File scripts/escolher_arquivo.ps1 -Arquivo renders/SLUG.mp4`
   3. **Espere a linha `PRONTO`** e clique em "Selecionar vídeo" por coordenada. O script confirma sozinho e termina com `OK`. Se der `ERRO`, a janela pode ter ficado aberta: confira antes de repetir.
   4. Rode `aba_frente.ps1` com o início do título anterior para devolver a tela do usuário.
