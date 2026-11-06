@@ -20,7 +20,7 @@ foreach ($proc in Get-Process msedge, chrome -ErrorAction SilentlyContinue | Whe
       $p = $null
       if (-not $aba.TryGetCurrentPattern($padrao, [ref]$p)) { continue }
       if ($p.Current.IsSelected) { $antes = $aba.Current.Name }
-      if ($aba.Current.Name -like "$Titulo*") { $alvo = $p }
+      if ($aba.Current.Name -like "*$Titulo*") { $alvo = $p }
     }
     if ($alvo) {
       $alvo.Select()
