@@ -18,7 +18,7 @@ Marque como `produzindo`: `node scripts/fila.mjs marcar SLUG produzindo`. Se já
 
 ## 2. Criar
 
-Use como referência `videos/turbina-aviao/` (estilo atual) e `modelo/` (motor); o vídeo final não pode parecer cópia de nenhum dos dois.
+Para vídeo novo, use as peças de `base/` (legendas, câmera, 3D e `sons.py`): veja `videos/fechadura/src/Root.tsx` como exemplo. Use como referência `videos/turbina-aviao/` (estilo atual) e `modelo/` (motor); o vídeo final não pode parecer cópia de nenhum dos dois.
 
 - **Estilo:** 3D colorido e bem iluminado, uma ideia por cena, número curioso na abertura. Em tela 9:16, peças compridas ficam de pé com a câmera girada. Dentro de lugares apertados, use corte de perto: câmera no meio das peças tapa a tela.
 - **Render de teste:** antes do render final, faça uma folha de fotos (`npx remotion bundle` e `still --scale=0.34`) e corrija; poupa render.

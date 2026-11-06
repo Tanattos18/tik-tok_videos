@@ -14,3 +14,5 @@ renders/*
 *.mp3
 *.webm
 **/sons/theta.json
+
+.claude/

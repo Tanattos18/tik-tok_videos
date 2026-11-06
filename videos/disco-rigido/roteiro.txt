@@ -1,0 +1,30 @@
+Imagine um avião voando a mil quilômetros por hora, a um milímetro do chão
+É mais ou menos isso que acontece dentro de um HD, o tempo todo
+Vamos abrir um e entrar
+Por fora é só uma caixa de metal, mas dentro dela tudo se move
+Esses discos brilhantes são os pratos, de vidro ou metal, cobertos com uma película magnética
+Um motor gira os pratos sem parar, a sete mil e duzentas voltas por minuto
+Na borda, isso passa de cem quilômetros por hora
+Sobre eles fica um braço, e na ponta do braço, a cabeça de leitura
+E aqui está o detalhe mais louco
+A cabeça não encosta no prato
+Ela voa
+A rotação arrasta uma camada fina de gás junto com o prato, e esse fluxo levanta a cabeça, como a asa de um avião
+A distância é de poucos nanômetros
+Um fio de cabelo é milhares de vezes mais grosso
+Agora vamos mais perto: o prato é dividido em trilhas, em círculos, e cada trilha em milhões de pedacinhos
+Cada pedacinho é um grupo de grãos magnéticos, apontando para um lado ou para o outro
+Um lado vale zero, o outro lado vale um
+Para gravar, a cabeça cria um campo magnético e vira a direção dos grãos
+Para ler, ela só sente a direção deles passando embaixo
+É isso: sua foto, sua música, tudo vira uma fila de pequenos ímãs
+Sem energia, eles continuam apontando para o mesmo lado, e por isso o HD não esquece
+E como o braço acha o lugar certo?
+Um ímã e uma bobina empurram o braço de um lado para o outro, centenas de vezes por segundo
+O prato gira, o braço varre, e qualquer ponto do disco passa embaixo da cabeça
+Por isso, o tec-tec do HD é o braço pulando entre as trilhas
+Quando você desliga, o braço estaciona fora dos pratos, numa rampa
+E se ele encostar girando? O nome disso é crash de cabeça, e pode riscar os dados para sempre
+Por isso, HD ligado não gosta de pancada
+Um avião invisível, voando em nanômetros, cuidando das suas fotos
+E tudo isso cabe na palma da mão
