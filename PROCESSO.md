@@ -1,0 +1,101 @@
+# Processo de um vídeo novo
+
+Tudo automático e **sem pedir aprovação** (decisão do usuário em 06/11/2026). Só pare se uma conferência falhar ou algo depender dele. Foco só em vídeos novos. Kwai fora do plano.
+
+Comandos a partir de `canal/`. Python: `../voz/.venv/Scripts/python`.
+
+## 1. Pegar o tema
+
+```bash
+node scripts/fila.mjs proximo
+```
+
+- **`repor: true`:** antes de continuar, crie mais 100 temas (ver "Repor a fila").
+- **`similaresFeitos`:** leia `videos/<slug>/roteiro.txt` de cada um. O vídeo novo precisa de outro gancho, outra entrada de câmera, outra estrutura e outro cenário.
+- **`jaUsados`:** não reaproveite ganchos ou cenas dessa lista.
+
+Marque como `produzindo`: `node scripts/fila.mjs marcar SLUG produzindo`. Se já houver um `produzindo`, retome-o sem refazer o que existe.
+
+## 2. Criar
+
+Copie `modelo/` para `videos/<slug>/` e troque o conteúdo. Ele é a referência técnica e visual; o vídeo final não pode parecer uma cópia do motor.
+
+- **Tempo:** 2 a 3 min, salvo pedido diferente.
+- **Roteiro:** siga o `angulo` do tema. Gancho de surpresa ou número nos primeiros 3 s, sem raiva, medo ou promessa falsa. Confira cada fato técnico em fontes antes de gravar; se algo for incerto (como a Pirâmide), diga no vídeo. Salve `roteiro.txt` e `narracao.txt`.
+- **Voz:** `../voz/.venv/Scripts/python voz/falar_natural.py videos/SLUG/narracao.txt videos/SLUG/public/narracao.wav --voz antonio --velocidade +8%` (sem pontos finais nas linhas; gera `transcript.json` ao lado). Se o serviço do Edge cair, pare e avise.
+- **Cenário 3D:** novo a cada tema. Todo movimento deriva de uma função de tempo, como `theta(t)` em `src/cinematica.ts`.
+- **Sons:** sintetizados em `sons/sintetizar.py`; nada de terceiros sem licença registrada.
+- **Tela:** 9:16, texto entre y=168 e y=1330, nada abaixo de 28 px, legendas baixas e discretas. Primeiro quadro é a miniatura: título visível em t=0.
+- **Painel:** registre em `../painel/dados.json` com `empresa: "pessoal"` e atualize `etapa`.
+
+## 3. Renderizar
+
+Em segundo plano (uns 8 min na CPU). Se a CPU zerar sem gerar arquivo, encerre e refaça.
+
+```bash
+npx remotion render videos/SLUG/src/index.ts ID renders/SLUG-bruto.mp4 --public-dir=videos/SLUG/public --codec=h264 --crf=21 --gl=angle --concurrency=8
+ffmpeg -i renders/SLUG-bruto.mp4 -c:v copy -af loudnorm=I=-14:TP=-1.5:LRA=11 -ar 48000 -c:a aac -b:a 192k -movflags +faststart renders/SLUG.mp4
+```
+
+## 4. Conferir antes de agendar
+
+- Fotos de vários momentos (`npx remotion still`, mesmos caminhos): texto, legenda, enquadramento, primeiro quadro.
+- Áudio medido: cerca de -14 LUFS, pico até -1 dBTP, voz acima dos sons. Medir não é ouvir; diga isso no relatório.
+- Duração e arquivo (`ffprobe`).
+
+## 5. Agendar
+
+`node scripts/fila.mjs horario` dá o próximo horário livre (7h e 19h, 12 h de intervalo). Use o **mesmo horário nas duas redes**, com o agendamento da própria rede: assim ela publica mesmo com o computador desligado. Se o horário passar do limite de antecedência da rede, produza mais tarde.
+
+Use o Claude in Chrome (navegador do usuário, com os logins dele). Se a extensão estiver desconectada ou o login tiver caído, avise: senha é com ele.
+
+- **Descrição:** `[pergunta que abre o vídeo]. Entre em [tema] e veja o que acontece lá dentro.` + `#comofunciona #pordentro #animacao3d #[tema]`
+
+### Entregar o arquivo (vale nas duas redes)
+
+A extensão só envia até 10 MB, então use a janela "Abrir" do Windows:
+
+1. Em segundo plano: `powershell -NoProfile -ExecutionPolicy Bypass -File scripts/escolher_arquivo.ps1 -Arquivo renders/SLUG.mp4`
+2. **Espere a linha `PRONTO`** na saída. Clicar antes faz o script ignorar a janela.
+3. Clique em "Selecionar" na página. O script confirma sozinho e termina com `OK`.
+4. Se der `ERRO`, a janela pode ter ficado aberta: confira antes de repetir.
+
+Não use `fetch` para `127.0.0.1` nem injete o arquivo pela página: o TikTok proíbe isso na política de segurança dele, e não se contorna bloqueio de site.
+
+### YouTube
+
+- Envio: `https://studio.youtube.com/channel/UCsLzJpBfuXqzJ-TwVYfE5nw/videos/upload?d=ud`
+- **Confira o canal ativo: Akylla Studio.** O navegador também tem Tanattos Nerd e DKS GAMES; nunca mexa neles.
+- Não é para crianças; sem promoção paga; conteúdo alterado "Não" (animação 3D, não realista). Categoria Ciência e tecnologia, português (Brasil).
+- Espere a verificação, escolha **Programar** com o horário e guarde o link.
+
+### TikTok
+
+- Envio: `https://www.tiktok.com/tiktokstudio/upload`. Confira que é @akylla.studio.
+- O nome do arquivo vira a descrição: apague e escreva a certa.
+- Se aparecer "Um vídeo que você estava editando não foi salvo", ignore.
+- Quem pode ver: Todos. Rótulo de IA desligado, como no motor. Quando publicar: **Programar**.
+- A foto e a bio do perfil não gravam pela automação; não insista.
+
+## 6. Fechar
+
+```bash
+node scripts/fila.mjs marcar SLUG agendado --agendado AAAA-MM-DDTHH:00 --youtube URL --tiktok URL --gancho "..." --cena "..."
+powershell -NoProfile -ExecutionPolicy Bypass -File scripts/limpar_video.ps1 -Slug SLUG
+git add -A && git commit -m "Vídeo: SLUG" && git push
+```
+
+- `limpar_video.ps1` manda MP4 e áudios para a Lixeira, não apaga em definitivo. Só roda com as duas redes registradas. O código e o roteiro ficam, para evitar repetição.
+- `../painel/dados.json`: `etapa: "publicado"`, links nas notas e `arquivos: []`.
+- Feche as abas que abriu e relate links, horário, o que foi conferido, o que só foi medido.
+
+## Repor a fila
+
+Quando `proximo` mostrar `repor: true` (no tema 98 de 100, ou 198 de 200), antes de produzir:
+
+1. Leia `temas/temas.json` inteiro.
+2. Crie um JSON com 100 temas novos: `slug`, `titulo`, `categoria`, `angulo` e, se for parecido com outro, `relacionado_a`. Varie bastante: máquinas, construções, fabricação, aviões e transportes, corpo, natureza, história, espaço, cotidiano. Evite temas militares de técnica sensível e qualquer coisa que ensine a violar segurança.
+3. `node scripts/fila.mjs adicionar novos.json`. O script recusa slug repetido e título parecido sem `relacionado_a`; corrija e rode de novo.
+4. `node scripts/fila.mjs checar`, commit e push.
+
+**Tema parecido é permitido só com vídeo diferente:** outro ângulo, outro gancho, outra cena de abertura.

@@ -1,12 +1,16 @@
+node_modules/
+dist/
+out/
+.venv/
 __pycache__/
-*.pyc
 .env
-assets/*
-!assets/.gitkeep
-output/*
-!output/.gitkeep
-models/*
-!models/.gitkeep
+*.log
+
+# gerados: refazem-se a partir do código e do roteiro
+renders/*
+!renders/.gitkeep
+*.wav
 *.mp4
 *.mp3
-*.png
+*.webm
+**/sons/theta.json
