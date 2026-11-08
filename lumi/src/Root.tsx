@@ -27,6 +27,13 @@ import { CapaEp6 } from "./marca/CapaEp6";
 import { CapaEp7 } from "./marca/CapaEp7";
 import { DemoAntes, DemoDepois } from "./marca/Demo3D";
 import { Turma } from "./marca/Turma";
+import { CapaBanho, CapaBloquinho, CapaVaquinha } from "./clipe/Capas";
+import { DUR_SHORT, VideoClipe, duracaoClipe } from "./clipe/Clipe";
+import { BLOQUINHO } from "./clipe/bloquinho";
+import { VAQUINHA } from "./clipe/vaquinha";
+import { BANHO } from "./clipe/banho";
+
+const CLIPES = [["Bloquinho", BLOQUINHO], ["Vaquinha", VAQUINHA], ["Banho", BANHO]] as const;
 
 const FPS = 30;
 
@@ -81,6 +88,11 @@ export const Root = () => (
     <Composition id="Turma" component={Turma} width={1920} height={1080} fps={FPS} durationInFrames={1} />
     <Composition id="DemoAntes" component={DemoAntes} width={1920} height={1080} fps={FPS} durationInFrames={1} />
     <Composition id="DemoDepois" component={DemoDepois} width={1920} height={1080} fps={FPS} durationInFrames={1} />
+    {CLIPES.map(([n, c]) => <Composition key={n} id={`Clipe${n}`} component={() => <VideoClipe clipe={c} />} width={1920} height={1080} fps={FPS} durationInFrames={Math.ceil(duracaoClipe(c) * FPS)} />)}
+    {CLIPES.map(([n, c]) => <Composition key={`s${n}`} id={`Short${n}`} component={() => <VideoClipe clipe={c} short />} width={1080} height={1920} fps={FPS} durationInFrames={DUR_SHORT * FPS} />)}
+    <Composition id="CapaBloquinho" component={CapaBloquinho} width={1920} height={1080} fps={FPS} durationInFrames={1} />
+    <Composition id="CapaVaquinha" component={CapaVaquinha} width={1920} height={1080} fps={FPS} durationInFrames={1} />
+    <Composition id="CapaBanho" component={CapaBanho} width={1920} height={1080} fps={FPS} durationInFrames={1} />
     <Composition id="CapaEp7" component={CapaEp7} width={1920} height={1080} fps={FPS} durationInFrames={1} />
     <Composition id="CapaEp6" component={CapaEp6} width={1920} height={1080} fps={FPS} durationInFrames={1} />
     <Composition id="CapaEp5" component={CapaEp5} width={1920} height={1080} fps={FPS} durationInFrames={1} />

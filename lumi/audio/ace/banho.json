@@ -1,0 +1,1023 @@
+{
+"palavras": [
+{
+"text": "Bubu",
+"start": 0.0,
+"end": 0.66,
+"nota": 60,
+"ouvida": true,
+"linha": 0
+},
+{
+"text": "Bubu",
+"start": 3.76,
+"end": 8.7,
+"nota": 60,
+"ouvida": true,
+"linha": 0
+},
+{
+"text": "Hora",
+"start": 8.74,
+"end": 9.5,
+"nota": 60,
+"ouvida": true,
+"linha": 0
+},
+{
+"text": "do",
+"start": 9.5,
+"end": 9.9,
+"nota": 60,
+"ouvida": true,
+"linha": 0
+},
+{
+"text": "banho",
+"start": 9.9,
+"end": 10.88,
+"nota": 60,
+"ouvida": true,
+"linha": 0
+},
+{
+"text": "Esfrega",
+"start": 10.88,
+"end": 12.22,
+"nota": 60,
+"ouvida": true,
+"linha": 1
+},
+{
+"text": "esfrega",
+"start": 12.4,
+"end": 13.58,
+"nota": 60,
+"ouvida": true,
+"linha": 1
+},
+{
+"text": "faz",
+"start": 13.6,
+"end": 13.98,
+"nota": 60,
+"ouvida": true,
+"linha": 1
+},
+{
+"text": "espuma",
+"start": 13.98,
+"end": 14.74,
+"nota": 60,
+"ouvida": true,
+"linha": 1
+},
+{
+"text": "Bolhinha",
+"start": 14.74,
+"end": 16.0,
+"nota": 60,
+"ouvida": true,
+"linha": 2
+},
+{
+"text": "bolhinha",
+"start": 16.12,
+"end": 16.66,
+"nota": 60,
+"ouvida": true,
+"linha": 2
+},
+{
+"text": "ploft",
+"start": 16.9,
+"end": 17.3,
+"nota": 60,
+"ouvida": true,
+"linha": 2
+},
+{
+"text": "Lava",
+"start": 17.3,
+"end": 17.88,
+"nota": 60,
+"ouvida": true,
+"linha": 3
+},
+{
+"text": "o",
+"start": 17.88,
+"end": 18.2,
+"nota": 60,
+"ouvida": true,
+"linha": 3
+},
+{
+"text": "pé",
+"start": 18.2,
+"end": 18.5,
+"nota": 60,
+"ouvida": true,
+"linha": 3
+},
+{
+"text": "e",
+"start": 18.5,
+"end": 18.86,
+"nota": 60,
+"ouvida": true,
+"linha": 3
+},
+{
+"text": "lava",
+"start": 18.86,
+"end": 19.16,
+"nota": 60,
+"ouvida": true,
+"linha": 3
+},
+{
+"text": "a",
+"start": 19.16,
+"end": 19.48,
+"nota": 60,
+"ouvida": true,
+"linha": 3
+},
+{
+"text": "mão",
+"start": 19.48,
+"end": 19.88,
+"nota": 60,
+"ouvida": true,
+"linha": 3
+},
+{
+"text": "Fica",
+"start": 19.88,
+"end": 20.56,
+"nota": 60,
+"ouvida": true,
+"linha": 4
+},
+{
+"text": "cheiroso",
+"start": 20.56,
+"end": 21.22,
+"nota": 60,
+"ouvida": true,
+"linha": 4
+},
+{
+"text": "o",
+"start": 21.22,
+"end": 21.78,
+"nota": 60,
+"ouvida": true,
+"linha": 4
+},
+{
+"text": "sapão",
+"start": 21.78,
+"end": 22.58,
+"nota": 60,
+"ouvida": true,
+"linha": 4
+},
+{
+"text": "Primeiro",
+"start": 22.58,
+"end": 24.22,
+"nota": 60,
+"ouvida": true,
+"linha": 5
+},
+{
+"text": "a",
+"start": 24.22,
+"end": 24.4,
+"nota": 60,
+"ouvida": true,
+"linha": 5
+},
+{
+"text": "cabeça",
+"start": 24.4,
+"end": 24.84,
+"nota": 60,
+"ouvida": true,
+"linha": 5
+},
+{
+"text": "xuá",
+"start": 30.24,
+"end": 31.0,
+"nota": 60,
+"ouvida": true,
+"linha": 5
+},
+{
+"text": "Depois",
+"start": 31.44,
+"end": 31.9,
+"nota": 60,
+"ouvida": true,
+"linha": 6
+},
+{
+"text": "a",
+"start": 31.9,
+"end": 32.26,
+"nota": 60,
+"ouvida": true,
+"linha": 6
+},
+{
+"text": "barriga",
+"start": 32.26,
+"end": 32.92,
+"nota": 60,
+"ouvida": true,
+"linha": 6
+},
+{
+"text": "xuá",
+"start": 32.92,
+"end": 33.8,
+"nota": 60,
+"ouvida": true,
+"linha": 6
+},
+{
+"text": "As",
+"start": 33.8,
+"end": 34.48,
+"nota": 60,
+"ouvida": true,
+"linha": 7
+},
+{
+"text": "costas",
+"start": 34.48,
+"end": 34.78,
+"nota": 60,
+"ouvida": true,
+"linha": 7
+},
+{
+"text": "e",
+"start": 34.78,
+"end": 34.98,
+"nota": 60,
+"ouvida": true,
+"linha": 7
+},
+{
+"text": "os",
+"start": 34.98,
+"end": 35.1,
+"nota": 60,
+"ouvida": true,
+"linha": 7
+},
+{
+"text": "braços",
+"start": 35.1,
+"end": 35.52,
+"nota": 60,
+"ouvida": true,
+"linha": 7
+},
+{
+"text": "xuá",
+"start": 35.52,
+"end": 36.2,
+"nota": 60,
+"ouvida": true,
+"linha": 7
+},
+{
+"text": "Água",
+"start": 36.2,
+"end": 36.84,
+"nota": 60,
+"ouvida": true,
+"linha": 8
+},
+{
+"text": "quentinha",
+"start": 36.84,
+"end": 37.54,
+"nota": 60,
+"ouvida": true,
+"linha": 8
+},
+{
+"text": "que",
+"start": 37.56,
+"end": 37.74,
+"nota": 60,
+"ouvida": true,
+"linha": 8
+},
+{
+"text": "bom",
+"start": 37.74,
+"end": 38.02,
+"nota": 60,
+"ouvida": true,
+"linha": 8
+},
+{
+"text": "que",
+"start": 38.02,
+"end": 38.28,
+"nota": 60,
+"ouvida": true,
+"linha": 8
+},
+{
+"text": "tá",
+"start": 38.28,
+"end": 38.66,
+"nota": 60,
+"ouvida": true,
+"linha": 8
+},
+{
+"text": "Esfrega",
+"start": 38.66,
+"end": 40.92,
+"nota": 60,
+"ouvida": true,
+"linha": 9
+},
+{
+"text": "esfrega",
+"start": 41.26,
+"end": 42.22,
+"nota": 60,
+"ouvida": true,
+"linha": 9
+},
+{
+"text": "faz",
+"start": 42.26,
+"end": 42.7,
+"nota": 60,
+"ouvida": true,
+"linha": 9
+},
+{
+"text": "espuma",
+"start": 42.7,
+"end": 43.5,
+"nota": 60,
+"ouvida": true,
+"linha": 9
+},
+{
+"text": "Bolhinha",
+"start": 43.5,
+"end": 44.74,
+"nota": 60,
+"ouvida": true,
+"linha": 10
+},
+{
+"text": "bolhinha",
+"start": 44.9,
+"end": 45.42,
+"nota": 60,
+"ouvida": true,
+"linha": 10
+},
+{
+"text": "ploft",
+"start": 45.5,
+"end": 46.1,
+"nota": 60,
+"ouvida": true,
+"linha": 10
+},
+{
+"text": "Lava",
+"start": 46.1,
+"end": 46.64,
+"nota": 60,
+"ouvida": true,
+"linha": 11
+},
+{
+"text": "o",
+"start": 46.64,
+"end": 46.92,
+"nota": 60,
+"ouvida": true,
+"linha": 11
+},
+{
+"text": "pé",
+"start": 46.92,
+"end": 47.22,
+"nota": 60,
+"ouvida": true,
+"linha": 11
+},
+{
+"text": "e",
+"start": 47.22,
+"end": 47.6,
+"nota": 60,
+"ouvida": true,
+"linha": 11
+},
+{
+"text": "lava",
+"start": 47.6,
+"end": 47.92,
+"nota": 60,
+"ouvida": true,
+"linha": 11
+},
+{
+"text": "a",
+"start": 47.92,
+"end": 48.22,
+"nota": 60,
+"ouvida": true,
+"linha": 11
+},
+{
+"text": "mão",
+"start": 48.22,
+"end": 48.7,
+"nota": 60,
+"ouvida": true,
+"linha": 11
+},
+{
+"text": "Fica",
+"start": 48.7,
+"end": 49.36,
+"nota": 60,
+"ouvida": true,
+"linha": 12
+},
+{
+"text": "cheiroso",
+"start": 49.36,
+"end": 49.94,
+"nota": 60,
+"ouvida": true,
+"linha": 12
+},
+{
+"text": "o",
+"start": 49.94,
+"end": 50.48,
+"nota": 60,
+"ouvida": true,
+"linha": 12
+},
+{
+"text": "sapão",
+"start": 50.48,
+"end": 51.36,
+"nota": 60,
+"ouvida": true,
+"linha": 12
+},
+{
+"text": "O",
+"start": 56.64,
+"end": 58.6,
+"nota": 60,
+"ouvida": true,
+"linha": 13
+},
+{
+"text": "Bubu",
+"start": 58.6,
+"end": 60.4,
+"nota": 60,
+"ouvida": true,
+"linha": 13
+},
+{
+"text": "não",
+"start": 60.4,
+"end": 60.68,
+"nota": 60,
+"ouvida": true,
+"linha": 13
+},
+{
+"text": "quer",
+"start": 60.68,
+"end": 61.02,
+"nota": 60,
+"ouvida": true,
+"linha": 13
+},
+{
+"text": "sair",
+"start": 61.02,
+"end": 61.52,
+"nota": 60,
+"ouvida": true,
+"linha": 13
+},
+{
+"text": "Da",
+"start": 61.52,
+"end": 62.28,
+"nota": 60,
+"ouvida": true,
+"linha": 14
+},
+{
+"text": "banheira",
+"start": 62.28,
+"end": 63.04,
+"nota": 60,
+"ouvida": true,
+"linha": 14
+},
+{
+"text": "quer",
+"start": 63.04,
+"end": 63.34,
+"nota": 60,
+"ouvida": true,
+"linha": 14
+},
+{
+"text": "brincar",
+"start": 63.34,
+"end": 64.2,
+"nota": 60,
+"ouvida": true,
+"linha": 14
+},
+{
+"text": "Mais",
+"start": 64.2,
+"end": 64.96,
+"nota": 60,
+"ouvida": true,
+"linha": 15
+},
+{
+"text": "um",
+"start": 64.96,
+"end": 65.14,
+"nota": 60,
+"ouvida": true,
+"linha": 15
+},
+{
+"text": "pouquinho",
+"start": 65.14,
+"end": 65.64,
+"nota": 60,
+"ouvida": true,
+"linha": 15
+},
+{
+"text": "de",
+"start": 65.64,
+"end": 66.24,
+"nota": 60,
+"ouvida": true,
+"linha": 15
+},
+{
+"text": "bolha",
+"start": 66.24,
+"end": 66.78,
+"nota": 60,
+"ouvida": true,
+"linha": 15
+},
+{
+"text": "E",
+"start": 66.78,
+"end": 67.28,
+"nota": 60,
+"ouvida": true,
+"linha": 16
+},
+{
+"text": "depois",
+"start": 67.28,
+"end": 67.92,
+"nota": 60,
+"ouvida": true,
+"linha": 16
+},
+{
+"text": "vamos",
+"start": 67.92,
+"end": 68.48,
+"nota": 60,
+"ouvida": true,
+"linha": 16
+},
+{
+"text": "secar",
+"start": 68.48,
+"end": 69.4,
+"nota": 60,
+"ouvida": true,
+"linha": 16
+},
+{
+"text": "Esfrega",
+"start": 69.4,
+"end": 70.04,
+"nota": 60,
+"ouvida": true,
+"linha": 17
+},
+{
+"text": "esfrega",
+"start": 70.08,
+"end": 70.88,
+"nota": 60,
+"ouvida": true,
+"linha": 17
+},
+{
+"text": "faz",
+"start": 70.9,
+"end": 71.32,
+"nota": 60,
+"ouvida": true,
+"linha": 17
+},
+{
+"text": "espuma",
+"start": 71.32,
+"end": 72.14,
+"nota": 60,
+"ouvida": true,
+"linha": 17
+},
+{
+"text": "Bolhinha",
+"start": 72.14,
+"end": 73.44,
+"nota": 60,
+"ouvida": true,
+"linha": 18
+},
+{
+"text": "bolhinha",
+"start": 73.58,
+"end": 74.1,
+"nota": 60,
+"ouvida": true,
+"linha": 18
+},
+{
+"text": "ploft",
+"start": 74.28,
+"end": 74.72,
+"nota": 60,
+"ouvida": true,
+"linha": 18
+},
+{
+"text": "Lava",
+"start": 74.72,
+"end": 75.26,
+"nota": 60,
+"ouvida": true,
+"linha": 19
+},
+{
+"text": "o",
+"start": 75.26,
+"end": 75.6,
+"nota": 60,
+"ouvida": true,
+"linha": 19
+},
+{
+"text": "pé",
+"start": 75.6,
+"end": 75.9,
+"nota": 60,
+"ouvida": true,
+"linha": 19
+},
+{
+"text": "e",
+"start": 75.9,
+"end": 76.24,
+"nota": 60,
+"ouvida": true,
+"linha": 19
+},
+{
+"text": "lava",
+"start": 76.24,
+"end": 76.56,
+"nota": 60,
+"ouvida": true,
+"linha": 19
+},
+{
+"text": "a",
+"start": 76.56,
+"end": 76.9,
+"nota": 60,
+"ouvida": true,
+"linha": 19
+},
+{
+"text": "mão",
+"start": 76.9,
+"end": 77.28,
+"nota": 60,
+"ouvida": true,
+"linha": 19
+},
+{
+"text": "Fica",
+"start": 77.28,
+"end": 78.0,
+"nota": 60,
+"ouvida": true,
+"linha": 20
+},
+{
+"text": "cheiroso",
+"start": 78.0,
+"end": 78.6,
+"nota": 60,
+"ouvida": true,
+"linha": 20
+},
+{
+"text": "o",
+"start": 78.6,
+"end": 79.26,
+"nota": 60,
+"ouvida": true,
+"linha": 20
+},
+{
+"text": "sapão",
+"start": 79.26,
+"end": 80.04,
+"nota": 60,
+"ouvida": true,
+"linha": 20
+},
+{
+"text": "Toalha",
+"start": 82.196,
+"end": 83.096,
+"nota": 60,
+"ouvida": false,
+"linha": 21,
+"oculta": true
+},
+{
+"text": "toalha",
+"start": 83.455,
+"end": 84.355,
+"nota": 60,
+"ouvida": false,
+"linha": 21,
+"oculta": true
+},
+{
+"text": "seca",
+"start": 84.713,
+"end": 85.613,
+"nota": 60,
+"ouvida": false,
+"linha": 21,
+"oculta": true
+},
+{
+"text": "seca",
+"start": 85.972,
+"end": 86.872,
+"nota": 60,
+"ouvida": false,
+"linha": 21,
+"oculta": true
+},
+{
+"text": "Pijaminha",
+"start": 88.908,
+"end": 89.808,
+"nota": 60,
+"ouvida": false,
+"linha": 22,
+"oculta": true
+},
+{
+"text": "que",
+"start": 90.586,
+"end": 91.486,
+"nota": 60,
+"ouvida": false,
+"linha": 22,
+"oculta": true
+},
+{
+"text": "beleza",
+"start": 92.264,
+"end": 93.164,
+"nota": 60,
+"ouvida": false,
+"linha": 22,
+"oculta": true
+},
+{
+"text": "Esfrega",
+"start": 95.62,
+"end": 96.44,
+"nota": 60,
+"ouvida": true,
+"linha": 23
+},
+{
+"text": "esfrega",
+"start": 96.44,
+"end": 97.26,
+"nota": 60,
+"ouvida": true,
+"linha": 23
+},
+{
+"text": "faz",
+"start": 97.42,
+"end": 97.72,
+"nota": 60,
+"ouvida": true,
+"linha": 23
+},
+{
+"text": "espuma",
+"start": 97.72,
+"end": 98.5,
+"nota": 60,
+"ouvida": true,
+"linha": 23
+},
+{
+"text": "Bolhinha",
+"start": 98.5,
+"end": 99.78,
+"nota": 60,
+"ouvida": true,
+"linha": 24
+},
+{
+"text": "bolhinha",
+"start": 99.96,
+"end": 100.46,
+"nota": 60,
+"ouvida": true,
+"linha": 24
+},
+{
+"text": "ploft",
+"start": 100.68,
+"end": 101.06,
+"nota": 60,
+"ouvida": true,
+"linha": 24
+},
+{
+"text": "Lava",
+"start": 101.06,
+"end": 101.52,
+"nota": 60,
+"ouvida": true,
+"linha": 25
+},
+{
+"text": "o",
+"start": 101.52,
+"end": 101.68,
+"nota": 60,
+"ouvida": true,
+"linha": 25
+},
+{
+"text": "pé",
+"start": 101.68,
+"end": 101.96,
+"nota": 60,
+"ouvida": true,
+"linha": 25
+},
+{
+"text": "e",
+"start": 101.96,
+"end": 102.28,
+"nota": 60,
+"ouvida": true,
+"linha": 25
+},
+{
+"text": "lava",
+"start": 102.28,
+"end": 102.6,
+"nota": 60,
+"ouvida": true,
+"linha": 25
+},
+{
+"text": "a",
+"start": 102.6,
+"end": 103.34,
+"nota": 60,
+"ouvida": true,
+"linha": 25
+},
+{
+"text": "mão",
+"start": 103.34,
+"end": 103.44,
+"nota": 60,
+"ouvida": true,
+"linha": 25
+},
+{
+"text": "Fica",
+"start": 103.34,
+"end": 103.98,
+"nota": 60,
+"ouvida": true,
+"linha": 26
+},
+{
+"text": "cheiroso",
+"start": 103.98,
+"end": 104.66,
+"nota": 60,
+"ouvida": true,
+"linha": 26
+},
+{
+"text": "o",
+"start": 104.66,
+"end": 105.26,
+"nota": 60,
+"ouvida": true,
+"linha": 26
+},
+{
+"text": "sapão",
+"start": 105.26,
+"end": 105.96,
+"nota": 60,
+"ouvida": true,
+"linha": 26
+},
+{
+"text": "Cheirosinho",
+"start": 123.64,
+"end": 124.26,
+"nota": 60,
+"ouvida": true,
+"linha": 27
+},
+{
+"text": "Boa",
+"start": 142.78,
+"end": 143.62,
+"nota": 60,
+"ouvida": true,
+"linha": 27
+},
+{
+"text": "noite",
+"start": 143.62,
+"end": 144.0,
+"nota": 60,
+"ouvida": true,
+"linha": 27
+},
+{
+"text": "Bubu",
+"start": 144.24,
+"end": 144.7,
+"nota": 60,
+"ouvida": true,
+"linha": 27
+}
+],
+"periodo": 0.6580000000000001,
+"fase": 0.3,
+"duracao": 150.0,
+"obs": "linhas 21-22 (toalha/pijaminha): o ACE-Step tocou a ponte só instrumental (80-95 s); ficam só para a cena"
+}

@@ -1,0 +1,800 @@
+{
+"palavras": [
+{
+"text": "Muuu",
+"start": 4.933,
+"end": 5.785,
+"nota": 60,
+"ouvida": false,
+"linha": 0
+},
+{
+"text": "Lá",
+"start": 5.88,
+"end": 6.98,
+"nota": 60,
+"ouvida": true,
+"linha": 0
+},
+{
+"text": "na",
+"start": 6.98,
+"end": 7.1,
+"nota": 60,
+"ouvida": true,
+"linha": 0
+},
+{
+"text": "fazendinha",
+"start": 7.1,
+"end": 8.16,
+"nota": 60,
+"ouvida": true,
+"linha": 0
+},
+{
+"text": "A",
+"start": 9.54,
+"end": 9.64,
+"nota": 60,
+"ouvida": true,
+"linha": 1
+},
+{
+"text": "vaquinha",
+"start": 9.64,
+"end": 10.047,
+"nota": 60,
+"ouvida": true,
+"linha": 1
+},
+{
+"text": "quadrada",
+"start": 10.047,
+"end": 10.413,
+"nota": 60,
+"ouvida": false,
+"linha": 1
+},
+{
+"text": "faz",
+"start": 10.453,
+"end": 10.819,
+"nota": 60,
+"ouvida": false,
+"linha": 1
+},
+{
+"text": "muuu",
+"start": 10.86,
+"end": 11.54,
+"nota": 60,
+"ouvida": true,
+"linha": 1
+},
+{
+"text": "Muuu",
+"start": 11.54,
+"end": 14.62,
+"nota": 60,
+"ouvida": true,
+"linha": 2
+},
+{
+"text": "muuu",
+"start": 14.62,
+"end": 15.32,
+"nota": 60,
+"ouvida": true,
+"linha": 2
+},
+{
+"text": "quadradinha",
+"start": 16.0,
+"end": 17.18,
+"nota": 60,
+"ouvida": true,
+"linha": 2
+},
+{
+"text": "Perdeu",
+"start": 17.18,
+"end": 18.48,
+"nota": 60,
+"ouvida": true,
+"linha": 3
+},
+{
+"text": "a",
+"start": 18.48,
+"end": 18.58,
+"nota": 60,
+"ouvida": true,
+"linha": 3
+},
+{
+"text": "mancha",
+"start": 18.58,
+"end": 18.98,
+"nota": 60,
+"ouvida": true,
+"linha": 3
+},
+{
+"text": "cadê",
+"start": 18.98,
+"end": 19.58,
+"nota": 60,
+"ouvida": true,
+"linha": 3
+},
+{
+"text": "cadê",
+"start": 19.8,
+"end": 20.26,
+"nota": 60,
+"ouvida": true,
+"linha": 3
+},
+{
+"text": "Vem",
+"start": 20.62,
+"end": 20.8,
+"nota": 60,
+"ouvida": true,
+"linha": 4
+},
+{
+"text": "procurar",
+"start": 20.8,
+"end": 21.42,
+"nota": 60,
+"ouvida": true,
+"linha": 4
+},
+{
+"text": "vem",
+"start": 21.62,
+"end": 21.8,
+"nota": 60,
+"ouvida": true,
+"linha": 4
+},
+{
+"text": "você",
+"start": 21.8,
+"end": 22.3,
+"nota": 60,
+"ouvida": true,
+"linha": 4
+},
+{
+"text": "Achei",
+"start": 24.515,
+"end": 25.415,
+"nota": 60,
+"ouvida": false,
+"linha": 5
+},
+{
+"text": "a",
+"start": 25.678,
+"end": 26.578,
+"nota": 60,
+"ouvida": false,
+"linha": 5
+},
+{
+"text": "mancha",
+"start": 26.842,
+"end": 27.742,
+"nota": 60,
+"ouvida": false,
+"linha": 5
+},
+{
+"text": "marrom",
+"start": 28.005,
+"end": 28.905,
+"nota": 60,
+"ouvida": false,
+"linha": 5
+},
+{
+"text": "Escondida",
+"start": 30.72,
+"end": 31.92,
+"nota": 60,
+"ouvida": true,
+"linha": 6
+},
+{
+"text": "no",
+"start": 31.92,
+"end": 32.3,
+"nota": 60,
+"ouvida": true,
+"linha": 6
+},
+{
+"text": "portão",
+"start": 32.3,
+"end": 33.18,
+"nota": 60,
+"ouvida": true,
+"linha": 6
+},
+{
+"text": "Achei",
+"start": 33.18,
+"end": 34.36,
+"nota": 60,
+"ouvida": true,
+"linha": 7
+},
+{
+"text": "a",
+"start": 34.36,
+"end": 34.48,
+"nota": 60,
+"ouvida": true,
+"linha": 7
+},
+{
+"text": "mancha",
+"start": 34.48,
+"end": 34.86,
+"nota": 60,
+"ouvida": true,
+"linha": 7
+},
+{
+"text": "pretinha",
+"start": 34.86,
+"end": 35.92,
+"nota": 60,
+"ouvida": true,
+"linha": 7
+},
+{
+"text": "No",
+"start": 35.92,
+"end": 36.6,
+"nota": 60,
+"ouvida": true,
+"linha": 8
+},
+{
+"text": "balde",
+"start": 36.6,
+"end": 37.08,
+"nota": 60,
+"ouvida": true,
+"linha": 8
+},
+{
+"text": "de",
+"start": 37.08,
+"end": 37.32,
+"nota": 60,
+"ouvida": true,
+"linha": 8
+},
+{
+"text": "leitinho",
+"start": 37.32,
+"end": 38.46,
+"nota": 60,
+"ouvida": true,
+"linha": 8
+},
+{
+"text": "A",
+"start": 38.46,
+"end": 41.3,
+"nota": 60,
+"ouvida": true,
+"linha": 9
+},
+{
+"text": "vaquinha",
+"start": 41.3,
+"end": 42.1,
+"nota": 60,
+"ouvida": true,
+"linha": 9
+},
+{
+"text": "quadrada",
+"start": 42.1,
+"end": 42.6,
+"nota": 60,
+"ouvida": true,
+"linha": 9
+},
+{
+"text": "faz",
+"start": 42.6,
+"end": 42.98,
+"nota": 60,
+"ouvida": true,
+"linha": 9
+},
+{
+"text": "muuu",
+"start": 46.6,
+"end": 47.34,
+"nota": 60,
+"ouvida": true,
+"linha": 9
+},
+{
+"text": "Muuu",
+"start": 48.82,
+"end": 49.22,
+"nota": 60,
+"ouvida": true,
+"linha": 10
+},
+{
+"text": "muuu",
+"start": 49.22,
+"end": 50.0,
+"nota": 60,
+"ouvida": true,
+"linha": 10
+},
+{
+"text": "quadradinha",
+"start": 50.0,
+"end": 51.0,
+"nota": 60,
+"ouvida": true,
+"linha": 10
+},
+{
+"text": "Perdeu",
+"start": 51.52,
+"end": 52.14,
+"nota": 60,
+"ouvida": true,
+"linha": 11
+},
+{
+"text": "a",
+"start": 52.14,
+"end": 52.24,
+"nota": 60,
+"ouvida": true,
+"linha": 11
+},
+{
+"text": "mancha",
+"start": 52.24,
+"end": 52.66,
+"nota": 60,
+"ouvida": true,
+"linha": 11
+},
+{
+"text": "cadê",
+"start": 52.66,
+"end": 53.26,
+"nota": 60,
+"ouvida": true,
+"linha": 11
+},
+{
+"text": "cadê",
+"start": 53.4,
+"end": 54.22,
+"nota": 60,
+"ouvida": true,
+"linha": 11
+},
+{
+"text": "Vem",
+"start": 54.26,
+"end": 55.1,
+"nota": 60,
+"ouvida": true,
+"linha": 12
+},
+{
+"text": "procurar",
+"start": 55.1,
+"end": 55.74,
+"nota": 60,
+"ouvida": true,
+"linha": 12
+},
+{
+"text": "vem",
+"start": 55.92,
+"end": 56.12,
+"nota": 60,
+"ouvida": true,
+"linha": 12
+},
+{
+"text": "você",
+"start": 56.12,
+"end": 56.68,
+"nota": 60,
+"ouvida": true,
+"linha": 12
+},
+{
+"text": "O",
+"start": 56.68,
+"end": 58.0,
+"nota": 60,
+"ouvida": true,
+"linha": 13
+},
+{
+"text": "porquinho",
+"start": 58.0,
+"end": 58.4,
+"nota": 60,
+"ouvida": true,
+"linha": 13
+},
+{
+"text": "faz",
+"start": 58.4,
+"end": 58.68,
+"nota": 60,
+"ouvida": true,
+"linha": 13
+},
+{
+"text": "oinc",
+"start": 58.734,
+"end": 59.035,
+"nota": 60,
+"ouvida": false,
+"linha": 13
+},
+{
+"text": "oinc",
+"start": 59.069,
+"end": 59.871,
+"nota": 60,
+"ouvida": false,
+"linha": 13
+},
+{
+"text": "O",
+"start": 59.96,
+"end": 60.6,
+"nota": 60,
+"ouvida": true,
+"linha": 14
+},
+{
+"text": "pintinho",
+"start": 60.6,
+"end": 61.04,
+"nota": 60,
+"ouvida": true,
+"linha": 14
+},
+{
+"text": "faz",
+"start": 61.04,
+"end": 61.34,
+"nota": 60,
+"ouvida": true,
+"linha": 14
+},
+{
+"text": "piu",
+"start": 61.34,
+"end": 61.72,
+"nota": 60,
+"ouvida": true,
+"linha": 14
+},
+{
+"text": "piu",
+"start": 62.18,
+"end": 62.42,
+"nota": 60,
+"ouvida": true,
+"linha": 14
+},
+{
+"text": "O",
+"start": 64.74,
+"end": 65.08,
+"nota": 60,
+"ouvida": true,
+"linha": 15
+},
+{
+"text": "cavalinho",
+"start": 65.08,
+"end": 66.02,
+"nota": 60,
+"ouvida": true,
+"linha": 15
+},
+{
+"text": "faz",
+"start": 66.02,
+"end": 66.464,
+"nota": 60,
+"ouvida": true,
+"linha": 15
+},
+{
+"text": "hiii",
+"start": 66.464,
+"end": 67.364,
+"nota": 60,
+"ouvida": false,
+"linha": 15
+},
+{
+"text": "E",
+"start": 67.5,
+"end": 67.6,
+"nota": 60,
+"ouvida": true,
+"linha": 16
+},
+{
+"text": "a",
+"start": 67.537,
+"end": 67.637,
+"nota": 60,
+"ouvida": false,
+"linha": 16
+},
+{
+"text": "vaquinha",
+"start": 67.575,
+"end": 67.675,
+"nota": 60,
+"ouvida": false,
+"linha": 16
+},
+{
+"text": "Muuu",
+"start": 67.612,
+"end": 67.712,
+"nota": 60,
+"ouvida": false,
+"linha": 16
+},
+{
+"text": "Uma",
+"start": 79.64,
+"end": 80.78,
+"nota": 60,
+"ouvida": true,
+"linha": 21
+},
+{
+"text": "mancha",
+"start": 80.78,
+"end": 80.98,
+"nota": 60,
+"ouvida": true,
+"linha": 21
+},
+{
+"text": "duas",
+"start": 80.98,
+"end": 81.16,
+"nota": 60,
+"ouvida": false,
+"linha": 21
+},
+{
+"text": "manchas",
+"start": 81.18,
+"end": 81.36,
+"nota": 60,
+"ouvida": false,
+"linha": 21
+},
+{
+"text": "três",
+"start": 81.38,
+"end": 84.16,
+"nota": 60,
+"ouvida": true,
+"linha": 21
+},
+{
+"text": "manchas",
+"start": 84.16,
+"end": 84.78,
+"nota": 60,
+"ouvida": true,
+"linha": 21
+},
+{
+"text": "Bate",
+"start": 85.276,
+"end": 85.946,
+"nota": 60,
+"ouvida": false,
+"linha": 22
+},
+{
+"text": "palma",
+"start": 86.02,
+"end": 86.8,
+"nota": 60,
+"ouvida": true,
+"linha": 22
+},
+{
+"text": "achou",
+"start": 86.8,
+"end": 87.82,
+"nota": 60,
+"ouvida": true,
+"linha": 22
+},
+{
+"text": "A",
+"start": 105.44,
+"end": 106.1,
+"nota": 60,
+"ouvida": true,
+"linha": 23
+},
+{
+"text": "vaquinha",
+"start": 106.1,
+"end": 106.68,
+"nota": 60,
+"ouvida": true,
+"linha": 23
+},
+{
+"text": "quadrada",
+"start": 106.68,
+"end": 107.18,
+"nota": 60,
+"ouvida": true,
+"linha": 23
+},
+{
+"text": "faz",
+"start": 107.18,
+"end": 107.54,
+"nota": 60,
+"ouvida": true,
+"linha": 23
+},
+{
+"text": "muuu",
+"start": 107.54,
+"end": 107.88,
+"nota": 60,
+"ouvida": true,
+"linha": 23
+},
+{
+"text": "Muuu",
+"start": 107.88,
+"end": 108.68,
+"nota": 60,
+"ouvida": true,
+"linha": 24
+},
+{
+"text": "muuu",
+"start": 108.68,
+"end": 109.6,
+"nota": 60,
+"ouvida": true,
+"linha": 24
+},
+{
+"text": "quadradinha",
+"start": 109.6,
+"end": 110.76,
+"nota": 60,
+"ouvida": true,
+"linha": 24
+},
+{
+"text": "Agora",
+"start": 110.76,
+"end": 111.82,
+"nota": 60,
+"ouvida": true,
+"linha": 25
+},
+{
+"text": "sim",
+"start": 111.82,
+"end": 112.48,
+"nota": 60,
+"ouvida": true,
+"linha": 25
+},
+{
+"text": "tá",
+"start": 112.48,
+"end": 113.18,
+"nota": 60,
+"ouvida": true,
+"linha": 25
+},
+{
+"text": "completinha",
+"start": 113.18,
+"end": 114.04,
+"nota": 60,
+"ouvida": true,
+"linha": 25
+},
+{
+"text": "Muuu",
+"start": 115.94,
+"end": 117.4,
+"nota": 60,
+"ouvida": true,
+"linha": 26
+},
+{
+"text": "muuu",
+"start": 117.4,
+"end": 118.48,
+"nota": 60,
+"ouvida": true,
+"linha": 26
+},
+{
+"text": "que",
+"start": 118.48,
+"end": 120.12,
+"nota": 60,
+"ouvida": true,
+"linha": 26
+},
+{
+"text": "alegria",
+"start": 120.12,
+"end": 121.38,
+"nota": 60,
+"ouvida": true,
+"linha": 26
+},
+{
+"text": "Muuu",
+"start": 124.0,
+"end": 124.86,
+"nota": 60,
+"ouvida": true,
+"linha": 27
+},
+{
+"text": "Tchau",
+"start": 142.22,
+"end": 143.62,
+"nota": 60,
+"ouvida": true,
+"linha": 27
+},
+{
+"text": "vaquinha",
+"start": 143.8,
+"end": 144.58,
+"nota": 60,
+"ouvida": true,
+"linha": 27
+}
+],
+"periodo": 0.6600000000000001,
+"fase": 0.14,
+"duracao": 150.0,
+"removidas": "linhas 17-20: o ACE-Step tocou esse refrão só instrumental (69-79 s)"
+}

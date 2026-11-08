@@ -1,0 +1,1103 @@
+{
+"palavras": [
+{
+"text": "Ô",
+"start": 6.511,
+"end": 7.077,
+"nota": 60,
+"ouvida": false,
+"linha": 0
+},
+{
+"text": "turminha",
+"start": 7.14,
+"end": 7.78,
+"nota": 60,
+"ouvida": true,
+"linha": 0
+},
+{
+"text": "chegou",
+"start": 7.88,
+"end": 8.12,
+"nota": 60,
+"ouvida": true,
+"linha": 0
+},
+{
+"text": "a",
+"start": 8.12,
+"end": 8.5,
+"nota": 60,
+"ouvida": true,
+"linha": 0
+},
+{
+"text": "hora",
+"start": 8.5,
+"end": 8.94,
+"nota": 60,
+"ouvida": true,
+"linha": 0
+},
+{
+"text": "É",
+"start": 8.94,
+"end": 9.66,
+"nota": 60,
+"ouvida": true,
+"linha": 1
+},
+{
+"text": "o",
+"start": 9.66,
+"end": 9.92,
+"nota": 60,
+"ouvida": true,
+"linha": 1
+},
+{
+"text": "funk",
+"start": 9.92,
+"end": 10.36,
+"nota": 60,
+"ouvida": true,
+"linha": 1
+},
+{
+"text": "do",
+"start": 10.36,
+"end": 10.86,
+"nota": 60,
+"ouvida": true,
+"linha": 1
+},
+{
+"text": "bloquinho",
+"start": 10.86,
+"end": 11.94,
+"nota": 60,
+"ouvida": true,
+"linha": 1
+},
+{
+"text": "Bloquinho",
+"start": 11.94,
+"end": 13.02,
+"nota": 60,
+"ouvida": true,
+"linha": 2
+},
+{
+"text": "azul",
+"start": 13.02,
+"end": 13.38,
+"nota": 60,
+"ouvida": true,
+"linha": 2
+},
+{
+"text": "tum",
+"start": 13.68,
+"end": 14.12,
+"nota": 60,
+"ouvida": true,
+"linha": 2
+},
+{
+"text": "tum",
+"start": 14.46,
+"end": 14.72,
+"nota": 60,
+"ouvida": true,
+"linha": 2
+},
+{
+"text": "Bloquinho",
+"start": 14.72,
+"end": 15.68,
+"nota": 60,
+"ouvida": true,
+"linha": 3
+},
+{
+"text": "vermelho",
+"start": 15.68,
+"end": 16.46,
+"nota": 60,
+"ouvida": true,
+"linha": 3
+},
+{
+"text": "pá",
+"start": 16.46,
+"end": 16.76,
+"nota": 60,
+"ouvida": true,
+"linha": 3
+},
+{
+"text": "pá",
+"start": 17.52,
+"end": 17.62,
+"nota": 60,
+"ouvida": true,
+"linha": 3
+},
+{
+"text": "Empilha",
+"start": 17.52,
+"end": 18.32,
+"nota": 60,
+"ouvida": true,
+"linha": 4
+},
+{
+"text": "empilha",
+"start": 18.46,
+"end": 19.06,
+"nota": 60,
+"ouvida": true,
+"linha": 4
+},
+{
+"text": "bate",
+"start": 19.12,
+"end": 19.5,
+"nota": 60,
+"ouvida": true,
+"linha": 4
+},
+{
+"text": "o",
+"start": 19.5,
+"end": 19.74,
+"nota": 60,
+"ouvida": true,
+"linha": 4
+},
+{
+"text": "pé",
+"start": 19.74,
+"end": 20.1,
+"nota": 60,
+"ouvida": true,
+"linha": 4
+},
+{
+"text": "E",
+"start": 20.1,
+"end": 20.4,
+"nota": 60,
+"ouvida": true,
+"linha": 5
+},
+{
+"text": "todo",
+"start": 20.4,
+"end": 20.78,
+"nota": 60,
+"ouvida": true,
+"linha": 5
+},
+{
+"text": "mundo",
+"start": 20.78,
+"end": 21.24,
+"nota": 60,
+"ouvida": true,
+"linha": 5
+},
+{
+"text": "vai",
+"start": 21.24,
+"end": 21.76,
+"nota": 60,
+"ouvida": true,
+"linha": 5
+},
+{
+"text": "dançar",
+"start": 21.76,
+"end": 22.36,
+"nota": 60,
+"ouvida": true,
+"linha": 5
+},
+{
+"text": "O",
+"start": 30.2,
+"end": 30.38,
+"nota": 60,
+"ouvida": true,
+"linha": 6
+},
+{
+"text": "amarelo",
+"start": 34.0,
+"end": 34.58,
+"nota": 60,
+"ouvida": true,
+"linha": 6
+},
+{
+"text": "faz",
+"start": 34.58,
+"end": 34.98,
+"nota": 60,
+"ouvida": true,
+"linha": 6
+},
+{
+"text": "plim",
+"start": 34.98,
+"end": 35.44,
+"nota": 60,
+"ouvida": true,
+"linha": 6
+},
+{
+"text": "plim",
+"start": 35.7,
+"end": 35.904,
+"nota": 60,
+"ouvida": true,
+"linha": 6
+},
+{
+"text": "O",
+"start": 35.904,
+"end": 36.004,
+"nota": 60,
+"ouvida": false,
+"linha": 7
+},
+{
+"text": "verdinho",
+"start": 35.98,
+"end": 37.1,
+"nota": 60,
+"ouvida": true,
+"linha": 7
+},
+{
+"text": "faz",
+"start": 37.1,
+"end": 37.66,
+"nota": 60,
+"ouvida": true,
+"linha": 7
+},
+{
+"text": "bum",
+"start": 37.66,
+"end": 38.06,
+"nota": 60,
+"ouvida": true,
+"linha": 7
+},
+{
+"text": "bum",
+"start": 38.28,
+"end": 38.52,
+"nota": 60,
+"ouvida": true,
+"linha": 7
+},
+{
+"text": "Junta",
+"start": 38.52,
+"end": 39.1,
+"nota": 60,
+"ouvida": true,
+"linha": 8
+},
+{
+"text": "um",
+"start": 39.1,
+"end": 39.4,
+"nota": 60,
+"ouvida": true,
+"linha": 8
+},
+{
+"text": "com",
+"start": 39.4,
+"end": 39.62,
+"nota": 60,
+"ouvida": true,
+"linha": 8
+},
+{
+"text": "o",
+"start": 39.62,
+"end": 39.86,
+"nota": 60,
+"ouvida": true,
+"linha": 8
+},
+{
+"text": "outro",
+"start": 39.86,
+"end": 40.16,
+"nota": 60,
+"ouvida": true,
+"linha": 8
+},
+{
+"text": "assim",
+"start": 40.16,
+"end": 40.74,
+"nota": 60,
+"ouvida": true,
+"linha": 8
+},
+{
+"text": "E",
+"start": 41.225,
+"end": 41.544,
+"nota": 60,
+"ouvida": false,
+"linha": 9
+},
+{
+"text": "a",
+"start": 41.58,
+"end": 41.74,
+"nota": 60,
+"ouvida": true,
+"linha": 9
+},
+{
+"text": "torre",
+"start": 41.74,
+"end": 42.16,
+"nota": 60,
+"ouvida": true,
+"linha": 9
+},
+{
+"text": "faz",
+"start": 42.16,
+"end": 42.62,
+"nota": 60,
+"ouvida": true,
+"linha": 9
+},
+{
+"text": "tum",
+"start": 42.62,
+"end": 42.88,
+"nota": 60,
+"ouvida": true,
+"linha": 9
+},
+{
+"text": "tum",
+"start": 43.62,
+"end": 43.72,
+"nota": 60,
+"ouvida": true,
+"linha": 9
+},
+{
+"text": "Bloquinho",
+"start": 43.62,
+"end": 44.08,
+"nota": 60,
+"ouvida": true,
+"linha": 10
+},
+{
+"text": "azul",
+"start": 44.08,
+"end": 44.44,
+"nota": 60,
+"ouvida": true,
+"linha": 10
+},
+{
+"text": "tum",
+"start": 44.44,
+"end": 45.16,
+"nota": 60,
+"ouvida": true,
+"linha": 10
+},
+{
+"text": "tum",
+"start": 45.44,
+"end": 45.8,
+"nota": 60,
+"ouvida": true,
+"linha": 10
+},
+{
+"text": "Bloquinho",
+"start": 51.12,
+"end": 51.98,
+"nota": 60,
+"ouvida": true,
+"linha": 11
+},
+{
+"text": "vermelho",
+"start": 51.98,
+"end": 52.7,
+"nota": 60,
+"ouvida": true,
+"linha": 11
+},
+{
+"text": "pá",
+"start": 52.7,
+"end": 53.14,
+"nota": 60,
+"ouvida": true,
+"linha": 11
+},
+{
+"text": "pá",
+"start": 53.34,
+"end": 53.5,
+"nota": 60,
+"ouvida": true,
+"linha": 11
+},
+{
+"text": "Empilha",
+"start": 53.5,
+"end": 54.68,
+"nota": 60,
+"ouvida": true,
+"linha": 12
+},
+{
+"text": "empilha",
+"start": 54.86,
+"end": 55.38,
+"nota": 60,
+"ouvida": true,
+"linha": 12
+},
+{
+"text": "bate",
+"start": 55.6,
+"end": 55.78,
+"nota": 60,
+"ouvida": true,
+"linha": 12
+},
+{
+"text": "o",
+"start": 55.78,
+"end": 56.1,
+"nota": 60,
+"ouvida": true,
+"linha": 12
+},
+{
+"text": "pé",
+"start": 56.1,
+"end": 56.42,
+"nota": 60,
+"ouvida": true,
+"linha": 12
+},
+{
+"text": "E",
+"start": 56.42,
+"end": 56.74,
+"nota": 60,
+"ouvida": true,
+"linha": 13
+},
+{
+"text": "todo",
+"start": 56.74,
+"end": 57.16,
+"nota": 60,
+"ouvida": true,
+"linha": 13
+},
+{
+"text": "mundo",
+"start": 57.16,
+"end": 57.72,
+"nota": 60,
+"ouvida": true,
+"linha": 13
+},
+{
+"text": "vai",
+"start": 57.72,
+"end": 58.12,
+"nota": 60,
+"ouvida": true,
+"linha": 13
+},
+{
+"text": "dançar",
+"start": 58.12,
+"end": 58.78,
+"nota": 60,
+"ouvida": true,
+"linha": 13
+},
+{
+"text": "Mão",
+"start": 58.78,
+"end": 59.32,
+"nota": 60,
+"ouvida": true,
+"linha": 14
+},
+{
+"text": "pra",
+"start": 59.32,
+"end": 59.46,
+"nota": 60,
+"ouvida": true,
+"linha": 14
+},
+{
+"text": "cima",
+"start": 59.46,
+"end": 59.9,
+"nota": 60,
+"ouvida": true,
+"linha": 14
+},
+{
+"text": "bate",
+"start": 60.0,
+"end": 60.52,
+"nota": 60,
+"ouvida": true,
+"linha": 14
+},
+{
+"text": "palma",
+"start": 60.52,
+"end": 61.34,
+"nota": 60,
+"ouvida": true,
+"linha": 14
+},
+{
+"text": "Mão",
+"start": 61.34,
+"end": 61.96,
+"nota": 60,
+"ouvida": true,
+"linha": 15
+},
+{
+"text": "pra",
+"start": 61.96,
+"end": 62.1,
+"nota": 60,
+"ouvida": true,
+"linha": 15
+},
+{
+"text": "baixo",
+"start": 62.1,
+"end": 62.5,
+"nota": 60,
+"ouvida": true,
+"linha": 15
+},
+{
+"text": "bate",
+"start": 62.62,
+"end": 63.14,
+"nota": 60,
+"ouvida": true,
+"linha": 15
+},
+{
+"text": "o",
+"start": 63.14,
+"end": 63.34,
+"nota": 60,
+"ouvida": true,
+"linha": 15
+},
+{
+"text": "pé",
+"start": 63.34,
+"end": 63.78,
+"nota": 60,
+"ouvida": true,
+"linha": 15
+},
+{
+"text": "Gira",
+"start": 63.78,
+"end": 64.56,
+"nota": 60,
+"ouvida": true,
+"linha": 16
+},
+{
+"text": "gira",
+"start": 64.8,
+"end": 65.22,
+"nota": 60,
+"ouvida": true,
+"linha": 16
+},
+{
+"text": "bem",
+"start": 65.3,
+"end": 65.68,
+"nota": 60,
+"ouvida": true,
+"linha": 16
+},
+{
+"text": "devagar",
+"start": 65.68,
+"end": 66.6,
+"nota": 60,
+"ouvida": true,
+"linha": 16
+},
+{
+"text": "Agora",
+"start": 66.6,
+"end": 67.64,
+"nota": 60,
+"ouvida": true,
+"linha": 17
+},
+{
+"text": "pula",
+"start": 67.92,
+"end": 68.5,
+"nota": 60,
+"ouvida": true,
+"linha": 17
+},
+{
+"text": "olé",
+"start": 68.6,
+"end": 69.02,
+"nota": 60,
+"ouvida": true,
+"linha": 17
+},
+{
+"text": "Bloquinho",
+"start": 69.02,
+"end": 70.12,
+"nota": 60,
+"ouvida": true,
+"linha": 18
+},
+{
+"text": "azul",
+"start": 70.12,
+"end": 70.44,
+"nota": 60,
+"ouvida": true,
+"linha": 18
+},
+{
+"text": "tum",
+"start": 70.44,
+"end": 71.18,
+"nota": 60,
+"ouvida": true,
+"linha": 18
+},
+{
+"text": "tum",
+"start": 71.58,
+"end": 71.86,
+"nota": 60,
+"ouvida": true,
+"linha": 18
+},
+{
+"text": "Bloquinho",
+"start": 71.86,
+"end": 72.72,
+"nota": 60,
+"ouvida": true,
+"linha": 19
+},
+{
+"text": "vermelho",
+"start": 72.72,
+"end": 73.48,
+"nota": 60,
+"ouvida": true,
+"linha": 19
+},
+{
+"text": "pá",
+"start": 73.48,
+"end": 73.86,
+"nota": 60,
+"ouvida": true,
+"linha": 19
+},
+{
+"text": "pá",
+"start": 74.32,
+"end": 74.42,
+"nota": 60,
+"ouvida": true,
+"linha": 19
+},
+{
+"text": "Empilha",
+"start": 74.32,
+"end": 75.42,
+"nota": 60,
+"ouvida": true,
+"linha": 20
+},
+{
+"text": "empilha",
+"start": 75.58,
+"end": 76.12,
+"nota": 60,
+"ouvida": true,
+"linha": 20
+},
+{
+"text": "bate",
+"start": 76.3,
+"end": 76.58,
+"nota": 60,
+"ouvida": true,
+"linha": 20
+},
+{
+"text": "o",
+"start": 76.58,
+"end": 76.86,
+"nota": 60,
+"ouvida": true,
+"linha": 20
+},
+{
+"text": "pé",
+"start": 76.86,
+"end": 77.18,
+"nota": 60,
+"ouvida": true,
+"linha": 20
+},
+{
+"text": "E",
+"start": 77.18,
+"end": 77.48,
+"nota": 60,
+"ouvida": true,
+"linha": 21
+},
+{
+"text": "todo",
+"start": 77.48,
+"end": 77.88,
+"nota": 60,
+"ouvida": true,
+"linha": 21
+},
+{
+"text": "mundo",
+"start": 77.88,
+"end": 78.46,
+"nota": 60,
+"ouvida": true,
+"linha": 21
+},
+{
+"text": "vai",
+"start": 78.46,
+"end": 78.82,
+"nota": 60,
+"ouvida": true,
+"linha": 21
+},
+{
+"text": "dançar",
+"start": 78.82,
+"end": 79.48,
+"nota": 60,
+"ouvida": true,
+"linha": 21
+},
+{
+"text": "Um",
+"start": 80.08,
+"end": 80.5,
+"nota": 60,
+"ouvida": true,
+"linha": 22
+},
+{
+"text": "dois",
+"start": 80.64,
+"end": 80.76,
+"nota": 60,
+"ouvida": true,
+"linha": 22
+},
+{
+"text": "três",
+"start": 80.88,
+"end": 81.2,
+"nota": 60,
+"ouvida": true,
+"linha": 22
+},
+{
+"text": "quatro",
+"start": 81.36,
+"end": 81.8,
+"nota": 60,
+"ouvida": true,
+"linha": 22
+},
+{
+"text": "cinco",
+"start": 82.08,
+"end": 82.62,
+"nota": 60,
+"ouvida": true,
+"linha": 22
+},
+{
+"text": "Cinco",
+"start": 82.62,
+"end": 83.36,
+"nota": 60,
+"ouvida": true,
+"linha": 23
+},
+{
+"text": "blocos",
+"start": 83.4,
+"end": 83.98,
+"nota": 60,
+"ouvida": true,
+"linha": 23
+},
+{
+"text": "sem",
+"start": 84.16,
+"end": 84.42,
+"nota": 60,
+"ouvida": true,
+"linha": 23
+},
+{
+"text": "parar",
+"start": 84.42,
+"end": 85.0,
+"nota": 60,
+"ouvida": true,
+"linha": 23
+},
+{
+"text": "Bloquinho",
+"start": 95.64,
+"end": 96.48,
+"nota": 60,
+"ouvida": true,
+"linha": 24
+},
+{
+"text": "azul",
+"start": 96.48,
+"end": 96.82,
+"nota": 60,
+"ouvida": true,
+"linha": 24
+},
+{
+"text": "tum",
+"start": 97.22,
+"end": 97.64,
+"nota": 60,
+"ouvida": true,
+"linha": 24
+},
+{
+"text": "tum",
+"start": 97.72,
+"end": 98.26,
+"nota": 60,
+"ouvida": true,
+"linha": 24
+},
+{
+"text": "Bloquinho",
+"start": 98.26,
+"end": 99.12,
+"nota": 60,
+"ouvida": true,
+"linha": 25
+},
+{
+"text": "vermelho",
+"start": 99.12,
+"end": 99.84,
+"nota": 60,
+"ouvida": true,
+"linha": 25
+},
+{
+"text": "pá",
+"start": 99.84,
+"end": 100.22,
+"nota": 60,
+"ouvida": true,
+"linha": 25
+},
+{
+"text": "pá",
+"start": 100.76,
+"end": 101.0,
+"nota": 60,
+"ouvida": true,
+"linha": 25
+},
+{
+"text": "Empilha",
+"start": 101.0,
+"end": 101.82,
+"nota": 60,
+"ouvida": true,
+"linha": 26
+},
+{
+"text": "empilha",
+"start": 101.94,
+"end": 102.48,
+"nota": 60,
+"ouvida": true,
+"linha": 26
+},
+{
+"text": "bate",
+"start": 102.68,
+"end": 102.96,
+"nota": 60,
+"ouvida": true,
+"linha": 26
+},
+{
+"text": "o",
+"start": 102.96,
+"end": 103.24,
+"nota": 60,
+"ouvida": true,
+"linha": 26
+},
+{
+"text": "pé",
+"start": 103.24,
+"end": 103.54,
+"nota": 60,
+"ouvida": true,
+"linha": 26
+},
+{
+"text": "E",
+"start": 103.54,
+"end": 103.86,
+"nota": 60,
+"ouvida": true,
+"linha": 27
+},
+{
+"text": "todo",
+"start": 103.86,
+"end": 104.3,
+"nota": 60,
+"ouvida": true,
+"linha": 27
+},
+{
+"text": "mundo",
+"start": 109.58,
+"end": 109.96,
+"nota": 60,
+"ouvida": true,
+"linha": 27
+},
+{
+"text": "vai",
+"start": 109.96,
+"end": 110.48,
+"nota": 60,
+"ouvida": true,
+"linha": 27
+},
+{
+"text": "dançar",
+"start": 110.48,
+"end": 111.16,
+"nota": 60,
+"ouvida": true,
+"linha": 27
+},
+{
+"text": "É",
+"start": 123.62,
+"end": 124.46,
+"nota": 60,
+"ouvida": true,
+"linha": 28
+},
+{
+"text": "o",
+"start": 124.46,
+"end": 124.64,
+"nota": 60,
+"ouvida": true,
+"linha": 28
+},
+{
+"text": "funk",
+"start": 124.64,
+"end": 125.02,
+"nota": 60,
+"ouvida": true,
+"linha": 28
+},
+{
+"text": "do",
+"start": 125.02,
+"end": 125.38,
+"nota": 60,
+"ouvida": true,
+"linha": 28
+},
+{
+"text": "bloquinho",
+"start": 125.38,
+"end": 126.18,
+"nota": 60,
+"ouvida": true,
+"linha": 28
+},
+{
+"text": "Tchau",
+"start": 126.58,
+"end": 127.02,
+"nota": 60,
+"ouvida": true,
+"linha": 28
+}
+],
+"periodo": 0.6580000000000001,
+"fase": 0.3,
+"duracao": 150.0
+}

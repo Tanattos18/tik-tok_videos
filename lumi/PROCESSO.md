@@ -137,3 +137,23 @@ objeto. Confira também em 240 px de largura. Salve em `renders/canal-lumi-bloqu
 - Margem fixa da câmera sobre o terreno deixa os closes vistos de cima: só suba quando houver barranco.
 - Fogueira ou objeto brilhante entre a câmera e a turma estoura a imagem: ponha atrás deles.
 - Personagem que vai até um objeto atrás dele fica de costas: o objeto vai na frente.
+
+## 9. Clipe musical (formato principal desde 08/11/2026)
+
+Motor em `src/clipe/`: `motor.ts` (mundo, turma, gestos pela letra, câmera com corte a cada 4 batidas),
+`Clipe.tsx` (título no 1º quadro, karaokê, contagem, Short), `Capas.tsx` e uma cenografia por música
+(`bloquinho.ts`, `vaquinha.ts`, `banho.ts`). Um clipe novo = letra + cenografia + 1 linha no `CLIPES` do `Root.tsx`.
+
+1. Letra original em `audio/ace/NOME.txt` com `[intro]`, `[chorus]`, `[verse]`, `[bridge]`, `[outro]`; refrão antes
+   de 15 s e repetido 4 vezes. `python -I $LUMI/audio/ace/musica.py NOME 150 $LUMI/audio/ace/NOME.txt` (~17 min).
+2. `ffmpeg -i audio/ace/NOME.mp3 -af loudnorm=I=-14:TP=-1.5:LRA=11 -ar 48000 public/clipe-NOME.mp3`.
+3. `legendas/.venv/Scripts/python canal/lumi/audio/ace/alinhar.py NOME` (lê o .txt e grava o verso de cada palavra).
+   Confira verso a verso: o ACE-Step às vezes toca um refrão ou a ponte só instrumental. Versos não cantados:
+   apague do JSON (`vaquinha`, linhas 17-20) ou marque `"oculta": true` se a cena ainda usa o tempo (`banho`, 21-22).
+4. Cenografia: os objetos nascem na palavra cantada (`T.marcas`, `T.em(linha, palavra)`); `foco` é para onde a
+   câmera vai nos eventos (não pode ficar atrás da turma); `eventos` puxa a câmera para o objeto.
+5. Conferência: stills de 2 em 2 (6 de uma vez estoura a memória junto com outro render).
+6. `bash render-clipes.sh Nome:nome ...` faz clipe 16:9, Short 9:16 (42 s a partir do verso `short`) e capa.
+   Uns 35 min por clipe de 2,5 min com `--concurrency=3`.
+7. Capa (`Capas.tsx`): um personagem enorme olhando para a câmera, 1 a 3 palavras, fundo de uma cor só.
+8. Painel em `revisao`. **Nada vai ao YouTube antes da revisão do usuário.**

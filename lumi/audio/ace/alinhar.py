@@ -90,9 +90,17 @@ def pulso(x, sr):
 
 
 modelo = WhisperModel("small", device="cpu", compute_type="int8")
+def de_txt(nome):
+    """Letra de clipe: audio/ace/NOME.txt com [verse]/[chorus]; guarda o número do verso de cada palavra."""
+    versos = [l.strip() for l in (AQUI / f"{nome}.txt").read_text(encoding="utf-8").splitlines() if l.strip() and not l.strip().startswith("[")]
+    letra = ep7.letra("\n".join(versos))
+    linhas = [i for i, v in enumerate(versos) for _ in v.split()]
+    return letra, linhas
+
+
 for nome in sys.argv[1:] or list(LETRAS):
     arq = AQUI / f"{nome}.mp3"
-    letra = LETRAS[nome]
+    letra, linhas = (LETRAS[nome], None) if nome in LETRAS else de_txt(nome)
     seg, _ = modelo.transcribe(str(arq), language="pt", word_timestamps=True, vad_filter=False, beam_size=5)
     ouvidas = [{"text": w.word.strip(), "start": w.start, "end": w.end} for s in seg for w in s.words]
     pares = alinhar(letra, ouvidas)
@@ -122,7 +130,7 @@ for nome in sys.argv[1:] or list(LETRAS):
         prox = inicio[i + 1] if i + 1 < len(letra) else min(dur, inicio[i] + 1.2)
         fim = ouvidas[pares[i]]["end"] if i in pares else inicio[i] + min(0.9, max(0.15, prox - inicio[i]) * 0.9)
         fim = min(fim, prox if prox > inicio[i] else fim)
-        palavras.append({"text": p[0], "start": round(float(max(0, inicio[i])), 3), "end": round(float(max(inicio[i] + 0.1, fim)), 3), "nota": p[3], "ouvida": i in pares})
+        palavras.append({"text": p[0], "start": round(float(max(0, inicio[i])), 3), "end": round(float(max(inicio[i] + 0.1, fim)), 3), "nota": p[3], "ouvida": i in pares, **({"linha": linhas[i]} if linhas else {})})
     (AQUI / f"{nome}.json").write_text(json.dumps({"palavras": palavras, "periodo": per, "fase": fase, "duracao": dur}, ensure_ascii=False, indent=0), encoding="utf-8")
     ok = sum(p["ouvida"] for p in palavras)
     print(f"{nome}: {ok}/{len(letra)} palavras ouvidas; batida {per:.3f}s (fase {fase:.2f}); 1ª em {palavras[0]['start']:.1f}s, última em {palavras[-1]['start']:.1f}s; ouvido: {' '.join(w['text'] for w in ouvidas)[:230]}", flush=True)

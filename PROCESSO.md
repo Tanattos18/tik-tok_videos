@@ -4,6 +4,9 @@ Tudo automático e **sem pedir aprovação** (decisão do usuário em 06/11/2026
 
 Comandos a partir de `canal/`. Python: `../voz/.venv/Scripts/python`.
 
+Estudo do nicho (08/11/2026): `ESTUDO-NICHO.md` — concorrentes, como abrir o Short (o resultado no 1º segundo),
+20 temas do dia a dia/corpo fora da fila e 15 títulos. Ainda não aplicado à fila: depende do usuário.
+
 ## 1. Pegar o tema
 
 ```bash
