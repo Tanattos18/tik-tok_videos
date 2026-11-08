@@ -20,6 +20,11 @@ Este repositório tem dois canais:
 | `scripts/fila.mjs` | Próximo tema, horário livre, registro e checagem de repetição |
 | `scripts/escolher_arquivo.ps1` | Preenche a janela "Abrir" do Windows no envio do TikTok |
 | `scripts/servir_arquivo.mjs` | Entrega um arquivo local à página de envio do YouTube Studio (usado pelos dois canais) |
+| `scripts/sons_openverse.py` | Busca e baixa efeitos sonoros reais CC0 da Openverse (sem conta) e registra o crédito |
+| `sons/biblioteca/creditos.json` | Sons reais já usados: autor, licença e origem (os MP3 refazem-se com `restaurar`) |
+| `skills/sons-openverse/` | Skill de efeitos sonoros reais (usada pelos dois canais) |
+| `base/` | Peças comuns: câmera, interface, `visual3d.ts` (visual 3D) e `sons.py` (sons sintetizados + amostras reais) |
+| `videos/construcao-hidreletrica/` | Modelo 3D da construção de uma hidrelétrica (céu com atmosfera, relevo, cotas com contador) |
 | `scripts/limpar_video.ps1` | Manda MP4 e áudios de vídeo já agendado para a Lixeira |
 | `modelo/` | Vídeo do motor, referência técnica e visual para copiar |
 | `videos/<slug>/` | Código e roteiro de cada vídeo |
@@ -50,6 +55,12 @@ Postagem: 4 por dia, às 06h, 10h, 14h e 18h.
 
 Próximos passos: motor único de episódio (cada episódio vira só um roteiro), um comando que faz tudo,
 conferência automática e revisor separado no fim de cada episódio (ver `lumi/PROCESSO.md`).
+
+## Efeitos sonoros
+
+Os vídeos misturam sons sintetizados (`base/sons.py`) com efeitos reais **CC0** da Openverse
+(`scripts/sons_openverse.py`, sem conta nem chave). Só CC0 por padrão; o crédito de cada som fica em
+`sons/biblioteca/creditos.json`. Passo a passo em `skills/sons-openverse/SKILL.md`.
 
 ## Instalar
 

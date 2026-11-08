@@ -1,0 +1,38 @@
+{
+ "explosao-bd7a9db4.mp3": {
+  "id": "bd7a9db4-4b81-4a3c-8eaa-819838847cd1",
+  "titulo": "explosion.2.wav",
+  "autor": "alienbomb",
+  "licenca": "cc0 1.0",
+  "pagina": "https://freesound.org/people/alienbomb/sounds/39069",
+  "fonte": "freesound",
+  "duracao_s": 3.69
+ },
+ "rio-8a9d7bbb.mp3": {
+  "id": "8a9d7bbb-86d7-4992-8766-ac0b3cb3e53a",
+  "titulo": "Stream River Water Up Close",
+  "autor": "jackthemurray",
+  "licenca": "cc0 1.0",
+  "pagina": "https://freesound.org/people/jackthemurray/sounds/433589",
+  "fonte": "freesound",
+  "duracao_s": 68.89
+ },
+ "turbina-71f6d617.mp3": {
+  "id": "71f6d617-376c-49ee-a6bf-9d62d957eb0e",
+  "titulo": "motor industrial turbine hum metal vibrate1.flac",
+  "autor": "kyles",
+  "licenca": "cc0 1.0",
+  "pagina": "https://freesound.org/people/kyles/sounds/453474",
+  "fonte": "freesound",
+  "duracao_s": 37.55
+ },
+ "boing-52bfa506.mp3": {
+  "id": "52bfa506-9f51-4a6d-aa37-8425731d8351",
+  "titulo": "Boing Spring Mouth harp downward 1.wav",
+  "autor": "pan14",
+  "licenca": "cc0 1.0",
+  "pagina": "https://freesound.org/people/pan14/sounds/334031",
+  "fonte": "freesound",
+  "duracao_s": 0.77
+ }
+}
