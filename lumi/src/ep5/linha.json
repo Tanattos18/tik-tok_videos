@@ -1,0 +1,3032 @@
+{
+"duracao": 310.2191609977324,
+"cenas": [
+{
+"id": "musica_estatua",
+"de": 0.0,
+"ate": 75.0,
+"musica": "estatua",
+"abre": 4.646,
+"periodo": 0.454,
+"fase": 0.28,
+"palavras": [
+{
+"text": "Ei",
+"start": 4.646,
+"end": 5.423,
+"nota": 60,
+"novaLinha": true
+},
+{
+"text": "Ei",
+"start": 5.51,
+"end": 6.287,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "Ei",
+"start": 7.5,
+"end": 7.8,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "Mexe",
+"start": 8.1,
+"end": 8.98,
+"nota": 60,
+"novaLinha": true
+},
+{
+"text": "mexe",
+"start": 8.98,
+"end": 9.5,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "o",
+"start": 9.5,
+"end": 9.7,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "bloquinho",
+"start": 9.7,
+"end": 10.52,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "Pula",
+"start": 10.52,
+"end": 11.54,
+"nota": 60,
+"novaLinha": true
+},
+{
+"text": "pula",
+"start": 11.96,
+"end": 12.48,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "gira",
+"start": 12.62,
+"end": 13.16,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "assim",
+"start": 13.16,
+"end": 13.82,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "Balança",
+"start": 14.4,
+"end": 14.84,
+"nota": 60,
+"novaLinha": true
+},
+{
+"text": "o",
+"start": 14.84,
+"end": 15.236,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "braço",
+"start": 15.28,
+"end": 16.68,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "balança",
+"start": 16.68,
+"end": 17.31,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "o",
+"start": 17.31,
+"end": 17.877,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "pé",
+"start": 17.94,
+"end": 19.06,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "Dança",
+"start": 19.06,
+"end": 19.38,
+"nota": 60,
+"novaLinha": true
+},
+{
+"text": "dança",
+"start": 19.74,
+"end": 20.32,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "até",
+"start": 20.4,
+"end": 20.96,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "o",
+"start": 20.96,
+"end": 21.38,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "fim",
+"start": 21.38,
+"end": 22.0,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "Estátua",
+"start": 22.96,
+"end": 23.5,
+"nota": 60,
+"novaLinha": true
+},
+{
+"text": "Para",
+"start": 24.08,
+"end": 25.04,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "tudo",
+"start": 25.04,
+"end": 25.68,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "Ninguém",
+"start": 25.68,
+"end": 26.66,
+"nota": 60,
+"novaLinha": true
+},
+{
+"text": "se",
+"start": 26.66,
+"end": 26.94,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "mexe",
+"start": 26.94,
+"end": 27.7,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "não",
+"start": 30.14,
+"end": 30.44,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "Estátua",
+"start": 30.74,
+"end": 31.42,
+"nota": 60,
+"novaLinha": true
+},
+{
+"text": "Congelou",
+"start": 32.08,
+"end": 32.74,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "Nem",
+"start": 32.74,
+"end": 33.78,
+"nota": 60,
+"novaLinha": true
+},
+{
+"text": "o",
+"start": 33.78,
+"end": 34.18,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "dedo",
+"start": 34.18,
+"end": 35.02,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "nem",
+"start": 35.06,
+"end": 35.54,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "a",
+"start": 35.54,
+"end": 35.98,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "mão",
+"start": 35.98,
+"end": 36.4,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "Bate",
+"start": 36.62,
+"end": 37.26,
+"nota": 60,
+"novaLinha": true
+},
+{
+"text": "o",
+"start": 37.26,
+"end": 37.52,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "joelho",
+"start": 37.52,
+"end": 38.36,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "bate",
+"start": 38.52,
+"end": 39.1,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "a",
+"start": 39.1,
+"end": 39.38,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "palma",
+"start": 39.38,
+"end": 40.2,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "Gira",
+"start": 40.2,
+"end": 41.12,
+"nota": 60,
+"novaLinha": true
+},
+{
+"text": "gira",
+"start": 41.42,
+"end": 42.06,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "olha",
+"start": 42.4,
+"end": 42.66,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "pro",
+"start": 42.66,
+"end": 43.02,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "céu",
+"start": 43.02,
+"end": 43.56,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "Quem",
+"start": 43.56,
+"end": 44.14,
+"nota": 60,
+"novaLinha": true
+},
+{
+"text": "rir",
+"start": 44.14,
+"end": 44.46,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "primeiro",
+"start": 44.46,
+"end": 45.7,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "conta",
+"start": 45.7,
+"end": 46.32,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "até",
+"start": 46.32,
+"end": 46.878,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "dez",
+"start": 46.94,
+"end": 47.44,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "E",
+"start": 47.44,
+"end": 48.36,
+"nota": 60,
+"novaLinha": true
+},
+{
+"text": "começa",
+"start": 48.36,
+"end": 49.168,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "outra",
+"start": 49.168,
+"end": 49.895,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "vez",
+"start": 51.26,
+"end": 51.56,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "Estátua",
+"start": 51.86,
+"end": 51.94,
+"nota": 60,
+"novaLinha": true
+},
+{
+"text": "Para",
+"start": 51.94,
+"end": 52.02,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "tudo",
+"start": 52.02,
+"end": 52.164,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "Ninguém",
+"start": 52.18,
+"end": 52.24,
+"nota": 60,
+"novaLinha": true
+},
+{
+"text": "se",
+"start": 52.24,
+"end": 52.3,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "mexe",
+"start": 52.3,
+"end": 52.36,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "não",
+"start": 52.36,
+"end": 52.495,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "Estátua",
+"start": 52.5,
+"end": 53.14,
+"nota": 60,
+"novaLinha": true
+},
+{
+"text": "Congelou",
+"start": 53.94,
+"end": 54.426,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "Nem",
+"start": 54.426,
+"end": 54.523,
+"nota": 60,
+"novaLinha": true
+},
+{
+"text": "o",
+"start": 54.523,
+"end": 54.62,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "dedo",
+"start": 54.62,
+"end": 55.0,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "nem",
+"start": 55.0,
+"end": 55.76,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "a",
+"start": 55.76,
+"end": 56.1,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "mão",
+"start": 59.18,
+"end": 59.48,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "Um",
+"start": 61.02,
+"end": 61.32,
+"nota": 60,
+"novaLinha": true
+},
+{
+"text": "dois",
+"start": 62.86,
+"end": 63.16,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "três",
+"start": 64.7,
+"end": 65.0,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "Estátua",
+"start": 65.3,
+"end": 65.88,
+"nota": 60,
+"novaLinha": false
+}
+]
+},
+{
+"id": "convite",
+"de": 75.3,
+"ate": 110.46807256235827,
+"falas": [
+{
+"quem": "N",
+"texto": "Era uma tarde de domingo no mundo de blocos, e a turma não sabia do que brincar.",
+"de": 76.0,
+"ate": 80.898,
+"palavras": [
+{
+"text": "Era",
+"start": 76.05,
+"end": 76.245
+},
+{
+"text": "uma",
+"start": 76.258,
+"end": 76.428
+},
+{
+"text": "tarde",
+"start": 76.441,
+"end": 76.831
+},
+{
+"text": "de",
+"start": 76.844,
+"end": 76.948
+},
+{
+"text": "domingo",
+"start": 76.961,
+"end": 77.43
+},
+{
+"text": "no",
+"start": 77.443,
+"end": 77.534
+},
+{
+"text": "mundo",
+"start": 77.547,
+"end": 77.834
+},
+{
+"text": "de",
+"start": 77.847,
+"end": 77.951
+},
+{
+"text": "blocos",
+"start": 77.964,
+"end": 78.485
+},
+{
+"text": "e",
+"start": 78.719,
+"end": 78.797
+},
+{
+"text": "a",
+"start": 78.81,
+"end": 78.902
+},
+{
+"text": "turma",
+"start": 78.928,
+"end": 79.292
+},
+{
+"text": "não",
+"start": 79.305,
+"end": 79.514
+},
+{
+"text": "sabia",
+"start": 79.527,
+"end": 79.956
+},
+{
+"text": "do",
+"start": 79.969,
+"end": 80.073
+},
+{
+"text": "que",
+"start": 80.086,
+"end": 80.178
+},
+{
+"text": "brincar",
+"start": 80.191,
+"end": 80.698
+}
+]
+},
+{
+"quem": "E",
+"texto": "Ah... Eu tô tão entediada...",
+"de": 81.448,
+"ate": 83.463,
+"palavras": [
+{
+"text": "Ah",
+"start": 81.498,
+"end": 81.775
+},
+{
+"text": "Eu",
+"start": 82.037,
+"end": 82.182
+},
+{
+"text": "tô",
+"start": 82.206,
+"end": 82.35
+},
+{
+"text": "tão",
+"start": 82.398,
+"end": 82.578
+},
+{
+"text": "entediada",
+"start": 82.59,
+"end": 83.263
+}
+]
+},
+{
+"quem": "M",
+"texto": "Eu também. Já brincamos de tudo.",
+"de": 83.883,
+"ate": 86.89,
+"palavras": [
+{
+"text": "Eu",
+"start": 83.933,
+"end": 84.117
+},
+{
+"text": "também",
+"start": 84.129,
+"end": 84.583
+},
+{
+"text": "Já",
+"start": 85.428,
+"end": 85.66
+},
+{
+"text": "brincamos",
+"start": 85.673,
+"end": 86.2
+},
+{
+"text": "de",
+"start": 86.212,
+"end": 86.334
+},
+{
+"text": "tudo",
+"start": 86.347,
+"end": 86.69
+}
+]
+},
+{
+"quem": "L",
+"texto": "Já sei! Vamos brincar de estátua dos bloquinhos!",
+"de": 87.31,
+"ate": 90.897,
+"palavras": [
+{
+"text": "Já",
+"start": 87.36,
+"end": 87.572
+},
+{
+"text": "sei",
+"start": 87.572,
+"end": 87.997
+},
+{
+"text": "Vamos",
+"start": 88.347,
+"end": 88.697
+},
+{
+"text": "brincar",
+"start": 88.697,
+"end": 89.26
+},
+{
+"text": "de",
+"start": 89.26,
+"end": 89.347
+},
+{
+"text": "estátua",
+"start": 89.347,
+"end": 89.822
+},
+{
+"text": "dos",
+"start": 89.822,
+"end": 89.972
+},
+{
+"text": "bloquinhos",
+"start": 89.972,
+"end": 90.697
+}
+]
+},
+{
+"quem": "E",
+"texto": "Como é que brinca?",
+"de": 91.317,
+"ate": 92.601,
+"palavras": [
+{
+"text": "Como",
+"start": 91.367,
+"end": 91.656
+},
+{
+"text": "é",
+"start": 91.668,
+"end": 91.764
+},
+{
+"text": "que",
+"start": 91.776,
+"end": 91.896
+},
+{
+"text": "brinca",
+"start": 91.908,
+"end": 92.401
+}
+]
+},
+{
+"quem": "L",
+"texto": "Quando a música toca, todo mundo dança. Quando a música para, todo mundo vira estátua!",
+"de": 93.021,
+"ate": 98.796,
+"palavras": [
+{
+"text": "Quando",
+"start": 93.071,
+"end": 93.283
+},
+{
+"text": "a",
+"start": 93.283,
+"end": 93.321
+},
+{
+"text": "música",
+"start": 93.321,
+"end": 93.771
+},
+{
+"text": "toca",
+"start": 93.771,
+"end": 94.196
+},
+{
+"text": "todo",
+"start": 94.346,
+"end": 94.646
+},
+{
+"text": "mundo",
+"start": 94.646,
+"end": 95.033
+},
+{
+"text": "dança",
+"start": 95.033,
+"end": 95.521
+},
+{
+"text": "Quando",
+"start": 95.871,
+"end": 96.083
+},
+{
+"text": "a",
+"start": 96.083,
+"end": 96.121
+},
+{
+"text": "música",
+"start": 96.121,
+"end": 96.558
+},
+{
+"text": "para",
+"start": 96.558,
+"end": 96.896
+},
+{
+"text": "todo",
+"start": 97.071,
+"end": 97.383
+},
+{
+"text": "mundo",
+"start": 97.383,
+"end": 97.783
+},
+{
+"text": "vira",
+"start": 97.783,
+"end": 98.046
+},
+{
+"text": "estátua",
+"start": 98.046,
+"end": 98.596
+}
+]
+},
+{
+"quem": "M",
+"texto": "E quem se mexer?",
+"de": 99.216,
+"ate": 100.41,
+"palavras": [
+{
+"text": "E",
+"start": 99.266,
+"end": 99.401
+},
+{
+"text": "quem",
+"start": 99.413,
+"end": 99.646
+},
+{
+"text": "se",
+"start": 99.658,
+"end": 99.805
+},
+{
+"text": "mexer",
+"start": 99.817,
+"end": 100.21
+}
+]
+},
+{
+"quem": "L",
+"texto": "Conta até dez, e começa outra vez!",
+"de": 100.83,
+"ate": 103.455,
+"palavras": [
+{
+"text": "Conta",
+"start": 100.88,
+"end": 101.18
+},
+{
+"text": "até",
+"start": 101.18,
+"end": 101.392
+},
+{
+"text": "dez",
+"start": 101.392,
+"end": 101.755
+},
+{
+"text": "e",
+"start": 102.005,
+"end": 102.08
+},
+{
+"text": "começa",
+"start": 102.08,
+"end": 102.542
+},
+{
+"text": "outra",
+"start": 102.542,
+"end": 102.88
+},
+{
+"text": "vez",
+"start": 102.88,
+"end": 103.255
+}
+]
+},
+{
+"quem": "E",
+"texto": "Que legal! Eu adoro dançar!",
+"de": 103.875,
+"ate": 106.022,
+"palavras": [
+{
+"text": "Que",
+"start": 103.925,
+"end": 104.045
+},
+{
+"text": "legal",
+"start": 104.057,
+"end": 104.562
+},
+{
+"text": "Eu",
+"start": 104.812,
+"end": 104.968
+},
+{
+"text": "adoro",
+"start": 104.98,
+"end": 105.341
+},
+{
+"text": "dançar",
+"start": 105.353,
+"end": 105.822
+}
+]
+},
+{
+"quem": "M",
+"texto": "Eu vou ganhar! Ninguém me pega!",
+"de": 106.442,
+"ate": 109.448,
+"palavras": [
+{
+"text": "Eu",
+"start": 106.492,
+"end": 106.688
+},
+{
+"text": "vou",
+"start": 106.7,
+"end": 106.908
+},
+{
+"text": "ganhar",
+"start": 106.921,
+"end": 107.362
+},
+{
+"text": "Ninguém",
+"start": 108.206,
+"end": 108.672
+},
+{
+"text": "me",
+"start": 108.684,
+"end": 108.795
+},
+{
+"text": "pega",
+"start": 108.807,
+"end": 109.248
+}
+]
+}
+]
+},
+{
+"id": "rodada",
+"de": 110.46807256235827,
+"ate": 141.01798185941044,
+"falas": [
+{
+"quem": "N",
+"texto": "E a brincadeira começou! Todo mundo dançou, dançou, dançou...",
+"de": 111.168,
+"ate": 115.457,
+"palavras": [
+{
+"text": "E",
+"start": 111.218,
+"end": 111.335
+},
+{
+"text": "a",
+"start": 111.348,
+"end": 111.426
+},
+{
+"text": "brincadeira",
+"start": 111.439,
+"end": 112.051
+},
+{
+"text": "começou",
+"start": 112.064,
+"end": 112.676
+},
+{
+"text": "Todo",
+"start": 112.952,
+"end": 113.225
+},
+{
+"text": "mundo",
+"start": 113.238,
+"end": 113.564
+},
+{
+"text": "dançou",
+"start": 113.577,
+"end": 114.072
+},
+{
+"text": "dançou",
+"start": 114.111,
+"end": 114.671
+},
+{
+"text": "dançou",
+"start": 114.736,
+"end": 115.257
+}
+]
+},
+{
+"quem": "N",
+"texto": "E... estátua!",
+"de": 116.007,
+"ate": 117.142,
+"palavras": [
+{
+"text": "E",
+"start": 116.057,
+"end": 116.187
+},
+{
+"text": "estátua",
+"start": 116.304,
+"end": 116.942
+}
+]
+},
+{
+"quem": "N",
+"texto": "A Lumi parou com um pé só.",
+"de": 117.692,
+"ate": 119.531,
+"palavras": [
+{
+"text": "A",
+"start": 117.742,
+"end": 117.846
+},
+{
+"text": "Lumi",
+"start": 117.859,
+"end": 118.185
+},
+{
+"text": "parou",
+"start": 118.198,
+"end": 118.536
+},
+{
+"text": "com",
+"start": 118.549,
+"end": 118.693
+},
+{
+"text": "um",
+"start": 118.706,
+"end": 118.784
+},
+{
+"text": "pé",
+"start": 118.797,
+"end": 118.953
+},
+{
+"text": "só",
+"start": 118.966,
+"end": 119.331
+}
+]
+},
+{
+"quem": "N",
+"texto": "O Miguel parou com os dois braços para cima.",
+"de": 120.081,
+"ate": 122.883,
+"palavras": [
+{
+"text": "O",
+"start": 120.131,
+"end": 120.222
+},
+{
+"text": "Miguel",
+"start": 120.235,
+"end": 120.612
+},
+{
+"text": "parou",
+"start": 120.625,
+"end": 120.964
+},
+{
+"text": "com",
+"start": 120.977,
+"end": 121.12
+},
+{
+"text": "os",
+"start": 121.133,
+"end": 121.25
+},
+{
+"text": "dois",
+"start": 121.263,
+"end": 121.576
+},
+{
+"text": "braços",
+"start": 121.589,
+"end": 122.032
+},
+{
+"text": "para",
+"start": 122.045,
+"end": 122.24
+},
+{
+"text": "cima",
+"start": 122.253,
+"end": 122.683
+}
+]
+},
+{
+"quem": "N",
+"texto": "E a Eloá parou... fazendo careta!",
+"de": 123.433,
+"ate": 125.506,
+"palavras": [
+{
+"text": "E",
+"start": 123.483,
+"end": 123.6
+},
+{
+"text": "a",
+"start": 123.613,
+"end": 123.691
+},
+{
+"text": "Eloá",
+"start": 123.704,
+"end": 123.952
+},
+{
+"text": "parou",
+"start": 123.965,
+"end": 124.277
+},
+{
+"text": "fazendo",
+"start": 124.316,
+"end": 124.746
+},
+{
+"text": "careta",
+"start": 124.759,
+"end": 125.306
+}
+]
+},
+{
+"quem": "E",
+"texto": "Hi, hi, hi!",
+"de": 126.056,
+"ate": 127.267,
+"palavras": [
+{
+"text": "Hi",
+"start": 126.106,
+"end": 126.394
+},
+{
+"text": "hi",
+"start": 126.418,
+"end": 126.695
+},
+{
+"text": "hi",
+"start": 126.719,
+"end": 127.067
+}
+]
+},
+{
+"quem": "M",
+"texto": "A Eloá riu! Ela se mexeu!",
+"de": 127.687,
+"ate": 130.718,
+"palavras": [
+{
+"text": "A",
+"start": 127.737,
+"end": 127.884
+},
+{
+"text": "Eloá",
+"start": 127.897,
+"end": 128.276
+},
+{
+"text": "riu",
+"start": 128.289,
+"end": 128.656
+},
+{
+"text": "Ela",
+"start": 129.501,
+"end": 129.832
+},
+{
+"text": "se",
+"start": 129.844,
+"end": 129.991
+},
+{
+"text": "mexeu",
+"start": 130.003,
+"end": 130.518
+}
+]
+},
+{
+"quem": "L",
+"texto": "Conta até dez, Eloá! Conta com ela?",
+"de": 131.138,
+"ate": 134.388,
+"palavras": [
+{
+"text": "Conta",
+"start": 131.188,
+"end": 131.588
+},
+{
+"text": "até",
+"start": 131.588,
+"end": 131.838
+},
+{
+"text": "dez",
+"start": 131.838,
+"end": 132.238
+},
+{
+"text": "Eloá",
+"start": 132.501,
+"end": 132.926
+},
+{
+"text": "Conta",
+"start": 133.263,
+"end": 133.626
+},
+{
+"text": "com",
+"start": 133.626,
+"end": 133.826
+},
+{
+"text": "ela",
+"start": 133.826,
+"end": 134.188
+}
+]
+},
+{
+"quem": "E",
+"texto": "Um, dois, três, quatro, cinco, seis, sete, oito, nove, dez!",
+"de": 134.808,
+"ate": 139.998,
+"palavras": [
+{
+"text": "Um",
+"start": 134.858,
+"end": 135.231
+},
+{
+"text": "dois",
+"start": 135.447,
+"end": 135.844
+},
+{
+"text": "três",
+"start": 135.94,
+"end": 136.336
+},
+{
+"text": "quatro",
+"start": 136.397,
+"end": 136.829
+},
+{
+"text": "cinco",
+"start": 136.877,
+"end": 137.334
+},
+{
+"text": "seis",
+"start": 137.466,
+"end": 137.863
+},
+{
+"text": "sete",
+"start": 137.947,
+"end": 138.392
+},
+{
+"text": "oito",
+"start": 138.512,
+"end": 138.897
+},
+{
+"text": "nove",
+"start": 138.957,
+"end": 139.329
+},
+{
+"text": "dez",
+"start": 139.377,
+"end": 139.798
+}
+]
+}
+]
+},
+{
+"id": "bubu",
+"de": 141.01798185941044,
+"ate": 184.13029478458049,
+"falas": [
+{
+"quem": "N",
+"texto": "Na segunda rodada, chegou mais um amigo.",
+"de": 141.718,
+"ate": 144.39,
+"palavras": [
+{
+"text": "Na",
+"start": 141.768,
+"end": 141.898
+},
+{
+"text": "segunda",
+"start": 141.911,
+"end": 142.354
+},
+{
+"text": "rodada",
+"start": 142.367,
+"end": 142.927
+},
+{
+"text": "chegou",
+"start": 142.953,
+"end": 143.317
+},
+{
+"text": "mais",
+"start": 143.33,
+"end": 143.526
+},
+{
+"text": "um",
+"start": 143.539,
+"end": 143.721
+},
+{
+"text": "amigo",
+"start": 143.734,
+"end": 144.19
+}
+]
+},
+{
+"quem": "B",
+"texto": "Croac! Eu também quero brincar!",
+"de": 144.94,
+"ate": 147.94,
+"palavras": [
+{
+"text": "Croac",
+"start": 144.99,
+"end": 145.555
+},
+{
+"text": "Eu",
+"start": 146.382,
+"end": 146.574
+},
+{
+"text": "também",
+"start": 146.587,
+"end": 146.971
+},
+{
+"text": "quero",
+"start": 146.983,
+"end": 147.272
+},
+{
+"text": "brincar",
+"start": 147.284,
+"end": 147.74
+}
+]
+},
+{
+"quem": "N",
+"texto": "Todo mundo dançou, e o Bubu pulou bem alto. E... estátua!",
+"de": 148.36,
+"ate": 152.519,
+"palavras": [
+{
+"text": "Todo",
+"start": 148.41,
+"end": 148.697
+},
+{
+"text": "mundo",
+"start": 148.71,
+"end": 149.009
+},
+{
+"text": "dançou",
+"start": 149.022,
+"end": 149.569
+},
+{
+"text": "e",
+"start": 149.686,
+"end": 149.765
+},
+{
+"text": "o",
+"start": 149.778,
+"end": 149.817
+},
+{
+"text": "Bubu",
+"start": 149.83,
+"end": 150.168
+},
+{
+"text": "pulou",
+"start": 150.181,
+"end": 150.481
+},
+{
+"text": "bem",
+"start": 150.494,
+"end": 150.741
+},
+{
+"text": "alto",
+"start": 150.754,
+"end": 151.158
+},
+{
+"text": "E",
+"start": 151.433,
+"end": 151.564
+},
+{
+"text": "estátua",
+"start": 151.681,
+"end": 152.319
+}
+]
+},
+{
+"quem": "N",
+"texto": "O Bubu congelou no meio do pulo!",
+"de": 153.069,
+"ate": 155.285,
+"palavras": [
+{
+"text": "O",
+"start": 153.119,
+"end": 153.223
+},
+{
+"text": "Bubu",
+"start": 153.236,
+"end": 153.575
+},
+{
+"text": "congelou",
+"start": 153.588,
+"end": 154.108
+},
+{
+"text": "no",
+"start": 154.121,
+"end": 154.239
+},
+{
+"text": "meio",
+"start": 154.252,
+"end": 154.525
+},
+{
+"text": "do",
+"start": 154.538,
+"end": 154.668
+},
+{
+"text": "pulo",
+"start": 154.681,
+"end": 155.085
+}
+]
+},
+{
+"quem": "M",
+"texto": "Olha! Ele está voando!",
+"de": 155.835,
+"ate": 158.376,
+"palavras": [
+{
+"text": "Olha",
+"start": 155.885,
+"end": 156.338
+},
+{
+"text": "Ele",
+"start": 157.183,
+"end": 157.391
+},
+{
+"text": "está",
+"start": 157.404,
+"end": 157.649
+},
+{
+"text": "voando",
+"start": 157.661,
+"end": 158.176
+}
+]
+},
+{
+"quem": "E",
+"texto": "Ha, ha, ha! Não dá para segurar!",
+"de": 158.796,
+"ate": 161.436,
+"palavras": [
+{
+"text": "Ha",
+"start": 158.846,
+"end": 159.074
+},
+{
+"text": "ha",
+"start": 159.182,
+"end": 159.399
+},
+{
+"text": "ha",
+"start": 159.519,
+"end": 159.783
+},
+{
+"text": "Não",
+"start": 160.058,
+"end": 160.31
+},
+{
+"text": "dá",
+"start": 160.322,
+"end": 160.502
+},
+{
+"text": "para",
+"start": 160.514,
+"end": 160.695
+},
+{
+"text": "segurar",
+"start": 160.707,
+"end": 161.236
+}
+]
+},
+{
+"quem": "N",
+"texto": "Todo mundo riu. E todo mundo se mexeu.",
+"de": 161.856,
+"ate": 164.777,
+"palavras": [
+{
+"text": "Todo",
+"start": 161.906,
+"end": 162.218
+},
+{
+"text": "mundo",
+"start": 162.231,
+"end": 162.557
+},
+{
+"text": "riu",
+"start": 162.57,
+"end": 162.895
+},
+{
+"text": "E",
+"start": 163.171,
+"end": 163.288
+},
+{
+"text": "todo",
+"start": 163.314,
+"end": 163.613
+},
+{
+"text": "mundo",
+"start": 163.626,
+"end": 163.939
+},
+{
+"text": "se",
+"start": 163.952,
+"end": 164.069
+},
+{
+"text": "mexeu",
+"start": 164.082,
+"end": 164.577
+}
+]
+},
+{
+"quem": "L",
+"texto": "Agora todo mundo conta junto! Vamos lá?",
+"de": 165.327,
+"ate": 168.752,
+"palavras": [
+{
+"text": "Agora",
+"start": 165.377,
+"end": 165.914
+},
+{
+"text": "todo",
+"start": 165.914,
+"end": 166.277
+},
+{
+"text": "mundo",
+"start": 166.277,
+"end": 166.602
+},
+{
+"text": "conta",
+"start": 166.602,
+"end": 166.977
+},
+{
+"text": "junto",
+"start": 166.977,
+"end": 167.439
+},
+{
+"text": "Vamos",
+"start": 167.789,
+"end": 168.227
+},
+{
+"text": "lá",
+"start": 168.227,
+"end": 168.552
+}
+]
+},
+{
+"quem": "N",
+"texto": "Um, dois, três, quatro, cinco, seis, sete, oito, nove, dez!",
+"de": 169.172,
+"ate": 174.774,
+"palavras": [
+{
+"text": "Um",
+"start": 169.222,
+"end": 169.626
+},
+{
+"text": "dois",
+"start": 169.86,
+"end": 170.29
+},
+{
+"text": "três",
+"start": 170.394,
+"end": 170.824
+},
+{
+"text": "quatro",
+"start": 170.889,
+"end": 171.357
+},
+{
+"text": "cinco",
+"start": 171.409,
+"end": 171.904
+},
+{
+"text": "seis",
+"start": 172.047,
+"end": 172.477
+},
+{
+"text": "sete",
+"start": 172.568,
+"end": 173.05
+},
+{
+"text": "oito",
+"start": 173.18,
+"end": 173.597
+},
+{
+"text": "nove",
+"start": 173.662,
+"end": 174.066
+},
+{
+"text": "dez",
+"start": 174.118,
+"end": 174.574
+}
+]
+},
+{
+"quem": "L",
+"texto": "Ufa! Essa rodada foi muito engraçada!",
+"de": 175.324,
+"ate": 178.536,
+"palavras": [
+{
+"text": "Ufa",
+"start": 175.374,
+"end": 175.849
+},
+{
+"text": "Essa",
+"start": 176.199,
+"end": 176.524
+},
+{
+"text": "rodada",
+"start": 176.524,
+"end": 177.049
+},
+{
+"text": "foi",
+"start": 177.049,
+"end": 177.224
+},
+{
+"text": "muito",
+"start": 177.224,
+"end": 177.661
+},
+{
+"text": "engraçada",
+"start": 177.661,
+"end": 178.336
+}
+]
+},
+{
+"quem": "B",
+"texto": "Croac! Da próxima vez, eu pulo mais baixinho!",
+"de": 178.956,
+"ate": 183.11,
+"palavras": [
+{
+"text": "Croac",
+"start": 179.006,
+"end": 179.571
+},
+{
+"text": "Da",
+"start": 180.398,
+"end": 180.591
+},
+{
+"text": "próxima",
+"start": 180.603,
+"end": 181.083
+},
+{
+"text": "vez",
+"start": 181.095,
+"end": 181.456
+},
+{
+"text": "eu",
+"start": 181.648,
+"end": 181.781
+},
+{
+"text": "pulo",
+"start": 181.793,
+"end": 182.093
+},
+{
+"text": "mais",
+"start": 182.105,
+"end": 182.345
+},
+{
+"text": "baixinho",
+"start": 182.357,
+"end": 182.91
+}
+]
+}
+]
+},
+{
+"id": "licao",
+"de": 184.13029478458049,
+"ate": 216.80029478458047,
+"falas": [
+{
+"quem": "E",
+"texto": "Eu perdi quase todas as vezes!",
+"de": 184.83,
+"ate": 186.847,
+"palavras": [
+{
+"text": "Eu",
+"start": 184.88,
+"end": 185.001
+},
+{
+"text": "perdi",
+"start": 185.013,
+"end": 185.337
+},
+{
+"text": "quase",
+"start": 185.349,
+"end": 185.674
+},
+{
+"text": "todas",
+"start": 185.698,
+"end": 185.938
+},
+{
+"text": "as",
+"start": 185.95,
+"end": 186.166
+},
+{
+"text": "vezes",
+"start": 186.178,
+"end": 186.647
+}
+]
+},
+{
+"quem": "L",
+"texto": "Mas você se divertiu?",
+"de": 187.267,
+"ate": 188.905,
+"palavras": [
+{
+"text": "Mas",
+"start": 187.317,
+"end": 187.592
+},
+{
+"text": "você",
+"start": 187.592,
+"end": 187.917
+},
+{
+"text": "se",
+"start": 187.917,
+"end": 188.042
+},
+{
+"text": "divertiu",
+"start": 188.042,
+"end": 188.705
+}
+]
+},
+{
+"quem": "E",
+"texto": "Muito! Foi a brincadeira mais legal do mundo!",
+"de": 189.325,
+"ate": 192.277,
+"palavras": [
+{
+"text": "Muito",
+"start": 189.375,
+"end": 189.867
+},
+{
+"text": "Foi",
+"start": 190.118,
+"end": 190.31
+},
+{
+"text": "a",
+"start": 190.322,
+"end": 190.37
+},
+{
+"text": "brincadeira",
+"start": 190.382,
+"end": 190.959
+},
+{
+"text": "mais",
+"start": 190.971,
+"end": 191.224
+},
+{
+"text": "legal",
+"start": 191.236,
+"end": 191.548
+},
+{
+"text": "do",
+"start": 191.56,
+"end": 191.668
+},
+{
+"text": "mundo",
+"start": 191.68,
+"end": 192.077
+}
+]
+},
+{
+"quem": "N",
+"texto": "Na brincadeira, às vezes a gente ganha, e às vezes a gente perde.",
+"de": 192.697,
+"ate": 197.127,
+"palavras": [
+{
+"text": "Na",
+"start": 192.747,
+"end": 192.929
+},
+{
+"text": "brincadeira",
+"start": 192.942,
+"end": 193.671
+},
+{
+"text": "às",
+"start": 193.789,
+"end": 193.984
+},
+{
+"text": "vezes",
+"start": 193.997,
+"end": 194.309
+},
+{
+"text": "a",
+"start": 194.323,
+"end": 194.479
+},
+{
+"text": "gente",
+"start": 194.492,
+"end": 194.778
+},
+{
+"text": "ganha",
+"start": 194.791,
+"end": 195.195
+},
+{
+"text": "e",
+"start": 195.312,
+"end": 195.403
+},
+{
+"text": "às",
+"start": 195.416,
+"end": 195.612
+},
+{
+"text": "vezes",
+"start": 195.625,
+"end": 195.924
+},
+{
+"text": "a",
+"start": 195.937,
+"end": 196.093
+},
+{
+"text": "gente",
+"start": 196.106,
+"end": 196.419
+},
+{
+"text": "perde",
+"start": 196.432,
+"end": 196.927
+}
+]
+},
+{
+"quem": "N",
+"texto": "O mais legal é brincar junto.",
+"de": 197.677,
+"ate": 199.802,
+"palavras": [
+{
+"text": "O",
+"start": 197.727,
+"end": 197.818
+},
+{
+"text": "mais",
+"start": 197.831,
+"end": 198.091
+},
+{
+"text": "legal",
+"start": 198.104,
+"end": 198.534
+},
+{
+"text": "é",
+"start": 198.547,
+"end": 198.612
+},
+{
+"text": "brincar",
+"start": 198.625,
+"end": 199.094
+},
+{
+"text": "junto",
+"start": 199.107,
+"end": 199.602
+}
+]
+},
+{
+"quem": "M",
+"texto": "De novo! Agora com a música inteira!",
+"de": 200.352,
+"ate": 203.799,
+"palavras": [
+{
+"text": "De",
+"start": 200.402,
+"end": 200.598
+},
+{
+"text": "novo",
+"start": 200.61,
+"end": 201.088
+},
+{
+"text": "Agora",
+"start": 201.933,
+"end": 202.423
+},
+{
+"text": "com",
+"start": 202.435,
+"end": 202.594
+},
+{
+"text": "a",
+"start": 202.607,
+"end": 202.631
+},
+{
+"text": "música",
+"start": 202.643,
+"end": 203.072
+},
+{
+"text": "inteira",
+"start": 203.085,
+"end": 203.599
+}
+]
+},
+{
+"quem": "L",
+"texto": "Todo mundo pronto? Quando parar, é estátua!",
+"de": 204.219,
+"ate": 207.682,
+"palavras": [
+{
+"text": "Todo",
+"start": 204.269,
+"end": 204.507
+},
+{
+"text": "mundo",
+"start": 204.507,
+"end": 204.894
+},
+{
+"text": "pronto",
+"start": 204.894,
+"end": 205.419
+},
+{
+"text": "Quando",
+"start": 205.769,
+"end": 206.007
+},
+{
+"text": "parar",
+"start": 206.007,
+"end": 206.394
+},
+{
+"text": "é",
+"start": 206.769,
+"end": 206.832
+},
+{
+"text": "estátua",
+"start": 206.832,
+"end": 207.482
+}
+]
+},
+{
+"quem": "E",
+"texto": "Agora eu vou ficar bem paradinha. Paradinha. Que nem uma pedra!",
+"de": 208.102,
+"ate": 212.268,
+"palavras": [
+{
+"text": "Agora",
+"start": 208.152,
+"end": 208.488
+},
+{
+"text": "eu",
+"start": 208.5,
+"end": 208.56
+},
+{
+"text": "vou",
+"start": 208.572,
+"end": 208.693
+},
+{
+"text": "ficar",
+"start": 208.705,
+"end": 209.029
+},
+{
+"text": "bem",
+"start": 209.041,
+"end": 209.306
+},
+{
+"text": "paradinha",
+"start": 209.318,
+"end": 209.955
+},
+{
+"text": "Paradinha",
+"start": 210.205,
+"end": 210.89
+},
+{
+"text": "Que",
+"start": 211.143,
+"end": 211.263
+},
+{
+"text": "nem",
+"start": 211.275,
+"end": 211.443
+},
+{
+"text": "uma",
+"start": 211.455,
+"end": 211.611
+},
+{
+"text": "pedra",
+"start": 211.623,
+"end": 212.068
+}
+]
+},
+{
+"quem": "M",
+"texto": "Duvido! Você vai rir de novo!",
+"de": 212.688,
+"ate": 215.78,
+"palavras": [
+{
+"text": "Duvido",
+"start": 212.738,
+"end": 213.375
+},
+{
+"text": "Você",
+"start": 214.22,
+"end": 214.575
+},
+{
+"text": "vai",
+"start": 214.588,
+"end": 214.771
+},
+{
+"text": "rir",
+"start": 214.784,
+"end": 215.041
+},
+{
+"text": "de",
+"start": 215.053,
+"end": 215.164
+},
+{
+"text": "novo",
+"start": 215.176,
+"end": 215.58
+}
+]
+}
+]
+},
+{
+"id": "musica_final",
+"de": 216.80029478458047,
+"ate": 291.8002947845805,
+"musica": "final",
+"abre": 4.646,
+"periodo": 0.454,
+"fase": 0.28,
+"palavras": [
+{
+"text": "Ei",
+"start": 221.446,
+"end": 222.223,
+"nota": 60,
+"novaLinha": true
+},
+{
+"text": "Ei",
+"start": 222.31,
+"end": 223.087,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "Ei",
+"start": 224.3,
+"end": 224.6,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "Mexe",
+"start": 224.9,
+"end": 225.78,
+"nota": 60,
+"novaLinha": true
+},
+{
+"text": "mexe",
+"start": 225.78,
+"end": 226.3,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "o",
+"start": 226.3,
+"end": 226.5,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "bloquinho",
+"start": 226.5,
+"end": 227.32,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "Pula",
+"start": 227.32,
+"end": 228.34,
+"nota": 60,
+"novaLinha": true
+},
+{
+"text": "pula",
+"start": 228.76,
+"end": 229.28,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "gira",
+"start": 229.42,
+"end": 229.96,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "assim",
+"start": 229.96,
+"end": 230.62,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "Balança",
+"start": 231.2,
+"end": 231.64,
+"nota": 60,
+"novaLinha": true
+},
+{
+"text": "o",
+"start": 231.64,
+"end": 232.036,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "braço",
+"start": 232.08,
+"end": 233.48,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "balança",
+"start": 233.48,
+"end": 234.11,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "o",
+"start": 234.11,
+"end": 234.677,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "pé",
+"start": 234.74,
+"end": 235.86,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "Dança",
+"start": 235.86,
+"end": 236.18,
+"nota": 60,
+"novaLinha": true
+},
+{
+"text": "dança",
+"start": 236.54,
+"end": 237.12,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "até",
+"start": 237.2,
+"end": 237.76,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "o",
+"start": 237.76,
+"end": 238.18,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "fim",
+"start": 238.18,
+"end": 238.8,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "Estátua",
+"start": 239.76,
+"end": 240.3,
+"nota": 60,
+"novaLinha": true
+},
+{
+"text": "Para",
+"start": 240.88,
+"end": 241.84,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "tudo",
+"start": 241.84,
+"end": 242.48,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "Ninguém",
+"start": 242.48,
+"end": 243.46,
+"nota": 60,
+"novaLinha": true
+},
+{
+"text": "se",
+"start": 243.46,
+"end": 243.74,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "mexe",
+"start": 243.74,
+"end": 244.5,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "não",
+"start": 246.94,
+"end": 247.24,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "Estátua",
+"start": 247.54,
+"end": 248.22,
+"nota": 60,
+"novaLinha": true
+},
+{
+"text": "Congelou",
+"start": 248.88,
+"end": 249.54,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "Nem",
+"start": 249.54,
+"end": 250.58,
+"nota": 60,
+"novaLinha": true
+},
+{
+"text": "o",
+"start": 250.58,
+"end": 250.98,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "dedo",
+"start": 250.98,
+"end": 251.82,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "nem",
+"start": 251.86,
+"end": 252.34,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "a",
+"start": 252.34,
+"end": 252.78,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "mão",
+"start": 252.78,
+"end": 253.2,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "Bate",
+"start": 253.42,
+"end": 254.06,
+"nota": 60,
+"novaLinha": true
+},
+{
+"text": "o",
+"start": 254.06,
+"end": 254.32,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "joelho",
+"start": 254.32,
+"end": 255.16,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "bate",
+"start": 255.32,
+"end": 255.9,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "a",
+"start": 255.9,
+"end": 256.18,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "palma",
+"start": 256.18,
+"end": 257.0,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "Gira",
+"start": 257.0,
+"end": 257.92,
+"nota": 60,
+"novaLinha": true
+},
+{
+"text": "gira",
+"start": 258.22,
+"end": 258.86,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "olha",
+"start": 259.2,
+"end": 259.46,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "pro",
+"start": 259.46,
+"end": 259.82,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "céu",
+"start": 259.82,
+"end": 260.36,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "Quem",
+"start": 260.36,
+"end": 260.94,
+"nota": 60,
+"novaLinha": true
+},
+{
+"text": "rir",
+"start": 260.94,
+"end": 261.26,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "primeiro",
+"start": 261.26,
+"end": 262.5,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "conta",
+"start": 262.5,
+"end": 263.12,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "até",
+"start": 263.12,
+"end": 263.678,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "dez",
+"start": 263.74,
+"end": 264.24,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "E",
+"start": 264.24,
+"end": 265.16,
+"nota": 60,
+"novaLinha": true
+},
+{
+"text": "começa",
+"start": 265.16,
+"end": 265.968,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "outra",
+"start": 265.968,
+"end": 266.695,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "vez",
+"start": 268.06,
+"end": 268.36,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "Estátua",
+"start": 268.66,
+"end": 268.74,
+"nota": 60,
+"novaLinha": true
+},
+{
+"text": "Para",
+"start": 268.74,
+"end": 268.82,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "tudo",
+"start": 268.82,
+"end": 268.964,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "Ninguém",
+"start": 268.98,
+"end": 269.04,
+"nota": 60,
+"novaLinha": true
+},
+{
+"text": "se",
+"start": 269.04,
+"end": 269.1,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "mexe",
+"start": 269.1,
+"end": 269.16,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "não",
+"start": 269.16,
+"end": 269.295,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "Estátua",
+"start": 269.3,
+"end": 269.94,
+"nota": 60,
+"novaLinha": true
+},
+{
+"text": "Congelou",
+"start": 270.74,
+"end": 271.226,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "Nem",
+"start": 271.226,
+"end": 271.323,
+"nota": 60,
+"novaLinha": true
+},
+{
+"text": "o",
+"start": 271.323,
+"end": 271.42,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "dedo",
+"start": 271.42,
+"end": 271.8,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "nem",
+"start": 271.8,
+"end": 272.56,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "a",
+"start": 272.56,
+"end": 272.9,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "mão",
+"start": 275.98,
+"end": 276.28,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "Um",
+"start": 277.82,
+"end": 278.12,
+"nota": 60,
+"novaLinha": true
+},
+{
+"text": "dois",
+"start": 279.66,
+"end": 279.96,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "três",
+"start": 281.5,
+"end": 281.8,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "Estátua",
+"start": 282.1,
+"end": 282.68,
+"nota": 60,
+"novaLinha": false
+}
+]
+},
+{
+"id": "tchau",
+"de": 292.10029478458046,
+"ate": 308.2191609977324,
+"falas": [
+{
+"quem": "L",
+"texto": "Tchau! Até a próxima historinha!",
+"de": 292.8,
+"ate": 295.3,
+"palavras": [
+{
+"text": "Tchau",
+"start": 292.85,
+"end": 293.188
+},
+{
+"text": "Até",
+"start": 293.525,
+"end": 293.863
+},
+{
+"text": "a",
+"start": 293.863,
+"end": 293.925
+},
+{
+"text": "próxima",
+"start": 293.925,
+"end": 294.463
+},
+{
+"text": "historinha",
+"start": 294.463,
+"end": 295.1
+}
+]
+},
+{
+"quem": "E",
+"texto": "Tchau, tchau!",
+"de": 295.72,
+"ate": 296.752,
+"palavras": [
+{
+"text": "Tchau",
+"start": 295.77,
+"end": 296.095
+},
+{
+"text": "tchau",
+"start": 296.179,
+"end": 296.552
+}
+]
+},
+{
+"quem": "M",
+"texto": "Tchau! E não esquece: quem rir primeiro, conta até dez!",
+"de": 297.172,
+"ate": 301.955,
+"palavras": [
+{
+"text": "Tchau",
+"start": 297.222,
+"end": 297.565
+},
+{
+"text": "E",
+"start": 298.409,
+"end": 298.532
+},
+{
+"text": "não",
+"start": 298.544,
+"end": 298.777
+},
+{
+"text": "esquece",
+"start": 298.789,
+"end": 299.341
+},
+{
+"text": "quem",
+"start": 299.574,
+"end": 299.782
+},
+{
+"text": "rir",
+"start": 299.794,
+"end": 300.027
+},
+{
+"text": "primeiro",
+"start": 300.039,
+"end": 300.517
+},
+{
+"text": "conta",
+"start": 300.738,
+"end": 301.069
+},
+{
+"text": "até",
+"start": 301.081,
+"end": 301.289
+},
+{
+"text": "dez",
+"start": 301.301,
+"end": 301.755
+}
+]
+},
+{
+"quem": "B",
+"texto": "Croac! Tchau, pessoal!",
+"de": 302.375,
+"ate": 305.267,
+"palavras": [
+{
+"text": "Croac",
+"start": 302.425,
+"end": 302.99
+},
+{
+"text": "Tchau",
+"start": 303.817,
+"end": 304.154
+},
+{
+"text": "pessoal",
+"start": 304.442,
+"end": 305.067
+}
+]
+},
+{
+"quem": "E",
+"texto": "Até a próxima estátua!",
+"de": 305.687,
+"ate": 307.199,
+"palavras": [
+{
+"text": "Até",
+"start": 305.737,
+"end": 305.953
+},
+{
+"text": "a",
+"start": 305.966,
+"end": 306.026
+},
+{
+"text": "próxima",
+"start": 306.038,
+"end": 306.434
+},
+{
+"text": "estátua",
+"start": 306.446,
+"end": 306.999
+}
+]
+}
+]
+}
+]
+}

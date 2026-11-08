@@ -1,0 +1,2884 @@
+{
+"duracao": 307.7149886621316,
+"cenas": [
+{
+"id": "musica_horta",
+"de": 0.0,
+"ate": 75.0,
+"musica": "horta",
+"abre": 6.51,
+"periodo": 0.6500000000000001,
+"fase": 0.04,
+"palavras": [
+{
+"text": "Uma",
+"start": 6.51,
+"end": 7.02,
+"nota": 60,
+"novaLinha": true
+},
+{
+"text": "semente",
+"start": 7.02,
+"end": 7.52,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "plim",
+"start": 9.73,
+"end": 10.03,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "Cava",
+"start": 10.33,
+"end": 10.84,
+"nota": 60,
+"novaLinha": true
+},
+{
+"text": "cava",
+"start": 12.31,
+"end": 12.61,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "cava",
+"start": 12.91,
+"end": 13.42,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "o",
+"start": 13.615,
+"end": 14.25,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "chão",
+"start": 14.32,
+"end": 14.74,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "Põe",
+"start": 14.74,
+"end": 15.34,
+"nota": 60,
+"novaLinha": true
+},
+{
+"text": "a",
+"start": 15.34,
+"end": 15.46,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "semente",
+"start": 15.46,
+"end": 16.08,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "com",
+"start": 16.08,
+"end": 16.7,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "a",
+"start": 16.7,
+"end": 16.84,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "mão",
+"start": 16.84,
+"end": 17.36,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "Cobre",
+"start": 17.65,
+"end": 18.16,
+"nota": 60,
+"novaLinha": true
+},
+{
+"text": "cobre",
+"start": 18.28,
+"end": 18.68,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "bem",
+"start": 18.7,
+"end": 19.08,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "quietinho",
+"start": 19.08,
+"end": 19.752,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "E",
+"start": 19.752,
+"end": 20.011,
+"nota": 60,
+"novaLinha": true
+},
+{
+"text": "espera",
+"start": 20.04,
+"end": 21.24,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "um",
+"start": 21.24,
+"end": 21.6,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "pouquinho",
+"start": 22.69,
+"end": 22.99,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "Planta",
+"start": 23.29,
+"end": 23.8,
+"nota": 60,
+"novaLinha": true
+},
+{
+"text": "rega",
+"start": 24.4,
+"end": 24.66,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "cresce",
+"start": 24.76,
+"end": 25.34,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "Sol",
+"start": 25.65,
+"end": 26.16,
+"nota": 60,
+"novaLinha": true
+},
+{
+"text": "chuva",
+"start": 26.34,
+"end": 26.84,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "aparece",
+"start": 26.84,
+"end": 27.58,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "Planta",
+"start": 28.35,
+"end": 28.98,
+"nota": 60,
+"novaLinha": true
+},
+{
+"text": "rega",
+"start": 29.3,
+"end": 29.86,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "cresce",
+"start": 29.9,
+"end": 30.58,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "Olha",
+"start": 30.58,
+"end": 30.94,
+"nota": 60,
+"novaLinha": true
+},
+{
+"text": "a",
+"start": 30.94,
+"end": 31.24,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "plantinha",
+"start": 31.24,
+"end": 31.8,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "que",
+"start": 31.8,
+"end": 32.34,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "nasce",
+"start": 32.34,
+"end": 33.24,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "Uma",
+"start": 33.59,
+"end": 34.22,
+"nota": 60,
+"novaLinha": true
+},
+{
+"text": "cenoura",
+"start": 34.22,
+"end": 34.76,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "laranjinha",
+"start": 34.76,
+"end": 35.8,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "Um",
+"start": 36.01,
+"end": 36.64,
+"nota": 60,
+"novaLinha": true
+},
+{
+"text": "tomate",
+"start": 36.64,
+"end": 37.32,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "vermelhinho",
+"start": 37.32,
+"end": 38.46,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "Uma",
+"start": 38.69,
+"end": 39.32,
+"nota": 60,
+"novaLinha": true
+},
+{
+"text": "alface",
+"start": 39.32,
+"end": 39.94,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "bem",
+"start": 39.94,
+"end": 40.2,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "verdinha",
+"start": 40.2,
+"end": 41.02,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "Tudo",
+"start": 41.02,
+"end": 41.58,
+"nota": 60,
+"novaLinha": true
+},
+{
+"text": "cresce",
+"start": 41.58,
+"end": 42.2,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "devagarinho",
+"start": 42.2,
+"end": 43.6,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "Planta",
+"start": 43.6,
+"end": 44.44,
+"nota": 60,
+"novaLinha": true
+},
+{
+"text": "rega",
+"start": 45.08,
+"end": 45.3,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "cresce",
+"start": 45.42,
+"end": 46.08,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "Sol",
+"start": 46.08,
+"end": 46.84,
+"nota": 60,
+"novaLinha": true
+},
+{
+"text": "chuva",
+"start": 47.0,
+"end": 47.52,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "aparece",
+"start": 47.52,
+"end": 48.16,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "Planta",
+"start": 49.05,
+"end": 49.68,
+"nota": 60,
+"novaLinha": true
+},
+{
+"text": "rega",
+"start": 50.36,
+"end": 50.58,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "cresce",
+"start": 50.6,
+"end": 51.26,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "Olha",
+"start": 51.26,
+"end": 51.68,
+"nota": 60,
+"novaLinha": true
+},
+{
+"text": "a",
+"start": 51.68,
+"end": 51.98,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "plantinha",
+"start": 51.98,
+"end": 52.66,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "que",
+"start": 52.66,
+"end": 53.1,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "nasce",
+"start": 62.46,
+"end": 62.76,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "Cresce",
+"start": 63.06,
+"end": 63.16,
+"nota": 60,
+"novaLinha": true
+},
+{
+"text": "cresce",
+"start": 63.3,
+"end": 63.78,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "cresce",
+"start": 63.8,
+"end": 64.5,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "bem",
+"start": 64.5,
+"end": 65.04,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "alto",
+"start": 65.04,
+"end": 65.62,
+"nota": 60,
+"novaLinha": false
+}
+]
+},
+{
+"id": "sementes",
+"de": 75.3,
+"ate": 120.78292517006801,
+"falas": [
+{
+"quem": "N",
+"texto": "Numa manhã de sol, no mundo de blocos, a Lumi apareceu com um saquinho na mão.",
+"de": 76.0,
+"ate": 80.69,
+"palavras": [
+{
+"text": "Numa",
+"start": 76.05,
+"end": 76.284
+},
+{
+"text": "manhã",
+"start": 76.297,
+"end": 76.61
+},
+{
+"text": "de",
+"start": 76.623,
+"end": 76.727
+},
+{
+"text": "sol",
+"start": 76.74,
+"end": 77.157
+},
+{
+"text": "no",
+"start": 77.196,
+"end": 77.3
+},
+{
+"text": "mundo",
+"start": 77.313,
+"end": 77.626
+},
+{
+"text": "de",
+"start": 77.639,
+"end": 77.743
+},
+{
+"text": "blocos",
+"start": 77.756,
+"end": 78.316
+},
+{
+"text": "a",
+"start": 78.407,
+"end": 78.459
+},
+{
+"text": "Lumi",
+"start": 78.472,
+"end": 78.732
+},
+{
+"text": "apareceu",
+"start": 78.745,
+"end": 79.305
+},
+{
+"text": "com",
+"start": 79.318,
+"end": 79.448
+},
+{
+"text": "um",
+"start": 79.461,
+"end": 79.527
+},
+{
+"text": "saquinho",
+"start": 79.54,
+"end": 80.034
+},
+{
+"text": "na",
+"start": 80.047,
+"end": 80.165
+},
+{
+"text": "mão",
+"start": 80.178,
+"end": 80.49
+}
+]
+},
+{
+"quem": "L",
+"texto": "Olha o que eu ganhei! Sementes!",
+"de": 81.24,
+"ate": 83.89,
+"palavras": [
+{
+"text": "Olha",
+"start": 81.29,
+"end": 81.69
+},
+{
+"text": "o",
+"start": 81.69,
+"end": 81.74
+},
+{
+"text": "que",
+"start": 81.74,
+"end": 81.815
+},
+{
+"text": "eu",
+"start": 81.815,
+"end": 81.903
+},
+{
+"text": "ganhei",
+"start": 81.903,
+"end": 82.378
+},
+{
+"text": "Sementes",
+"start": 82.728,
+"end": 83.69
+}
+]
+},
+{
+"quem": "E",
+"texto": "Sementes de quê?",
+"de": 84.31,
+"ate": 85.594,
+"palavras": [
+{
+"text": "Sementes",
+"start": 84.36,
+"end": 84.985
+},
+{
+"text": "de",
+"start": 84.997,
+"end": 85.105
+},
+{
+"text": "quê",
+"start": 85.117,
+"end": 85.394
+}
+]
+},
+{
+"quem": "L",
+"texto": "De cenoura, de tomate e de alface! Vamos fazer uma horta?",
+"de": 86.014,
+"ate": 90.451,
+"palavras": [
+{
+"text": "De",
+"start": 86.064,
+"end": 86.201
+},
+{
+"text": "cenoura",
+"start": 86.201,
+"end": 86.789
+},
+{
+"text": "de",
+"start": 86.976,
+"end": 87.126
+},
+{
+"text": "tomate",
+"start": 87.126,
+"end": 87.814
+},
+{
+"text": "e",
+"start": 87.814,
+"end": 87.901
+},
+{
+"text": "de",
+"start": 87.901,
+"end": 87.976
+},
+{
+"text": "alface",
+"start": 87.976,
+"end": 88.626
+},
+{
+"text": "Vamos",
+"start": 88.964,
+"end": 89.301
+},
+{
+"text": "fazer",
+"start": 89.301,
+"end": 89.601
+},
+{
+"text": "uma",
+"start": 89.601,
+"end": 89.801
+},
+{
+"text": "horta",
+"start": 89.801,
+"end": 90.251
+}
+]
+},
+{
+"quem": "M",
+"texto": "Eu sei cavar! Deixa comigo!",
+"de": 90.871,
+"ate": 93.767,
+"palavras": [
+{
+"text": "Eu",
+"start": 90.921,
+"end": 91.105
+},
+{
+"text": "sei",
+"start": 91.117,
+"end": 91.375
+},
+{
+"text": "cavar",
+"start": 91.387,
+"end": 91.84
+},
+{
+"text": "Deixa",
+"start": 92.685,
+"end": 93.089
+},
+{
+"text": "comigo",
+"start": 93.102,
+"end": 93.567
+}
+]
+},
+{
+"quem": "N",
+"texto": "O Miguel cavou três buraquinhos na terra. Vamos contar? Um! Dois! Três!",
+"de": 94.187,
+"ate": 100.208,
+"palavras": [
+{
+"text": "O",
+"start": 94.237,
+"end": 94.316
+},
+{
+"text": "Miguel",
+"start": 94.329,
+"end": 94.706
+},
+{
+"text": "cavou",
+"start": 94.719,
+"end": 95.084
+},
+{
+"text": "três",
+"start": 95.11,
+"end": 95.435
+},
+{
+"text": "buraquinhos",
+"start": 95.448,
+"end": 96.06
+},
+{
+"text": "na",
+"start": 96.073,
+"end": 96.217
+},
+{
+"text": "terra",
+"start": 96.23,
+"end": 96.659
+},
+{
+"text": "Vamos",
+"start": 96.935,
+"end": 97.286
+},
+{
+"text": "contar",
+"start": 97.299,
+"end": 97.768
+},
+{
+"text": "Um",
+"start": 98.042,
+"end": 98.432
+},
+{
+"text": "Dois",
+"start": 98.719,
+"end": 99.253
+},
+{
+"text": "Três",
+"start": 99.526,
+"end": 100.008
+}
+]
+},
+{
+"quem": "N",
+"texto": "A Eloá colocou uma semente em cada buraquinho, e cobriu com cuidado.",
+"de": 100.758,
+"ate": 104.875,
+"palavras": [
+{
+"text": "A",
+"start": 100.808,
+"end": 100.938
+},
+{
+"text": "Eloá",
+"start": 100.951,
+"end": 101.303
+},
+{
+"text": "colocou",
+"start": 101.316,
+"end": 101.732
+},
+{
+"text": "uma",
+"start": 101.745,
+"end": 101.888
+},
+{
+"text": "semente",
+"start": 101.901,
+"end": 102.357
+},
+{
+"text": "em",
+"start": 102.37,
+"end": 102.461
+},
+{
+"text": "cada",
+"start": 102.474,
+"end": 102.774
+},
+{
+"text": "buraquinho",
+"start": 102.787,
+"end": 103.438
+},
+{
+"text": "e",
+"start": 103.503,
+"end": 103.568
+},
+{
+"text": "cobriu",
+"start": 103.581,
+"end": 103.946
+},
+{
+"text": "com",
+"start": 103.959,
+"end": 104.102
+},
+{
+"text": "cuidado",
+"start": 104.115,
+"end": 104.675
+}
+]
+},
+{
+"quem": "L",
+"texto": "Agora, é só regar!",
+"de": 105.425,
+"ate": 107.262,
+"palavras": [
+{
+"text": "Agora",
+"start": 105.475,
+"end": 106.037
+},
+{
+"text": "é",
+"start": 106.237,
+"end": 106.325
+},
+{
+"text": "só",
+"start": 106.325,
+"end": 106.662
+},
+{
+"text": "regar",
+"start": 106.662,
+"end": 107.062
+}
+]
+},
+{
+"quem": "N",
+"texto": "A Lumi pegou o regador, e molhou a terra bem devagar.",
+"de": 107.682,
+"ate": 111.031,
+"palavras": [
+{
+"text": "A",
+"start": 107.732,
+"end": 107.824
+},
+{
+"text": "Lumi",
+"start": 107.837,
+"end": 108.097
+},
+{
+"text": "pegou",
+"start": 108.11,
+"end": 108.423
+},
+{
+"text": "o",
+"start": 108.436,
+"end": 108.475
+},
+{
+"text": "regador",
+"start": 108.488,
+"end": 109.061
+},
+{
+"text": "e",
+"start": 109.191,
+"end": 109.256
+},
+{
+"text": "molhou",
+"start": 109.269,
+"end": 109.607
+},
+{
+"text": "a",
+"start": 109.62,
+"end": 109.699
+},
+{
+"text": "terra",
+"start": 109.725,
+"end": 110.024
+},
+{
+"text": "bem",
+"start": 110.037,
+"end": 110.272
+},
+{
+"text": "devagar",
+"start": 110.285,
+"end": 110.831
+}
+]
+},
+{
+"quem": "L",
+"texto": "Nem muita água, nem pouca. Só o suficiente.",
+"de": 111.581,
+"ate": 115.344,
+"palavras": [
+{
+"text": "Nem",
+"start": 111.631,
+"end": 111.881
+},
+{
+"text": "muita",
+"start": 111.881,
+"end": 112.206
+},
+{
+"text": "água",
+"start": 112.206,
+"end": 112.581
+},
+{
+"text": "nem",
+"start": 112.831,
+"end": 113.069
+},
+{
+"text": "pouca",
+"start": 113.069,
+"end": 113.519
+},
+{
+"text": "Só",
+"start": 113.856,
+"end": 114.256
+},
+{
+"text": "o",
+"start": 114.256,
+"end": 114.306
+},
+{
+"text": "suficiente",
+"start": 114.306,
+"end": 115.144
+}
+]
+},
+{
+"quem": "M",
+"texto": "Pronto! Agora as sementes estão dormindo na terra.",
+"de": 115.764,
+"ate": 119.763,
+"palavras": [
+{
+"text": "Pronto",
+"start": 115.814,
+"end": 116.316
+},
+{
+"text": "Agora",
+"start": 117.161,
+"end": 117.602
+},
+{
+"text": "as",
+"start": 117.614,
+"end": 117.7
+},
+{
+"text": "sementes",
+"start": 117.712,
+"end": 118.19
+},
+{
+"text": "estão",
+"start": 118.203,
+"end": 118.521
+},
+{
+"text": "dormindo",
+"start": 118.534,
+"end": 119.024
+},
+{
+"text": "na",
+"start": 119.036,
+"end": 119.159
+},
+{
+"text": "terra",
+"start": 119.171,
+"end": 119.563
+}
+]
+}
+]
+},
+{
+"id": "espera",
+"de": 120.78292517006801,
+"ate": 173.63369614512476,
+"falas": [
+{
+"quem": "E",
+"texto": "E agora? Cadê as plantinhas?",
+"de": 121.483,
+"ate": 123.714,
+"palavras": [
+{
+"text": "E",
+"start": 121.533,
+"end": 121.629
+},
+{
+"text": "agora",
+"start": 121.641,
+"end": 122.11
+},
+{
+"text": "Cadê",
+"start": 122.36,
+"end": 122.625
+},
+{
+"text": "as",
+"start": 122.637,
+"end": 122.769
+},
+{
+"text": "plantinhas",
+"start": 122.781,
+"end": 123.514
+}
+]
+},
+{
+"quem": "L",
+"texto": "Agora a gente espera.",
+"de": 124.134,
+"ate": 125.697,
+"palavras": [
+{
+"text": "Agora",
+"start": 124.184,
+"end": 124.722
+},
+{
+"text": "a",
+"start": 124.722,
+"end": 124.747
+},
+{
+"text": "gente",
+"start": 124.747,
+"end": 125.009
+},
+{
+"text": "espera",
+"start": 125.009,
+"end": 125.497
+}
+]
+},
+{
+"quem": "E",
+"texto": "Espera quanto? Um minuto?",
+"de": 126.117,
+"ate": 128.144,
+"palavras": [
+{
+"text": "Espera",
+"start": 126.167,
+"end": 126.563
+},
+{
+"text": "quanto",
+"start": 126.575,
+"end": 127.02
+},
+{
+"text": "Um",
+"start": 127.27,
+"end": 127.391
+},
+{
+"text": "minuto",
+"start": 127.403,
+"end": 127.944
+}
+]
+},
+{
+"quem": "M",
+"texto": "Ha, ha! Planta não cresce em um minuto, Eloá!",
+"de": 128.564,
+"ate": 132.808,
+"palavras": [
+{
+"text": "Ha",
+"start": 128.614,
+"end": 128.895
+},
+{
+"text": "ha",
+"start": 129.141,
+"end": 129.459
+},
+{
+"text": "Planta",
+"start": 130.304,
+"end": 130.684
+},
+{
+"text": "não",
+"start": 130.696,
+"end": 130.868
+},
+{
+"text": "cresce",
+"start": 130.88,
+"end": 131.26
+},
+{
+"text": "em",
+"start": 131.272,
+"end": 131.345
+},
+{
+"text": "um",
+"start": 131.358,
+"end": 131.443
+},
+{
+"text": "minuto",
+"start": 131.456,
+"end": 131.97
+},
+{
+"text": "Eloá",
+"start": 132.093,
+"end": 132.608
+}
+]
+},
+{
+"quem": "N",
+"texto": "A Eloá sentou do lado da horta, e ficou olhando. Olhando. Olhando.",
+"de": 133.228,
+"ate": 138.128,
+"palavras": [
+{
+"text": "A",
+"start": 133.278,
+"end": 133.395
+},
+{
+"text": "Eloá",
+"start": 133.408,
+"end": 133.668
+},
+{
+"text": "sentou",
+"start": 133.681,
+"end": 134.098
+},
+{
+"text": "do",
+"start": 134.111,
+"end": 134.228
+},
+{
+"text": "lado",
+"start": 134.241,
+"end": 134.515
+},
+{
+"text": "da",
+"start": 134.528,
+"end": 134.671
+},
+{
+"text": "horta",
+"start": 134.684,
+"end": 135.101
+},
+{
+"text": "e",
+"start": 135.153,
+"end": 135.218
+},
+{
+"text": "ficou",
+"start": 135.231,
+"end": 135.543
+},
+{
+"text": "olhando",
+"start": 135.556,
+"end": 136.077
+},
+{
+"text": "Olhando",
+"start": 136.353,
+"end": 137.004
+},
+{
+"text": "Olhando",
+"start": 137.277,
+"end": 137.928
+}
+]
+},
+{
+"quem": "E",
+"texto": "Ai... Não aconteceu nada.",
+"de": 138.678,
+"ate": 140.705,
+"palavras": [
+{
+"text": "Ai",
+"start": 138.728,
+"end": 139.077
+},
+{
+"text": "Não",
+"start": 139.339,
+"end": 139.58
+},
+{
+"text": "aconteceu",
+"start": 139.592,
+"end": 140.097
+},
+{
+"text": "nada",
+"start": 140.109,
+"end": 140.505
+}
+]
+},
+{
+"quem": "N",
+"texto": "Passou um dia. O sol esquentou a terra.",
+"de": 141.125,
+"ate": 144.021,
+"palavras": [
+{
+"text": "Passou",
+"start": 141.175,
+"end": 141.527
+},
+{
+"text": "um",
+"start": 141.54,
+"end": 141.657
+},
+{
+"text": "dia",
+"start": 141.67,
+"end": 142.1
+},
+{
+"text": "O",
+"start": 142.375,
+"end": 142.479
+},
+{
+"text": "sol",
+"start": 142.492,
+"end": 142.779
+},
+{
+"text": "esquentou",
+"start": 142.792,
+"end": 143.261
+},
+{
+"text": "a",
+"start": 143.274,
+"end": 143.352
+},
+{
+"text": "terra",
+"start": 143.365,
+"end": 143.821
+}
+]
+},
+{
+"quem": "N",
+"texto": "Passou outro dia. Veio uma chuvinha e molhou tudo.",
+"de": 144.571,
+"ate": 148.182,
+"palavras": [
+{
+"text": "Passou",
+"start": 144.621,
+"end": 145.024
+},
+{
+"text": "outro",
+"start": 145.037,
+"end": 145.402
+},
+{
+"text": "dia",
+"start": 145.415,
+"end": 145.831
+},
+{
+"text": "Veio",
+"start": 146.107,
+"end": 146.406
+},
+{
+"text": "uma",
+"start": 146.419,
+"end": 146.537
+},
+{
+"text": "chuvinha",
+"start": 146.55,
+"end": 147.123
+},
+{
+"text": "e",
+"start": 147.136,
+"end": 147.201
+},
+{
+"text": "molhou",
+"start": 147.214,
+"end": 147.552
+},
+{
+"text": "tudo",
+"start": 147.604,
+"end": 147.982
+}
+]
+},
+{
+"quem": "E",
+"texto": "Olha! Olha! Apareceu uma folhinha!",
+"de": 148.732,
+"ate": 151.48,
+"palavras": [
+{
+"text": "Olha",
+"start": 148.782,
+"end": 149.167
+},
+{
+"text": "Olha",
+"start": 149.417,
+"end": 149.802
+},
+{
+"text": "Apareceu",
+"start": 150.054,
+"end": 150.571
+},
+{
+"text": "uma",
+"start": 150.583,
+"end": 150.727
+},
+{
+"text": "folhinha",
+"start": 150.739,
+"end": 151.28
+}
+]
+},
+{
+"quem": "M",
+"texto": "E mais uma! E mais outra!",
+"de": 151.9,
+"ate": 154.796,
+"palavras": [
+{
+"text": "E",
+"start": 151.95,
+"end": 152.073
+},
+{
+"text": "mais",
+"start": 152.085,
+"end": 152.367
+},
+{
+"text": "uma",
+"start": 152.379,
+"end": 152.832
+},
+{
+"text": "E",
+"start": 153.677,
+"end": 153.8
+},
+{
+"text": "mais",
+"start": 153.812,
+"end": 154.082
+},
+{
+"text": "outra",
+"start": 154.094,
+"end": 154.596
+}
+]
+},
+{
+"quem": "L",
+"texto": "As sementes acordaram!",
+"de": 155.216,
+"ate": 157.029,
+"palavras": [
+{
+"text": "As",
+"start": 155.266,
+"end": 155.454
+},
+{
+"text": "sementes",
+"start": 155.454,
+"end": 156.079
+},
+{
+"text": "acordaram",
+"start": 156.079,
+"end": 156.829
+}
+]
+},
+{
+"quem": "E",
+"texto": "Desculpa, plantinhas. Eu fiquei com pressa.",
+"de": 157.449,
+"ate": 160.353,
+"palavras": [
+{
+"text": "Desculpa",
+"start": 157.499,
+"end": 158.088
+},
+{
+"text": "plantinhas",
+"start": 158.124,
+"end": 158.869
+},
+{
+"text": "Eu",
+"start": 159.119,
+"end": 159.216
+},
+{
+"text": "fiquei",
+"start": 159.228,
+"end": 159.504
+},
+{
+"text": "com",
+"start": 159.516,
+"end": 159.696
+},
+{
+"text": "pressa",
+"start": 159.708,
+"end": 160.153
+}
+]
+},
+{
+"quem": "L",
+"texto": "Tudo bem, Eloá. Esperar é difícil mesmo. Mas a gente pode cuidar enquanto espera.",
+"de": 160.773,
+"ate": 166.736,
+"palavras": [
+{
+"text": "Tudo",
+"start": 160.823,
+"end": 161.086
+},
+{
+"text": "bem",
+"start": 161.086,
+"end": 161.411
+},
+{
+"text": "Eloá",
+"start": 161.723,
+"end": 162.198
+},
+{
+"text": "Esperar",
+"start": 162.536,
+"end": 163.011
+},
+{
+"text": "é",
+"start": 163.011,
+"end": 163.086
+},
+{
+"text": "difícil",
+"start": 163.086,
+"end": 163.586
+},
+{
+"text": "mesmo",
+"start": 163.586,
+"end": 164.023
+},
+{
+"text": "Mas",
+"start": 164.373,
+"end": 164.586
+},
+{
+"text": "a",
+"start": 164.586,
+"end": 164.723
+},
+{
+"text": "gente",
+"start": 164.723,
+"end": 164.998
+},
+{
+"text": "pode",
+"start": 164.998,
+"end": 165.248
+},
+{
+"text": "cuidar",
+"start": 165.248,
+"end": 165.698
+},
+{
+"text": "enquanto",
+"start": 165.698,
+"end": 166.048
+},
+{
+"text": "espera",
+"start": 166.048,
+"end": 166.536
+}
+]
+},
+{
+"quem": "N",
+"texto": "E, todo dia, a turma regava, tirava as folhinhas secas, e conversava com as plantas.",
+"de": 167.156,
+"ate": 172.484,
+"palavras": [
+{
+"text": "E",
+"start": 167.206,
+"end": 167.284
+},
+{
+"text": "todo",
+"start": 167.31,
+"end": 167.622
+},
+{
+"text": "dia",
+"start": 167.635,
+"end": 168.078
+},
+{
+"text": "a",
+"start": 168.13,
+"end": 168.208
+},
+{
+"text": "turma",
+"start": 168.221,
+"end": 168.534
+},
+{
+"text": "regava",
+"start": 168.547,
+"end": 169.068
+},
+{
+"text": "tirava",
+"start": 169.107,
+"end": 169.497
+},
+{
+"text": "as",
+"start": 169.51,
+"end": 169.601
+},
+{
+"text": "folhinhas",
+"start": 169.614,
+"end": 170.057
+},
+{
+"text": "secas",
+"start": 170.07,
+"end": 170.5
+},
+{
+"text": "e",
+"start": 170.682,
+"end": 170.734
+},
+{
+"text": "conversava",
+"start": 170.747,
+"end": 171.411
+},
+{
+"text": "com",
+"start": 171.424,
+"end": 171.542
+},
+{
+"text": "as",
+"start": 171.555,
+"end": 171.672
+},
+{
+"text": "plantas",
+"start": 171.685,
+"end": 172.284
+}
+]
+}
+]
+},
+{
+"id": "colheita",
+"de": 173.63369614512476,
+"ate": 216.74795918367352,
+"falas": [
+{
+"quem": "N",
+"texto": "Os dias foram passando, e as plantinhas foram crescendo, crescendo, crescendo.",
+"de": 174.334,
+"ate": 179.076,
+"palavras": [
+{
+"text": "Os",
+"start": 174.384,
+"end": 174.579
+},
+{
+"text": "dias",
+"start": 174.592,
+"end": 174.852
+},
+{
+"text": "foram",
+"start": 174.865,
+"end": 175.126
+},
+{
+"text": "passando",
+"start": 175.139,
+"end": 175.751
+},
+{
+"text": "e",
+"start": 175.868,
+"end": 175.933
+},
+{
+"text": "as",
+"start": 175.946,
+"end": 176.05
+},
+{
+"text": "plantinhas",
+"start": 176.063,
+"end": 176.675
+},
+{
+"text": "foram",
+"start": 176.688,
+"end": 176.962
+},
+{
+"text": "crescendo",
+"start": 176.975,
+"end": 177.561
+},
+{
+"text": "crescendo",
+"start": 177.6,
+"end": 178.199
+},
+{
+"text": "crescendo",
+"start": 178.251,
+"end": 178.876
+}
+]
+},
+{
+"quem": "N",
+"texto": "Até que, numa manhã, a horta estava cheia de cores.",
+"de": 179.626,
+"ate": 182.91,
+"palavras": [
+{
+"text": "Até",
+"start": 179.676,
+"end": 179.949
+},
+{
+"text": "que",
+"start": 179.962,
+"end": 180.093
+},
+{
+"text": "numa",
+"start": 180.119,
+"end": 180.34
+},
+{
+"text": "manhã",
+"start": 180.353,
+"end": 180.718
+},
+{
+"text": "a",
+"start": 180.9,
+"end": 181.004
+},
+{
+"text": "horta",
+"start": 181.017,
+"end": 181.33
+},
+{
+"text": "estava",
+"start": 181.343,
+"end": 181.707
+},
+{
+"text": "cheia",
+"start": 181.72,
+"end": 182.072
+},
+{
+"text": "de",
+"start": 182.085,
+"end": 182.189
+},
+{
+"text": "cores",
+"start": 182.202,
+"end": 182.71
+}
+]
+},
+{
+"quem": "L",
+"texto": "Vamos colher! Quantas cenouras tem aqui?",
+"de": 183.46,
+"ate": 186.447,
+"palavras": [
+{
+"text": "Vamos",
+"start": 183.51,
+"end": 183.985
+},
+{
+"text": "colher",
+"start": 183.985,
+"end": 184.372
+},
+{
+"text": "Quantas",
+"start": 184.735,
+"end": 185.06
+},
+{
+"text": "cenouras",
+"start": 185.06,
+"end": 185.635
+},
+{
+"text": "tem",
+"start": 185.635,
+"end": 185.86
+},
+{
+"text": "aqui",
+"start": 185.86,
+"end": 186.247
+}
+]
+},
+{
+"quem": "N",
+"texto": "Vamos contar juntos? Uma cenoura laranjinha. Duas cenouras. Três cenouras!",
+"de": 186.867,
+"ate": 192.666,
+"palavras": [
+{
+"text": "Vamos",
+"start": 186.917,
+"end": 187.256
+},
+{
+"text": "contar",
+"start": 187.269,
+"end": 187.62
+},
+{
+"text": "juntos",
+"start": 187.633,
+"end": 188.245
+},
+{
+"text": "Uma",
+"start": 188.521,
+"end": 188.703
+},
+{
+"text": "cenoura",
+"start": 188.716,
+"end": 189.172
+},
+{
+"text": "laranjinha",
+"start": 189.185,
+"end": 189.875
+},
+{
+"text": "Duas",
+"start": 190.149,
+"end": 190.474
+},
+{
+"text": "cenouras",
+"start": 190.487,
+"end": 191.177
+},
+{
+"text": "Três",
+"start": 191.451,
+"end": 191.724
+},
+{
+"text": "cenouras",
+"start": 191.737,
+"end": 192.466
+}
+]
+},
+{
+"quem": "M",
+"texto": "E aqui tem tomates vermelhinhos! Um, dois, três, quatro!",
+"de": 193.216,
+"ate": 198.563,
+"palavras": [
+{
+"text": "E",
+"start": 193.266,
+"end": 193.413
+},
+{
+"text": "aqui",
+"start": 193.426,
+"end": 193.72
+},
+{
+"text": "tem",
+"start": 193.732,
+"end": 193.879
+},
+{
+"text": "tomates",
+"start": 193.891,
+"end": 194.455
+},
+{
+"text": "vermelhinhos",
+"start": 194.467,
+"end": 195.276
+},
+{
+"text": "Um",
+"start": 196.121,
+"end": 196.403
+},
+{
+"text": "dois",
+"start": 196.611,
+"end": 197.052
+},
+{
+"text": "três",
+"start": 197.273,
+"end": 197.689
+},
+{
+"text": "quatro",
+"start": 197.91,
+"end": 198.363
+}
+]
+},
+{
+"quem": "E",
+"texto": "E a alface verdinha é a maior de todas!",
+"de": 198.983,
+"ate": 201.517,
+"palavras": [
+{
+"text": "E",
+"start": 199.033,
+"end": 199.13
+},
+{
+"text": "a",
+"start": 199.142,
+"end": 199.178
+},
+{
+"text": "alface",
+"start": 199.19,
+"end": 199.598
+},
+{
+"text": "verdinha",
+"start": 199.61,
+"end": 200.127
+},
+{
+"text": "é",
+"start": 200.151,
+"end": 200.223
+},
+{
+"text": "a",
+"start": 200.235,
+"end": 200.271
+},
+{
+"text": "maior",
+"start": 200.283,
+"end": 200.656
+},
+{
+"text": "de",
+"start": 200.668,
+"end": 200.812
+},
+{
+"text": "todas",
+"start": 200.824,
+"end": 201.317
+}
+]
+},
+{
+"quem": "E",
+"texto": "Valeu a pena esperar!",
+"de": 201.937,
+"ate": 203.353,
+"palavras": [
+{
+"text": "Valeu",
+"start": 201.987,
+"end": 202.336
+},
+{
+"text": "a",
+"start": 202.348,
+"end": 202.42
+},
+{
+"text": "pena",
+"start": 202.432,
+"end": 202.648
+},
+{
+"text": "esperar",
+"start": 202.66,
+"end": 203.153
+}
+]
+},
+{
+"quem": "N",
+"texto": "Algumas coisas boas demoram um pouquinho. Mas, quando a gente cuida e espera, elas crescem.",
+"de": 203.773,
+"ate": 209.481,
+"palavras": [
+{
+"text": "Algumas",
+"start": 203.823,
+"end": 204.305
+},
+{
+"text": "coisas",
+"start": 204.318,
+"end": 204.734
+},
+{
+"text": "boas",
+"start": 204.747,
+"end": 205.099
+},
+{
+"text": "demoram",
+"start": 205.112,
+"end": 205.568
+},
+{
+"text": "um",
+"start": 205.581,
+"end": 205.672
+},
+{
+"text": "pouquinho",
+"start": 205.685,
+"end": 206.271
+},
+{
+"text": "Mas",
+"start": 206.546,
+"end": 206.833
+},
+{
+"text": "quando",
+"start": 206.859,
+"end": 207.106
+},
+{
+"text": "a",
+"start": 207.119,
+"end": 207.171
+},
+{
+"text": "gente",
+"start": 207.184,
+"end": 207.497
+},
+{
+"text": "cuida",
+"start": 207.51,
+"end": 207.848
+},
+{
+"text": "e",
+"start": 207.861,
+"end": 207.914
+},
+{
+"text": "espera",
+"start": 207.927,
+"end": 208.434
+},
+{
+"text": "elas",
+"start": 208.499,
+"end": 208.76
+},
+{
+"text": "crescem",
+"start": 208.773,
+"end": 209.281
+}
+]
+},
+{
+"quem": "L",
+"texto": "E agora, vamos fazer uma salada para todo mundo!",
+"de": 210.031,
+"ate": 213.293,
+"palavras": [
+{
+"text": "E",
+"start": 210.081,
+"end": 210.181
+},
+{
+"text": "agora",
+"start": 210.181,
+"end": 210.643
+},
+{
+"text": "vamos",
+"start": 210.968,
+"end": 211.243
+},
+{
+"text": "fazer",
+"start": 211.243,
+"end": 211.506
+},
+{
+"text": "uma",
+"start": 211.506,
+"end": 211.631
+},
+{
+"text": "salada",
+"start": 211.631,
+"end": 212.093
+},
+{
+"text": "para",
+"start": 212.093,
+"end": 212.293
+},
+{
+"text": "todo",
+"start": 212.293,
+"end": 212.668
+},
+{
+"text": "mundo",
+"start": 212.668,
+"end": 213.093
+}
+]
+},
+{
+"quem": "M",
+"texto": "E dançar a música da horta!",
+"de": 213.713,
+"ate": 215.728,
+"palavras": [
+{
+"text": "E",
+"start": 213.763,
+"end": 213.898
+},
+{
+"text": "dançar",
+"start": 213.91,
+"end": 214.351
+},
+{
+"text": "a",
+"start": 214.364,
+"end": 214.413
+},
+{
+"text": "música",
+"start": 214.425,
+"end": 214.915
+},
+{
+"text": "da",
+"start": 214.927,
+"end": 215.075
+},
+{
+"text": "horta",
+"start": 215.087,
+"end": 215.528
+}
+]
+}
+]
+},
+{
+"id": "musica_final",
+"de": 216.74795918367352,
+"ate": 291.7479591836735,
+"musica": "final",
+"abre": 6.51,
+"periodo": 0.6500000000000001,
+"fase": 0.04,
+"palavras": [
+{
+"text": "Uma",
+"start": 223.258,
+"end": 223.768,
+"nota": 60,
+"novaLinha": true
+},
+{
+"text": "semente",
+"start": 223.768,
+"end": 224.268,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "plim",
+"start": 226.478,
+"end": 226.778,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "Cava",
+"start": 227.078,
+"end": 227.588,
+"nota": 60,
+"novaLinha": true
+},
+{
+"text": "cava",
+"start": 229.058,
+"end": 229.358,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "cava",
+"start": 229.658,
+"end": 230.168,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "o",
+"start": 230.363,
+"end": 230.998,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "chão",
+"start": 231.068,
+"end": 231.488,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "Põe",
+"start": 231.488,
+"end": 232.088,
+"nota": 60,
+"novaLinha": true
+},
+{
+"text": "a",
+"start": 232.088,
+"end": 232.208,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "semente",
+"start": 232.208,
+"end": 232.828,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "com",
+"start": 232.828,
+"end": 233.448,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "a",
+"start": 233.448,
+"end": 233.588,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "mão",
+"start": 233.588,
+"end": 234.108,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "Cobre",
+"start": 234.398,
+"end": 234.908,
+"nota": 60,
+"novaLinha": true
+},
+{
+"text": "cobre",
+"start": 235.028,
+"end": 235.428,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "bem",
+"start": 235.448,
+"end": 235.828,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "quietinho",
+"start": 235.828,
+"end": 236.5,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "E",
+"start": 236.5,
+"end": 236.759,
+"nota": 60,
+"novaLinha": true
+},
+{
+"text": "espera",
+"start": 236.788,
+"end": 237.988,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "um",
+"start": 237.988,
+"end": 238.348,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "pouquinho",
+"start": 239.438,
+"end": 239.738,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "Planta",
+"start": 240.038,
+"end": 240.548,
+"nota": 60,
+"novaLinha": true
+},
+{
+"text": "rega",
+"start": 241.148,
+"end": 241.408,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "cresce",
+"start": 241.508,
+"end": 242.088,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "Sol",
+"start": 242.398,
+"end": 242.908,
+"nota": 60,
+"novaLinha": true
+},
+{
+"text": "chuva",
+"start": 243.088,
+"end": 243.588,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "aparece",
+"start": 243.588,
+"end": 244.328,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "Planta",
+"start": 245.098,
+"end": 245.728,
+"nota": 60,
+"novaLinha": true
+},
+{
+"text": "rega",
+"start": 246.048,
+"end": 246.608,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "cresce",
+"start": 246.648,
+"end": 247.328,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "Olha",
+"start": 247.328,
+"end": 247.688,
+"nota": 60,
+"novaLinha": true
+},
+{
+"text": "a",
+"start": 247.688,
+"end": 247.988,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "plantinha",
+"start": 247.988,
+"end": 248.548,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "que",
+"start": 248.548,
+"end": 249.088,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "nasce",
+"start": 249.088,
+"end": 249.988,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "Uma",
+"start": 250.338,
+"end": 250.968,
+"nota": 60,
+"novaLinha": true
+},
+{
+"text": "cenoura",
+"start": 250.968,
+"end": 251.508,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "laranjinha",
+"start": 251.508,
+"end": 252.548,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "Um",
+"start": 252.758,
+"end": 253.388,
+"nota": 60,
+"novaLinha": true
+},
+{
+"text": "tomate",
+"start": 253.388,
+"end": 254.068,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "vermelhinho",
+"start": 254.068,
+"end": 255.208,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "Uma",
+"start": 255.438,
+"end": 256.068,
+"nota": 60,
+"novaLinha": true
+},
+{
+"text": "alface",
+"start": 256.068,
+"end": 256.688,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "bem",
+"start": 256.688,
+"end": 256.948,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "verdinha",
+"start": 256.948,
+"end": 257.768,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "Tudo",
+"start": 257.768,
+"end": 258.328,
+"nota": 60,
+"novaLinha": true
+},
+{
+"text": "cresce",
+"start": 258.328,
+"end": 258.948,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "devagarinho",
+"start": 258.948,
+"end": 260.348,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "Planta",
+"start": 260.348,
+"end": 261.188,
+"nota": 60,
+"novaLinha": true
+},
+{
+"text": "rega",
+"start": 261.828,
+"end": 262.048,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "cresce",
+"start": 262.168,
+"end": 262.828,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "Sol",
+"start": 262.828,
+"end": 263.588,
+"nota": 60,
+"novaLinha": true
+},
+{
+"text": "chuva",
+"start": 263.748,
+"end": 264.268,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "aparece",
+"start": 264.268,
+"end": 264.908,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "Planta",
+"start": 265.798,
+"end": 266.428,
+"nota": 60,
+"novaLinha": true
+},
+{
+"text": "rega",
+"start": 267.108,
+"end": 267.328,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "cresce",
+"start": 267.348,
+"end": 268.008,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "Olha",
+"start": 268.008,
+"end": 268.428,
+"nota": 60,
+"novaLinha": true
+},
+{
+"text": "a",
+"start": 268.428,
+"end": 268.728,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "plantinha",
+"start": 268.728,
+"end": 269.408,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "que",
+"start": 269.408,
+"end": 269.848,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "nasce",
+"start": 279.208,
+"end": 279.508,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "Cresce",
+"start": 279.808,
+"end": 279.908,
+"nota": 60,
+"novaLinha": true
+},
+{
+"text": "cresce",
+"start": 280.048,
+"end": 280.528,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "cresce",
+"start": 280.548,
+"end": 281.248,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "bem",
+"start": 281.248,
+"end": 281.788,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "alto",
+"start": 281.788,
+"end": 282.368,
+"nota": 60,
+"novaLinha": false
+}
+]
+},
+{
+"id": "tchau",
+"de": 292.0479591836735,
+"ate": 305.7149886621316,
+"falas": [
+{
+"quem": "L",
+"texto": "Tchau! Até a próxima historinha!",
+"de": 292.748,
+"ate": 295.248,
+"palavras": [
+{
+"text": "Tchau",
+"start": 292.798,
+"end": 293.135
+},
+{
+"text": "Até",
+"start": 293.473,
+"end": 293.81
+},
+{
+"text": "a",
+"start": 293.81,
+"end": 293.873
+},
+{
+"text": "próxima",
+"start": 293.873,
+"end": 294.41
+},
+{
+"text": "historinha",
+"start": 294.41,
+"end": 295.048
+}
+]
+},
+{
+"quem": "E",
+"texto": "E come a salada, viu?",
+"de": 295.668,
+"ate": 297.204,
+"palavras": [
+{
+"text": "E",
+"start": 295.718,
+"end": 295.826
+},
+{
+"text": "come",
+"start": 295.838,
+"end": 296.079
+},
+{
+"text": "a",
+"start": 296.091,
+"end": 296.139
+},
+{
+"text": "salada",
+"start": 296.151,
+"end": 296.667
+},
+{
+"text": "viu",
+"start": 296.692,
+"end": 297.004
+}
+]
+},
+{
+"quem": "M",
+"texto": "Tchau! Planta, rega, cresce!",
+"de": 297.624,
+"ate": 300.9,
+"palavras": [
+{
+"text": "Tchau",
+"start": 297.674,
+"end": 298.017
+},
+{
+"text": "Planta",
+"start": 298.862,
+"end": 299.315
+},
+{
+"text": "rega",
+"start": 299.511,
+"end": 299.94
+},
+{
+"text": "cresce",
+"start": 300.161,
+"end": 300.7
+}
+]
+},
+{
+"quem": "L",
+"texto": "E se você também plantar uma sementinha, conta pra gente!",
+"de": 301.32,
+"ate": 304.695,
+"palavras": [
+{
+"text": "E",
+"start": 301.37,
+"end": 301.42
+},
+{
+"text": "se",
+"start": 301.42,
+"end": 301.545
+},
+{
+"text": "você",
+"start": 301.545,
+"end": 301.795
+},
+{
+"text": "também",
+"start": 301.795,
+"end": 302.195
+},
+{
+"text": "plantar",
+"start": 302.195,
+"end": 302.608
+},
+{
+"text": "uma",
+"start": 302.608,
+"end": 302.72
+},
+{
+"text": "sementinha",
+"start": 302.72,
+"end": 303.433
+},
+{
+"text": "conta",
+"start": 303.583,
+"end": 303.87
+},
+{
+"text": "pra",
+"start": 303.87,
+"end": 304.045
+},
+{
+"text": "gente",
+"start": 304.045,
+"end": 304.495
+}
+]
+}
+]
+}
+]
+}

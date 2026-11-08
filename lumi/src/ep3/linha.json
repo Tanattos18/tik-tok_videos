@@ -1,0 +1,4545 @@
+{
+"duracao": 397.98428571428565,
+"cenas": [
+{
+"id": "musica_bloco",
+"de": 0.0,
+"ate": 75.0,
+"musica": "bloco",
+"abre": 0.26,
+"periodo": 0.462,
+"fase": 0.36,
+"palavras": [
+{
+"text": "Ô",
+"start": 0.26,
+"end": 0.62,
+"nota": 60,
+"novaLinha": true
+},
+{
+"text": "ô",
+"start": 0.62,
+"end": 0.94,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "ô",
+"start": 2.68,
+"end": 2.98,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "Ploc",
+"start": 3.28,
+"end": 3.88,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "ploc",
+"start": 5.9,
+"end": 6.2,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "Bota",
+"start": 6.5,
+"end": 7.1,
+"nota": 60,
+"novaLinha": true
+},
+{
+"text": "o",
+"start": 7.1,
+"end": 7.24,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "bloco",
+"start": 7.24,
+"end": 7.58,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "na",
+"start": 7.58,
+"end": 7.86,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "cabeça",
+"start": 8.94,
+"end": 9.24,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "ploc",
+"start": 9.54,
+"end": 9.76,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "ploc",
+"start": 9.9,
+"end": 10.26,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "ploc",
+"start": 10.26,
+"end": 10.52,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "Bota",
+"start": 10.52,
+"end": 10.82,
+"nota": 60,
+"novaLinha": true
+},
+{
+"text": "o",
+"start": 10.82,
+"end": 10.96,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "bloco",
+"start": 10.96,
+"end": 11.26,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "na",
+"start": 11.26,
+"end": 11.56,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "barriga",
+"start": 12.58,
+"end": 12.88,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "ploc",
+"start": 13.18,
+"end": 13.44,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "ploc",
+"start": 13.68,
+"end": 13.96,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "ploc",
+"start": 14.1,
+"end": 14.2,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "Bota",
+"start": 14.2,
+"end": 14.44,
+"nota": 60,
+"novaLinha": true
+},
+{
+"text": "o",
+"start": 14.44,
+"end": 14.62,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "bloco",
+"start": 14.62,
+"end": 14.96,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "no",
+"start": 14.96,
+"end": 15.26,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "nariz",
+"start": 16.5,
+"end": 16.8,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "ploc",
+"start": 17.1,
+"end": 17.7,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "ploc",
+"start": 17.88,
+"end": 18.08,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "ploc",
+"start": 18.32,
+"end": 19.14,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "E",
+"start": 19.14,
+"end": 19.58,
+"nota": 60,
+"novaLinha": true
+},
+{
+"text": "agora",
+"start": 19.58,
+"end": 19.98,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "pula",
+"start": 19.98,
+"end": 20.52,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "pula",
+"start": 20.72,
+"end": 20.98,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "pula",
+"start": 21.0,
+"end": 21.7,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "e",
+"start": 21.7,
+"end": 21.92,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "ploc",
+"start": 21.92,
+"end": 22.56,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "O",
+"start": 23.24,
+"end": 23.54,
+"nota": 60,
+"novaLinha": true
+},
+{
+"text": "sapinho",
+"start": 23.54,
+"end": 24.18,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "tem",
+"start": 24.18,
+"end": 24.58,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "um",
+"start": 24.58,
+"end": 24.8,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "bloco",
+"start": 24.8,
+"end": 25.14,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "e",
+"start": 25.14,
+"end": 25.48,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "não",
+"start": 25.48,
+"end": 25.62,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "para",
+"start": 25.62,
+"end": 26.02,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "de",
+"start": 26.02,
+"end": 26.32,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "pular",
+"start": 26.32,
+"end": 26.708,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "A",
+"start": 26.708,
+"end": 26.82,
+"nota": 60,
+"novaLinha": true
+},
+{
+"text": "Lumi",
+"start": 26.82,
+"end": 27.68,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "tem",
+"start": 27.9,
+"end": 28.24,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "um",
+"start": 28.24,
+"end": 28.5,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "bloco",
+"start": 28.5,
+"end": 28.86,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "e",
+"start": 28.86,
+"end": 29.16,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "vai",
+"start": 29.16,
+"end": 29.44,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "equilibrar",
+"start": 29.44,
+"end": 30.56,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "Um",
+"start": 30.56,
+"end": 31.0,
+"nota": 60,
+"novaLinha": true
+},
+{
+"text": "bloquinho",
+"start": 31.0,
+"end": 31.56,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "dois",
+"start": 31.72,
+"end": 31.9,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "bloquinhos",
+"start": 31.9,
+"end": 32.54,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "a",
+"start": 32.54,
+"end": 33.02,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "torre",
+"start": 33.02,
+"end": 33.44,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "vai",
+"start": 33.44,
+"end": 33.72,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "subir",
+"start": 33.72,
+"end": 34.12,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "Olha",
+"start": 34.12,
+"end": 34.74,
+"nota": 60,
+"novaLinha": true
+},
+{
+"text": "a",
+"start": 34.74,
+"end": 35.02,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "torre",
+"start": 35.02,
+"end": 35.28,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "balançando",
+"start": 35.28,
+"end": 36.18,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "vai",
+"start": 36.18,
+"end": 36.48,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "cair",
+"start": 36.48,
+"end": 36.98,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "vai",
+"start": 37.22,
+"end": 37.44,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "cair",
+"start": 37.44,
+"end": 37.96,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "Bota",
+"start": 37.96,
+"end": 38.4,
+"nota": 60,
+"novaLinha": true
+},
+{
+"text": "o",
+"start": 38.4,
+"end": 38.64,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "bloco",
+"start": 38.64,
+"end": 38.94,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "na",
+"start": 38.94,
+"end": 39.24,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "cabeça",
+"start": 39.24,
+"end": 39.321,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "ploc",
+"start": 39.321,
+"end": 39.402,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "ploc",
+"start": 39.402,
+"end": 39.483,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "ploc",
+"start": 39.483,
+"end": 39.75,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "Bota",
+"start": 39.78,
+"end": 40.28,
+"nota": 60,
+"novaLinha": true
+},
+{
+"text": "o",
+"start": 40.28,
+"end": 40.48,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "bloco",
+"start": 40.48,
+"end": 40.8,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "na",
+"start": 40.8,
+"end": 41.1,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "barriga",
+"start": 41.1,
+"end": 41.8,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "ploc",
+"start": 42.24,
+"end": 42.58,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "ploc",
+"start": 42.8,
+"end": 43.04,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "ploc",
+"start": 43.22,
+"end": 43.54,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "Bota",
+"start": 43.54,
+"end": 43.96,
+"nota": 60,
+"novaLinha": true
+},
+{
+"text": "o",
+"start": 43.96,
+"end": 44.16,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "bloco",
+"start": 44.16,
+"end": 44.48,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "no",
+"start": 44.48,
+"end": 44.8,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "nariz",
+"start": 44.8,
+"end": 45.36,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "ploc",
+"start": 45.94,
+"end": 46.22,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "ploc",
+"start": 46.48,
+"end": 46.7,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "ploc",
+"start": 46.82,
+"end": 47.12,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "E",
+"start": 47.12,
+"end": 47.32,
+"nota": 60,
+"novaLinha": true
+},
+{
+"text": "agora",
+"start": 47.32,
+"end": 47.7,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "pula",
+"start": 47.7,
+"end": 48.2,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "pula",
+"start": 48.42,
+"end": 48.68,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "pula",
+"start": 48.8,
+"end": 49.34,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "e",
+"start": 49.34,
+"end": 49.62,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "ploc",
+"start": 49.802,
+"end": 50.702,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "Agora",
+"start": 51.34,
+"end": 52.18,
+"nota": 60,
+"novaLinha": true
+},
+{
+"text": "bem",
+"start": 52.18,
+"end": 52.7,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "devagarinho",
+"start": 52.9,
+"end": 53.354,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "ploc",
+"start": 53.354,
+"end": 53.763,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "ploc",
+"start": 53.809,
+"end": 54.709,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "Agora",
+"start": 55.02,
+"end": 55.96,
+"nota": 60,
+"novaLinha": true
+},
+{
+"text": "bem",
+"start": 55.96,
+"end": 56.44,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "ligeirinho",
+"start": 57.16,
+"end": 58.74,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "ploc",
+"start": 58.74,
+"end": 59.26,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "ploc",
+"start": 59.4,
+"end": 59.72,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "ploc",
+"start": 59.74,
+"end": 60.28,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "ploc",
+"start": 60.28,
+"end": 60.533,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "Bota",
+"start": 60.533,
+"end": 60.6,
+"nota": 60,
+"novaLinha": true
+},
+{
+"text": "o",
+"start": 60.6,
+"end": 60.76,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "bloco",
+"start": 60.76,
+"end": 61.14,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "na",
+"start": 61.14,
+"end": 61.42,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "cabeça",
+"start": 62.44,
+"end": 62.74,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "ploc",
+"start": 63.04,
+"end": 63.34,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "ploc",
+"start": 63.56,
+"end": 63.88,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "ploc",
+"start": 63.9,
+"end": 64.86,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "E",
+"start": 64.86,
+"end": 65.24,
+"nota": 60,
+"novaLinha": true
+},
+{
+"text": "agora",
+"start": 65.24,
+"end": 65.68,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "pula",
+"start": 65.68,
+"end": 66.2,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "pula",
+"start": 66.36,
+"end": 66.68,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "pula",
+"start": 66.78,
+"end": 67.18,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "e",
+"start": 67.18,
+"end": 67.614,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "ploc",
+"start": 67.614,
+"end": 68.514,
+"nota": 60,
+"novaLinha": false
+}
+]
+},
+{
+"id": "ideia",
+"de": 75.3,
+"ate": 115.71807256235826,
+"falas": [
+{
+"quem": "N",
+"texto": "Hoje, no mundo de blocos, a Lumi e o Bubu tiveram uma ideia enorme.",
+"de": 76.0,
+"ate": 80.234,
+"palavras": [
+{
+"text": "Hoje",
+"start": 76.05,
+"end": 76.454
+},
+{
+"text": "no",
+"start": 76.48,
+"end": 76.597
+},
+{
+"text": "mundo",
+"start": 76.61,
+"end": 76.909
+},
+{
+"text": "de",
+"start": 76.922,
+"end": 77.027
+},
+{
+"text": "blocos",
+"start": 77.04,
+"end": 77.586
+},
+{
+"text": "a",
+"start": 77.652,
+"end": 77.704
+},
+{
+"text": "Lumi",
+"start": 77.717,
+"end": 78.042
+},
+{
+"text": "e",
+"start": 78.055,
+"end": 78.12
+},
+{
+"text": "o",
+"start": 78.133,
+"end": 78.185
+},
+{
+"text": "Bubu",
+"start": 78.198,
+"end": 78.589
+},
+{
+"text": "tiveram",
+"start": 78.602,
+"end": 79.032
+},
+{
+"text": "uma",
+"start": 79.045,
+"end": 79.201
+},
+{
+"text": "ideia",
+"start": 79.214,
+"end": 79.527
+},
+{
+"text": "enorme",
+"start": 79.54,
+"end": 80.034
+}
+]
+},
+{
+"quem": "L",
+"texto": "Vamos construir a torre mais alta do mundo!",
+"de": 80.784,
+"ate": 83.684,
+"palavras": [
+{
+"text": "Vamos",
+"start": 80.834,
+"end": 81.222
+},
+{
+"text": "construir",
+"start": 81.222,
+"end": 81.784
+},
+{
+"text": "a",
+"start": 81.784,
+"end": 81.884
+},
+{
+"text": "torre",
+"start": 81.884,
+"end": 82.234
+},
+{
+"text": "mais",
+"start": 82.234,
+"end": 82.584
+},
+{
+"text": "alta",
+"start": 82.584,
+"end": 82.984
+},
+{
+"text": "do",
+"start": 82.984,
+"end": 83.072
+},
+{
+"text": "mundo",
+"start": 83.072,
+"end": 83.484
+}
+]
+},
+{
+"quem": "B",
+"texto": "Mais alta que as árvores? Croac!",
+"de": 84.104,
+"ate": 87.189,
+"palavras": [
+{
+"text": "Mais",
+"start": 84.154,
+"end": 84.395
+},
+{
+"text": "alta",
+"start": 84.407,
+"end": 84.755
+},
+{
+"text": "que",
+"start": 84.767,
+"end": 84.888
+},
+{
+"text": "as",
+"start": 84.9,
+"end": 84.972
+},
+{
+"text": "árvores",
+"start": 84.984,
+"end": 85.597
+},
+{
+"text": "Croac",
+"start": 86.424,
+"end": 86.989
+}
+]
+},
+{
+"quem": "L",
+"texto": "Mais alta que as nuvens!",
+"de": 87.609,
+"ate": 89.446,
+"palavras": [
+{
+"text": "Mais",
+"start": 87.659,
+"end": 87.984
+},
+{
+"text": "alta",
+"start": 87.984,
+"end": 88.434
+},
+{
+"text": "que",
+"start": 88.434,
+"end": 88.534
+},
+{
+"text": "as",
+"start": 88.534,
+"end": 88.672
+},
+{
+"text": "nuvens",
+"start": 88.672,
+"end": 89.247
+}
+]
+},
+{
+"quem": "N",
+"texto": "E eles começaram. Um bloco. Dois blocos. Três blocos.",
+"de": 89.866,
+"ate": 94.702,
+"palavras": [
+{
+"text": "E",
+"start": 89.916,
+"end": 90.073
+},
+{
+"text": "eles",
+"start": 90.086,
+"end": 90.333
+},
+{
+"text": "começaram",
+"start": 90.346,
+"end": 91.075
+},
+{
+"text": "Um",
+"start": 91.351,
+"end": 91.507
+},
+{
+"text": "bloco",
+"start": 91.52,
+"end": 92.002
+},
+{
+"text": "Dois",
+"start": 92.275,
+"end": 92.627
+},
+{
+"text": "blocos",
+"start": 92.64,
+"end": 93.265
+},
+{
+"text": "Três",
+"start": 93.538,
+"end": 93.877
+},
+{
+"text": "blocos",
+"start": 93.89,
+"end": 94.502
+}
+]
+},
+{
+"quem": "B",
+"texto": "Assim demora muito! Deixa comigo! Eu coloco tudo de uma vez!",
+"de": 95.252,
+"ate": 101.173,
+"palavras": [
+{
+"text": "Assim",
+"start": 95.302,
+"end": 95.687
+},
+{
+"text": "demora",
+"start": 95.699,
+"end": 96.119
+},
+{
+"text": "muito",
+"start": 96.131,
+"end": 96.612
+},
+{
+"text": "Deixa",
+"start": 97.439,
+"end": 97.836
+},
+{
+"text": "comigo",
+"start": 97.848,
+"end": 98.305
+},
+{
+"text": "Eu",
+"start": 99.134,
+"end": 99.314
+},
+{
+"text": "coloco",
+"start": 99.326,
+"end": 99.891
+},
+{
+"text": "tudo",
+"start": 99.903,
+"end": 100.204
+},
+{
+"text": "de",
+"start": 100.216,
+"end": 100.312
+},
+{
+"text": "uma",
+"start": 100.324,
+"end": 100.504
+},
+{
+"text": "vez",
+"start": 100.516,
+"end": 100.973
+}
+]
+},
+{
+"quem": "N",
+"texto": "Bubu juntou um montão de blocos, e deu um pulo bem grande.",
+"de": 101.593,
+"ate": 105.072,
+"palavras": [
+{
+"text": "Bubu",
+"start": 101.643,
+"end": 101.995
+},
+{
+"text": "juntou",
+"start": 102.008,
+"end": 102.346
+},
+{
+"text": "um",
+"start": 102.359,
+"end": 102.411
+},
+{
+"text": "montão",
+"start": 102.424,
+"end": 102.776
+},
+{
+"text": "de",
+"start": 102.789,
+"end": 102.893
+},
+{
+"text": "blocos",
+"start": 102.906,
+"end": 103.401
+},
+{
+"text": "e",
+"start": 103.492,
+"end": 103.557
+},
+{
+"text": "deu",
+"start": 103.57,
+"end": 103.726
+},
+{
+"text": "um",
+"start": 103.739,
+"end": 103.831
+},
+{
+"text": "pulo",
+"start": 103.844,
+"end": 104.104
+},
+{
+"text": "bem",
+"start": 104.117,
+"end": 104.338
+},
+{
+"text": "grande",
+"start": 104.351,
+"end": 104.872
+}
+]
+},
+{
+"quem": "N",
+"texto": "A torre balançou, balançou. E caiu! Ploc!",
+"de": 105.622,
+"ate": 109.26,
+"palavras": [
+{
+"text": "A",
+"start": 105.672,
+"end": 105.802
+},
+{
+"text": "torre",
+"start": 105.829,
+"end": 106.128
+},
+{
+"text": "balançou",
+"start": 106.141,
+"end": 106.74
+},
+{
+"text": "balançou",
+"start": 106.766,
+"end": 107.43
+},
+{
+"text": "E",
+"start": 107.706,
+"end": 107.823
+},
+{
+"text": "caiu",
+"start": 107.836,
+"end": 108.344
+},
+{
+"text": "Ploc",
+"start": 108.617,
+"end": 109.06
+}
+]
+},
+{
+"quem": "L",
+"texto": "Ai, Bubu!",
+"de": 109.81,
+"ate": 111.097,
+"palavras": [
+{
+"text": "Ai",
+"start": 109.86,
+"end": 110.172
+},
+{
+"text": "Bubu",
+"start": 110.41,
+"end": 110.897
+}
+]
+},
+{
+"quem": "B",
+"texto": "Desculpa... Eu fui rápido demais.",
+"de": 111.517,
+"ate": 114.698,
+"palavras": [
+{
+"text": "Desculpa",
+"start": 111.567,
+"end": 112.276
+},
+{
+"text": "Eu",
+"start": 113.104,
+"end": 113.26
+},
+{
+"text": "fui",
+"start": 113.272,
+"end": 113.5
+},
+{
+"text": "rápido",
+"start": 113.512,
+"end": 113.945
+},
+{
+"text": "demais",
+"start": 113.957,
+"end": 114.498
+}
+]
+}
+]
+},
+{
+"id": "tuca",
+"de": 115.71807256235826,
+"ate": 168.50546485260767,
+"falas": [
+{
+"quem": "N",
+"texto": "Os blocos rolaram, rolaram, até a beira da lagoa. E lá, alguém estava arrumando todos eles.",
+"de": 116.418,
+"ate": 122.621,
+"palavras": [
+{
+"text": "Os",
+"start": 116.468,
+"end": 116.624
+},
+{
+"text": "blocos",
+"start": 116.637,
+"end": 117.067
+},
+{
+"text": "rolaram",
+"start": 117.08,
+"end": 117.614
+},
+{
+"text": "rolaram",
+"start": 117.64,
+"end": 118.174
+},
+{
+"text": "até",
+"start": 118.239,
+"end": 118.447
+},
+{
+"text": "a",
+"start": 118.46,
+"end": 118.512
+},
+{
+"text": "beira",
+"start": 118.525,
+"end": 118.838
+},
+{
+"text": "da",
+"start": 118.851,
+"end": 118.942
+},
+{
+"text": "lagoa",
+"start": 118.955,
+"end": 119.515
+},
+{
+"text": "E",
+"start": 119.79,
+"end": 119.895
+},
+{
+"text": "lá",
+"start": 119.908,
+"end": 120.155
+},
+{
+"text": "alguém",
+"start": 120.389,
+"end": 120.689
+},
+{
+"text": "estava",
+"start": 120.702,
+"end": 121.04
+},
+{
+"text": "arrumando",
+"start": 121.053,
+"end": 121.522
+},
+{
+"text": "todos",
+"start": 121.548,
+"end": 121.861
+},
+{
+"text": "eles",
+"start": 121.874,
+"end": 122.421
+}
+]
+},
+{
+"quem": "L",
+"texto": "Olha, Bubu! Quem é aquela?",
+"de": 123.171,
+"ate": 125.496,
+"palavras": [
+{
+"text": "Olha",
+"start": 123.221,
+"end": 123.546
+},
+{
+"text": "Bubu",
+"start": 123.546,
+"end": 124.096
+},
+{
+"text": "Quem",
+"start": 124.458,
+"end": 124.683
+},
+{
+"text": "é",
+"start": 124.683,
+"end": 124.796
+},
+{
+"text": "aquela",
+"start": 124.796,
+"end": 125.296
+}
+]
+},
+{
+"quem": "T",
+"texto": "Oooi... Eu... sou... a Tuca.",
+"de": 125.916,
+"ate": 129.665,
+"palavras": [
+{
+"text": "Oooi",
+"start": 125.966,
+"end": 126.591
+},
+{
+"text": "Eu",
+"start": 127.031,
+"end": 127.508
+},
+{
+"text": "sou",
+"start": 127.771,
+"end": 128.445
+},
+{
+"text": "a",
+"start": 128.709,
+"end": 128.84
+},
+{
+"text": "Tuca",
+"start": 128.84,
+"end": 129.465
+}
+]
+},
+{
+"quem": "N",
+"texto": "Tuca era uma tartaruguinha muito, muito devagar.",
+"de": 130.085,
+"ate": 132.952,
+"palavras": [
+{
+"text": "Tuca",
+"start": 130.135,
+"end": 130.395
+},
+{
+"text": "era",
+"start": 130.409,
+"end": 130.513
+},
+{
+"text": "uma",
+"start": 130.526,
+"end": 130.669
+},
+{
+"text": "tartaruguinha",
+"start": 130.682,
+"end": 131.385
+},
+{
+"text": "muito",
+"start": 131.398,
+"end": 131.867
+},
+{
+"text": "muito",
+"start": 131.893,
+"end": 132.205
+},
+{
+"text": "devagar",
+"start": 132.218,
+"end": 132.752
+}
+]
+},
+{
+"quem": "T",
+"texto": "Estes blocos... são de vocês?",
+"de": 133.502,
+"ate": 136.4,
+"palavras": [
+{
+"text": "Estes",
+"start": 133.552,
+"end": 134.046
+},
+{
+"text": "blocos",
+"start": 134.046,
+"end": 134.819
+},
+{
+"text": "são",
+"start": 135.065,
+"end": 135.329
+},
+{
+"text": "de",
+"start": 135.329,
+"end": 135.444
+},
+{
+"text": "vocês",
+"start": 135.444,
+"end": 136.2
+}
+]
+},
+{
+"quem": "B",
+"texto": "São! Rápido, rápido! Vem ajudar a gente!",
+"de": 136.82,
+"ate": 141.72,
+"palavras": [
+{
+"text": "São",
+"start": 136.87,
+"end": 137.339
+},
+{
+"text": "Rápido",
+"start": 138.167,
+"end": 138.707
+},
+{
+"text": "rápido",
+"start": 138.924,
+"end": 139.441
+},
+{
+"text": "Vem",
+"start": 140.27,
+"end": 140.57
+},
+{
+"text": "ajudar",
+"start": 140.582,
+"end": 140.991
+},
+{
+"text": "a",
+"start": 141.003,
+"end": 141.063
+},
+{
+"text": "gente",
+"start": 141.075,
+"end": 141.52
+}
+]
+},
+{
+"quem": "T",
+"texto": "Eu... não sei... ir rápido.",
+"de": 142.14,
+"ate": 145.12,
+"palavras": [
+{
+"text": "Eu",
+"start": 142.19,
+"end": 142.7
+},
+{
+"text": "não",
+"start": 143.062,
+"end": 143.325
+},
+{
+"text": "sei",
+"start": 143.325,
+"end": 143.867
+},
+{
+"text": "ir",
+"start": 144.114,
+"end": 144.279
+},
+{
+"text": "rápido",
+"start": 144.279,
+"end": 144.92
+}
+]
+},
+{
+"quem": "N",
+"texto": "Bubu ficou impaciente. E Tuca ficou triste. Ela achava que só atrapalhava.",
+"de": 145.54,
+"ate": 150.975,
+"palavras": [
+{
+"text": "Bubu",
+"start": 145.59,
+"end": 145.942
+},
+{
+"text": "ficou",
+"start": 145.955,
+"end": 146.293
+},
+{
+"text": "impaciente",
+"start": 146.306,
+"end": 147.127
+},
+{
+"text": "E",
+"start": 147.402,
+"end": 147.532
+},
+{
+"text": "Tuca",
+"start": 147.558,
+"end": 147.845
+},
+{
+"text": "ficou",
+"start": 147.858,
+"end": 148.17
+},
+{
+"text": "triste",
+"start": 148.183,
+"end": 148.73
+},
+{
+"text": "Ela",
+"start": 149.004,
+"end": 149.199
+},
+{
+"text": "achava",
+"start": 149.212,
+"end": 149.655
+},
+{
+"text": "que",
+"start": 149.668,
+"end": 149.772
+},
+{
+"text": "só",
+"start": 149.785,
+"end": 150.006
+},
+{
+"text": "atrapalhava",
+"start": 150.019,
+"end": 150.775
+}
+]
+},
+{
+"quem": "L",
+"texto": "Calma, Bubu. Cada um tem o seu jeito, lembra?",
+"de": 151.525,
+"ate": 155.312,
+"palavras": [
+{
+"text": "Calma",
+"start": 151.575,
+"end": 152.062
+},
+{
+"text": "Bubu",
+"start": 152.312,
+"end": 152.787
+},
+{
+"text": "Cada",
+"start": 153.125,
+"end": 153.437
+},
+{
+"text": "um",
+"start": 153.437,
+"end": 153.625
+},
+{
+"text": "tem",
+"start": 153.625,
+"end": 153.762
+},
+{
+"text": "o",
+"start": 153.762,
+"end": 153.812
+},
+{
+"text": "seu",
+"start": 153.812,
+"end": 154.0
+},
+{
+"text": "jeito",
+"start": 154.0,
+"end": 154.437
+},
+{
+"text": "lembra",
+"start": 154.7,
+"end": 155.112
+}
+]
+},
+{
+"quem": "L",
+"texto": "Tuca, vem com a gente! A sua ajuda é muito importante!",
+"de": 155.732,
+"ate": 159.72,
+"palavras": [
+{
+"text": "Tuca",
+"start": 155.782,
+"end": 156.12
+},
+{
+"text": "vem",
+"start": 156.432,
+"end": 156.645
+},
+{
+"text": "com",
+"start": 156.645,
+"end": 156.77
+},
+{
+"text": "a",
+"start": 156.77,
+"end": 156.832
+},
+{
+"text": "gente",
+"start": 156.832,
+"end": 157.307
+},
+{
+"text": "A",
+"start": 157.645,
+"end": 157.77
+},
+{
+"text": "sua",
+"start": 157.77,
+"end": 158.007
+},
+{
+"text": "ajuda",
+"start": 158.007,
+"end": 158.37
+},
+{
+"text": "é",
+"start": 158.37,
+"end": 158.395
+},
+{
+"text": "muito",
+"start": 158.395,
+"end": 158.845
+},
+{
+"text": "importante",
+"start": 158.845,
+"end": 159.52
+}
+]
+},
+{
+"quem": "T",
+"texto": "Sério? Então... vamos!",
+"de": 160.14,
+"ate": 163.235,
+"palavras": [
+{
+"text": "Sério",
+"start": 160.19,
+"end": 160.946
+},
+{
+"text": "Então",
+"start": 161.407,
+"end": 162.065
+},
+{
+"text": "vamos",
+"start": 162.328,
+"end": 163.035
+}
+]
+},
+{
+"quem": "N",
+"texto": "E, para o caminho ficar mais divertido, os três saíram cantando.",
+"de": 163.655,
+"ate": 167.355,
+"palavras": [
+{
+"text": "E",
+"start": 163.705,
+"end": 163.796
+},
+{
+"text": "para",
+"start": 163.822,
+"end": 164.004
+},
+{
+"text": "o",
+"start": 164.017,
+"end": 164.043
+},
+{
+"text": "caminho",
+"start": 164.057,
+"end": 164.434
+},
+{
+"text": "ficar",
+"start": 164.447,
+"end": 164.786
+},
+{
+"text": "mais",
+"start": 164.799,
+"end": 165.059
+},
+{
+"text": "divertido",
+"start": 165.072,
+"end": 165.762
+},
+{
+"text": "os",
+"start": 165.801,
+"end": 165.905
+},
+{
+"text": "três",
+"start": 165.918,
+"end": 166.179
+},
+{
+"text": "saíram",
+"start": 166.192,
+"end": 166.557
+},
+{
+"text": "cantando",
+"start": 166.57,
+"end": 167.155
+}
+]
+}
+]
+},
+{
+"id": "musica_tempo",
+"de": 168.50546485260767,
+"ate": 214.50546485260767,
+"musica": "tempo",
+"abre": 7.18,
+"periodo": 0.462,
+"fase": 0.33,
+"palavras": [
+{
+"text": "O",
+"start": 175.685,
+"end": 176.365,
+"nota": 60,
+"novaLinha": true
+},
+{
+"text": "sapinho",
+"start": 176.365,
+"end": 177.045,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "vai",
+"start": 177.045,
+"end": 177.365,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "ligeiro",
+"start": 177.785,
+"end": 178.451,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "zum",
+"start": 178.525,
+"end": 178.825,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "zum",
+"start": 179.005,
+"end": 179.325,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "zum",
+"start": 179.325,
+"end": 179.745,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "A",
+"start": 179.745,
+"end": 180.085,
+"nota": 60,
+"novaLinha": true
+},
+{
+"text": "Tuca",
+"start": 180.085,
+"end": 180.645,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "vai",
+"start": 180.645,
+"end": 181.185,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "devagar",
+"start": 181.185,
+"end": 181.985,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "tum",
+"start": 182.165,
+"end": 182.465,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "tum",
+"start": 182.945,
+"end": 183.045,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "tum",
+"start": 183.085,
+"end": 183.305,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "Cada",
+"start": 183.305,
+"end": 183.825,
+"nota": 60,
+"novaLinha": true
+},
+{
+"text": "um",
+"start": 183.825,
+"end": 184.305,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "no",
+"start": 184.305,
+"end": 184.465,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "seu",
+"start": 184.465,
+"end": 184.685,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "tempinho",
+"start": 184.685,
+"end": 185.365,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "zum",
+"start": 185.665,
+"end": 186.185,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "tum",
+"start": 186.425,
+"end": 186.645,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "zum",
+"start": 186.805,
+"end": 187.145,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "Todo",
+"start": 187.705,
+"end": 188.105,
+"nota": 60,
+"novaLinha": true
+},
+{
+"text": "mundo",
+"start": 188.105,
+"end": 189.065,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "vai",
+"start": 189.065,
+"end": 189.865,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "chegar",
+"start": 191.245,
+"end": 191.545,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "Zum",
+"start": 191.845,
+"end": 192.105,
+"nota": 60,
+"novaLinha": true
+},
+{
+"text": "zum",
+"start": 192.325,
+"end": 193.145,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "zum",
+"start": 193.165,
+"end": 193.307,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "lá",
+"start": 193.307,
+"end": 193.442,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "vai",
+"start": 193.449,
+"end": 193.584,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "o",
+"start": 193.59,
+"end": 193.725,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "Bubu",
+"start": 193.732,
+"end": 194.158,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "Tum",
+"start": 194.205,
+"end": 194.685,
+"nota": 60,
+"novaLinha": true
+},
+{
+"text": "tum",
+"start": 195.405,
+"end": 196.145,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "tum",
+"start": 196.145,
+"end": 196.484,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "lá",
+"start": 196.484,
+"end": 196.79,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "vem",
+"start": 196.824,
+"end": 197.129,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "a",
+"start": 197.163,
+"end": 197.469,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "Tuca",
+"start": 197.503,
+"end": 198.403,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "Zum",
+"start": 198.634,
+"end": 199.062,
+"nota": 60,
+"novaLinha": true
+},
+{
+"text": "e",
+"start": 199.11,
+"end": 199.537,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "tum",
+"start": 199.585,
+"end": 200.005,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "vamos",
+"start": 200.005,
+"end": 200.945,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "juntinhos",
+"start": 200.945,
+"end": 202.025,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "A",
+"start": 202.025,
+"end": 203.005,
+"nota": 60,
+"novaLinha": true
+},
+{
+"text": "gente",
+"start": 203.005,
+"end": 203.845,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "sobe",
+"start": 203.845,
+"end": 205.005,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "sobe",
+"start": 205.205,
+"end": 205.945,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "sobe",
+"start": 206.105,
+"end": 206.925,
+"nota": 60,
+"novaLinha": false
+}
+]
+},
+{
+"id": "tentativa",
+"de": 214.80546485260766,
+"ate": 247.55081632653057,
+"falas": [
+{
+"quem": "N",
+"texto": "De volta, cada um quis fazer do seu jeito.",
+"de": 215.505,
+"ate": 218.412,
+"palavras": [
+{
+"text": "De",
+"start": 215.555,
+"end": 215.725
+},
+{
+"text": "volta",
+"start": 215.738,
+"end": 216.207
+},
+{
+"text": "cada",
+"start": 216.246,
+"end": 216.545
+},
+{
+"text": "um",
+"start": 216.558,
+"end": 216.701
+},
+{
+"text": "quis",
+"start": 216.714,
+"end": 216.962
+},
+{
+"text": "fazer",
+"start": 216.975,
+"end": 217.326
+},
+{
+"text": "do",
+"start": 217.339,
+"end": 217.457
+},
+{
+"text": "seu",
+"start": 217.47,
+"end": 217.691
+},
+{
+"text": "jeito",
+"start": 217.704,
+"end": 218.212
+}
+]
+},
+{
+"quem": "B",
+"texto": "Eu vou bem rápido!",
+"de": 218.962,
+"ate": 220.378,
+"palavras": [
+{
+"text": "Eu",
+"start": 219.012,
+"end": 219.168
+},
+{
+"text": "vou",
+"start": 219.18,
+"end": 219.372
+},
+{
+"text": "bem",
+"start": 219.384,
+"end": 219.661
+},
+{
+"text": "rápido",
+"start": 219.673,
+"end": 220.178
+}
+]
+},
+{
+"quem": "N",
+"texto": "Bubu foi tão rápido, que os blocos ficaram todos tortos.",
+"de": 220.798,
+"ate": 224.537,
+"palavras": [
+{
+"text": "Bubu",
+"start": 220.848,
+"end": 221.16
+},
+{
+"text": "foi",
+"start": 221.173,
+"end": 221.381
+},
+{
+"text": "tão",
+"start": 221.447,
+"end": 221.668
+},
+{
+"text": "rápido",
+"start": 221.681,
+"end": 222.163
+},
+{
+"text": "que",
+"start": 222.189,
+"end": 222.28
+},
+{
+"text": "os",
+"start": 222.293,
+"end": 222.397
+},
+{
+"text": "blocos",
+"start": 222.41,
+"end": 222.84
+},
+{
+"text": "ficaram",
+"start": 222.853,
+"end": 223.322
+},
+{
+"text": "todos",
+"start": 223.361,
+"end": 223.725
+},
+{
+"text": "tortos",
+"start": 223.738,
+"end": 224.337
+}
+]
+},
+{
+"quem": "T",
+"texto": "Eu... vou... devagar.",
+"de": 225.087,
+"ate": 227.804,
+"palavras": [
+{
+"text": "Eu",
+"start": 225.137,
+"end": 225.614
+},
+{
+"text": "vou",
+"start": 226.075,
+"end": 226.617
+},
+{
+"text": "devagar",
+"start": 226.93,
+"end": 227.604
+}
+]
+},
+{
+"quem": "N",
+"texto": "Tuca foi tão devagar, que o sol já estava indo embora, e a torre dela só tinha dois blocos.",
+"de": 228.224,
+"ate": 234.099,
+"palavras": [
+{
+"text": "Tuca",
+"start": 228.274,
+"end": 228.561
+},
+{
+"text": "foi",
+"start": 228.574,
+"end": 228.769
+},
+{
+"text": "tão",
+"start": 228.873,
+"end": 229.069
+},
+{
+"text": "devagar",
+"start": 229.082,
+"end": 229.642
+},
+{
+"text": "que",
+"start": 229.746,
+"end": 229.85
+},
+{
+"text": "o",
+"start": 229.863,
+"end": 229.915
+},
+{
+"text": "sol",
+"start": 229.928,
+"end": 230.227
+},
+{
+"text": "já",
+"start": 230.24,
+"end": 230.358
+},
+{
+"text": "estava",
+"start": 230.371,
+"end": 230.787
+},
+{
+"text": "indo",
+"start": 230.8,
+"end": 230.983
+},
+{
+"text": "embora",
+"start": 230.996,
+"end": 231.451
+},
+{
+"text": "e",
+"start": 231.699,
+"end": 231.79
+},
+{
+"text": "a",
+"start": 231.803,
+"end": 231.894
+},
+{
+"text": "torre",
+"start": 231.92,
+"end": 232.181
+},
+{
+"text": "dela",
+"start": 232.194,
+"end": 232.493
+},
+{
+"text": "só",
+"start": 232.506,
+"end": 232.701
+},
+{
+"text": "tinha",
+"start": 232.714,
+"end": 233.014
+},
+{
+"text": "dois",
+"start": 233.027,
+"end": 233.3
+},
+{
+"text": "blocos",
+"start": 233.313,
+"end": 233.899
+}
+]
+},
+{
+"quem": "L",
+"texto": "Já sei! E se a gente fizer tudo junto?",
+"de": 234.649,
+"ate": 237.537,
+"palavras": [
+{
+"text": "Já",
+"start": 234.699,
+"end": 234.924
+},
+{
+"text": "sei",
+"start": 234.937,
+"end": 235.387
+},
+{
+"text": "E",
+"start": 235.724,
+"end": 235.799
+},
+{
+"text": "se",
+"start": 235.799,
+"end": 235.937
+},
+{
+"text": "a",
+"start": 235.937,
+"end": 235.987
+},
+{
+"text": "gente",
+"start": 235.987,
+"end": 236.274
+},
+{
+"text": "fizer",
+"start": 236.274,
+"end": 236.637
+},
+{
+"text": "tudo",
+"start": 236.637,
+"end": 236.837
+},
+{
+"text": "junto",
+"start": 236.837,
+"end": 237.337
+}
+]
+},
+{
+"quem": "L",
+"texto": "A Tuca arruma os blocos com cuidado. O Bubu leva tudo lá para cima.",
+"de": 237.957,
+"ate": 242.882,
+"palavras": [
+{
+"text": "A",
+"start": 238.007,
+"end": 238.169
+},
+{
+"text": "Tuca",
+"start": 238.169,
+"end": 238.594
+},
+{
+"text": "arruma",
+"start": 238.594,
+"end": 238.969
+},
+{
+"text": "os",
+"start": 238.969,
+"end": 239.069
+},
+{
+"text": "blocos",
+"start": 239.069,
+"end": 239.494
+},
+{
+"text": "com",
+"start": 239.494,
+"end": 239.694
+},
+{
+"text": "cuidado",
+"start": 239.694,
+"end": 240.257
+},
+{
+"text": "O",
+"start": 240.594,
+"end": 240.694
+},
+{
+"text": "Bubu",
+"start": 240.694,
+"end": 241.169
+},
+{
+"text": "leva",
+"start": 241.169,
+"end": 241.507
+},
+{
+"text": "tudo",
+"start": 241.507,
+"end": 241.882
+},
+{
+"text": "lá",
+"start": 241.882,
+"end": 242.069
+},
+{
+"text": "para",
+"start": 242.069,
+"end": 242.257
+},
+{
+"text": "cima",
+"start": 242.257,
+"end": 242.682
+}
+]
+},
+{
+"quem": "B",
+"texto": "Eu pulo!",
+"de": 243.302,
+"ate": 244.249,
+"palavras": [
+{
+"text": "Eu",
+"start": 243.352,
+"end": 243.544
+},
+{
+"text": "pulo",
+"start": 243.556,
+"end": 244.049
+}
+]
+},
+{
+"quem": "T",
+"texto": "E eu... arrumo!",
+"de": 244.669,
+"ate": 246.531,
+"palavras": [
+{
+"text": "E",
+"start": 244.719,
+"end": 244.9
+},
+{
+"text": "eu",
+"start": 244.9,
+"end": 245.311
+},
+{
+"text": "arrumo",
+"start": 245.525,
+"end": 246.331
+}
+]
+}
+]
+},
+{
+"id": "construcao",
+"de": 247.55081632653057,
+"ate": 310.6467800453514,
+"falas": [
+{
+"quem": "N",
+"texto": "Agora, sim! A Tuca arrumava, o Bubu pulava, e a Lumi mandava subir.",
+"de": 248.251,
+"ate": 253.112,
+"palavras": [
+{
+"text": "Agora",
+"start": 248.301,
+"end": 248.717
+},
+{
+"text": "sim",
+"start": 248.744,
+"end": 249.16
+},
+{
+"text": "A",
+"start": 249.436,
+"end": 249.579
+},
+{
+"text": "Tuca",
+"start": 249.605,
+"end": 249.865
+},
+{
+"text": "arrumava",
+"start": 249.878,
+"end": 250.477
+},
+{
+"text": "o",
+"start": 250.542,
+"end": 250.621
+},
+{
+"text": "Bubu",
+"start": 250.634,
+"end": 250.92
+},
+{
+"text": "pulava",
+"start": 250.933,
+"end": 251.467
+},
+{
+"text": "e",
+"start": 251.506,
+"end": 251.623
+},
+{
+"text": "a",
+"start": 251.636,
+"end": 251.701
+},
+{
+"text": "Lumi",
+"start": 251.714,
+"end": 252.014
+},
+{
+"text": "mandava",
+"start": 252.027,
+"end": 252.47
+},
+{
+"text": "subir",
+"start": 252.483,
+"end": 252.912
+}
+]
+},
+{
+"quem": "N",
+"texto": "Vamos contar? Um! Dois! Três! Quatro! Cinco!",
+"de": 253.662,
+"ate": 258.68,
+"palavras": [
+{
+"text": "Vamos",
+"start": 253.712,
+"end": 254.064
+},
+{
+"text": "contar",
+"start": 254.077,
+"end": 254.546
+},
+{
+"text": "Um",
+"start": 254.821,
+"end": 255.212
+},
+{
+"text": "Dois",
+"start": 255.498,
+"end": 256.032
+},
+{
+"text": "Três",
+"start": 256.306,
+"end": 256.787
+},
+{
+"text": "Quatro",
+"start": 257.061,
+"end": 257.569
+},
+{
+"text": "Cinco",
+"start": 257.842,
+"end": 258.48
+}
+]
+},
+{
+"quem": "N",
+"texto": "E a torre subiu, subiu, subiu, mais alta que as árvores!",
+"de": 259.23,
+"ate": 263.061,
+"palavras": [
+{
+"text": "E",
+"start": 259.28,
+"end": 259.384
+},
+{
+"text": "a",
+"start": 259.397,
+"end": 259.488
+},
+{
+"text": "torre",
+"start": 259.501,
+"end": 259.749
+},
+{
+"text": "subiu",
+"start": 259.762,
+"end": 260.218
+},
+{
+"text": "subiu",
+"start": 260.283,
+"end": 260.751
+},
+{
+"text": "subiu",
+"start": 260.83,
+"end": 261.285
+},
+{
+"text": "mais",
+"start": 261.455,
+"end": 261.637
+},
+{
+"text": "alta",
+"start": 261.65,
+"end": 262.028
+},
+{
+"text": "que",
+"start": 262.041,
+"end": 262.132
+},
+{
+"text": "as",
+"start": 262.145,
+"end": 262.197
+},
+{
+"text": "árvores",
+"start": 262.21,
+"end": 262.861
+}
+]
+},
+{
+"quem": "L",
+"texto": "Falta só o último bloco! Mas está tão alto!",
+"de": 263.611,
+"ate": 267.286,
+"palavras": [
+{
+"text": "Falta",
+"start": 263.661,
+"end": 264.186
+},
+{
+"text": "só",
+"start": 264.186,
+"end": 264.511
+},
+{
+"text": "o",
+"start": 264.511,
+"end": 264.673
+},
+{
+"text": "último",
+"start": 264.673,
+"end": 265.023
+},
+{
+"text": "bloco",
+"start": 265.023,
+"end": 265.423
+},
+{
+"text": "Mas",
+"start": 265.761,
+"end": 265.948
+},
+{
+"text": "está",
+"start": 265.948,
+"end": 266.286
+},
+{
+"text": "tão",
+"start": 266.286,
+"end": 266.673
+},
+{
+"text": "alto",
+"start": 266.673,
+"end": 267.086
+}
+]
+},
+{
+"quem": "N",
+"texto": "A torre balançou um pouquinho. Todo mundo segurou o ar.",
+"de": 267.706,
+"ate": 271.343,
+"palavras": [
+{
+"text": "A",
+"start": 267.756,
+"end": 267.912
+},
+{
+"text": "torre",
+"start": 267.938,
+"end": 268.225
+},
+{
+"text": "balançou",
+"start": 268.238,
+"end": 268.732
+},
+{
+"text": "um",
+"start": 268.745,
+"end": 268.837
+},
+{
+"text": "pouquinho",
+"start": 268.85,
+"end": 269.462
+},
+{
+"text": "Todo",
+"start": 269.737,
+"end": 270.011
+},
+{
+"text": "mundo",
+"start": 270.024,
+"end": 270.362
+},
+{
+"text": "segurou",
+"start": 270.375,
+"end": 270.857
+},
+{
+"text": "o",
+"start": 270.87,
+"end": 270.922
+},
+{
+"text": "ar.",
+"start": 270.935,
+"end": 271.143
+}
+]
+},
+{
+"quem": "T",
+"texto": "Calma... Devagarinho...",
+"de": 271.893,
+"ate": 274.479,
+"palavras": [
+{
+"text": "Calma",
+"start": 271.943,
+"end": 272.618
+},
+{
+"text": "Devagarinho",
+"start": 273.111,
+"end": 274.279
+}
+]
+},
+{
+"quem": "B",
+"texto": "Devagarinho... Eu consigo.",
+"de": 274.899,
+"ate": 277.587,
+"palavras": [
+{
+"text": "Devagarinho",
+"start": 274.949,
+"end": 275.766
+},
+{
+"text": "Eu",
+"start": 276.594,
+"end": 276.774
+},
+{
+"text": "consigo",
+"start": 276.786,
+"end": 277.387
+}
+]
+},
+{
+"quem": "N",
+"texto": "E, pela primeira vez, o Bubu pulou com muito cuidado.",
+"de": 278.007,
+"ate": 281.421,
+"palavras": [
+{
+"text": "E",
+"start": 278.057,
+"end": 278.174
+},
+{
+"text": "pela",
+"start": 278.2,
+"end": 278.421
+},
+{
+"text": "primeira",
+"start": 278.434,
+"end": 278.838
+},
+{
+"text": "vez",
+"start": 278.851,
+"end": 279.216
+},
+{
+"text": "o",
+"start": 279.424,
+"end": 279.476
+},
+{
+"text": "Bubu",
+"start": 279.489,
+"end": 279.841
+},
+{
+"text": "pulou",
+"start": 279.854,
+"end": 280.179
+},
+{
+"text": "com",
+"start": 280.192,
+"end": 280.335
+},
+{
+"text": "muito",
+"start": 280.348,
+"end": 280.648
+},
+{
+"text": "cuidado",
+"start": 280.661,
+"end": 281.221
+}
+]
+},
+{
+"quem": "N",
+"texto": "E colocou o último bloco. Ploc!",
+"de": 281.971,
+"ate": 284.41,
+"palavras": [
+{
+"text": "E",
+"start": 282.021,
+"end": 282.099
+},
+{
+"text": "colocou",
+"start": 282.112,
+"end": 282.568
+},
+{
+"text": "o",
+"start": 282.581,
+"end": 282.62
+},
+{
+"text": "último",
+"start": 282.633,
+"end": 283.01
+},
+{
+"text": "bloco",
+"start": 283.023,
+"end": 283.492
+},
+{
+"text": "Ploc",
+"start": 283.768,
+"end": 284.21
+}
+]
+},
+{
+"quem": "L",
+"texto": "Conseguimos! Olha a altura!",
+"de": 284.96,
+"ate": 287.523,
+"palavras": [
+{
+"text": "Conseguimos",
+"start": 285.01,
+"end": 286.048
+},
+{
+"text": "Olha",
+"start": 286.385,
+"end": 286.685
+},
+{
+"text": "a",
+"start": 286.685,
+"end": 286.698
+},
+{
+"text": "altura",
+"start": 286.698,
+"end": 287.323
+}
+]
+},
+{
+"quem": "T",
+"texto": "A gente... conseguiu!",
+"de": 287.943,
+"ate": 290.084,
+"palavras": [
+{
+"text": "A",
+"start": 287.993,
+"end": 288.141
+},
+{
+"text": "gente",
+"start": 288.141,
+"end": 288.667
+},
+{
+"text": "conseguiu",
+"start": 288.93,
+"end": 289.884
+}
+]
+},
+{
+"quem": "B",
+"texto": "Croac! É o melhor time do mundo!",
+"de": 290.504,
+"ate": 293.589,
+"palavras": [
+{
+"text": "Croac",
+"start": 290.554,
+"end": 291.119
+},
+{
+"text": "É",
+"start": 291.947,
+"end": 292.079
+},
+{
+"text": "o",
+"start": 292.091,
+"end": 292.139
+},
+{
+"text": "melhor",
+"start": 292.151,
+"end": 292.512
+},
+{
+"text": "time",
+"start": 292.524,
+"end": 292.824
+},
+{
+"text": "do",
+"start": 292.836,
+"end": 292.944
+},
+{
+"text": "mundo",
+"start": 292.956,
+"end": 293.389
+}
+]
+},
+{
+"quem": "N",
+"texto": "Naquele dia, os três aprenderam uma coisa.",
+"de": 294.009,
+"ate": 296.798,
+"palavras": [
+{
+"text": "Naquele",
+"start": 294.059,
+"end": 294.463
+},
+{
+"text": "dia",
+"start": 294.476,
+"end": 294.866
+},
+{
+"text": "os",
+"start": 294.97,
+"end": 295.075
+},
+{
+"text": "três",
+"start": 295.088,
+"end": 295.309
+},
+{
+"text": "aprenderam",
+"start": 295.322,
+"end": 295.934
+},
+{
+"text": "uma",
+"start": 295.947,
+"end": 296.116
+},
+{
+"text": "coisa",
+"start": 296.129,
+"end": 296.598
+}
+]
+},
+{
+"quem": "N",
+"texto": "Uns fazem rápido. Outros fazem devagar. Cada um tem o seu tempo.",
+"de": 297.348,
+"ate": 302.118,
+"palavras": [
+{
+"text": "Uns",
+"start": 297.398,
+"end": 297.646
+},
+{
+"text": "fazem",
+"start": 297.659,
+"end": 297.984
+},
+{
+"text": "rápido",
+"start": 297.997,
+"end": 298.544
+},
+{
+"text": "Outros",
+"start": 298.819,
+"end": 299.275
+},
+{
+"text": "fazem",
+"start": 299.288,
+"end": 299.666
+},
+{
+"text": "devagar",
+"start": 299.679,
+"end": 300.213
+},
+{
+"text": "Cada",
+"start": 300.486,
+"end": 300.812
+},
+{
+"text": "um",
+"start": 300.825,
+"end": 301.02
+},
+{
+"text": "tem",
+"start": 301.033,
+"end": 301.176
+},
+{
+"text": "o",
+"start": 301.189,
+"end": 301.241
+},
+{
+"text": "seu",
+"start": 301.254,
+"end": 301.463
+},
+{
+"text": "tempo",
+"start": 301.476,
+"end": 301.918
+}
+]
+},
+{
+"quem": "N",
+"texto": "E, juntos, a gente chega lá em cima.",
+"de": 302.668,
+"ate": 305.002,
+"palavras": [
+{
+"text": "E",
+"start": 302.718,
+"end": 302.81
+},
+{
+"text": "juntos",
+"start": 302.836,
+"end": 303.356
+},
+{
+"text": "a",
+"start": 303.396,
+"end": 303.461
+},
+{
+"text": "gente",
+"start": 303.474,
+"end": 303.786
+},
+{
+"text": "chega",
+"start": 303.799,
+"end": 304.112
+},
+{
+"text": "lá",
+"start": 304.125,
+"end": 304.281
+},
+{
+"text": "em",
+"start": 304.294,
+"end": 304.398
+},
+{
+"text": "cima",
+"start": 304.411,
+"end": 304.802
+}
+]
+},
+{
+"quem": "L",
+"texto": "E agora, é hora de dançar! Bota o bloco na cabeça!",
+"de": 305.552,
+"ate": 309.627,
+"palavras": [
+{
+"text": "E",
+"start": 305.602,
+"end": 305.702
+},
+{
+"text": "agora",
+"start": 305.702,
+"end": 306.202
+},
+{
+"text": "é",
+"start": 306.414,
+"end": 306.564
+},
+{
+"text": "hora",
+"start": 306.564,
+"end": 306.864
+},
+{
+"text": "de",
+"start": 306.864,
+"end": 306.952
+},
+{
+"text": "dançar",
+"start": 306.952,
+"end": 307.464
+},
+{
+"text": "Bota",
+"start": 307.814,
+"end": 308.314
+},
+{
+"text": "o",
+"start": 308.314,
+"end": 308.389
+},
+{
+"text": "bloco",
+"start": 308.389,
+"end": 308.777
+},
+{
+"text": "na",
+"start": 308.777,
+"end": 308.889
+},
+{
+"text": "cabeça",
+"start": 308.889,
+"end": 309.427
+}
+]
+}
+]
+},
+{
+"id": "musica_final",
+"de": 310.6467800453514,
+"ate": 385.6467800453514,
+"musica": "final",
+"abre": 0.26,
+"periodo": 0.462,
+"fase": 0.36,
+"palavras": [
+{
+"text": "Ô",
+"start": 310.907,
+"end": 311.267,
+"nota": 60,
+"novaLinha": true
+},
+{
+"text": "ô",
+"start": 311.267,
+"end": 311.587,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "ô",
+"start": 313.327,
+"end": 313.627,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "Ploc",
+"start": 313.927,
+"end": 314.527,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "ploc",
+"start": 316.547,
+"end": 316.847,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "Bota",
+"start": 317.147,
+"end": 317.747,
+"nota": 60,
+"novaLinha": true
+},
+{
+"text": "o",
+"start": 317.747,
+"end": 317.887,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "bloco",
+"start": 317.887,
+"end": 318.227,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "na",
+"start": 318.227,
+"end": 318.507,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "cabeça",
+"start": 319.587,
+"end": 319.887,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "ploc",
+"start": 320.187,
+"end": 320.407,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "ploc",
+"start": 320.547,
+"end": 320.907,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "ploc",
+"start": 320.907,
+"end": 321.167,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "Bota",
+"start": 321.167,
+"end": 321.467,
+"nota": 60,
+"novaLinha": true
+},
+{
+"text": "o",
+"start": 321.467,
+"end": 321.607,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "bloco",
+"start": 321.607,
+"end": 321.907,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "na",
+"start": 321.907,
+"end": 322.207,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "barriga",
+"start": 323.227,
+"end": 323.527,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "ploc",
+"start": 323.827,
+"end": 324.087,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "ploc",
+"start": 324.327,
+"end": 324.607,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "ploc",
+"start": 324.747,
+"end": 324.847,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "Bota",
+"start": 324.847,
+"end": 325.087,
+"nota": 60,
+"novaLinha": true
+},
+{
+"text": "o",
+"start": 325.087,
+"end": 325.267,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "bloco",
+"start": 325.267,
+"end": 325.607,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "no",
+"start": 325.607,
+"end": 325.907,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "nariz",
+"start": 327.147,
+"end": 327.447,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "ploc",
+"start": 327.747,
+"end": 328.347,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "ploc",
+"start": 328.527,
+"end": 328.727,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "ploc",
+"start": 328.967,
+"end": 329.787,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "E",
+"start": 329.787,
+"end": 330.227,
+"nota": 60,
+"novaLinha": true
+},
+{
+"text": "agora",
+"start": 330.227,
+"end": 330.627,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "pula",
+"start": 330.627,
+"end": 331.167,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "pula",
+"start": 331.367,
+"end": 331.627,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "pula",
+"start": 331.647,
+"end": 332.347,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "e",
+"start": 332.347,
+"end": 332.567,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "ploc",
+"start": 332.567,
+"end": 333.207,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "O",
+"start": 333.887,
+"end": 334.187,
+"nota": 60,
+"novaLinha": true
+},
+{
+"text": "sapinho",
+"start": 334.187,
+"end": 334.827,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "tem",
+"start": 334.827,
+"end": 335.227,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "um",
+"start": 335.227,
+"end": 335.447,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "bloco",
+"start": 335.447,
+"end": 335.787,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "e",
+"start": 335.787,
+"end": 336.127,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "não",
+"start": 336.127,
+"end": 336.267,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "para",
+"start": 336.267,
+"end": 336.667,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "de",
+"start": 336.667,
+"end": 336.967,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "pular",
+"start": 336.967,
+"end": 337.355,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "A",
+"start": 337.355,
+"end": 337.467,
+"nota": 60,
+"novaLinha": true
+},
+{
+"text": "Lumi",
+"start": 337.467,
+"end": 338.327,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "tem",
+"start": 338.547,
+"end": 338.887,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "um",
+"start": 338.887,
+"end": 339.147,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "bloco",
+"start": 339.147,
+"end": 339.507,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "e",
+"start": 339.507,
+"end": 339.807,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "vai",
+"start": 339.807,
+"end": 340.087,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "equilibrar",
+"start": 340.087,
+"end": 341.207,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "Um",
+"start": 341.207,
+"end": 341.647,
+"nota": 60,
+"novaLinha": true
+},
+{
+"text": "bloquinho",
+"start": 341.647,
+"end": 342.207,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "dois",
+"start": 342.367,
+"end": 342.547,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "bloquinhos",
+"start": 342.547,
+"end": 343.187,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "a",
+"start": 343.187,
+"end": 343.667,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "torre",
+"start": 343.667,
+"end": 344.087,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "vai",
+"start": 344.087,
+"end": 344.367,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "subir",
+"start": 344.367,
+"end": 344.767,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "Olha",
+"start": 344.767,
+"end": 345.387,
+"nota": 60,
+"novaLinha": true
+},
+{
+"text": "a",
+"start": 345.387,
+"end": 345.667,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "torre",
+"start": 345.667,
+"end": 345.927,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "balançando",
+"start": 345.927,
+"end": 346.827,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "vai",
+"start": 346.827,
+"end": 347.127,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "cair",
+"start": 347.127,
+"end": 347.627,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "vai",
+"start": 347.867,
+"end": 348.087,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "cair",
+"start": 348.087,
+"end": 348.607,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "Bota",
+"start": 348.607,
+"end": 349.047,
+"nota": 60,
+"novaLinha": true
+},
+{
+"text": "o",
+"start": 349.047,
+"end": 349.287,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "bloco",
+"start": 349.287,
+"end": 349.587,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "na",
+"start": 349.587,
+"end": 349.887,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "cabeça",
+"start": 349.887,
+"end": 349.968,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "ploc",
+"start": 349.968,
+"end": 350.049,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "ploc",
+"start": 350.049,
+"end": 350.13,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "ploc",
+"start": 350.13,
+"end": 350.397,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "Bota",
+"start": 350.427,
+"end": 350.927,
+"nota": 60,
+"novaLinha": true
+},
+{
+"text": "o",
+"start": 350.927,
+"end": 351.127,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "bloco",
+"start": 351.127,
+"end": 351.447,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "na",
+"start": 351.447,
+"end": 351.747,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "barriga",
+"start": 351.747,
+"end": 352.447,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "ploc",
+"start": 352.887,
+"end": 353.227,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "ploc",
+"start": 353.447,
+"end": 353.687,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "ploc",
+"start": 353.867,
+"end": 354.187,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "Bota",
+"start": 354.187,
+"end": 354.607,
+"nota": 60,
+"novaLinha": true
+},
+{
+"text": "o",
+"start": 354.607,
+"end": 354.807,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "bloco",
+"start": 354.807,
+"end": 355.127,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "no",
+"start": 355.127,
+"end": 355.447,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "nariz",
+"start": 355.447,
+"end": 356.007,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "ploc",
+"start": 356.587,
+"end": 356.867,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "ploc",
+"start": 357.127,
+"end": 357.347,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "ploc",
+"start": 357.467,
+"end": 357.767,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "E",
+"start": 357.767,
+"end": 357.967,
+"nota": 60,
+"novaLinha": true
+},
+{
+"text": "agora",
+"start": 357.967,
+"end": 358.347,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "pula",
+"start": 358.347,
+"end": 358.847,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "pula",
+"start": 359.067,
+"end": 359.327,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "pula",
+"start": 359.447,
+"end": 359.987,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "e",
+"start": 359.987,
+"end": 360.267,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "ploc",
+"start": 360.449,
+"end": 361.349,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "Agora",
+"start": 361.987,
+"end": 362.827,
+"nota": 60,
+"novaLinha": true
+},
+{
+"text": "bem",
+"start": 362.827,
+"end": 363.347,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "devagarinho",
+"start": 363.547,
+"end": 364.001,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "ploc",
+"start": 364.001,
+"end": 364.41,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "ploc",
+"start": 364.456,
+"end": 365.356,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "Agora",
+"start": 365.667,
+"end": 366.607,
+"nota": 60,
+"novaLinha": true
+},
+{
+"text": "bem",
+"start": 366.607,
+"end": 367.087,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "ligeirinho",
+"start": 367.807,
+"end": 369.387,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "ploc",
+"start": 369.387,
+"end": 369.907,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "ploc",
+"start": 370.047,
+"end": 370.367,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "ploc",
+"start": 370.387,
+"end": 370.927,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "ploc",
+"start": 370.927,
+"end": 371.18,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "Bota",
+"start": 371.18,
+"end": 371.247,
+"nota": 60,
+"novaLinha": true
+},
+{
+"text": "o",
+"start": 371.247,
+"end": 371.407,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "bloco",
+"start": 371.407,
+"end": 371.787,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "na",
+"start": 371.787,
+"end": 372.067,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "cabeça",
+"start": 373.087,
+"end": 373.387,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "ploc",
+"start": 373.687,
+"end": 373.987,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "ploc",
+"start": 374.207,
+"end": 374.527,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "ploc",
+"start": 374.547,
+"end": 375.507,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "E",
+"start": 375.507,
+"end": 375.887,
+"nota": 60,
+"novaLinha": true
+},
+{
+"text": "agora",
+"start": 375.887,
+"end": 376.327,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "pula",
+"start": 376.327,
+"end": 376.847,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "pula",
+"start": 377.007,
+"end": 377.327,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "pula",
+"start": 377.427,
+"end": 377.827,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "e",
+"start": 377.827,
+"end": 378.261,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "ploc",
+"start": 378.261,
+"end": 379.161,
+"nota": 60,
+"novaLinha": false
+}
+]
+},
+{
+"id": "tchau",
+"de": 385.94678004535143,
+"ate": 395.98428571428565,
+"falas": [
+{
+"quem": "L",
+"texto": "Tchau! Até a próxima historinha!",
+"de": 386.647,
+"ate": 389.147,
+"palavras": [
+{
+"text": "Tchau",
+"start": 386.697,
+"end": 387.034
+},
+{
+"text": "Até",
+"start": 387.372,
+"end": 387.709
+},
+{
+"text": "a",
+"start": 387.709,
+"end": 387.772
+},
+{
+"text": "próxima",
+"start": 387.772,
+"end": 388.309
+},
+{
+"text": "historinha",
+"start": 388.309,
+"end": 388.947
+}
+]
+},
+{
+"quem": "T",
+"texto": "Tchau... tchau...",
+"de": 389.567,
+"ate": 390.919,
+"palavras": [
+{
+"text": "Tchau",
+"start": 389.617,
+"end": 390.11
+},
+{
+"text": "tchau",
+"start": 390.291,
+"end": 390.719
+}
+]
+},
+{
+"quem": "B",
+"texto": "Croac! E tem mais amigo novo vindo aí!",
+"de": 391.339,
+"ate": 394.964,
+"palavras": [
+{
+"text": "Croac",
+"start": 391.389,
+"end": 391.954
+},
+{
+"text": "E",
+"start": 392.781,
+"end": 392.913
+},
+{
+"text": "tem",
+"start": 392.925,
+"end": 393.106
+},
+{
+"text": "mais",
+"start": 393.118,
+"end": 393.346
+},
+{
+"text": "amigo",
+"start": 393.358,
+"end": 393.779
+},
+{
+"text": "novo",
+"start": 393.791,
+"end": 394.127
+},
+{
+"text": "vindo",
+"start": 394.139,
+"end": 394.452
+},
+{
+"text": "aí",
+"start": 394.464,
+"end": 394.764
+}
+]
+}
+]
+}
+]
+}

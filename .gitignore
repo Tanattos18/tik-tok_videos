@@ -16,3 +16,9 @@ renders/*
 **/sons/theta.json
 
 .claude/
+
+# Lumi Bloquinhos: músicas aprovadas e vozes dos personagens são referência fixa e entram no Git
+!lumi/audio/ace/*.mp3
+!lumi/personagens/vozes/*.mp3
+lumi/audio/ace/toc-130bpm.mp3
+lumi/audio/cache/

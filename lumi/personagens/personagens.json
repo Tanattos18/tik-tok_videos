@@ -1,0 +1,31 @@
+{
+  "_sobre": "Padrão fixo dos personagens do canal Lumi Bloquinhos. Vozes do Edge TTS (falar_natural.py), afinação aplicada com rubberband em audio/gerar.py. Visual em src/turma/pessoa.ts (LUMI, ELOA, MIGUEL), src/ep2/bubu.ts e src/ep3/tuca.ts.",
+  "principais": {
+    "lumi": {
+      "papel": "protagonista; menina construtora, corajosa, ajuda os amigos",
+      "visual": "cabelo roxo-escuro com dois coques e mecha turquesa, moletom coral com estrela amarela, bermuda azul, tênis brancos, mochila verde, lanterna",
+      "voz": { "edge": "thalita", "velocidade": "+0%", "afinacao": 1.14, "amostra": "vozes/lumi.mp3" },
+      "canto": { "motor": "ACE-Step 1.5 turbo Q8", "descricao": "little girl singing solo, bright young child voice, clear vocals up front", "semente": 7, "bpm_padrao": 92, "amostra": "vozes/canto-lumi-referencia.mp3" }
+    },
+    "eloa": {
+      "papel": "7 anos, irmã mais nova do Miguel; animada, risonha, às vezes impaciente",
+      "visual": "cabelo cacheado preto com faixa rosa, vestido amarelo com coração rosa, meia lilás, tênis rosa; pele igual à do Miguel (0xd9a07a); escala 0.92",
+      "voz": { "edge": "francisca", "velocidade": "+4%", "afinacao": 1.2, "amostra": "vozes/eloa-opcao-a.mp3" }
+    },
+    "miguel": {
+      "papel": "9 anos, irmão mais velho da Eloá; tímido no começo, cuidadoso, bom de cavar e construir",
+      "visual": "cabelo castanho curto, boné azul, camiseta verde de dinossauro, bermuda bege, tênis vermelhos; pele 0xd9a07a; escala 1.1 (mais alto)",
+      "voz": { "edge": "antonio", "velocidade": "+2%", "afinacao": 1.2, "amostra": "vozes/miguel-opcao-b.mp3" }
+    }
+  },
+  "coadjuvantes": {
+    "bubu": { "papel": "sapinho que pula alto", "voz": { "edge": "antonio", "velocidade": "+4%", "afinacao": 1.26 } },
+    "tuca": { "papel": "tartaruguinha muito devagar", "voz": { "edge": "thalita", "velocidade": "-24%", "afinacao": 1.05 } }
+  },
+  "narradora": { "voz": { "edge": "francisca", "velocidade": "-4%", "afinacao": 1.0 }, "noturna": { "edge": "francisca", "velocidade": "-8%" } },
+  "regras": [
+    "Trio principal fixo: Lumi, Eloá e Miguel. Personagem novo só se o usuário pedir.",
+    "Personagens e mundo originais; nada do Minecraft.",
+    "Vozes aprovadas pelo usuário em 07/11/2026; não trocar sem pedir."
+  ]
+}

@@ -1,0 +1,2690 @@
+{
+"duracao": 311.2397052154194,
+"cenas": [
+{
+"id": "musica_ninar",
+"de": 0.0,
+"ate": 80.0,
+"musica": "ninar",
+"abre": 6.0,
+"periodo": 0.6240000000000001,
+"fase": 0.58,
+"palavras": [
+{
+"text": "A",
+"start": 6.0,
+"end": 7.4,
+"nota": 60,
+"novaLinha": true
+},
+{
+"text": "lua",
+"start": 7.4,
+"end": 8.14,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "acendeu",
+"start": 8.14,
+"end": 9.3,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "lá",
+"start": 9.3,
+"end": 10.1,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "no",
+"start": 10.1,
+"end": 10.32,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "céu",
+"start": 10.32,
+"end": 10.489,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "Os",
+"start": 10.489,
+"end": 10.574,
+"nota": 60,
+"novaLinha": true
+},
+{
+"text": "bloquinhos",
+"start": 10.574,
+"end": 10.658,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "vão",
+"start": 10.658,
+"end": 10.743,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "descansar",
+"start": 10.743,
+"end": 10.92,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "Fecha",
+"start": 13.36,
+"end": 13.96,
+"nota": 60,
+"novaLinha": true
+},
+{
+"text": "o",
+"start": 13.96,
+"end": 14.38,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "olho",
+"start": 14.38,
+"end": 15.08,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "devagarinho",
+"start": 17.78,
+"end": 18.38,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "Que",
+"start": 18.38,
+"end": 19.32,
+"nota": 60,
+"novaLinha": true
+},
+{
+"text": "o",
+"start": 19.32,
+"end": 19.48,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "sonho",
+"start": 19.48,
+"end": 20.18,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "já",
+"start": 20.18,
+"end": 20.74,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "vai",
+"start": 20.74,
+"end": 20.807,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "chegar",
+"start": 20.807,
+"end": 20.99,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "Boa",
+"start": 21.01,
+"end": 21.145,
+"nota": 60,
+"novaLinha": true
+},
+{
+"text": "noite",
+"start": 21.145,
+"end": 21.28,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "estrela",
+"start": 21.28,
+"end": 21.523,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "Boa",
+"start": 21.55,
+"end": 21.685,
+"nota": 60,
+"novaLinha": true
+},
+{
+"text": "noite",
+"start": 21.685,
+"end": 21.82,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "luar",
+"start": 22.94,
+"end": 23.24,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "Boa",
+"start": 23.54,
+"end": 24.42,
+"nota": 60,
+"novaLinha": true
+},
+{
+"text": "noite",
+"start": 26.58,
+"end": 26.88,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "turminha",
+"start": 27.18,
+"end": 27.96,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "É",
+"start": 28.98,
+"end": 29.58,
+"nota": 60,
+"novaLinha": true
+},
+{
+"text": "hora",
+"start": 29.58,
+"end": 30.02,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "de",
+"start": 30.02,
+"end": 30.36,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "sonhar",
+"start": 32.86,
+"end": 33.16,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "Um",
+"start": 33.46,
+"end": 34.16,
+"nota": 60,
+"novaLinha": true
+},
+{
+"text": "carneirinho",
+"start": 34.16,
+"end": 35.66,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "pulou",
+"start": 35.66,
+"end": 37.12,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "a",
+"start": 37.12,
+"end": 37.5,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "cerca",
+"start": 37.5,
+"end": 38.42,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "Dois",
+"start": 39.84,
+"end": 40.44,
+"nota": 60,
+"novaLinha": true
+},
+{
+"text": "carneirinhos",
+"start": 41.56,
+"end": 42.16,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "vêm",
+"start": 43.22,
+"end": 43.82,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "atrás",
+"start": 43.82,
+"end": 44.58,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "Três",
+"start": 46.52,
+"end": 47.12,
+"nota": 60,
+"novaLinha": true
+},
+{
+"text": "carneirinhos",
+"start": 49.66,
+"end": 50.26,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "dormindo",
+"start": 50.26,
+"end": 51.84,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "Tudo",
+"start": 53.06,
+"end": 53.66,
+"nota": 60,
+"novaLinha": true
+},
+{
+"text": "em",
+"start": 53.66,
+"end": 54.08,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "silêncio",
+"start": 55.98,
+"end": 56.28,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "tudo",
+"start": 56.58,
+"end": 57.1,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "em",
+"start": 57.1,
+"end": 57.44,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "paz",
+"start": 58.499,
+"end": 58.799,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "Boa",
+"start": 59.099,
+"end": 59.999,
+"nota": 60,
+"novaLinha": true
+},
+{
+"text": "noite",
+"start": 60.206,
+"end": 61.106,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "estrela",
+"start": 62.924,
+"end": 63.224,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "Boa",
+"start": 63.524,
+"end": 64.424,
+"nota": 60,
+"novaLinha": true
+},
+{
+"text": "noite",
+"start": 64.631,
+"end": 65.531,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "luar",
+"start": 67.349,
+"end": 67.649,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "Boa",
+"start": 67.949,
+"end": 68.849,
+"nota": 60,
+"novaLinha": true
+},
+{
+"text": "noite",
+"start": 69.055,
+"end": 69.955,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "turminha",
+"start": 71.774,
+"end": 72.074,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "É",
+"start": 72.374,
+"end": 73.121,
+"nota": 60,
+"novaLinha": true
+},
+{
+"text": "hora",
+"start": 73.204,
+"end": 73.951,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "de",
+"start": 74.034,
+"end": 74.78,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "sonhar",
+"start": 74.863,
+"end": 75.763,
+"nota": 60,
+"novaLinha": false
+}
+]
+},
+{
+"id": "barraca",
+"de": 80.3,
+"ate": 115.46206349206349,
+"falas": [
+{
+"quem": "N",
+"texto": "Naquela noite, no mundo de blocos, a turma ia fazer uma coisa muito especial.",
+"de": 81.0,
+"ate": 86.101,
+"palavras": [
+{
+"text": "Naquela",
+"start": 81.05,
+"end": 81.458
+},
+{
+"text": "noite",
+"start": 81.471,
+"end": 81.92
+},
+{
+"text": "no",
+"start": 81.947,
+"end": 82.055
+},
+{
+"text": "mundo",
+"start": 82.069,
+"end": 82.368
+},
+{
+"text": "de",
+"start": 82.382,
+"end": 82.49
+},
+{
+"text": "blocos",
+"start": 82.504,
+"end": 83.074
+},
+{
+"text": "a",
+"start": 83.278,
+"end": 83.373
+},
+{
+"text": "turma",
+"start": 83.387,
+"end": 83.767
+},
+{
+"text": "ia",
+"start": 83.781,
+"end": 83.93
+},
+{
+"text": "fazer",
+"start": 83.944,
+"end": 84.284
+},
+{
+"text": "uma",
+"start": 84.297,
+"end": 84.46
+},
+{
+"text": "coisa",
+"start": 84.474,
+"end": 84.827
+},
+{
+"text": "muito",
+"start": 84.841,
+"end": 85.167
+},
+{
+"text": "especial",
+"start": 85.18,
+"end": 85.901
+}
+]
+},
+{
+"quem": "E",
+"texto": "Vamos acampar no quintal!",
+"de": 86.651,
+"ate": 88.401,
+"palavras": [
+{
+"text": "Vamos",
+"start": 86.701,
+"end": 86.976
+},
+{
+"text": "acampar",
+"start": 86.988,
+"end": 87.513
+},
+{
+"text": "no",
+"start": 87.526,
+"end": 87.663
+},
+{
+"text": "quintal",
+"start": 87.676,
+"end": 88.201
+}
+]
+},
+{
+"quem": "L",
+"texto": "Eu trouxe a minha lanterna!",
+"de": 88.821,
+"ate": 90.672,
+"palavras": [
+{
+"text": "Eu",
+"start": 88.871,
+"end": 89.131
+},
+{
+"text": "trouxe",
+"start": 89.131,
+"end": 89.574
+},
+{
+"text": "a",
+"start": 89.574,
+"end": 89.613
+},
+{
+"text": "minha",
+"start": 89.613,
+"end": 89.782
+},
+{
+"text": "lanterna",
+"start": 89.782,
+"end": 90.472
+}
+]
+},
+{
+"quem": "M",
+"texto": "E eu trouxe os travesseiros.",
+"de": 91.092,
+"ate": 92.975,
+"palavras": [
+{
+"text": "E",
+"start": 91.142,
+"end": 91.27
+},
+{
+"text": "eu",
+"start": 91.282,
+"end": 91.448
+},
+{
+"text": "trouxe",
+"start": 91.461,
+"end": 91.818
+},
+{
+"text": "os",
+"start": 91.831,
+"end": 91.907
+},
+{
+"text": "travesseiros",
+"start": 91.92,
+"end": 92.775
+}
+]
+},
+{
+"quem": "N",
+"texto": "Primeiro, eles montaram a barraca. Um bloco de cada lado, e um teto bem fofinho.",
+"de": 93.395,
+"ate": 98.894,
+"palavras": [
+{
+"text": "Primeiro",
+"start": 93.445,
+"end": 93.988
+},
+{
+"text": "eles",
+"start": 94.097,
+"end": 94.328
+},
+{
+"text": "montaram",
+"start": 94.342,
+"end": 94.844
+},
+{
+"text": "a",
+"start": 94.858,
+"end": 94.912
+},
+{
+"text": "barraca",
+"start": 94.926,
+"end": 95.551
+},
+{
+"text": "Um",
+"start": 95.84,
+"end": 95.963
+},
+{
+"text": "bloco",
+"start": 95.976,
+"end": 96.343
+},
+{
+"text": "de",
+"start": 96.357,
+"end": 96.465
+},
+{
+"text": "cada",
+"start": 96.479,
+"end": 96.778
+},
+{
+"text": "lado",
+"start": 96.792,
+"end": 97.24
+},
+{
+"text": "e",
+"start": 97.403,
+"end": 97.471
+},
+{
+"text": "um",
+"start": 97.485,
+"end": 97.593
+},
+{
+"text": "teto",
+"start": 97.607,
+"end": 97.919
+},
+{
+"text": "bem",
+"start": 97.933,
+"end": 98.123
+},
+{
+"text": "fofinho",
+"start": 98.137,
+"end": 98.694
+}
+]
+},
+{
+"quem": "N",
+"texto": "Vamos contar as estacas? Uma! Duas! Três! Quatro!",
+"de": 99.444,
+"ate": 104.481,
+"palavras": [
+{
+"text": "Vamos",
+"start": 99.494,
+"end": 99.833
+},
+{
+"text": "contar",
+"start": 99.847,
+"end": 100.2
+},
+{
+"text": "as",
+"start": 100.214,
+"end": 100.255
+},
+{
+"text": "estacas",
+"start": 100.268,
+"end": 101.097
+},
+{
+"text": "Uma",
+"start": 101.387,
+"end": 101.781
+},
+{
+"text": "Duas",
+"start": 102.066,
+"end": 102.677
+},
+{
+"text": "Três",
+"start": 102.963,
+"end": 103.466
+},
+{
+"text": "Quatro",
+"start": 103.751,
+"end": 104.281
+}
+]
+},
+{
+"quem": "E",
+"texto": "Ficou perfeita!",
+"de": 105.031,
+"ate": 106.343,
+"palavras": [
+{
+"text": "Ficou",
+"start": 105.081,
+"end": 105.431
+},
+{
+"text": "perfeita",
+"start": 105.443,
+"end": 106.143
+}
+]
+},
+{
+"quem": "M",
+"texto": "E agora, a fogueirinha. Bem pequena, e com cuidado.",
+"de": 106.763,
+"ate": 111.389,
+"palavras": [
+{
+"text": "E",
+"start": 106.813,
+"end": 106.928
+},
+{
+"text": "agora",
+"start": 106.941,
+"end": 107.438
+},
+{
+"text": "a",
+"start": 107.579,
+"end": 107.655
+},
+{
+"text": "fogueirinha",
+"start": 107.668,
+"end": 108.318
+},
+{
+"text": "Bem",
+"start": 109.199,
+"end": 109.48
+},
+{
+"text": "pequena",
+"start": 109.493,
+"end": 109.99
+},
+{
+"text": "e",
+"start": 110.309,
+"end": 110.398
+},
+{
+"text": "com",
+"start": 110.411,
+"end": 110.628
+},
+{
+"text": "cuidado",
+"start": 110.641,
+"end": 111.189
+}
+]
+},
+{
+"quem": "L",
+"texto": "Que quentinho! Parece um abraço.",
+"de": 111.809,
+"ate": 114.442,
+"palavras": [
+{
+"text": "Que",
+"start": 111.859,
+"end": 112.002
+},
+{
+"text": "quentinho",
+"start": 112.002,
+"end": 112.706
+},
+{
+"text": "Parece",
+"start": 113.07,
+"end": 113.552
+},
+{
+"text": "um",
+"start": 113.552,
+"end": 113.669
+},
+{
+"text": "abraço",
+"start": 113.669,
+"end": 114.242
+}
+]
+}
+]
+},
+{
+"id": "estrelas",
+"de": 115.46206349206349,
+"ate": 142.39319727891154,
+"falas": [
+{
+"quem": "N",
+"texto": "Depois, deitaram na grama, para olhar o céu.",
+"de": 116.162,
+"ate": 119.157,
+"palavras": [
+{
+"text": "Depois",
+"start": 116.212,
+"end": 116.81
+},
+{
+"text": "deitaram",
+"start": 116.837,
+"end": 117.326
+},
+{
+"text": "na",
+"start": 117.34,
+"end": 117.489
+},
+{
+"text": "grama",
+"start": 117.503,
+"end": 117.924
+},
+{
+"text": "para",
+"start": 117.965,
+"end": 118.169
+},
+{
+"text": "olhar",
+"start": 118.182,
+"end": 118.468
+},
+{
+"text": "o",
+"start": 118.481,
+"end": 118.535
+},
+{
+"text": "céu",
+"start": 118.549,
+"end": 118.957
+}
+]
+},
+{
+"quem": "L",
+"texto": "Olha quantas estrelas!",
+"de": 119.707,
+"ate": 121.597,
+"palavras": [
+{
+"text": "Olha",
+"start": 119.757,
+"end": 120.134
+},
+{
+"text": "quantas",
+"start": 120.134,
+"end": 120.59
+},
+{
+"text": "estrelas",
+"start": 120.59,
+"end": 121.397
+}
+]
+},
+{
+"quem": "E",
+"texto": "Aquela ali parece um coração!",
+"de": 122.017,
+"ate": 123.98,
+"palavras": [
+{
+"text": "Aquela",
+"start": 122.067,
+"end": 122.43
+},
+{
+"text": "ali",
+"start": 122.442,
+"end": 122.655
+},
+{
+"text": "parece",
+"start": 122.667,
+"end": 123.105
+},
+{
+"text": "um",
+"start": 123.117,
+"end": 123.18
+},
+{
+"text": "coração",
+"start": 123.192,
+"end": 123.78
+}
+]
+},
+{
+"quem": "M",
+"texto": "E aquela parece um dinossauro!",
+"de": 124.4,
+"ate": 126.627,
+"palavras": [
+{
+"text": "E",
+"start": 124.45,
+"end": 124.577
+},
+{
+"text": "aquela",
+"start": 124.59,
+"end": 124.998
+},
+{
+"text": "parece",
+"start": 125.011,
+"end": 125.521
+},
+{
+"text": "um",
+"start": 125.534,
+"end": 125.636
+},
+{
+"text": "dinossauro",
+"start": 125.649,
+"end": 126.427
+}
+]
+},
+{
+"quem": "N",
+"texto": "E uma estrelinha piscou, bem devagar, como se dissesse boa noite.",
+"de": 127.047,
+"ate": 131.237,
+"palavras": [
+{
+"text": "E",
+"start": 127.097,
+"end": 127.219
+},
+{
+"text": "uma",
+"start": 127.233,
+"end": 127.369
+},
+{
+"text": "estrelinha",
+"start": 127.382,
+"end": 127.912
+},
+{
+"text": "piscou",
+"start": 127.926,
+"end": 128.374
+},
+{
+"text": "bem",
+"start": 128.415,
+"end": 128.632
+},
+{
+"text": "devagar",
+"start": 128.646,
+"end": 129.23
+},
+{
+"text": "como",
+"start": 129.379,
+"end": 129.61
+},
+{
+"text": "se",
+"start": 129.624,
+"end": 129.746
+},
+{
+"text": "dissesse",
+"start": 129.76,
+"end": 130.222
+},
+{
+"text": "boa",
+"start": 130.235,
+"end": 130.466
+},
+{
+"text": "noite",
+"start": 130.48,
+"end": 131.037
+}
+]
+},
+{
+"quem": "L",
+"texto": "Ela piscou para a gente!",
+"de": 131.787,
+"ate": 133.391,
+"palavras": [
+{
+"text": "Ela",
+"start": 131.837,
+"end": 132.071
+},
+{
+"text": "piscou",
+"start": 132.071,
+"end": 132.54
+},
+{
+"text": "para",
+"start": 132.54,
+"end": 132.696
+},
+{
+"text": "a",
+"start": 132.696,
+"end": 132.735
+},
+{
+"text": "gente",
+"start": 132.735,
+"end": 133.191
+}
+]
+},
+{
+"quem": "E",
+"texto": "Vamos dar boa noite para ela também? Boa noite, estrelinha!",
+"de": 133.811,
+"ate": 137.924,
+"palavras": [
+{
+"text": "Vamos",
+"start": 133.861,
+"end": 134.211
+},
+{
+"text": "dar",
+"start": 134.224,
+"end": 134.436
+},
+{
+"text": "boa",
+"start": 134.449,
+"end": 134.686
+},
+{
+"text": "noite",
+"start": 134.699,
+"end": 135.049
+},
+{
+"text": "para",
+"start": 135.061,
+"end": 135.311
+},
+{
+"text": "ela",
+"start": 135.324,
+"end": 135.574
+},
+{
+"text": "também",
+"start": 135.586,
+"end": 136.036
+},
+{
+"text": "Boa",
+"start": 136.299,
+"end": 136.549
+},
+{
+"text": "noite",
+"start": 136.561,
+"end": 137.061
+},
+{
+"text": "estrelinha",
+"start": 137.099,
+"end": 137.724
+}
+]
+},
+{
+"quem": "N",
+"texto": "E todo mundo acenou para o céu, bem devagar.",
+"de": 138.344,
+"ate": 141.243,
+"palavras": [
+{
+"text": "E",
+"start": 138.394,
+"end": 138.53
+},
+{
+"text": "todo",
+"start": 138.557,
+"end": 138.856
+},
+{
+"text": "mundo",
+"start": 138.869,
+"end": 139.141
+},
+{
+"text": "acenou",
+"start": 139.155,
+"end": 139.589
+},
+{
+"text": "para",
+"start": 139.603,
+"end": 139.78
+},
+{
+"text": "o",
+"start": 139.793,
+"end": 139.834
+},
+{
+"text": "céu",
+"start": 139.848,
+"end": 140.214
+},
+{
+"text": "bem",
+"start": 140.242,
+"end": 140.472
+},
+{
+"text": "devagar",
+"start": 140.486,
+"end": 141.043
+}
+]
+}
+]
+},
+{
+"id": "medo",
+"de": 142.39319727891154,
+"ate": 191.32394557823125,
+"falas": [
+{
+"quem": "N",
+"texto": "Mas, quando a fogueirinha diminuiu, o quintal ficou mais escuro.",
+"de": 143.093,
+"ate": 147.215,
+"palavras": [
+{
+"text": "Mas",
+"start": 143.143,
+"end": 143.469
+},
+{
+"text": "quando",
+"start": 143.496,
+"end": 143.768
+},
+{
+"text": "a",
+"start": 143.782,
+"end": 143.823
+},
+{
+"text": "fogueirinha",
+"start": 143.836,
+"end": 144.407
+},
+{
+"text": "diminuiu",
+"start": 144.42,
+"end": 145.032
+},
+{
+"text": "o",
+"start": 145.29,
+"end": 145.358
+},
+{
+"text": "quintal",
+"start": 145.371,
+"end": 145.82
+},
+{
+"text": "ficou",
+"start": 145.833,
+"end": 146.16
+},
+{
+"text": "mais",
+"start": 146.173,
+"end": 146.39
+},
+{
+"text": "escuro",
+"start": 146.404,
+"end": 147.015
+}
+]
+},
+{
+"quem": "N",
+"texto": "E o Miguel ficou quietinho.",
+"de": 147.765,
+"ate": 149.605,
+"palavras": [
+{
+"text": "E",
+"start": 147.815,
+"end": 147.924
+},
+{
+"text": "o",
+"start": 147.938,
+"end": 147.979
+},
+{
+"text": "Miguel",
+"start": 147.992,
+"end": 148.345
+},
+{
+"text": "ficou",
+"start": 148.359,
+"end": 148.699
+},
+{
+"text": "quietinho",
+"start": 148.712,
+"end": 149.405
+}
+]
+},
+{
+"quem": "E",
+"texto": "Miguel? Você está com medo?",
+"de": 150.155,
+"ate": 152.355,
+"palavras": [
+{
+"text": "Miguel",
+"start": 150.205,
+"end": 150.743
+},
+{
+"text": "Você",
+"start": 151.005,
+"end": 151.28
+},
+{
+"text": "está",
+"start": 151.293,
+"end": 151.53
+},
+{
+"text": "com",
+"start": 151.543,
+"end": 151.693
+},
+{
+"text": "medo",
+"start": 151.705,
+"end": 152.155
+}
+]
+},
+{
+"quem": "M",
+"texto": "Um pouquinho. O escuro é muito grande.",
+"de": 152.775,
+"ate": 156.292,
+"palavras": [
+{
+"text": "Um",
+"start": 152.825,
+"end": 153.042
+},
+{
+"text": "pouquinho",
+"start": 153.055,
+"end": 153.642
+},
+{
+"text": "O",
+"start": 154.523,
+"end": 154.637
+},
+{
+"text": "escuro",
+"start": 154.65,
+"end": 155.071
+},
+{
+"text": "é",
+"start": 155.084,
+"end": 155.135
+},
+{
+"text": "muito",
+"start": 155.148,
+"end": 155.607
+},
+{
+"text": "grande",
+"start": 155.62,
+"end": 156.092
+}
+]
+},
+{
+"quem": "L",
+"texto": "Sabe, eu também tinha medo do escuro.",
+"de": 156.712,
+"ate": 159.305,
+"palavras": [
+{
+"text": "Sabe",
+"start": 156.762,
+"end": 157.23
+},
+{
+"text": "eu",
+"start": 157.465,
+"end": 157.569
+},
+{
+"text": "também",
+"start": 157.569,
+"end": 157.959
+},
+{
+"text": "tinha",
+"start": 157.959,
+"end": 158.194
+},
+{
+"text": "medo",
+"start": 158.194,
+"end": 158.545
+},
+{
+"text": "do",
+"start": 158.545,
+"end": 158.61
+},
+{
+"text": "escuro",
+"start": 158.61,
+"end": 159.105
+}
+]
+},
+{
+"quem": "M",
+"texto": "Você? Sério?",
+"de": 159.725,
+"ate": 161.953,
+"palavras": [
+{
+"text": "Você",
+"start": 159.775,
+"end": 160.311
+},
+{
+"text": "Sério",
+"start": 161.192,
+"end": 161.753
+}
+]
+},
+{
+"quem": "L",
+"texto": "Sério. Mas eu descobri que toda luz pequena ajuda. Olha!",
+"de": 162.373,
+"ate": 166.829,
+"palavras": [
+{
+"text": "Sério",
+"start": 162.423,
+"end": 163.048
+},
+{
+"text": "Mas",
+"start": 163.399,
+"end": 163.608
+},
+{
+"text": "eu",
+"start": 163.608,
+"end": 163.764
+},
+{
+"text": "descobri",
+"start": 163.764,
+"end": 164.324
+},
+{
+"text": "que",
+"start": 164.324,
+"end": 164.493
+},
+{
+"text": "toda",
+"start": 164.493,
+"end": 164.832
+},
+{
+"text": "luz",
+"start": 164.832,
+"end": 165.118
+},
+{
+"text": "pequena",
+"start": 165.118,
+"end": 165.535
+},
+{
+"text": "ajuda",
+"start": 165.535,
+"end": 166.004
+},
+{
+"text": "Olha",
+"start": 166.382,
+"end": 166.629
+}
+]
+},
+{
+"quem": "N",
+"texto": "A Lumi acendeu a lanterna. E, do meio do mato, vieram os vagalumes.",
+"de": 167.249,
+"ate": 171.933,
+"palavras": [
+{
+"text": "A",
+"start": 167.299,
+"end": 167.408
+},
+{
+"text": "Lumi",
+"start": 167.421,
+"end": 167.693
+},
+{
+"text": "acendeu",
+"start": 167.707,
+"end": 168.155
+},
+{
+"text": "a",
+"start": 168.169,
+"end": 168.209
+},
+{
+"text": "lanterna",
+"start": 168.223,
+"end": 168.916
+},
+{
+"text": "E",
+"start": 169.206,
+"end": 169.287
+},
+{
+"text": "do",
+"start": 169.314,
+"end": 169.45
+},
+{
+"text": "meio",
+"start": 169.464,
+"end": 169.722
+},
+{
+"text": "do",
+"start": 169.736,
+"end": 169.858
+},
+{
+"text": "mato",
+"start": 169.871,
+"end": 170.306
+},
+{
+"text": "vieram",
+"start": 170.347,
+"end": 170.782
+},
+{
+"text": "os",
+"start": 170.795,
+"end": 170.904
+},
+{
+"text": "vagalumes",
+"start": 170.918,
+"end": 171.733
+}
+]
+},
+{
+"quem": "N",
+"texto": "Um vagalume. Dois vagalumes. Três. Cinco. Dez!",
+"de": 172.483,
+"ate": 177.683,
+"palavras": [
+{
+"text": "Um",
+"start": 172.533,
+"end": 172.682
+},
+{
+"text": "vagalume",
+"start": 172.696,
+"end": 173.43
+},
+{
+"text": "Dois",
+"start": 173.719,
+"end": 174.072
+},
+{
+"text": "vagalumes",
+"start": 174.086,
+"end": 174.915
+},
+{
+"text": "Três",
+"start": 175.2,
+"end": 175.703
+},
+{
+"text": "Cinco",
+"start": 175.988,
+"end": 176.64
+},
+{
+"text": "Dez",
+"start": 176.926,
+"end": 177.483
+}
+]
+},
+{
+"quem": "M",
+"texto": "Que lindo... Agora o escuro está cheio de luzinhas.",
+"de": 178.233,
+"ate": 182.259,
+"palavras": [
+{
+"text": "Que",
+"start": 178.283,
+"end": 178.436
+},
+{
+"text": "lindo",
+"start": 178.449,
+"end": 178.933
+},
+{
+"text": "Agora",
+"start": 179.815,
+"end": 180.21
+},
+{
+"text": "o",
+"start": 180.223,
+"end": 180.248
+},
+{
+"text": "escuro",
+"start": 180.261,
+"end": 180.656
+},
+{
+"text": "está",
+"start": 180.669,
+"end": 180.886
+},
+{
+"text": "cheio",
+"start": 180.899,
+"end": 181.256
+},
+{
+"text": "de",
+"start": 181.269,
+"end": 181.332
+},
+{
+"text": "luzinhas",
+"start": 181.345,
+"end": 182.059
+}
+]
+},
+{
+"quem": "E",
+"texto": "E a gente está todo mundo junto. Ninguém fica sozinho.",
+"de": 182.679,
+"ate": 186.329,
+"palavras": [
+{
+"text": "E",
+"start": 182.729,
+"end": 182.829
+},
+{
+"text": "a",
+"start": 182.842,
+"end": 182.917
+},
+{
+"text": "gente",
+"start": 182.929,
+"end": 183.217
+},
+{
+"text": "está",
+"start": 183.229,
+"end": 183.454
+},
+{
+"text": "todo",
+"start": 183.542,
+"end": 183.829
+},
+{
+"text": "mundo",
+"start": 183.842,
+"end": 184.129
+},
+{
+"text": "junto",
+"start": 184.142,
+"end": 184.604
+},
+{
+"text": "Ninguém",
+"start": 184.867,
+"end": 185.254
+},
+{
+"text": "fica",
+"start": 185.267,
+"end": 185.517
+},
+{
+"text": "sozinho",
+"start": 185.529,
+"end": 186.129
+}
+]
+},
+{
+"quem": "M",
+"texto": "Obrigado, Lumi. Já passou o medo.",
+"de": 186.749,
+"ate": 190.304,
+"palavras": [
+{
+"text": "Obrigado",
+"start": 186.799,
+"end": 187.501
+},
+{
+"text": "Lumi",
+"start": 187.73,
+"end": 188.151
+},
+{
+"text": "Já",
+"start": 189.033,
+"end": 189.249
+},
+{
+"text": "passou",
+"start": 189.262,
+"end": 189.67
+},
+{
+"text": "o",
+"start": 189.683,
+"end": 189.734
+},
+{
+"text": "medo",
+"start": 189.747,
+"end": 190.104
+}
+]
+}
+]
+},
+{
+"id": "dormir",
+"de": 191.32394557823125,
+"ate": 220.48653061224482,
+"falas": [
+{
+"quem": "N",
+"texto": "E os três entraram na barraca.",
+"de": 192.024,
+"ate": 194.054,
+"palavras": [
+{
+"text": "E",
+"start": 192.074,
+"end": 192.169
+},
+{
+"text": "os",
+"start": 192.183,
+"end": 192.305
+},
+{
+"text": "três",
+"start": 192.319,
+"end": 192.577
+},
+{
+"text": "entraram",
+"start": 192.59,
+"end": 193.12
+},
+{
+"text": "na",
+"start": 193.134,
+"end": 193.242
+},
+{
+"text": "barraca",
+"start": 193.256,
+"end": 193.854
+}
+]
+},
+{
+"quem": "L",
+"texto": "Boa noite, Eloá.",
+"de": 194.604,
+"ate": 196.442,
+"palavras": [
+{
+"text": "Boa",
+"start": 194.654,
+"end": 195.031
+},
+{
+"text": "noite",
+"start": 195.031,
+"end": 195.552
+},
+{
+"text": "Eloá",
+"start": 195.735,
+"end": 196.242
+}
+]
+},
+{
+"quem": "E",
+"texto": "Boa noite, Miguel.",
+"de": 196.862,
+"ate": 198.35,
+"palavras": [
+{
+"text": "Boa",
+"start": 196.912,
+"end": 197.187
+},
+{
+"text": "noite",
+"start": 197.2,
+"end": 197.625
+},
+{
+"text": "Miguel",
+"start": 197.65,
+"end": 198.15
+}
+]
+},
+{
+"quem": "M",
+"texto": "Boa noite, Lumi. Boa noite, estrelinha.",
+"de": 198.77,
+"ate": 202.873,
+"palavras": [
+{
+"text": "Boa",
+"start": 198.82,
+"end": 199.126
+},
+{
+"text": "noite",
+"start": 199.139,
+"end": 199.56
+},
+{
+"text": "Lumi",
+"start": 199.802,
+"end": 200.197
+},
+{
+"text": "Boa",
+"start": 201.079,
+"end": 201.385
+},
+{
+"text": "noite",
+"start": 201.397,
+"end": 201.831
+},
+{
+"text": "estrelinha",
+"start": 202.01,
+"end": 202.673
+}
+]
+},
+{
+"quem": "N",
+"texto": "Quando a gente está com medo, é bom ter um amigo do lado, e uma luzinha acesa.",
+"de": 203.293,
+"ate": 207.932,
+"palavras": [
+{
+"text": "Quando",
+"start": 203.343,
+"end": 203.588
+},
+{
+"text": "a",
+"start": 203.601,
+"end": 203.655
+},
+{
+"text": "gente",
+"start": 203.669,
+"end": 203.968
+},
+{
+"text": "está",
+"start": 203.982,
+"end": 204.199
+},
+{
+"text": "com",
+"start": 204.213,
+"end": 204.362
+},
+{
+"text": "medo",
+"start": 204.376,
+"end": 204.81
+},
+{
+"text": "é",
+"start": 204.865,
+"end": 204.946
+},
+{
+"text": "bom",
+"start": 204.96,
+"end": 205.232
+},
+{
+"text": "ter",
+"start": 205.245,
+"end": 205.408
+},
+{
+"text": "um",
+"start": 205.422,
+"end": 205.544
+},
+{
+"text": "amigo",
+"start": 205.558,
+"end": 205.87
+},
+{
+"text": "do",
+"start": 205.884,
+"end": 205.979
+},
+{
+"text": "lado",
+"start": 205.992,
+"end": 206.414
+},
+{
+"text": "e",
+"start": 206.495,
+"end": 206.577
+},
+{
+"text": "uma",
+"start": 206.59,
+"end": 206.74
+},
+{
+"text": "luzinha",
+"start": 206.753,
+"end": 207.161
+},
+{
+"text": "acesa",
+"start": 207.175,
+"end": 207.732
+}
+]
+},
+{
+"quem": "N",
+"texto": "E agora, é a sua vez. Fecha os olhinhos, bem devagar. E boa noite.",
+"de": 208.482,
+"ate": 213.845,
+"palavras": [
+{
+"text": "E",
+"start": 208.532,
+"end": 208.627
+},
+{
+"text": "agora",
+"start": 208.64,
+"end": 209.157
+},
+{
+"text": "é",
+"start": 209.211,
+"end": 209.306
+},
+{
+"text": "a",
+"start": 209.32,
+"end": 209.374
+},
+{
+"text": "sua",
+"start": 209.388,
+"end": 209.659
+},
+{
+"text": "vez",
+"start": 209.673,
+"end": 210.135
+},
+{
+"text": "Fecha",
+"start": 210.425,
+"end": 210.846
+},
+{
+"text": "os",
+"start": 210.859,
+"end": 210.887
+},
+{
+"text": "olhinhos",
+"start": 210.9,
+"end": 211.498
+},
+{
+"text": "bem",
+"start": 211.539,
+"end": 211.783
+},
+{
+"text": "devagar",
+"start": 211.797,
+"end": 212.381
+},
+{
+"text": "E",
+"start": 212.666,
+"end": 212.789
+},
+{
+"text": "boa",
+"start": 212.802,
+"end": 213.06
+},
+{
+"text": "noite",
+"start": 213.074,
+"end": 213.645
+}
+]
+},
+{
+"quem": "N",
+"texto": "Respira fundo... e solta bem devagarinho. Isso. Bem calminho.",
+"de": 214.395,
+"ate": 219.337,
+"palavras": [
+{
+"text": "Respira",
+"start": 214.445,
+"end": 214.961
+},
+{
+"text": "fundo",
+"start": 214.975,
+"end": 215.423
+},
+{
+"text": "e",
+"start": 215.681,
+"end": 215.735
+},
+{
+"text": "solta",
+"start": 215.749,
+"end": 216.184
+},
+{
+"text": "bem",
+"start": 216.197,
+"end": 216.428
+},
+{
+"text": "devagarinho",
+"start": 216.442,
+"end": 217.189
+},
+{
+"text": "Isso",
+"start": 217.479,
+"end": 217.914
+},
+{
+"text": "Bem",
+"start": 218.199,
+"end": 218.484
+},
+{
+"text": "calminho",
+"start": 218.498,
+"end": 219.137
+}
+]
+}
+]
+},
+{
+"id": "musica_final",
+"de": 220.48653061224482,
+"ate": 300.4865306122448,
+"musica": "final",
+"abre": 6.0,
+"periodo": 0.6240000000000001,
+"fase": 0.58,
+"palavras": [
+{
+"text": "A",
+"start": 226.487,
+"end": 227.887,
+"nota": 60,
+"novaLinha": true
+},
+{
+"text": "lua",
+"start": 227.887,
+"end": 228.627,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "acendeu",
+"start": 228.627,
+"end": 229.787,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "lá",
+"start": 229.787,
+"end": 230.587,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "no",
+"start": 230.587,
+"end": 230.807,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "céu",
+"start": 230.807,
+"end": 230.976,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "Os",
+"start": 230.976,
+"end": 231.061,
+"nota": 60,
+"novaLinha": true
+},
+{
+"text": "bloquinhos",
+"start": 231.061,
+"end": 231.145,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "vão",
+"start": 231.145,
+"end": 231.23,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "descansar",
+"start": 231.23,
+"end": 231.407,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "Fecha",
+"start": 233.847,
+"end": 234.447,
+"nota": 60,
+"novaLinha": true
+},
+{
+"text": "o",
+"start": 234.447,
+"end": 234.867,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "olho",
+"start": 234.867,
+"end": 235.567,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "devagarinho",
+"start": 238.267,
+"end": 238.867,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "Que",
+"start": 238.867,
+"end": 239.807,
+"nota": 60,
+"novaLinha": true
+},
+{
+"text": "o",
+"start": 239.807,
+"end": 239.967,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "sonho",
+"start": 239.967,
+"end": 240.667,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "já",
+"start": 240.667,
+"end": 241.227,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "vai",
+"start": 241.227,
+"end": 241.294,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "chegar",
+"start": 241.294,
+"end": 241.477,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "Boa",
+"start": 241.497,
+"end": 241.632,
+"nota": 60,
+"novaLinha": true
+},
+{
+"text": "noite",
+"start": 241.632,
+"end": 241.767,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "estrela",
+"start": 241.767,
+"end": 242.01,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "Boa",
+"start": 242.037,
+"end": 242.172,
+"nota": 60,
+"novaLinha": true
+},
+{
+"text": "noite",
+"start": 242.172,
+"end": 242.307,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "luar",
+"start": 243.427,
+"end": 243.727,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "Boa",
+"start": 244.027,
+"end": 244.907,
+"nota": 60,
+"novaLinha": true
+},
+{
+"text": "noite",
+"start": 247.067,
+"end": 247.367,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "turminha",
+"start": 247.667,
+"end": 248.447,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "É",
+"start": 249.467,
+"end": 250.067,
+"nota": 60,
+"novaLinha": true
+},
+{
+"text": "hora",
+"start": 250.067,
+"end": 250.507,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "de",
+"start": 250.507,
+"end": 250.847,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "sonhar",
+"start": 253.347,
+"end": 253.647,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "Um",
+"start": 253.947,
+"end": 254.647,
+"nota": 60,
+"novaLinha": true
+},
+{
+"text": "carneirinho",
+"start": 254.647,
+"end": 256.147,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "pulou",
+"start": 256.147,
+"end": 257.607,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "a",
+"start": 257.607,
+"end": 257.987,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "cerca",
+"start": 257.987,
+"end": 258.907,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "Dois",
+"start": 260.327,
+"end": 260.927,
+"nota": 60,
+"novaLinha": true
+},
+{
+"text": "carneirinhos",
+"start": 262.047,
+"end": 262.647,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "vêm",
+"start": 263.707,
+"end": 264.307,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "atrás",
+"start": 264.307,
+"end": 265.067,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "Três",
+"start": 267.007,
+"end": 267.607,
+"nota": 60,
+"novaLinha": true
+},
+{
+"text": "carneirinhos",
+"start": 270.147,
+"end": 270.747,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "dormindo",
+"start": 270.747,
+"end": 272.327,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "Tudo",
+"start": 273.547,
+"end": 274.147,
+"nota": 60,
+"novaLinha": true
+},
+{
+"text": "em",
+"start": 274.147,
+"end": 274.567,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "silêncio",
+"start": 276.467,
+"end": 276.767,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "tudo",
+"start": 277.067,
+"end": 277.587,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "em",
+"start": 277.587,
+"end": 277.927,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "paz",
+"start": 278.986,
+"end": 279.286,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "Boa",
+"start": 279.586,
+"end": 280.486,
+"nota": 60,
+"novaLinha": true
+},
+{
+"text": "noite",
+"start": 280.693,
+"end": 281.593,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "estrela",
+"start": 283.411,
+"end": 283.711,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "Boa",
+"start": 284.011,
+"end": 284.911,
+"nota": 60,
+"novaLinha": true
+},
+{
+"text": "noite",
+"start": 285.118,
+"end": 286.018,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "luar",
+"start": 287.836,
+"end": 288.136,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "Boa",
+"start": 288.436,
+"end": 289.336,
+"nota": 60,
+"novaLinha": true
+},
+{
+"text": "noite",
+"start": 289.542,
+"end": 290.442,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "turminha",
+"start": 292.261,
+"end": 292.561,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "É",
+"start": 292.861,
+"end": 293.608,
+"nota": 60,
+"novaLinha": true
+},
+{
+"text": "hora",
+"start": 293.691,
+"end": 294.438,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "de",
+"start": 294.521,
+"end": 295.267,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "sonhar",
+"start": 295.35,
+"end": 296.25,
+"nota": 60,
+"novaLinha": false
+}
+]
+},
+{
+"id": "tchau",
+"de": 300.7865306122448,
+"ate": 309.2397052154194,
+"falas": [
+{
+"quem": "L",
+"texto": "Boa noite! Até a próxima historinha.",
+"de": 301.487,
+"ate": 304.602,
+"palavras": [
+{
+"text": "Boa",
+"start": 301.537,
+"end": 301.888
+},
+{
+"text": "noite",
+"start": 301.888,
+"end": 302.409
+},
+{
+"text": "Até",
+"start": 302.761,
+"end": 303.152
+},
+{
+"text": "a",
+"start": 303.152,
+"end": 303.217
+},
+{
+"text": "próxima",
+"start": 303.217,
+"end": 303.738
+},
+{
+"text": "historinha",
+"start": 303.738,
+"end": 304.402
+}
+]
+},
+{
+"quem": "E",
+"texto": "Boa noite, boa noite.",
+"de": 305.022,
+"ate": 306.772,
+"palavras": [
+{
+"text": "Boa",
+"start": 305.072,
+"end": 305.334
+},
+{
+"text": "noite",
+"start": 305.347,
+"end": 305.784
+},
+{
+"text": "boa",
+"start": 305.809,
+"end": 306.047
+},
+{
+"text": "noite",
+"start": 306.059,
+"end": 306.572
+}
+]
+},
+{
+"quem": "M",
+"texto": "Durma bem!",
+"de": 307.192,
+"ate": 308.22,
+"palavras": [
+{
+"text": "Durma",
+"start": 307.242,
+"end": 307.675
+},
+{
+"text": "bem",
+"start": 307.688,
+"end": 308.02
+}
+]
+}
+]
+}
+]
+}
