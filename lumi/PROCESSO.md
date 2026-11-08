@@ -137,6 +137,8 @@ objeto. Confira também em 240 px de largura. Salve em `renders/canal-lumi-bloqu
 - Margem fixa da câmera sobre o terreno deixa os closes vistos de cima: só suba quando houver barranco.
 - Fogueira ou objeto brilhante entre a câmera e a turma estoura a imagem: ponha atrás deles.
 - Personagem que vai até um objeto atrás dele fica de costas: o objeto vai na frente.
+- Sprite do sol + GTAO vira retângulo preto quando a câmera olha para cima (Short vertical): sol vai no shader do céu (`clipe/motor.ts`).
+- Palavra do karaokê que pula com `scale` come o espaço: `columnGap` 32-36 e escala de no máximo 1,08.
 
 ## 9. Clipe musical (formato principal desde 08/11/2026)
 
