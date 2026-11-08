@@ -59,10 +59,10 @@ const Karaoke = ({ vs, t, vertical }: { vs: PalavraM[][]; t: number; vertical: b
   if (!f) return null;
   const op = janela(t, f[0].start - 0.4, f[0].start - 0.2, f[f.length - 1].end + 0.1, f[f.length - 1].end + 0.3);
   return (
-    <div style={{ position: "absolute", left: 60, right: 60, ...(vertical ? { top: 470 } : { bottom: 46 }), display: "flex", flexWrap: "wrap", justifyContent: "center", columnGap: 20, opacity: op, fontFamily: BALOO, fontWeight: 800, fontSize: vertical ? 78 : 68, lineHeight: 1.15 }}>
+    <div style={{ position: "absolute", left: 60, right: 60, ...(vertical ? { top: 470 } : { bottom: 46 }), display: "flex", flexWrap: "wrap", justifyContent: "center", columnGap: vertical ? 36 : 32, opacity: op, fontFamily: BALOO, fontWeight: 800, fontSize: vertical ? 78 : 68, lineHeight: 1.15 }}>
       {f.map((p, k) => {
         const s = janela(t, p.start - 0.02, p.start + 0.06, p.start + 0.12, p.start + 0.34);
-        return <span key={k} style={{ color: t >= p.start ? "#ffd84a" : "#fff", transform: `translateY(${-14 * s}px) scale(${1 + 0.14 * s})`, ...contorno(3) }}>{p.text.toLowerCase()}</span>;
+        return <span key={k} style={{ color: t >= p.start ? "#ffd84a" : "#fff", transform: `translateY(${-14 * s}px) scale(${1 + 0.08 * s})`, ...contorno(3) }}>{p.text.toLowerCase()}</span>;
       })}
     </div>
   );

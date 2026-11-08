@@ -1,7 +1,7 @@
 import * as THREE from "three";
 import { janela, liso } from "../mat";
 import { altura } from "../tempo";
-import { construirCenario, gradienteRadial, rnd } from "../ep2/cenario";
+import { construirCenario, rnd } from "../ep2/cenario";
 import { ELOA, LUMI, MIGUEL, criarPessoa } from "../turma/pessoa";
 import { aplicarVisual3d } from "../turma/visual3d";
 
@@ -79,12 +79,11 @@ export const construirClipe = (c: Clipe) => {
         vec3 alto = vec3(0.1,0.34,0.84), medio = vec3(0.32,0.6,0.98), baixo = vec3(0.8,0.9,1.0);
         vec3 c = mix(baixo, medio, smoothstep(0.0,0.2,y)); c = mix(c, alto, smoothstep(0.18,0.7,y));
         vec3 n = mix(vec3(0.98,0.6,0.5), vec3(0.16,0.12,0.42), smoothstep(0.0,0.5,y));
+        float s = max(dot(normalize(vP), normalize(vec3(-200.0,260.0,-300.0))), 0.0);
+        c += vec3(1.0,0.96,0.82) * (smoothstep(0.9975,0.999,s) * 0.9 + pow(s,40.0) * 0.3);
         gl_FragColor = vec4(mix(c, n, uNoite),1.0); }`,
   })));
-  const sol = new THREE.Sprite(new THREE.SpriteMaterial({ map: gradienteRadial("rgba(255,250,225,1)", "rgba(255,235,170,.55)"), depthWrite: false, fog: false, blending: THREE.AdditiveBlending }));
-  sol.position.set(-200, 260, -300);
-  sol.scale.setScalar(200);
-  ceu.add(sol);
+  // Sol desenhado no próprio céu: o sprite antigo virava um retângulo preto na oclusão (GTAO) quando a câmera do Short olhava para cima
   const dummy = new THREE.Object3D();
   const cV = new THREE.Color();
   const nuvensL: { x: number; y: number; z: number; sx: number; sz: number }[] = [];
@@ -92,7 +91,8 @@ export const construirClipe = (c: Clipe) => {
     const x0 = -120 + rnd(i * 7) * 440, z0 = -170 + rnd(i * 3) * 90, y0 = 72 + rnd(i * 2) * 34;
     for (let k = 0; k < 5; k++) nuvensL.push({ x: x0 + rnd(i + k * 3) * 24, y: y0 + rnd(i * k + 3) * 3, z: z0 + rnd(i * 5 + k) * 12, sx: 10 + rnd(k * 9 + i) * 18, sz: 8 + rnd(k + i * 2) * 10 });
   }
-  const matNuvem = new THREE.MeshLambertMaterial({ color: 0xffffff, emissive: 0x8a95c8 });
+  // Nuvem sem luz e sem profundidade: com câmera baixa (Short) a face de baixo saía preta pela oclusão (GTAO)
+  const matNuvem = new THREE.MeshBasicMaterial({ color: 0xf2f5ff, depthWrite: false });
   const nuvens = new THREE.InstancedMesh(new THREE.BoxGeometry(1, 1, 1), matNuvem, nuvensL.length);
   nuvensL.forEach((n, i) => { dummy.position.set(n.x, n.y, n.z); dummy.scale.set(n.sx, 3.4, n.sz); dummy.updateMatrix(); nuvens.setMatrixAt(i, dummy.matrix); });
   raiz.add(nuvens);
@@ -142,10 +142,9 @@ export const construirClipe = (c: Clipe) => {
     ceu.position.copy(camera.position);
     const nt = cen.noite ? cen.noite(t) : 0;
     uCeu.uNoite.value = nt;
-    (sol.material as THREE.SpriteMaterial).opacity = 1 - nt;
     cena.hemi.intensity = 2.0 - 0.7 * nt;
     cena.lua.intensity = 2.6 - 1.4 * nt;
-    matNuvem.emissive.setRGB(0.54 + 0.3 * nt, 0.58 - 0.2 * nt, 0.78 - 0.1 * nt);
+    matNuvem.color.setRGB(0.95 - 0.05 * nt, 0.96 - 0.3 * nt, 1.0 - 0.25 * nt);
     nuvens.position.set(t * 0.5, 0, 0);
     cen.atualizar(t);
 
