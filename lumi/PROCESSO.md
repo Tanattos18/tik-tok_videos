@@ -4,6 +4,12 @@ Canal infantil no YouTube (`UCNsf7THopI-HizZFYgaw4aQ`, conta no Chrome do usuár
 16:9, mundo de blocos original, com músicas para cantar e dançar. O projeto fica em `canal/lumi/` (repositório
 `Tanattos18/tik-tok_videos`). Comandos a partir da raiz do estúdio, salvo aviso; `LUMI=canal/lumi`.
 
+Estudo do nicho (concorrentes, capas, títulos, 20 ideias): `ESTUDO-NICHO.md`.
+
+**Estratégia desde 08/11/2026** (aprovada pelo usuário): o formato principal é o **clipe musical** de 2 a 3 min
+(composição `Clipe*`, seção 9), com Short 9:16 do refrão e capa de rosto grande. A historinha (seções 1 a 5)
+vira formato secundário. **Nada é enviado ao YouTube antes da revisão do usuário**: pronto = `revisao` no painel.
+
 ## 0. Regras de qualidade (07/11/2026)
 
 Adaptadas de um vídeo de referência sobre animação 3D com Claude, Three.js e Remotion. O que funciona lá não são os
