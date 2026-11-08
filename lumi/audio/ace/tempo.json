@@ -1,0 +1,357 @@
+{
+"palavras": [
+{
+"text": "O",
+"start": 7.18,
+"end": 7.86,
+"nota": 60,
+"ouvida": true
+},
+{
+"text": "sapinho",
+"start": 7.86,
+"end": 8.54,
+"nota": 60,
+"ouvida": true
+},
+{
+"text": "vai",
+"start": 8.54,
+"end": 8.86,
+"nota": 60,
+"ouvida": true
+},
+{
+"text": "ligeiro",
+"start": 9.28,
+"end": 9.946,
+"nota": 60,
+"ouvida": false
+},
+{
+"text": "zum",
+"start": 10.02,
+"end": 10.32,
+"nota": 60,
+"ouvida": true
+},
+{
+"text": "zum",
+"start": 10.5,
+"end": 10.82,
+"nota": 60,
+"ouvida": true
+},
+{
+"text": "zum",
+"start": 10.82,
+"end": 11.24,
+"nota": 60,
+"ouvida": true
+},
+{
+"text": "A",
+"start": 11.24,
+"end": 11.58,
+"nota": 60,
+"ouvida": true
+},
+{
+"text": "Tuca",
+"start": 11.58,
+"end": 12.14,
+"nota": 60,
+"ouvida": true
+},
+{
+"text": "vai",
+"start": 12.14,
+"end": 12.68,
+"nota": 60,
+"ouvida": true
+},
+{
+"text": "devagar",
+"start": 12.68,
+"end": 13.48,
+"nota": 60,
+"ouvida": true
+},
+{
+"text": "tum",
+"start": 13.66,
+"end": 13.96,
+"nota": 60,
+"ouvida": true
+},
+{
+"text": "tum",
+"start": 14.44,
+"end": 14.54,
+"nota": 60,
+"ouvida": true
+},
+{
+"text": "tum",
+"start": 14.58,
+"end": 14.8,
+"nota": 60,
+"ouvida": true
+},
+{
+"text": "Cada",
+"start": 14.8,
+"end": 15.32,
+"nota": 60,
+"ouvida": true
+},
+{
+"text": "um",
+"start": 15.32,
+"end": 15.8,
+"nota": 60,
+"ouvida": true
+},
+{
+"text": "no",
+"start": 15.8,
+"end": 15.96,
+"nota": 60,
+"ouvida": true
+},
+{
+"text": "seu",
+"start": 15.96,
+"end": 16.18,
+"nota": 60,
+"ouvida": true
+},
+{
+"text": "tempinho",
+"start": 16.18,
+"end": 16.86,
+"nota": 60,
+"ouvida": true
+},
+{
+"text": "zum",
+"start": 17.16,
+"end": 17.68,
+"nota": 60,
+"ouvida": true
+},
+{
+"text": "tum",
+"start": 17.92,
+"end": 18.14,
+"nota": 60,
+"ouvida": true
+},
+{
+"text": "zum",
+"start": 18.3,
+"end": 18.64,
+"nota": 60,
+"ouvida": true
+},
+{
+"text": "Todo",
+"start": 19.2,
+"end": 19.6,
+"nota": 60,
+"ouvida": true
+},
+{
+"text": "mundo",
+"start": 19.6,
+"end": 20.56,
+"nota": 60,
+"ouvida": true
+},
+{
+"text": "vai",
+"start": 20.56,
+"end": 21.36,
+"nota": 60,
+"ouvida": true
+},
+{
+"text": "chegar",
+"start": 21.36,
+"end": 22.1,
+"nota": 60,
+"ouvida": true
+},
+{
+"text": "Zum",
+"start": 23.34,
+"end": 23.6,
+"nota": 60,
+"ouvida": true
+},
+{
+"text": "zum",
+"start": 23.82,
+"end": 24.64,
+"nota": 60,
+"ouvida": true
+},
+{
+"text": "zum",
+"start": 24.66,
+"end": 24.802,
+"nota": 60,
+"ouvida": true
+},
+{
+"text": "lá",
+"start": 24.802,
+"end": 24.937,
+"nota": 60,
+"ouvida": false
+},
+{
+"text": "vai",
+"start": 24.944,
+"end": 25.079,
+"nota": 60,
+"ouvida": false
+},
+{
+"text": "o",
+"start": 25.085,
+"end": 25.22,
+"nota": 60,
+"ouvida": false
+},
+{
+"text": "Bubu",
+"start": 25.227,
+"end": 25.653,
+"nota": 60,
+"ouvida": false
+},
+{
+"text": "Tum",
+"start": 25.7,
+"end": 26.18,
+"nota": 60,
+"ouvida": true
+},
+{
+"text": "tum",
+"start": 26.9,
+"end": 27.64,
+"nota": 60,
+"ouvida": true
+},
+{
+"text": "tum",
+"start": 27.64,
+"end": 27.979,
+"nota": 60,
+"ouvida": true
+},
+{
+"text": "lá",
+"start": 27.979,
+"end": 28.285,
+"nota": 60,
+"ouvida": false
+},
+{
+"text": "vem",
+"start": 28.319,
+"end": 28.624,
+"nota": 60,
+"ouvida": false
+},
+{
+"text": "a",
+"start": 28.658,
+"end": 28.964,
+"nota": 60,
+"ouvida": false
+},
+{
+"text": "Tuca",
+"start": 28.998,
+"end": 29.898,
+"nota": 60,
+"ouvida": false
+},
+{
+"text": "Zum",
+"start": 30.129,
+"end": 30.557,
+"nota": 60,
+"ouvida": false
+},
+{
+"text": "e",
+"start": 30.605,
+"end": 31.032,
+"nota": 60,
+"ouvida": false
+},
+{
+"text": "tum",
+"start": 31.08,
+"end": 31.5,
+"nota": 60,
+"ouvida": true
+},
+{
+"text": "vamos",
+"start": 31.5,
+"end": 32.44,
+"nota": 60,
+"ouvida": true
+},
+{
+"text": "juntinhos",
+"start": 32.44,
+"end": 33.52,
+"nota": 60,
+"ouvida": true
+},
+{
+"text": "A",
+"start": 33.52,
+"end": 34.5,
+"nota": 60,
+"ouvida": true
+},
+{
+"text": "gente",
+"start": 34.5,
+"end": 35.34,
+"nota": 60,
+"ouvida": true
+},
+{
+"text": "sobe",
+"start": 35.34,
+"end": 36.5,
+"nota": 60,
+"ouvida": true
+},
+{
+"text": "sobe",
+"start": 36.7,
+"end": 37.44,
+"nota": 60,
+"ouvida": true
+},
+{
+"text": "sobe",
+"start": 37.6,
+"end": 38.42,
+"nota": 60,
+"ouvida": true
+}
+],
+"periodo": 0.462,
+"fase": 0.33,
+"duracao": 46.00802721088435
+}

@@ -1,0 +1,142 @@
+import { AbsoluteFill, useCurrentFrame } from "remotion";
+import { loadFont } from "@remotion/google-fonts/Baloo2";
+import { janela, liso } from "./mat";
+import { C, CENAS, CONTAGEM, DUR, type Palavra } from "./tempo";
+
+const BALOO = loadFont("normal", { weights: ["600", "800"], subsets: ["latin"] }).fontFamily;
+
+// Letras de blocos, desenho próprio (5x7)
+const FONTE: Record<string, string[]> = {
+  L: ["#....", "#....", "#....", "#....", "#....", "#....", "#####"],
+  U: ["#...#", "#...#", "#...#", "#...#", "#...#", "#...#", ".###."],
+  M: ["#...#", "##.##", "#.#.#", "#.#.#", "#...#", "#...#", "#...#"],
+  I: ["#####", "..#..", "..#..", "..#..", "..#..", "..#..", "#####"],
+  F: ["#####", "#....", "#....", "####.", "#....", "#....", "#...."],
+  1: ["..#..", ".##..", "..#..", "..#..", "..#..", "..#..", ".###."],
+  2: [".###.", "#...#", "....#", "...#.", "..#..", ".#...", "#####"],
+  3: [".###.", "#...#", "....#", "..##.", "....#", "#...#", ".###."],
+  4: ["...#.", "..##.", ".#.#.", "#..#.", "#####", "...#.", "...#."],
+  5: ["#####", "#....", "####.", "....#", "....#", "#...#", ".###."],
+};
+const CORES = ["#ffd84a", "#ff8a5c", "#ff5fa2", "#46e6ff", "#7dff9a"];
+
+const Letra = ({ c, tam, cor, atraso = 0, sai = 0, t }: { c: string; tam: number; cor: string; atraso?: number; sai?: number; t: number }) => (
+  <div style={{ display: "grid", gridTemplateColumns: `repeat(5, ${tam}px)`, gridAutoRows: `${tam}px` }}>
+    {FONTE[c].flatMap((l, y) => [...l].map((p, x) => {
+      if (p !== "#") return <div key={`${x}${y}`} />;
+      const fuga = sai ? liso(t, sai + ((x + y * 2) % 7) * 0.04, sai + ((x + y * 2) % 7) * 0.04 + 0.5) : 0;
+      const b = atraso ? 1 + 0.05 * Math.sin(t * 6 + x + y) : 1;
+      return <div key={`${x}${y}`} style={{ background: cor, boxShadow: `inset -${tam * 0.14}px -${tam * 0.14}px 0 rgba(0,0,0,.28), inset ${tam * 0.1}px ${tam * 0.1}px 0 rgba(255,255,255,.4), 0 0 ${tam * 0.5}px ${cor}66`, transform: `translateY(${fuga * (y - 9) * 42}px) scale(${b * (1 - fuga)})` }} />;
+    }))}
+  </div>
+);
+
+const Titulo = ({ t }: { t: number }) => {
+  if (t > 5.6) return null;
+  const sai = 4.4;
+  return (
+    <AbsoluteFill style={{ alignItems: "center", paddingTop: 120 }}>
+      <div style={{ display: "flex", gap: 36, filter: "drop-shadow(0 0 3px #15103f) drop-shadow(0 8px 0 #15103f)" }}>
+        {"LUMI".split("").map((c, i) => <Letra key={i} c={c} tam={36} cor={CORES[i]} sai={sai} atraso={1} t={t} />)}
+      </div>
+      <div style={{ marginTop: 26, fontFamily: BALOO, fontWeight: 800, fontSize: 82, color: "#fff", WebkitTextStroke: "3px #1b1650", paintOrder: "stroke fill", textShadow: "0 6px 0 #1b1650, 0 0 30px rgba(255,216,74,.65)", opacity: 1 - liso(t, sai, sai + 0.5) }}>e a Estrelinha</div>
+    </AbsoluteFill>
+  );
+};
+
+// Legenda da fala: discreta e baixa
+const Legenda = ({ t }: { t: number }) => {
+  const f = CENAS.flatMap((c) => c.falas ?? []).find((x) => t >= x.de - 0.1 && t <= x.ate + 0.25);
+  if (!f) return null;
+  const op = janela(t, f.de - 0.1, f.de + 0.05, f.ate + 0.1, f.ate + 0.25);
+  return (
+    <div style={{ position: "absolute", left: 240, right: 240, bottom: 42, textAlign: "center", fontFamily: BALOO, fontWeight: 600, fontSize: 38, lineHeight: 1.18, color: "#fff", opacity: op, textShadow: "0 2px 8px rgba(0,0,0,.95), 0 0 3px rgba(0,0,0,.9)" }}>
+      {f.texto}
+    </div>
+  );
+};
+
+// Letra da música: a palavra cantada acende e pula
+const frases = (lista: Palavra[]) => {
+  const out: Palavra[][] = [];
+  let at: Palavra[] = [];
+  lista.forEach((p) => {
+    if (at.length && p.novaLinha) { out.push(at); at = []; }
+    at.push(p);
+  });
+  if (at.length) out.push(at);
+  return out;
+};
+const FRASES = CENAS.filter((c) => c.palavras).flatMap((c) => frases(c.palavras!));
+const Karaoke = ({ t }: { t: number }) => {
+  const i = FRASES.findIndex((f) => t >= f[0].start - 0.45 && t <= f[f.length - 1].end + 0.25);
+  if (i < 0) return null;
+  const f = FRASES[i];
+  const op = janela(t, f[0].start - 0.45, f[0].start - 0.25, f[f.length - 1].end + 0.05, f[f.length - 1].end + 0.25);
+  return (
+    <div style={{ position: "absolute", left: 80, right: 80, bottom: 46, display: "flex", justifyContent: "center", gap: 20, opacity: op, fontFamily: BALOO, fontWeight: 800, fontSize: 66 }}>
+      {f.map((p, k) => {
+        const on = t >= p.start;
+        const s = janela(t, p.start - 0.02, p.start + 0.06, p.start + 0.12, p.start + 0.34);
+        return <span key={k} style={{ color: on ? "#ffd84a" : "#fff", transform: `translateY(${-14 * s}px) scale(${1 + 0.14 * s})`, WebkitTextStroke: "3px #15103f", paintOrder: "stroke fill", textShadow: "0 5px 0 #15103f" }}>{p.text.toLowerCase()}</span>;
+      })}
+    </div>
+  );
+};
+
+// Número grande da contagem, feito de blocos
+const Contagem = ({ t }: { t: number }) => {
+  const c = CONTAGEM.find(([a]) => t >= a && t < a + 1.5);
+  if (!c) return null;
+  const s = liso(t, c[0], c[0] + 0.14) * (1 - liso(t, c[0] + 1.2, c[0] + 1.5));
+  const n = 1 + 0.2 * Math.exp(-(t - c[0]) * 6);
+  return (
+    <div style={{ position: "absolute", top: 90, right: 160, transform: `scale(${s * n}) rotate(${(1 - s) * -25}deg)` }}>
+      <Letra c={c[1]} tam={38} cor={CORES[(Number(c[1]) + 2) % 5]} t={t} />
+    </div>
+  );
+};
+
+// Transição: a tela se fecha em blocos
+const CORTES = [C("casa").de, C("queda").de, C("clareira").de, C("lagoa").de, C("arvore").de, C("morro").de, C("musica_final").de];
+const Blocos = ({ t }: { t: number }) => {
+  const c = CORTES.find((a) => Math.abs(t - a) < 0.62);
+  if (c === undefined) return null;
+  const P = 60;
+  const cols = 32, lins = 18;
+  const q: React.ReactNode[] = [];
+  for (let y = 0; y < lins; y++) for (let x = 0; x < cols; x++) {
+    const atraso = ((x + y) / (cols + lins)) * 0.32;
+    const s = t < c ? liso(t, c - 0.6 + atraso, c - 0.28 + atraso) : 1 - liso(t, c + 0.0 + atraso, c + 0.28 + atraso);
+    if (s <= 0) continue;
+    q.push(<div key={`${x}-${y}`} style={{ position: "absolute", left: x * P, top: y * P, width: P, height: P, transform: `scale(${s * 1.02})`, background: (x + y) % 2 ? "#141045" : "#1c1659", boxShadow: "inset 0 0 0 2px rgba(120,110,255,.18)" }} />);
+  }
+  return <AbsoluteFill>{q}</AbsoluteFill>;
+};
+
+const Fim = ({ t }: { t: number }) => {
+  const op = liso(t, DUR - 2.4, DUR - 1.8);
+  if (op <= 0) return null;
+  return (
+    <AbsoluteFill style={{ alignItems: "center", justifyContent: "center", background: `rgba(10,8,44,${op * 0.82})`, opacity: op }}>
+      <div style={{ display: "flex", gap: 30 }}>{"FIM".split("").map((c, i) => <Letra key={i} c={c} tam={30} cor={CORES[i]} atraso={1} t={t} />)}</div>
+      <div style={{ marginTop: 30, fontFamily: BALOO, fontWeight: 600, fontSize: 48, color: "#fff" }}>Até a próxima historinha!</div>
+      <div style={{ marginTop: 8, fontFamily: BALOO, fontWeight: 800, fontSize: 40, color: "#ffd84a" }}>Lumi Bloquinhos</div>
+    </AbsoluteFill>
+  );
+};
+
+export const Interface = () => {
+  const t = useCurrentFrame() / 30;
+  return (
+    <AbsoluteFill>
+      <AbsoluteFill style={{ background: "radial-gradient(ellipse at center, rgba(0,0,0,0) 62%, rgba(4,2,30,.5) 100%)" }} />
+      <Titulo t={t} />
+      <Contagem t={t} />
+      <Legenda t={t} />
+      <Karaoke t={t} />
+      <Blocos t={t} />
+      <Fim t={t} />
+    </AbsoluteFill>
+  );
+};

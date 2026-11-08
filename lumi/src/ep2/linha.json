@@ -1,0 +1,3802 @@
+{
+"duracao": 392.90587301587306,
+"cenas": [
+{
+"id": "musica_tema",
+"de": 0.0,
+"ate": 47.99999999999999,
+"musica": "tema",
+"abre": 9.88,
+"periodo": 0.6000000000000001,
+"fase": 0.16,
+"palavras": [
+{
+"text": "Pisca",
+"start": 9.88,
+"end": 10.8,
+"nota": 67,
+"novaLinha": true
+},
+{
+"text": "pisca",
+"start": 10.96,
+"end": 11.42,
+"nota": 67,
+"novaLinha": false
+},
+{
+"text": "luz",
+"start": 11.5,
+"end": 11.86,
+"nota": 69,
+"novaLinha": false
+},
+{
+"text": "pequena",
+"start": 14.06,
+"end": 14.36,
+"nota": 72,
+"novaLinha": false
+},
+{
+"text": "brilha",
+"start": 14.66,
+"end": 15.58,
+"nota": 72,
+"novaLinha": true
+},
+{
+"text": "brilha",
+"start": 15.72,
+"end": 16.16,
+"nota": 71,
+"novaLinha": false
+},
+{
+"text": "sem",
+"start": 16.18,
+"end": 16.58,
+"nota": 69,
+"novaLinha": false
+},
+{
+"text": "parar",
+"start": 18.394,
+"end": 18.694,
+"nota": 67,
+"novaLinha": false
+},
+{
+"text": "Lumi",
+"start": 18.994,
+"end": 19.863,
+"nota": 64,
+"novaLinha": true
+},
+{
+"text": "anda",
+"start": 19.96,
+"end": 20.88,
+"nota": 65,
+"novaLinha": false
+},
+{
+"text": "na",
+"start": 20.88,
+"end": 21.44,
+"nota": 67,
+"novaLinha": false
+},
+{
+"text": "floresta",
+"start": 23.44,
+"end": 23.74,
+"nota": 69,
+"novaLinha": false
+},
+{
+"text": "vem",
+"start": 24.04,
+"end": 24.633,
+"nota": 67,
+"novaLinha": true
+},
+{
+"text": "comigo",
+"start": 24.633,
+"end": 25.533,
+"nota": 65,
+"novaLinha": false
+},
+{
+"text": "passear",
+"start": 28.2,
+"end": 28.5,
+"nota": 64,
+"novaLinha": false
+},
+{
+"text": "Pisca",
+"start": 28.8,
+"end": 30.0,
+"nota": 67,
+"novaLinha": true
+},
+{
+"text": "pisca",
+"start": 30.22,
+"end": 30.62,
+"nota": 67,
+"novaLinha": false
+},
+{
+"text": "luz",
+"start": 30.78,
+"end": 30.838,
+"nota": 69,
+"novaLinha": false
+},
+{
+"text": "pequena",
+"start": 30.838,
+"end": 31.098,
+"nota": 72,
+"novaLinha": false
+},
+{
+"text": "toda",
+"start": 31.127,
+"end": 31.184,
+"nota": 72,
+"novaLinha": true
+},
+{
+"text": "noite",
+"start": 31.184,
+"end": 31.242,
+"nota": 71,
+"novaLinha": false
+},
+{
+"text": "vai",
+"start": 31.242,
+"end": 31.3,
+"nota": 69,
+"novaLinha": false
+},
+{
+"text": "brilhar",
+"start": 31.3,
+"end": 31.9,
+"nota": 67,
+"novaLinha": false
+},
+{
+"text": "uma",
+"start": 33.46,
+"end": 34.06,
+"nota": 65,
+"novaLinha": true
+},
+{
+"text": "luz",
+"start": 34.06,
+"end": 34.94,
+"nota": 67,
+"novaLinha": false
+},
+{
+"text": "sozinha",
+"start": 34.94,
+"end": 35.96,
+"nota": 69,
+"novaLinha": false
+},
+{
+"text": "é",
+"start": 35.96,
+"end": 36.38,
+"nota": 67,
+"novaLinha": false
+},
+{
+"text": "pouquinha",
+"start": 37.78,
+"end": 38.08,
+"nota": 65,
+"novaLinha": false
+},
+{
+"text": "juntas",
+"start": 38.38,
+"end": 39.96,
+"nota": 64,
+"novaLinha": true
+},
+{
+"text": "vão",
+"start": 39.96,
+"end": 40.34,
+"nota": 62,
+"novaLinha": false
+},
+{
+"text": "iluminar",
+"start": 40.34,
+"end": 41.54,
+"nota": 60,
+"novaLinha": false
+}
+]
+},
+{
+"id": "chuva",
+"de": 48.29999999999999,
+"ate": 89.547052154195,
+"falas": [
+{
+"quem": "N",
+"texto": "Hoje, no mundo de blocos, o dia começou com chuva. Muita chuva.",
+"de": 49.0,
+"ate": 53.471,
+"palavras": [
+{
+"text": "Hoje",
+"start": 49.05,
+"end": 49.454
+},
+{
+"text": "no",
+"start": 49.48,
+"end": 49.584
+},
+{
+"text": "mundo",
+"start": 49.597,
+"end": 49.896
+},
+{
+"text": "de",
+"start": 49.909,
+"end": 50.014
+},
+{
+"text": "blocos",
+"start": 50.027,
+"end": 50.534
+},
+{
+"text": "o",
+"start": 50.612,
+"end": 50.691
+},
+{
+"text": "dia",
+"start": 50.704,
+"end": 50.951
+},
+{
+"text": "começou",
+"start": 50.964,
+"end": 51.394
+},
+{
+"text": "com",
+"start": 51.407,
+"end": 51.563
+},
+{
+"text": "chuva",
+"start": 51.576,
+"end": 52.071
+},
+{
+"text": "Muita",
+"start": 52.346,
+"end": 52.724
+},
+{
+"text": "chuva",
+"start": 52.737,
+"end": 53.271
+}
+]
+},
+{
+"quem": "N",
+"texto": "Mas, quando a chuva parou, apareceu a coisa mais bonita que a Lumi já tinha visto.",
+"de": 54.021,
+"ate": 58.906,
+"palavras": [
+{
+"text": "Mas",
+"start": 54.071,
+"end": 54.344
+},
+{
+"text": "quando",
+"start": 54.37,
+"end": 54.631
+},
+{
+"text": "a",
+"start": 54.644,
+"end": 54.683
+},
+{
+"text": "chuva",
+"start": 54.696,
+"end": 55.021
+},
+{
+"text": "parou",
+"start": 55.034,
+"end": 55.464
+},
+{
+"text": "apareceu",
+"start": 55.568,
+"end": 56.089
+},
+{
+"text": "a",
+"start": 56.102,
+"end": 56.18
+},
+{
+"text": "coisa",
+"start": 56.193,
+"end": 56.506
+},
+{
+"text": "mais",
+"start": 56.519,
+"end": 56.818
+},
+{
+"text": "bonita",
+"start": 56.831,
+"end": 57.326
+},
+{
+"text": "que",
+"start": 57.339,
+"end": 57.443
+},
+{
+"text": "a",
+"start": 57.456,
+"end": 57.495
+},
+{
+"text": "Lumi",
+"start": 57.508,
+"end": 57.782
+},
+{
+"text": "já",
+"start": 57.795,
+"end": 57.951
+},
+{
+"text": "tinha",
+"start": 57.964,
+"end": 58.277
+},
+{
+"text": "visto",
+"start": 58.29,
+"end": 58.706
+}
+]
+},
+{
+"quem": "L",
+"texto": "Olha! Um arco-íris! Todo feito de blocos!",
+"de": 59.456,
+"ate": 63.106,
+"palavras": [
+{
+"text": "Olha",
+"start": 59.506,
+"end": 59.719
+},
+{
+"text": "Um",
+"start": 60.106,
+"end": 60.356
+},
+{
+"text": "arco-íris",
+"start": 60.356,
+"end": 61.219
+},
+{
+"text": "Todo",
+"start": 61.556,
+"end": 61.844
+},
+{
+"text": "feito",
+"start": 61.844,
+"end": 62.256
+},
+{
+"text": "de",
+"start": 62.256,
+"end": 62.331
+},
+{
+"text": "blocos",
+"start": 62.331,
+"end": 62.906
+}
+]
+},
+{
+"quem": "N",
+"texto": "Ele tinha cinco cores. Vamos falar juntos? Vermelho. Amarelo. Verde. Azul. E roxo.",
+"de": 63.526,
+"ate": 71.252,
+"palavras": [
+{
+"text": "Ele",
+"start": 63.576,
+"end": 63.798
+},
+{
+"text": "tinha",
+"start": 63.811,
+"end": 64.084
+},
+{
+"text": "cinco",
+"start": 64.097,
+"end": 64.475
+},
+{
+"text": "cores",
+"start": 64.488,
+"end": 65.048
+},
+{
+"text": "Vamos",
+"start": 65.323,
+"end": 65.662
+},
+{
+"text": "falar",
+"start": 65.675,
+"end": 66.0
+},
+{
+"text": "juntos",
+"start": 66.013,
+"end": 66.625
+},
+{
+"text": "Vermelho",
+"start": 66.899,
+"end": 67.576
+},
+{
+"text": "Amarelo",
+"start": 67.849,
+"end": 68.487
+},
+{
+"text": "Verde",
+"start": 68.761,
+"end": 69.373
+},
+{
+"text": "Azul",
+"start": 69.646,
+"end": 70.193
+},
+{
+"text": "E",
+"start": 70.466,
+"end": 70.571
+},
+{
+"text": "roxo",
+"start": 70.584,
+"end": 71.052
+}
+]
+},
+{
+"quem": "N",
+"texto": "De repente, veio um vento muito forte. Fuuuuu!",
+"de": 71.802,
+"ate": 75.101,
+"palavras": [
+{
+"text": "De",
+"start": 71.852,
+"end": 71.996
+},
+{
+"text": "repente",
+"start": 72.009,
+"end": 72.529
+},
+{
+"text": "veio",
+"start": 72.555,
+"end": 72.79
+},
+{
+"text": "um",
+"start": 72.803,
+"end": 72.907
+},
+{
+"text": "vento",
+"start": 72.92,
+"end": 73.22
+},
+{
+"text": "muito",
+"start": 73.233,
+"end": 73.545
+},
+{
+"text": "forte",
+"start": 73.558,
+"end": 74.131
+},
+{
+"text": "Fuuuuu",
+"start": 74.407,
+"end": 74.901
+}
+]
+},
+{
+"quem": "L",
+"texto": "Ai, não! O arco-íris está quebrando!",
+"de": 75.651,
+"ate": 78.889,
+"palavras": [
+{
+"text": "Ai",
+"start": 75.701,
+"end": 76.076
+},
+{
+"text": "não",
+"start": 76.264,
+"end": 76.664
+},
+{
+"text": "O",
+"start": 77.014,
+"end": 77.101
+},
+{
+"text": "arco-íris",
+"start": 77.101,
+"end": 77.764
+},
+{
+"text": "está",
+"start": 77.764,
+"end": 78.076
+},
+{
+"text": "quebrando",
+"start": 78.076,
+"end": 78.689
+}
+]
+},
+{
+"quem": "N",
+"texto": "Cinco blocos coloridos caíram lá do alto, e se espalharam pela floresta.",
+"de": 79.309,
+"ate": 84.077,
+"palavras": [
+{
+"text": "Cinco",
+"start": 79.359,
+"end": 79.828
+},
+{
+"text": "blocos",
+"start": 79.841,
+"end": 80.205
+},
+{
+"text": "coloridos",
+"start": 80.218,
+"end": 80.843
+},
+{
+"text": "caíram",
+"start": 80.856,
+"end": 81.286
+},
+{
+"text": "lá",
+"start": 81.299,
+"end": 81.442
+},
+{
+"text": "do",
+"start": 81.455,
+"end": 81.624
+},
+{
+"text": "alto",
+"start": 81.637,
+"end": 82.041
+},
+{
+"text": "e",
+"start": 82.289,
+"end": 82.328
+},
+{
+"text": "se",
+"start": 82.341,
+"end": 82.445
+},
+{
+"text": "espalharam",
+"start": 82.458,
+"end": 83.005
+},
+{
+"text": "pela",
+"start": 83.018,
+"end": 83.226
+},
+{
+"text": "floresta",
+"start": 83.239,
+"end": 83.877
+}
+]
+},
+{
+"quem": "L",
+"texto": "Eu vou encontrar todos! E vou consertar o arco-íris!",
+"de": 84.627,
+"ate": 88.527,
+"palavras": [
+{
+"text": "Eu",
+"start": 84.677,
+"end": 84.865
+},
+{
+"text": "vou",
+"start": 84.865,
+"end": 85.04
+},
+{
+"text": "encontrar",
+"start": 85.04,
+"end": 85.59
+},
+{
+"text": "todos",
+"start": 85.59,
+"end": 86.115
+},
+{
+"text": "E",
+"start": 86.452,
+"end": 86.565
+},
+{
+"text": "vou",
+"start": 86.565,
+"end": 86.79
+},
+{
+"text": "consertar",
+"start": 86.79,
+"end": 87.552
+},
+{
+"text": "o",
+"start": 87.552,
+"end": 87.602
+},
+{
+"text": "arco-íris",
+"start": 87.602,
+"end": 88.327
+}
+]
+}
+]
+},
+{
+"id": "busca",
+"de": 89.547052154195,
+"ate": 111.55643990929705,
+"falas": [
+{
+"quem": "N",
+"texto": "E lá foi Lumi procurar. Qual será a primeira cor?",
+"de": 90.247,
+"ate": 93.455,
+"palavras": [
+{
+"text": "E",
+"start": 90.297,
+"end": 90.388
+},
+{
+"text": "lá",
+"start": 90.401,
+"end": 90.544
+},
+{
+"text": "foi",
+"start": 90.557,
+"end": 90.74
+},
+{
+"text": "Lumi",
+"start": 90.753,
+"end": 91.026
+},
+{
+"text": "procurar",
+"start": 91.039,
+"end": 91.586
+},
+{
+"text": "Qual",
+"start": 91.862,
+"end": 92.083
+},
+{
+"text": "será",
+"start": 92.096,
+"end": 92.396
+},
+{
+"text": "a",
+"start": 92.409,
+"end": 92.448
+},
+{
+"text": "primeira",
+"start": 92.461,
+"end": 92.916
+},
+{
+"text": "cor",
+"start": 92.929,
+"end": 93.255
+}
+]
+},
+{
+"quem": "L",
+"texto": "Achei! Este bloco é vermelho!",
+"de": 94.005,
+"ate": 96.455,
+"palavras": [
+{
+"text": "Achei",
+"start": 94.055,
+"end": 94.517
+},
+{
+"text": "Este",
+"start": 94.855,
+"end": 95.205
+},
+{
+"text": "bloco",
+"start": 95.205,
+"end": 95.592
+},
+{
+"text": "é",
+"start": 95.592,
+"end": 95.667
+},
+{
+"text": "vermelho",
+"start": 95.667,
+"end": 96.255
+}
+]
+},
+{
+"quem": "N",
+"texto": "Muito bem! Um bloco. Faltam quatro.",
+"de": 96.875,
+"ate": 100.07,
+"palavras": [
+{
+"text": "Muito",
+"start": 96.925,
+"end": 97.316
+},
+{
+"text": "bem",
+"start": 97.329,
+"end": 97.641
+},
+{
+"text": "Um",
+"start": 97.917,
+"end": 98.073
+},
+{
+"text": "bloco",
+"start": 98.086,
+"end": 98.568
+},
+{
+"text": "Faltam",
+"start": 98.841,
+"end": 99.336
+},
+{
+"text": "quatro",
+"start": 99.349,
+"end": 99.87
+}
+]
+},
+{
+"quem": "N",
+"texto": "Logo adiante, entre as flores, alguma coisa brilhava.",
+"de": 100.62,
+"ate": 104.008,
+"palavras": [
+{
+"text": "Logo",
+"start": 100.67,
+"end": 100.956
+},
+{
+"text": "adiante",
+"start": 100.969,
+"end": 101.542
+},
+{
+"text": "entre",
+"start": 101.581,
+"end": 101.803
+},
+{
+"text": "as",
+"start": 101.816,
+"end": 101.933
+},
+{
+"text": "flores",
+"start": 101.946,
+"end": 102.414
+},
+{
+"text": "alguma",
+"start": 102.454,
+"end": 102.844
+},
+{
+"text": "coisa",
+"start": 102.857,
+"end": 103.17
+},
+{
+"text": "brilhava",
+"start": 103.183,
+"end": 103.808
+}
+]
+},
+{
+"quem": "L",
+"texto": "E este aqui é amarelo! Que cor bonita!",
+"de": 104.558,
+"ate": 107.508,
+"palavras": [
+{
+"text": "E",
+"start": 104.608,
+"end": 104.82
+},
+{
+"text": "este",
+"start": 104.82,
+"end": 105.07
+},
+{
+"text": "aqui",
+"start": 105.07,
+"end": 105.345
+},
+{
+"text": "é",
+"start": 105.345,
+"end": 105.458
+},
+{
+"text": "amarelo",
+"start": 105.458,
+"end": 106.008
+},
+{
+"text": "Que",
+"start": 106.345,
+"end": 106.483
+},
+{
+"text": "cor",
+"start": 106.483,
+"end": 106.708
+},
+{
+"text": "bonita",
+"start": 106.72,
+"end": 107.308
+}
+]
+},
+{
+"quem": "N",
+"texto": "Dois blocos! Faltam três.",
+"de": 107.928,
+"ate": 110.406,
+"palavras": [
+{
+"text": "Dois",
+"start": 107.978,
+"end": 108.316
+},
+{
+"text": "blocos",
+"start": 108.329,
+"end": 108.941
+},
+{
+"text": "Faltam",
+"start": 109.217,
+"end": 109.725
+},
+{
+"text": "três",
+"start": 109.738,
+"end": 110.206
+}
+]
+}
+]
+},
+{
+"id": "lagoa",
+"de": 111.55643990929705,
+"ate": 177.7445804988662,
+"falas": [
+{
+"quem": "N",
+"texto": "Então, Lumi chegou à lagoa. E, lá no meio da água, tinha uma coisa verde.",
+"de": 112.256,
+"ate": 117.027,
+"palavras": [
+{
+"text": "Então",
+"start": 112.306,
+"end": 112.775
+},
+{
+"text": "Lumi",
+"start": 112.853,
+"end": 113.075
+},
+{
+"text": "chegou",
+"start": 113.088,
+"end": 113.439
+},
+{
+"text": "à",
+"start": 113.452,
+"end": 113.491
+},
+{
+"text": "lagoa",
+"start": 113.504,
+"end": 114.064
+},
+{
+"text": "E",
+"start": 114.34,
+"end": 114.418
+},
+{
+"text": "lá",
+"start": 114.444,
+"end": 114.6
+},
+{
+"text": "no",
+"start": 114.613,
+"end": 114.717
+},
+{
+"text": "meio",
+"start": 114.73,
+"end": 114.965
+},
+{
+"text": "da",
+"start": 114.978,
+"end": 115.082
+},
+{
+"text": "água",
+"start": 115.095,
+"end": 115.473
+},
+{
+"text": "tinha",
+"start": 115.538,
+"end": 115.785
+},
+{
+"text": "uma",
+"start": 115.798,
+"end": 115.954
+},
+{
+"text": "coisa",
+"start": 115.967,
+"end": 116.319
+},
+{
+"text": "verde",
+"start": 116.332,
+"end": 116.827
+}
+]
+},
+{
+"quem": "L",
+"texto": "O bloco verde! Mas está tão longe. Como eu vou pegar?",
+"de": 117.577,
+"ate": 121.739,
+"palavras": [
+{
+"text": "O",
+"start": 117.627,
+"end": 117.739
+},
+{
+"text": "bloco",
+"start": 117.739,
+"end": 118.152
+},
+{
+"text": "verde",
+"start": 118.152,
+"end": 118.602
+},
+{
+"text": "Mas",
+"start": 118.952,
+"end": 119.127
+},
+{
+"text": "está",
+"start": 119.127,
+"end": 119.502
+},
+{
+"text": "tão",
+"start": 119.502,
+"end": 119.839
+},
+{
+"text": "longe",
+"start": 119.839,
+"end": 120.327
+},
+{
+"text": "Como",
+"start": 120.677,
+"end": 120.877
+},
+{
+"text": "eu",
+"start": 120.877,
+"end": 120.977
+},
+{
+"text": "vou",
+"start": 120.977,
+"end": 121.152
+},
+{
+"text": "pegar",
+"start": 121.152,
+"end": 121.539
+}
+]
+},
+{
+"quem": "N",
+"texto": "Foi então que o bloco verde abriu dois olhos. Não era só um bloco. Era um sapinho!",
+"de": 122.159,
+"ate": 127.945,
+"palavras": [
+{
+"text": "Foi",
+"start": 122.209,
+"end": 122.457
+},
+{
+"text": "então",
+"start": 122.47,
+"end": 122.886
+},
+{
+"text": "que",
+"start": 122.899,
+"end": 123.004
+},
+{
+"text": "o",
+"start": 123.017,
+"end": 123.069
+},
+{
+"text": "bloco",
+"start": 123.082,
+"end": 123.459
+},
+{
+"text": "verde",
+"start": 123.472,
+"end": 123.824
+},
+{
+"text": "abriu",
+"start": 123.837,
+"end": 124.123
+},
+{
+"text": "dois",
+"start": 124.136,
+"end": 124.384
+},
+{
+"text": "olhos",
+"start": 124.397,
+"end": 124.996
+},
+{
+"text": "Não",
+"start": 125.271,
+"end": 125.519
+},
+{
+"text": "era",
+"start": 125.532,
+"end": 125.74
+},
+{
+"text": "só",
+"start": 125.753,
+"end": 125.948
+},
+{
+"text": "um",
+"start": 125.961,
+"end": 126.079
+},
+{
+"text": "bloco",
+"start": 126.092,
+"end": 126.56
+},
+{
+"text": "Era",
+"start": 126.834,
+"end": 127.016
+},
+{
+"text": "um",
+"start": 127.029,
+"end": 127.107
+},
+{
+"text": "sapinho",
+"start": 127.12,
+"end": 127.745
+}
+]
+},
+{
+"quem": "B",
+"texto": "Croac! Oi... Desculpa. Eu não queria assustar você.",
+"de": 128.495,
+"ate": 134.332,
+"palavras": [
+{
+"text": "Croac",
+"start": 128.545,
+"end": 129.11
+},
+{
+"text": "Oi",
+"start": 129.938,
+"end": 130.274
+},
+{
+"text": "Desculpa",
+"start": 131.103,
+"end": 131.776
+},
+{
+"text": "Eu",
+"start": 132.606,
+"end": 132.762
+},
+{
+"text": "não",
+"start": 132.774,
+"end": 132.954
+},
+{
+"text": "queria",
+"start": 132.966,
+"end": 133.255
+},
+{
+"text": "assustar",
+"start": 133.267,
+"end": 133.712
+},
+{
+"text": "você",
+"start": 133.724,
+"end": 134.132
+}
+]
+},
+{
+"quem": "L",
+"texto": "Oi! Eu sou a Lumi! Como você se chama?",
+"de": 134.752,
+"ate": 138.065,
+"palavras": [
+{
+"text": "Oi",
+"start": 134.802,
+"end": 135.077
+},
+{
+"text": "Eu",
+"start": 135.44,
+"end": 135.64
+},
+{
+"text": "sou",
+"start": 135.64,
+"end": 135.927
+},
+{
+"text": "a",
+"start": 135.927,
+"end": 135.977
+},
+{
+"text": "Lumi",
+"start": 135.977,
+"end": 136.427
+},
+{
+"text": "Como",
+"start": 136.79,
+"end": 137.002
+},
+{
+"text": "você",
+"start": 137.002,
+"end": 137.277
+},
+{
+"text": "se",
+"start": 137.277,
+"end": 137.377
+},
+{
+"text": "chama",
+"start": 137.377,
+"end": 137.865
+}
+]
+},
+{
+"quem": "B",
+"texto": "Eu sou o Bubu. Eu achei este bloco verde na água. É seu?",
+"de": 138.485,
+"ate": 143.889,
+"palavras": [
+{
+"text": "Eu",
+"start": 138.535,
+"end": 138.715
+},
+{
+"text": "sou",
+"start": 138.727,
+"end": 139.052
+},
+{
+"text": "o",
+"start": 139.064,
+"end": 139.1
+},
+{
+"text": "Bubu",
+"start": 139.112,
+"end": 139.508
+},
+{
+"text": "Eu",
+"start": 140.336,
+"end": 140.528
+},
+{
+"text": "achei",
+"start": 140.54,
+"end": 140.841
+},
+{
+"text": "este",
+"start": 140.853,
+"end": 141.069
+},
+{
+"text": "bloco",
+"start": 141.081,
+"end": 141.442
+},
+{
+"text": "verde",
+"start": 141.454,
+"end": 141.79
+},
+{
+"text": "na",
+"start": 141.802,
+"end": 141.91
+},
+{
+"text": "água",
+"start": 141.922,
+"end": 142.283
+},
+{
+"text": "É",
+"start": 143.112,
+"end": 143.292
+},
+{
+"text": "seu",
+"start": 143.304,
+"end": 143.689
+}
+]
+},
+{
+"quem": "L",
+"texto": "É do arco-íris! Você me ajuda a achar os outros?",
+"de": 144.309,
+"ate": 148.059,
+"palavras": [
+{
+"text": "É",
+"start": 144.359,
+"end": 144.522
+},
+{
+"text": "do",
+"start": 144.522,
+"end": 144.709
+},
+{
+"text": "arco-íris",
+"start": 144.709,
+"end": 145.584
+},
+{
+"text": "Você",
+"start": 145.922,
+"end": 146.234
+},
+{
+"text": "me",
+"start": 146.234,
+"end": 146.322
+},
+{
+"text": "ajuda",
+"start": 146.322,
+"end": 146.909
+},
+{
+"text": "a",
+"start": 146.909,
+"end": 146.934
+},
+{
+"text": "achar",
+"start": 146.934,
+"end": 147.234
+},
+{
+"text": "os",
+"start": 147.234,
+"end": 147.284
+},
+{
+"text": "outros",
+"start": 147.284,
+"end": 147.859
+}
+]
+},
+{
+"quem": "B",
+"texto": "Eu? Ah, melhor não. Eu pulo demais. Toda vez que eu pulo, alguma coisa quebra.",
+"de": 148.479,
+"ate": 156.143,
+"palavras": [
+{
+"text": "Eu",
+"start": 148.529,
+"end": 148.818
+},
+{
+"text": "Ah",
+"start": 149.645,
+"end": 149.873
+},
+{
+"text": "melhor",
+"start": 150.114,
+"end": 150.498
+},
+{
+"text": "não",
+"start": 150.51,
+"end": 150.823
+},
+{
+"text": "Eu",
+"start": 151.652,
+"end": 151.857
+},
+{
+"text": "pulo",
+"start": 151.869,
+"end": 152.181
+},
+{
+"text": "demais",
+"start": 152.193,
+"end": 152.746
+},
+{
+"text": "Toda",
+"start": 153.575,
+"end": 153.852
+},
+{
+"text": "vez",
+"start": 153.864,
+"end": 154.152
+},
+{
+"text": "que",
+"start": 154.164,
+"end": 154.236
+},
+{
+"text": "eu",
+"start": 154.248,
+"end": 154.369
+},
+{
+"text": "pulo",
+"start": 154.381,
+"end": 154.741
+},
+{
+"text": "alguma",
+"start": 154.849,
+"end": 155.21
+},
+{
+"text": "coisa",
+"start": 155.222,
+"end": 155.558
+},
+{
+"text": "quebra",
+"start": 155.57,
+"end": 155.943
+}
+]
+},
+{
+"quem": "N",
+"texto": "E Bubu abaixou a cabeça. Ele achava que pular tão alto era um defeito.",
+"de": 156.563,
+"ate": 161.164,
+"palavras": [
+{
+"text": "E",
+"start": 156.613,
+"end": 156.717
+},
+{
+"text": "Bubu",
+"start": 156.73,
+"end": 157.082
+},
+{
+"text": "abaixou",
+"start": 157.095,
+"end": 157.538
+},
+{
+"text": "a",
+"start": 157.551,
+"end": 157.603
+},
+{
+"text": "cabeça",
+"start": 157.616,
+"end": 158.215
+},
+{
+"text": "Ele",
+"start": 158.49,
+"end": 158.633
+},
+{
+"text": "achava",
+"start": 158.646,
+"end": 159.05
+},
+{
+"text": "que",
+"start": 159.063,
+"end": 159.154
+},
+{
+"text": "pular",
+"start": 159.167,
+"end": 159.506
+},
+{
+"text": "tão",
+"start": 159.558,
+"end": 159.818
+},
+{
+"text": "alto",
+"start": 159.831,
+"end": 160.144
+},
+{
+"text": "era",
+"start": 160.157,
+"end": 160.274
+},
+{
+"text": "um",
+"start": 160.287,
+"end": 160.339
+},
+{
+"text": "defeito",
+"start": 160.352,
+"end": 160.964
+}
+]
+},
+{
+"quem": "L",
+"texto": "Eu também achava que a minha luz era pequena demais. Vem comigo! A gente se ajuda!",
+"de": 161.714,
+"ate": 167.564,
+"palavras": [
+{
+"text": "Eu",
+"start": 161.764,
+"end": 161.952
+},
+{
+"text": "também",
+"start": 161.952,
+"end": 162.327
+},
+{
+"text": "achava",
+"start": 162.327,
+"end": 162.764
+},
+{
+"text": "que",
+"start": 162.764,
+"end": 162.839
+},
+{
+"text": "a",
+"start": 162.839,
+"end": 162.864
+},
+{
+"text": "minha",
+"start": 162.864,
+"end": 163.027
+},
+{
+"text": "luz",
+"start": 163.027,
+"end": 163.252
+},
+{
+"text": "era",
+"start": 163.252,
+"end": 163.489
+},
+{
+"text": "pequena",
+"start": 163.489,
+"end": 164.064
+},
+{
+"text": "demais",
+"start": 164.064,
+"end": 164.627
+},
+{
+"text": "Vem",
+"start": 164.964,
+"end": 165.239
+},
+{
+"text": "comigo",
+"start": 165.239,
+"end": 165.802
+},
+{
+"text": "A",
+"start": 166.152,
+"end": 166.264
+},
+{
+"text": "gente",
+"start": 166.264,
+"end": 166.627
+},
+{
+"text": "se",
+"start": 166.627,
+"end": 166.764
+},
+{
+"text": "ajuda",
+"start": 166.764,
+"end": 167.364
+}
+]
+},
+{
+"quem": "B",
+"texto": "Sério? Então está bom! Croac!",
+"de": 167.984,
+"ate": 172.042,
+"palavras": [
+{
+"text": "Sério",
+"start": 168.034,
+"end": 168.563
+},
+{
+"text": "Então",
+"start": 169.39,
+"end": 169.859
+},
+{
+"text": "está",
+"start": 169.871,
+"end": 170.087
+},
+{
+"text": "bom",
+"start": 170.099,
+"end": 170.448
+},
+{
+"text": "Croac",
+"start": 171.277,
+"end": 171.842
+}
+]
+},
+{
+"quem": "N",
+"texto": "E, assim, a Lumi ganhou um amigo novo. E os dois saíram cantando.",
+"de": 172.462,
+"ate": 176.595,
+"palavras": [
+{
+"text": "E",
+"start": 172.512,
+"end": 172.59
+},
+{
+"text": "assim",
+"start": 172.616,
+"end": 173.02
+},
+{
+"text": "a",
+"start": 173.072,
+"end": 173.124
+},
+{
+"text": "Lumi",
+"start": 173.137,
+"end": 173.398
+},
+{
+"text": "ganhou",
+"start": 173.411,
+"end": 173.697
+},
+{
+"text": "um",
+"start": 173.71,
+"end": 173.814
+},
+{
+"text": "amigo",
+"start": 173.827,
+"end": 174.153
+},
+{
+"text": "novo",
+"start": 174.166,
+"end": 174.583
+},
+{
+"text": "E",
+"start": 174.858,
+"end": 174.962
+},
+{
+"text": "os",
+"start": 174.975,
+"end": 175.105
+},
+{
+"text": "dois",
+"start": 175.118,
+"end": 175.418
+},
+{
+"text": "saíram",
+"start": 175.431,
+"end": 175.796
+},
+{
+"text": "cantando",
+"start": 175.809,
+"end": 176.395
+}
+]
+}
+]
+},
+{
+"id": "musica_pula",
+"de": 177.7445804988662,
+"ate": 223.3445804988662,
+"musica": "pula",
+"abre": 10.2,
+"periodo": 0.6000000000000001,
+"fase": 0.46,
+"palavras": [
+{
+"text": "Pula",
+"start": 187.945,
+"end": 188.185,
+"nota": 67,
+"novaLinha": true
+},
+{
+"text": "pula",
+"start": 188.545,
+"end": 188.765,
+"nota": 67,
+"novaLinha": false
+},
+{
+"text": "pula",
+"start": 188.865,
+"end": 189.385,
+"nota": 67,
+"novaLinha": false
+},
+{
+"text": "sapinho",
+"start": 189.445,
+"end": 190.068,
+"nota": 72,
+"novaLinha": false
+},
+{
+"text": "Pula",
+"start": 190.068,
+"end": 190.193,
+"nota": 72,
+"novaLinha": true
+},
+{
+"text": "pula",
+"start": 190.193,
+"end": 190.317,
+"nota": 71,
+"novaLinha": false
+},
+{
+"text": "sem",
+"start": 190.317,
+"end": 190.442,
+"nota": 69,
+"novaLinha": false
+},
+{
+"text": "parar",
+"start": 190.442,
+"end": 191.003,
+"nota": 67,
+"novaLinha": false
+},
+{
+"text": "Quem",
+"start": 191.065,
+"end": 192.425,
+"nota": 64,
+"novaLinha": true
+},
+{
+"text": "pula",
+"start": 192.425,
+"end": 193.005,
+"nota": 65,
+"novaLinha": false
+},
+{
+"text": "alto",
+"start": 193.005,
+"end": 193.525,
+"nota": 67,
+"novaLinha": false
+},
+{
+"text": "vê",
+"start": 193.525,
+"end": 194.205,
+"nota": 69,
+"novaLinha": false
+},
+{
+"text": "de",
+"start": 194.205,
+"end": 194.525,
+"nota": 67,
+"novaLinha": false
+},
+{
+"text": "cima",
+"start": 194.525,
+"end": 195.385,
+"nota": 65,
+"novaLinha": false
+},
+{
+"text": "O",
+"start": 196.018,
+"end": 196.69,
+"nota": 64,
+"novaLinha": true
+},
+{
+"text": "mundo",
+"start": 196.765,
+"end": 198.085,
+"nota": 65,
+"novaLinha": false
+},
+{
+"text": "todo",
+"start": 198.085,
+"end": 198.785,
+"nota": 67,
+"novaLinha": false
+},
+{
+"text": "a",
+"start": 198.785,
+"end": 199.285,
+"nota": 65,
+"novaLinha": false
+},
+{
+"text": "brilhar",
+"start": 199.285,
+"end": 200.125,
+"nota": 64,
+"novaLinha": false
+},
+{
+"text": "Lumi",
+"start": 201.925,
+"end": 202.525,
+"nota": 67,
+"novaLinha": true
+},
+{
+"text": "e",
+"start": 202.525,
+"end": 203.205,
+"nota": 67,
+"novaLinha": false
+},
+{
+"text": "Bubu",
+"start": 203.205,
+"end": 203.817,
+"nota": 69,
+"novaLinha": false
+},
+{
+"text": "vão",
+"start": 203.885,
+"end": 204.185,
+"nota": 71,
+"novaLinha": false
+},
+{
+"text": "juntos",
+"start": 204.185,
+"end": 205.425,
+"nota": 72,
+"novaLinha": false
+},
+{
+"text": "Pula",
+"start": 207.065,
+"end": 207.385,
+"nota": 72,
+"novaLinha": true
+},
+{
+"text": "pula",
+"start": 207.665,
+"end": 207.885,
+"nota": 71,
+"novaLinha": false
+},
+{
+"text": "e",
+"start": 207.885,
+"end": 208.165,
+"nota": 69,
+"novaLinha": false
+},
+{
+"text": "vem",
+"start": 208.165,
+"end": 208.465,
+"nota": 67,
+"novaLinha": false
+},
+{
+"text": "cantar",
+"start": 210.205,
+"end": 210.505,
+"nota": 67,
+"novaLinha": false
+},
+{
+"text": "Cada",
+"start": 210.805,
+"end": 212.065,
+"nota": 65,
+"novaLinha": true
+},
+{
+"text": "amigo",
+"start": 212.065,
+"end": 212.665,
+"nota": 67,
+"novaLinha": false
+},
+{
+"text": "tem",
+"start": 212.665,
+"end": 213.285,
+"nota": 69,
+"novaLinha": false
+},
+{
+"text": "seu",
+"start": 213.285,
+"end": 213.725,
+"nota": 67,
+"novaLinha": false
+},
+{
+"text": "jeito",
+"start": 214.905,
+"end": 215.205,
+"nota": 65,
+"novaLinha": false
+},
+{
+"text": "Todo",
+"start": 215.505,
+"end": 216.865,
+"nota": 64,
+"novaLinha": true
+},
+{
+"text": "mundo",
+"start": 216.865,
+"end": 217.485,
+"nota": 62,
+"novaLinha": false
+},
+{
+"text": "vai",
+"start": 217.485,
+"end": 218.045,
+"nota": 62,
+"novaLinha": false
+},
+{
+"text": "ajudar",
+"start": 218.045,
+"end": 218.725,
+"nota": 60,
+"novaLinha": false
+}
+]
+},
+{
+"id": "floresta",
+"de": 223.64458049886622,
+"ate": 237.20485260770974,
+"falas": [
+{
+"quem": "N",
+"texto": "Na floresta, eles encontraram o bloco azul, pertinho de uma poça.",
+"de": 224.345,
+"ate": 228.527,
+"palavras": [
+{
+"text": "Na",
+"start": 224.395,
+"end": 224.59
+},
+{
+"text": "floresta",
+"start": 224.603,
+"end": 225.202
+},
+{
+"text": "eles",
+"start": 225.293,
+"end": 225.449
+},
+{
+"text": "encontraram",
+"start": 225.462,
+"end": 226.178
+},
+{
+"text": "o",
+"start": 226.191,
+"end": 226.244
+},
+{
+"text": "bloco",
+"start": 226.257,
+"end": 226.569
+},
+{
+"text": "azul",
+"start": 226.582,
+"end": 226.947
+},
+{
+"text": "pertinho",
+"start": 227.012,
+"end": 227.533
+},
+{
+"text": "de",
+"start": 227.546,
+"end": 227.637
+},
+{
+"text": "uma",
+"start": 227.65,
+"end": 227.819
+},
+{
+"text": "poça",
+"start": 227.832,
+"end": 228.327
+}
+]
+},
+{
+"quem": "L",
+"texto": "Achamos o azul! Agora já são quatro blocos!",
+"de": 229.077,
+"ate": 232.764,
+"palavras": [
+{
+"text": "Achamos",
+"start": 229.127,
+"end": 229.664
+},
+{
+"text": "o",
+"start": 229.664,
+"end": 229.789
+},
+{
+"text": "azul",
+"start": 229.789,
+"end": 230.289
+},
+{
+"text": "Agora",
+"start": 230.639,
+"end": 231.189
+},
+{
+"text": "já",
+"start": 231.189,
+"end": 231.314
+},
+{
+"text": "são",
+"start": 231.314,
+"end": 231.577
+},
+{
+"text": "quatro",
+"start": 231.577,
+"end": 232.014
+},
+{
+"text": "blocos",
+"start": 232.014,
+"end": 232.564
+}
+]
+},
+{
+"quem": "B",
+"texto": "Só falta o roxo! Onde ele está?",
+"de": 233.184,
+"ate": 236.185,
+"palavras": [
+{
+"text": "Só",
+"start": 233.234,
+"end": 233.487
+},
+{
+"text": "falta",
+"start": 233.499,
+"end": 233.859
+},
+{
+"text": "o",
+"start": 233.871,
+"end": 233.919
+},
+{
+"text": "roxo",
+"start": 233.931,
+"end": 234.328
+},
+{
+"text": "Onde",
+"start": 235.156,
+"end": 235.492
+},
+{
+"text": "ele",
+"start": 235.504,
+"end": 235.612
+},
+{
+"text": "está",
+"start": 235.624,
+"end": 235.985
+}
+]
+}
+]
+},
+{
+"id": "arvore",
+"de": 237.20485260770974,
+"ate": 285.7352380952381,
+"falas": [
+{
+"quem": "N",
+"texto": "O último bloco estava bem no alto da árvore mais velha da floresta.",
+"de": 237.905,
+"ate": 242.061,
+"palavras": [
+{
+"text": "O",
+"start": 237.955,
+"end": 238.046
+},
+{
+"text": "último",
+"start": 238.059,
+"end": 238.437
+},
+{
+"text": "bloco",
+"start": 238.45,
+"end": 238.84
+},
+{
+"text": "estava",
+"start": 238.853,
+"end": 239.205
+},
+{
+"text": "bem",
+"start": 239.218,
+"end": 239.465
+},
+{
+"text": "no",
+"start": 239.478,
+"end": 239.622
+},
+{
+"text": "alto",
+"start": 239.635,
+"end": 239.921
+},
+{
+"text": "da",
+"start": 239.934,
+"end": 240.025
+},
+{
+"text": "árvore",
+"start": 240.038,
+"end": 240.507
+},
+{
+"text": "mais",
+"start": 240.52,
+"end": 240.832
+},
+{
+"text": "velha",
+"start": 240.845,
+"end": 241.106
+},
+{
+"text": "da",
+"start": 241.119,
+"end": 241.236
+},
+{
+"text": "floresta",
+"start": 241.249,
+"end": 241.861
+}
+]
+},
+{
+"quem": "L",
+"texto": "Já sei! Eu vou construir uma escada!",
+"de": 242.611,
+"ate": 245.474,
+"palavras": [
+{
+"text": "Já",
+"start": 242.661,
+"end": 242.886
+},
+{
+"text": "sei",
+"start": 242.886,
+"end": 243.336
+},
+{
+"text": "Eu",
+"start": 243.686,
+"end": 243.849
+},
+{
+"text": "vou",
+"start": 243.849,
+"end": 243.986
+},
+{
+"text": "construir",
+"start": 243.986,
+"end": 244.599
+},
+{
+"text": "uma",
+"start": 244.599,
+"end": 244.749
+},
+{
+"text": "escada",
+"start": 244.749,
+"end": 245.274
+}
+]
+},
+{
+"quem": "N",
+"texto": "Lumi empilhou um bloco, dois blocos, três blocos. Mas não chegava nem perto.",
+"de": 245.894,
+"ate": 251.146,
+"palavras": [
+{
+"text": "Lumi",
+"start": 245.944,
+"end": 246.191
+},
+{
+"text": "empilhou",
+"start": 246.204,
+"end": 246.595
+},
+{
+"text": "um",
+"start": 246.608,
+"end": 246.686
+},
+{
+"text": "bloco",
+"start": 246.699,
+"end": 247.129
+},
+{
+"text": "dois",
+"start": 247.194,
+"end": 247.48
+},
+{
+"text": "blocos",
+"start": 247.493,
+"end": 247.988
+},
+{
+"text": "três",
+"start": 248.222,
+"end": 248.535
+},
+{
+"text": "blocos",
+"start": 248.548,
+"end": 249.134
+},
+{
+"text": "Mas",
+"start": 249.409,
+"end": 249.631
+},
+{
+"text": "não",
+"start": 249.644,
+"end": 249.8
+},
+{
+"text": "chegava",
+"start": 249.813,
+"end": 250.269
+},
+{
+"text": "nem",
+"start": 250.282,
+"end": 250.464
+},
+{
+"text": "perto",
+"start": 250.477,
+"end": 250.946
+}
+]
+},
+{
+"quem": "L",
+"texto": "É muito alto. Eu não consigo.",
+"de": 251.696,
+"ate": 254.246,
+"palavras": [
+{
+"text": "É",
+"start": 251.746,
+"end": 251.858
+},
+{
+"text": "muito",
+"start": 251.858,
+"end": 252.283
+},
+{
+"text": "alto",
+"start": 252.283,
+"end": 252.658
+},
+{
+"text": "Eu",
+"start": 252.996,
+"end": 253.196
+},
+{
+"text": "não",
+"start": 253.196,
+"end": 253.383
+},
+{
+"text": "consigo",
+"start": 253.383,
+"end": 254.046
+}
+]
+},
+{
+"quem": "N",
+"texto": "Bubu olhou para cima. O coração dele batia forte.",
+"de": 254.666,
+"ate": 258.303,
+"palavras": [
+{
+"text": "Bubu",
+"start": 254.716,
+"end": 255.08
+},
+{
+"text": "olhou",
+"start": 255.093,
+"end": 255.367
+},
+{
+"text": "para",
+"start": 255.38,
+"end": 255.575
+},
+{
+"text": "cima",
+"start": 255.588,
+"end": 256.018
+},
+{
+"text": "O",
+"start": 256.293,
+"end": 256.371
+},
+{
+"text": "coração",
+"start": 256.384,
+"end": 256.84
+},
+{
+"text": "dele",
+"start": 256.853,
+"end": 257.101
+},
+{
+"text": "batia",
+"start": 257.114,
+"end": 257.53
+},
+{
+"text": "forte",
+"start": 257.543,
+"end": 258.103
+}
+]
+},
+{
+"quem": "B",
+"texto": "Lumi... E se eu pular?",
+"de": 258.853,
+"ate": 261.169,
+"palavras": [
+{
+"text": "Lumi",
+"start": 258.903,
+"end": 259.384
+},
+{
+"text": "E",
+"start": 260.211,
+"end": 260.332
+},
+{
+"text": "se",
+"start": 260.344,
+"end": 260.464
+},
+{
+"text": "eu",
+"start": 260.476,
+"end": 260.584
+},
+{
+"text": "pular",
+"start": 260.596,
+"end": 260.969
+}
+]
+},
+{
+"quem": "L",
+"texto": "Pula, Bubu! Pula bem alto! Você consegue!",
+"de": 261.589,
+"ate": 265.664,
+"palavras": [
+{
+"text": "Pula",
+"start": 261.639,
+"end": 262.076
+},
+{
+"text": "Bubu",
+"start": 262.239,
+"end": 262.839
+},
+{
+"text": "Pula",
+"start": 263.201,
+"end": 263.451
+},
+{
+"text": "bem",
+"start": 263.451,
+"end": 263.739
+},
+{
+"text": "alto",
+"start": 263.739,
+"end": 264.151
+},
+{
+"text": "Você",
+"start": 264.501,
+"end": 264.814
+},
+{
+"text": "consegue",
+"start": 264.814,
+"end": 265.464
+}
+]
+},
+{
+"quem": "N",
+"texto": "Vamos ajudar? Contem comigo! Um. Dois. Três. E... pula!",
+"de": 266.084,
+"ate": 271.622,
+"palavras": [
+{
+"text": "Vamos",
+"start": 266.134,
+"end": 266.446
+},
+{
+"text": "ajudar",
+"start": 266.459,
+"end": 267.071
+},
+{
+"text": "Contem",
+"start": 267.36,
+"end": 267.724
+},
+{
+"text": "comigo",
+"start": 267.737,
+"end": 268.284
+},
+{
+"text": "Um",
+"start": 268.558,
+"end": 268.948
+},
+{
+"text": "Dois",
+"start": 269.235,
+"end": 269.808
+},
+{
+"text": "Três",
+"start": 270.081,
+"end": 270.563
+},
+{
+"text": "E",
+"start": 270.836,
+"end": 270.953
+},
+{
+"text": "pula",
+"start": 270.993,
+"end": 271.422
+}
+]
+},
+{
+"quem": "N",
+"texto": "Bubu subiu, subiu, subiu, e pegou o bloco roxo no ar!",
+"de": 272.172,
+"ate": 275.977,
+"palavras": [
+{
+"text": "Bubu",
+"start": 272.222,
+"end": 272.548
+},
+{
+"text": "subiu",
+"start": 272.561,
+"end": 273.003
+},
+{
+"text": "subiu",
+"start": 273.056,
+"end": 273.524
+},
+{
+"text": "subiu",
+"start": 273.55,
+"end": 274.058
+},
+{
+"text": "e",
+"start": 274.201,
+"end": 274.267
+},
+{
+"text": "pegou",
+"start": 274.28,
+"end": 274.605
+},
+{
+"text": "o",
+"start": 274.618,
+"end": 274.67
+},
+{
+"text": "bloco",
+"start": 274.683,
+"end": 275.061
+},
+{
+"text": "roxo",
+"start": 275.074,
+"end": 275.399
+},
+{
+"text": "no",
+"start": 275.412,
+"end": 275.556
+},
+{
+"text": "ar",
+"start": 275.569,
+"end": 275.777
+}
+]
+},
+{
+"quem": "B",
+"texto": "Eu consegui! E não quebrei nada! Croac!",
+"de": 276.527,
+"ate": 280.958,
+"palavras": [
+{
+"text": "Eu",
+"start": 276.577,
+"end": 276.793
+},
+{
+"text": "consegui",
+"start": 276.805,
+"end": 277.418
+},
+{
+"text": "E",
+"start": 278.246,
+"end": 278.366
+},
+{
+"text": "não",
+"start": 278.378,
+"end": 278.57
+},
+{
+"text": "quebrei",
+"start": 278.582,
+"end": 278.943
+},
+{
+"text": "nada",
+"start": 278.955,
+"end": 279.364
+},
+{
+"text": "Croac",
+"start": 280.193,
+"end": 280.758
+}
+]
+},
+{
+"quem": "L",
+"texto": "Viu só? O seu pulo é o melhor pulo do mundo!",
+"de": 281.378,
+"ate": 284.715,
+"palavras": [
+{
+"text": "Viu",
+"start": 281.428,
+"end": 281.653
+},
+{
+"text": "só",
+"start": 281.653,
+"end": 282.04
+},
+{
+"text": "O",
+"start": 282.39,
+"end": 282.465
+},
+{
+"text": "seu",
+"start": 282.465,
+"end": 282.715
+},
+{
+"text": "pulo",
+"start": 282.715,
+"end": 283.103
+},
+{
+"text": "é",
+"start": 283.103,
+"end": 283.19
+},
+{
+"text": "o",
+"start": 283.19,
+"end": 283.228
+},
+{
+"text": "melhor",
+"start": 283.228,
+"end": 283.715
+},
+{
+"text": "pulo",
+"start": 283.715,
+"end": 284.015
+},
+{
+"text": "do",
+"start": 284.015,
+"end": 284.115
+},
+{
+"text": "mundo",
+"start": 284.115,
+"end": 284.515
+}
+]
+}
+]
+},
+{
+"id": "topo",
+"de": 285.7352380952381,
+"ate": 333.8716326530612,
+"falas": [
+{
+"quem": "N",
+"texto": "Agora, era só subir o morro, e colocar as cores de volta, uma por uma.",
+"de": 286.435,
+"ate": 291.034,
+"palavras": [
+{
+"text": "Agora",
+"start": 286.485,
+"end": 286.993
+},
+{
+"text": "era",
+"start": 287.097,
+"end": 287.293
+},
+{
+"text": "só",
+"start": 287.306,
+"end": 287.514
+},
+{
+"text": "subir",
+"start": 287.527,
+"end": 287.891
+},
+{
+"text": "o",
+"start": 287.905,
+"end": 287.944
+},
+{
+"text": "morro",
+"start": 287.957,
+"end": 288.386
+},
+{
+"text": "e",
+"start": 288.438,
+"end": 288.49
+},
+{
+"text": "colocar",
+"start": 288.503,
+"end": 288.933
+},
+{
+"text": "as",
+"start": 288.946,
+"end": 289.076
+},
+{
+"text": "cores",
+"start": 289.089,
+"end": 289.389
+},
+{
+"text": "de",
+"start": 289.402,
+"end": 289.506
+},
+{
+"text": "volta",
+"start": 289.519,
+"end": 289.988
+},
+{
+"text": "uma",
+"start": 290.131,
+"end": 290.339
+},
+{
+"text": "por",
+"start": 290.352,
+"end": 290.535
+},
+{
+"text": "uma",
+"start": 290.548,
+"end": 290.834
+}
+]
+},
+{
+"quem": "L",
+"texto": "Vermelho!",
+"de": 291.584,
+"ate": 292.547,
+"palavras": [
+{
+"text": "Vermelho",
+"start": 291.634,
+"end": 292.347
+}
+]
+},
+{
+"quem": "B",
+"texto": "Amarelo!",
+"de": 292.967,
+"ate": 293.854,
+"palavras": [
+{
+"text": "Amarelo",
+"start": 293.017,
+"end": 293.654
+}
+]
+},
+{
+"quem": "L",
+"texto": "Verde!",
+"de": 294.274,
+"ate": 295.174,
+"palavras": [
+{
+"text": "Verde",
+"start": 294.324,
+"end": 294.974
+}
+]
+},
+{
+"quem": "B",
+"texto": "Azul!",
+"de": 295.594,
+"ate": 296.421,
+"palavras": [
+{
+"text": "Azul",
+"start": 295.644,
+"end": 296.221
+}
+]
+},
+{
+"quem": "N",
+"texto": "Mas o último lugar era o mais alto de todos. Os blocos não chegavam lá.",
+"de": 296.841,
+"ate": 301.611,
+"palavras": [
+{
+"text": "Mas",
+"start": 296.891,
+"end": 297.073
+},
+{
+"text": "o",
+"start": 297.086,
+"end": 297.242
+},
+{
+"text": "último",
+"start": 297.255,
+"end": 297.594
+},
+{
+"text": "lugar",
+"start": 297.607,
+"end": 297.971
+},
+{
+"text": "era",
+"start": 297.984,
+"end": 298.141
+},
+{
+"text": "o",
+"start": 298.154,
+"end": 298.193
+},
+{
+"text": "mais",
+"start": 298.206,
+"end": 298.414
+},
+{
+"text": "alto",
+"start": 298.427,
+"end": 298.805
+},
+{
+"text": "de",
+"start": 298.818,
+"end": 298.961
+},
+{
+"text": "todos",
+"start": 298.974,
+"end": 299.508
+},
+{
+"text": "Os",
+"start": 299.783,
+"end": 299.966
+},
+{
+"text": "blocos",
+"start": 299.979,
+"end": 300.434
+},
+{
+"text": "não",
+"start": 300.447,
+"end": 300.617
+},
+{
+"text": "chegavam",
+"start": 300.63,
+"end": 301.151
+},
+{
+"text": "lá",
+"start": 301.164,
+"end": 301.411
+}
+]
+},
+{
+"quem": "L",
+"texto": "Agora é com você, Bubu! Sobe aqui na torre!",
+"de": 302.161,
+"ate": 305.698,
+"palavras": [
+{
+"text": "Agora",
+"start": 302.211,
+"end": 302.623
+},
+{
+"text": "é",
+"start": 302.623,
+"end": 302.673
+},
+{
+"text": "com",
+"start": 302.673,
+"end": 302.848
+},
+{
+"text": "você",
+"start": 302.848,
+"end": 303.248
+},
+{
+"text": "Bubu",
+"start": 303.486,
+"end": 303.986
+},
+{
+"text": "Sobe",
+"start": 304.336,
+"end": 304.723
+},
+{
+"text": "aqui",
+"start": 304.723,
+"end": 304.961
+},
+{
+"text": "na",
+"start": 304.961,
+"end": 305.123
+},
+{
+"text": "torre",
+"start": 305.123,
+"end": 305.498
+}
+]
+},
+{
+"quem": "N",
+"texto": "Vamos contar de novo? Um. Dois. Três!",
+"de": 306.118,
+"ate": 310.029,
+"palavras": [
+{
+"text": "Vamos",
+"start": 306.168,
+"end": 306.507
+},
+{
+"text": "contar",
+"start": 306.52,
+"end": 306.911
+},
+{
+"text": "de",
+"start": 306.924,
+"end": 307.054
+},
+{
+"text": "novo",
+"start": 307.067,
+"end": 307.549
+},
+{
+"text": "Um",
+"start": 307.824,
+"end": 308.215
+},
+{
+"text": "Dois",
+"start": 308.501,
+"end": 309.074
+},
+{
+"text": "Três",
+"start": 309.348,
+"end": 309.829
+}
+]
+},
+{
+"quem": "B",
+"texto": "Puuuula!",
+"de": 310.579,
+"ate": 311.454,
+"palavras": [
+{
+"text": "Puuuula",
+"start": 310.629,
+"end": 311.254
+}
+]
+},
+{
+"quem": "N",
+"texto": "E ele subiu, subiu, mais alto do que nunca!",
+"de": 311.874,
+"ate": 314.729,
+"palavras": [
+{
+"text": "E",
+"start": 311.924,
+"end": 312.068
+},
+{
+"text": "ele",
+"start": 312.081,
+"end": 312.237
+},
+{
+"text": "subiu",
+"start": 312.25,
+"end": 312.693
+},
+{
+"text": "subiu",
+"start": 312.732,
+"end": 313.213
+},
+{
+"text": "mais",
+"start": 313.253,
+"end": 313.448
+},
+{
+"text": "alto",
+"start": 313.461,
+"end": 313.799
+},
+{
+"text": "do",
+"start": 313.812,
+"end": 313.917
+},
+{
+"text": "que",
+"start": 313.93,
+"end": 314.047
+},
+{
+"text": "nunca",
+"start": 314.06,
+"end": 314.529
+}
+]
+},
+{
+"quem": "N",
+"texto": "E o arco-íris acendeu inteirinho!",
+"de": 315.279,
+"ate": 317.482,
+"palavras": [
+{
+"text": "E",
+"start": 315.329,
+"end": 315.433
+},
+{
+"text": "o",
+"start": 315.446,
+"end": 315.511
+},
+{
+"text": "arco-íris",
+"start": 315.524,
+"end": 316.084
+},
+{
+"text": "acendeu",
+"start": 316.097,
+"end": 316.631
+},
+{
+"text": "inteirinho",
+"start": 316.644,
+"end": 317.282
+}
+]
+},
+{
+"quem": "L",
+"texto": "Conseguimos! Nós conseguimos!",
+"de": 318.032,
+"ate": 320.894,
+"palavras": [
+{
+"text": "Conseguimos",
+"start": 318.082,
+"end": 319.107
+},
+{
+"text": "Nós",
+"start": 319.457,
+"end": 319.769
+},
+{
+"text": "conseguimos",
+"start": 319.769,
+"end": 320.694
+}
+]
+},
+{
+"quem": "N",
+"texto": "Naquele dia, Bubu aprendeu uma coisa muito importante.",
+"de": 321.314,
+"ate": 324.793,
+"palavras": [
+{
+"text": "Naquele",
+"start": 321.364,
+"end": 321.781
+},
+{
+"text": "dia",
+"start": 321.794,
+"end": 322.172
+},
+{
+"text": "Bubu",
+"start": 322.211,
+"end": 322.562
+},
+{
+"text": "aprendeu",
+"start": 322.575,
+"end": 322.992
+},
+{
+"text": "uma",
+"start": 323.005,
+"end": 323.174
+},
+{
+"text": "coisa",
+"start": 323.187,
+"end": 323.526
+},
+{
+"text": "muito",
+"start": 323.539,
+"end": 323.864
+},
+{
+"text": "importante",
+"start": 323.877,
+"end": 324.593
+}
+]
+},
+{
+"quem": "N",
+"texto": "O jeito que é só seu pode ser exatamente o que o mundo está precisando.",
+"de": 325.343,
+"ate": 329.304,
+"palavras": [
+{
+"text": "O",
+"start": 325.393,
+"end": 325.498
+},
+{
+"text": "jeito",
+"start": 325.511,
+"end": 325.875
+},
+{
+"text": "que",
+"start": 325.888,
+"end": 325.966
+},
+{
+"text": "é",
+"start": 325.979,
+"end": 326.031
+},
+{
+"text": "só",
+"start": 326.044,
+"end": 326.24
+},
+{
+"text": "seu",
+"start": 326.253,
+"end": 326.422
+},
+{
+"text": "pode",
+"start": 326.435,
+"end": 326.709
+},
+{
+"text": "ser",
+"start": 326.722,
+"end": 326.891
+},
+{
+"text": "exatamente",
+"start": 326.904,
+"end": 327.62
+},
+{
+"text": "o",
+"start": 327.633,
+"end": 327.672
+},
+{
+"text": "que",
+"start": 327.685,
+"end": 327.789
+},
+{
+"text": "o",
+"start": 327.802,
+"end": 327.854
+},
+{
+"text": "mundo",
+"start": 327.867,
+"end": 328.167
+},
+{
+"text": "está",
+"start": 328.18,
+"end": 328.375
+},
+{
+"text": "precisando",
+"start": 328.388,
+"end": 329.104
+}
+]
+},
+{
+"quem": "N",
+"texto": "E cada amigo que chega deixa o time mais forte.",
+"de": 329.854,
+"ate": 332.722,
+"palavras": [
+{
+"text": "E",
+"start": 329.904,
+"end": 330.009
+},
+{
+"text": "cada",
+"start": 330.022,
+"end": 330.282
+},
+{
+"text": "amigo",
+"start": 330.295,
+"end": 330.634
+},
+{
+"text": "que",
+"start": 330.647,
+"end": 330.738
+},
+{
+"text": "chega",
+"start": 330.751,
+"end": 331.102
+},
+{
+"text": "deixa",
+"start": 331.115,
+"end": 331.428
+},
+{
+"text": "o",
+"start": 331.441,
+"end": 331.48
+},
+{
+"text": "time",
+"start": 331.493,
+"end": 331.753
+},
+{
+"text": "mais",
+"start": 331.766,
+"end": 331.988
+},
+{
+"text": "forte",
+"start": 332.001,
+"end": 332.522
+}
+]
+}
+]
+},
+{
+"id": "musica_cores",
+"de": 333.8716326530612,
+"ate": 381.8716326530612,
+"musica": "cores",
+"abre": 4.8,
+"periodo": 0.6000000000000001,
+"fase": 0.16,
+"palavras": [
+{
+"text": "Vermelho",
+"start": 338.672,
+"end": 340.072,
+"nota": 60,
+"novaLinha": true
+},
+{
+"text": "é",
+"start": 340.072,
+"end": 340.292,
+"nota": 64,
+"novaLinha": false
+},
+{
+"text": "a",
+"start": 340.292,
+"end": 340.49,
+"nota": 65,
+"novaLinha": false
+},
+{
+"text": "maçã",
+"start": 340.512,
+"end": 341.992,
+"nota": 67,
+"novaLinha": false
+},
+{
+"text": "Amarelo",
+"start": 344.412,
+"end": 345.012,
+"nota": 62,
+"novaLinha": true
+},
+{
+"text": "é",
+"start": 345.012,
+"end": 346.092,
+"nota": 65,
+"novaLinha": false
+},
+{
+"text": "o",
+"start": 346.092,
+"end": 346.432,
+"nota": 67,
+"novaLinha": false
+},
+{
+"text": "sol",
+"start": 346.432,
+"end": 347.132,
+"nota": 69,
+"novaLinha": false
+},
+{
+"text": "Verde",
+"start": 348.912,
+"end": 349.512,
+"nota": 64,
+"novaLinha": true
+},
+{
+"text": "é",
+"start": 349.512,
+"end": 350.572,
+"nota": 67,
+"novaLinha": false
+},
+{
+"text": "a",
+"start": 350.572,
+"end": 350.872,
+"nota": 69,
+"novaLinha": false
+},
+{
+"text": "folhinha",
+"start": 350.872,
+"end": 352.132,
+"nota": 72,
+"novaLinha": false
+},
+{
+"text": "Azul",
+"start": 353.872,
+"end": 354.472,
+"nota": 72,
+"novaLinha": true
+},
+{
+"text": "é",
+"start": 354.472,
+"end": 355.512,
+"nota": 71,
+"novaLinha": false
+},
+{
+"text": "o",
+"start": 355.512,
+"end": 355.972,
+"nota": 69,
+"novaLinha": false
+},
+{
+"text": "mar",
+"start": 357.625,
+"end": 357.925,
+"nota": 67,
+"novaLinha": false
+},
+{
+"text": "Roxo",
+"start": 358.225,
+"end": 359.125,
+"nota": 69,
+"novaLinha": true
+},
+{
+"text": "é",
+"start": 359.352,
+"end": 360.312,
+"nota": 67,
+"novaLinha": false
+},
+{
+"text": "a",
+"start": 360.312,
+"end": 360.992,
+"nota": 65,
+"novaLinha": false
+},
+{
+"text": "uva",
+"start": 360.992,
+"end": 361.872,
+"nota": 64,
+"novaLinha": false
+},
+{
+"text": "Cinco",
+"start": 361.872,
+"end": 363.112,
+"nota": 65,
+"novaLinha": true
+},
+{
+"text": "cores",
+"start": 363.112,
+"end": 364.152,
+"nota": 67,
+"novaLinha": false
+},
+{
+"text": "vão",
+"start": 364.152,
+"end": 364.912,
+"nota": 69,
+"novaLinha": false
+},
+{
+"text": "cantar",
+"start": 365.912,
+"end": 366.512,
+"nota": 67,
+"novaLinha": false
+},
+{
+"text": "Junta",
+"start": 366.512,
+"end": 368.012,
+"nota": 64,
+"novaLinha": true
+},
+{
+"text": "todas",
+"start": 368.012,
+"end": 368.952,
+"nota": 65,
+"novaLinha": false
+},
+{
+"text": "num",
+"start": 368.952,
+"end": 369.798,
+"nota": 67,
+"novaLinha": false
+},
+{
+"text": "abraço",
+"start": 370.952,
+"end": 371.552,
+"nota": 69,
+"novaLinha": false
+},
+{
+"text": "E",
+"start": 372.572,
+"end": 373.172,
+"nota": 67,
+"novaLinha": true
+},
+{
+"text": "o",
+"start": 373.172,
+"end": 373.352,
+"nota": 65,
+"novaLinha": false
+},
+{
+"text": "céu",
+"start": 373.352,
+"end": 373.852,
+"nota": 62,
+"novaLinha": false
+},
+{
+"text": "vai",
+"start": 373.852,
+"end": 374.552,
+"nota": 62,
+"novaLinha": false
+},
+{
+"text": "brilhar",
+"start": 374.552,
+"end": 375.732,
+"nota": 60,
+"novaLinha": false
+}
+]
+},
+{
+"id": "tchau",
+"de": 382.17163265306124,
+"ate": 390.90587301587306,
+"falas": [
+{
+"quem": "L",
+"texto": "Tchau! Até a próxima historinha!",
+"de": 382.872,
+"ate": 385.372,
+"palavras": [
+{
+"text": "Tchau",
+"start": 382.922,
+"end": 383.259
+},
+{
+"text": "Até",
+"start": 383.597,
+"end": 383.934
+},
+{
+"text": "a",
+"start": 383.934,
+"end": 383.997
+},
+{
+"text": "próxima",
+"start": 383.997,
+"end": 384.534
+},
+{
+"text": "historinha",
+"start": 384.534,
+"end": 385.172
+}
+]
+},
+{
+"quem": "B",
+"texto": "Croac! E, na próxima, tem mais um amigo novo!",
+"de": 385.792,
+"ate": 389.886,
+"palavras": [
+{
+"text": "Croac",
+"start": 385.842,
+"end": 386.407
+},
+{
+"text": "E",
+"start": 387.234,
+"end": 387.438
+},
+{
+"text": "na",
+"start": 387.583,
+"end": 387.739
+},
+{
+"text": "próxima",
+"start": 387.751,
+"end": 388.22
+},
+{
+"text": "tem",
+"start": 388.4,
+"end": 388.544
+},
+{
+"text": "mais",
+"start": 388.556,
+"end": 388.772
+},
+{
+"text": "um",
+"start": 388.784,
+"end": 388.965
+},
+{
+"text": "amigo",
+"start": 388.977,
+"end": 389.289
+},
+{
+"text": "novo",
+"start": 389.301,
+"end": 389.686
+}
+]
+}
+]
+}
+]
+}

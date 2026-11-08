@@ -1,0 +1,252 @@
+{
+"palavras": [
+{
+"text": "Um",
+"start": 9.16,
+"end": 10.5,
+"nota": 60,
+"ouvida": true
+},
+{
+"text": "vagalume",
+"start": 10.5,
+"end": 11.84,
+"nota": 64,
+"ouvida": true
+},
+{
+"text": "acendeu",
+"start": 11.84,
+"end": 12.08,
+"nota": 67,
+"ouvida": true
+},
+{
+"text": "Dois",
+"start": 12.08,
+"end": 12.18,
+"nota": 62,
+"ouvida": false
+},
+{
+"text": "vagalumes",
+"start": 12.14,
+"end": 12.302,
+"nota": 65,
+"ouvida": false
+},
+{
+"text": "acenderam",
+"start": 12.32,
+"end": 12.536,
+"nota": 69,
+"ouvida": false
+},
+{
+"text": "Três",
+"start": 12.56,
+"end": 15.08,
+"nota": 64,
+"ouvida": true
+},
+{
+"text": "vagalumes",
+"start": 15.08,
+"end": 16.26,
+"nota": 67,
+"ouvida": true
+},
+{
+"text": "na",
+"start": 16.26,
+"end": 16.46,
+"nota": 72,
+"ouvida": true
+},
+{
+"text": "escuridão",
+"start": 16.46,
+"end": 17.8,
+"nota": 71,
+"ouvida": true
+},
+{
+"text": "Quatro",
+"start": 18.65,
+"end": 19.32,
+"nota": 69,
+"ouvida": true
+},
+{
+"text": "cinco",
+"start": 19.44,
+"end": 19.88,
+"nota": 67,
+"ouvida": true
+},
+{
+"text": "pisca",
+"start": 19.88,
+"end": 20.58,
+"nota": 65,
+"ouvida": true
+},
+{
+"text": "pisca",
+"start": 20.66,
+"end": 21.2,
+"nota": 62,
+"ouvida": true
+},
+{
+"text": "não",
+"start": 21.26,
+"end": 21.46,
+"nota": 64,
+"ouvida": true
+},
+{
+"text": "tem",
+"start": 21.46,
+"end": 21.74,
+"nota": 62,
+"ouvida": true
+},
+{
+"text": "medo",
+"start": 21.74,
+"end": 22.38,
+"nota": 60,
+"ouvida": true
+},
+{
+"text": "Um",
+"start": 22.38,
+"end": 24.74,
+"nota": 60,
+"ouvida": true
+},
+{
+"text": "passinho",
+"start": 24.74,
+"end": 25.8,
+"nota": 64,
+"ouvida": true
+},
+{
+"text": "de",
+"start": 25.8,
+"end": 26.06,
+"nota": 65,
+"ouvida": true
+},
+{
+"text": "cada",
+"start": 26.06,
+"end": 26.54,
+"nota": 67,
+"ouvida": true
+},
+{
+"text": "vez",
+"start": 26.54,
+"end": 27.52,
+"nota": 69,
+"ouvida": true
+},
+{
+"text": "Dois",
+"start": 28.52,
+"end": 29.62,
+"nota": 62,
+"ouvida": true
+},
+{
+"text": "passinhos",
+"start": 29.62,
+"end": 30.8,
+"nota": 65,
+"ouvida": true
+},
+{
+"text": "já",
+"start": 30.8,
+"end": 31.16,
+"nota": 69,
+"ouvida": true
+},
+{
+"text": "são",
+"start": 31.16,
+"end": 31.54,
+"nota": 67,
+"ouvida": true
+},
+{
+"text": "três",
+"start": 31.54,
+"end": 32.52,
+"nota": 65,
+"ouvida": true
+},
+{
+"text": "Quem",
+"start": 32.52,
+"end": 33.82,
+"nota": 64,
+"ouvida": true
+},
+{
+"text": "tem",
+"start": 33.82,
+"end": 34.32,
+"nota": 65,
+"ouvida": true
+},
+{
+"text": "amigo",
+"start": 34.32,
+"end": 35.9,
+"nota": 67,
+"ouvida": true
+},
+{
+"text": "do",
+"start": 35.9,
+"end": 36.32,
+"nota": 69,
+"ouvida": true
+},
+{
+"text": "lado",
+"start": 36.32,
+"end": 37.36,
+"nota": 67,
+"ouvida": true
+},
+{
+"text": "nunca",
+"start": 37.36,
+"end": 39.8,
+"nota": 65,
+"ouvida": true
+},
+{
+"text": "está",
+"start": 39.8,
+"end": 40.22,
+"nota": 64,
+"ouvida": true
+},
+{
+"text": "sozinho",
+"start": 40.22,
+"end": 41.32,
+"nota": 60,
+"ouvida": true
+}
+],
+"periodo": 0.6000000000000001,
+"fase": 0.46,
+"duracao": 45.6
+}

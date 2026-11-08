@@ -1,0 +1,483 @@
+{
+"palavras": [
+{
+"text": "Uma",
+"start": 6.51,
+"end": 7.02,
+"nota": 60,
+"ouvida": true
+},
+{
+"text": "semente",
+"start": 7.02,
+"end": 7.52,
+"nota": 60,
+"ouvida": true
+},
+{
+"text": "plim",
+"start": 7.82,
+"end": 8.42,
+"nota": 60,
+"ouvida": true
+},
+{
+"text": "Cava",
+"start": 10.33,
+"end": 10.84,
+"nota": 60,
+"ouvida": true
+},
+{
+"text": "cava",
+"start": 11.1,
+"end": 11.52,
+"nota": 60,
+"ouvida": true
+},
+{
+"text": "cava",
+"start": 12.91,
+"end": 13.42,
+"nota": 60,
+"ouvida": true
+},
+{
+"text": "o",
+"start": 13.615,
+"end": 14.25,
+"nota": 60,
+"ouvida": false
+},
+{
+"text": "chão",
+"start": 14.32,
+"end": 14.74,
+"nota": 60,
+"ouvida": true
+},
+{
+"text": "Põe",
+"start": 14.74,
+"end": 15.34,
+"nota": 60,
+"ouvida": true
+},
+{
+"text": "a",
+"start": 15.34,
+"end": 15.46,
+"nota": 60,
+"ouvida": true
+},
+{
+"text": "semente",
+"start": 15.46,
+"end": 16.08,
+"nota": 60,
+"ouvida": true
+},
+{
+"text": "com",
+"start": 16.08,
+"end": 16.7,
+"nota": 60,
+"ouvida": true
+},
+{
+"text": "a",
+"start": 16.7,
+"end": 16.84,
+"nota": 60,
+"ouvida": true
+},
+{
+"text": "mão",
+"start": 16.84,
+"end": 17.36,
+"nota": 60,
+"ouvida": true
+},
+{
+"text": "Cobre",
+"start": 17.65,
+"end": 18.16,
+"nota": 60,
+"ouvida": true
+},
+{
+"text": "cobre",
+"start": 18.28,
+"end": 18.68,
+"nota": 60,
+"ouvida": true
+},
+{
+"text": "bem",
+"start": 18.7,
+"end": 19.08,
+"nota": 60,
+"ouvida": true
+},
+{
+"text": "quietinho",
+"start": 19.08,
+"end": 19.752,
+"nota": 60,
+"ouvida": true
+},
+{
+"text": "E",
+"start": 19.752,
+"end": 20.011,
+"nota": 60,
+"ouvida": false
+},
+{
+"text": "espera",
+"start": 20.04,
+"end": 21.24,
+"nota": 60,
+"ouvida": true
+},
+{
+"text": "um",
+"start": 21.24,
+"end": 21.6,
+"nota": 60,
+"ouvida": true
+},
+{
+"text": "pouquinho",
+"start": 21.6,
+"end": 22.34,
+"nota": 60,
+"ouvida": true
+},
+{
+"text": "Planta",
+"start": 23.29,
+"end": 23.8,
+"nota": 60,
+"ouvida": true
+},
+{
+"text": "rega",
+"start": 24.4,
+"end": 24.66,
+"nota": 60,
+"ouvida": true
+},
+{
+"text": "cresce",
+"start": 24.76,
+"end": 25.34,
+"nota": 60,
+"ouvida": true
+},
+{
+"text": "Sol",
+"start": 25.65,
+"end": 26.16,
+"nota": 60,
+"ouvida": true
+},
+{
+"text": "chuva",
+"start": 26.34,
+"end": 26.84,
+"nota": 60,
+"ouvida": true
+},
+{
+"text": "aparece",
+"start": 26.84,
+"end": 27.58,
+"nota": 60,
+"ouvida": true
+},
+{
+"text": "Planta",
+"start": 28.35,
+"end": 28.98,
+"nota": 60,
+"ouvida": true
+},
+{
+"text": "rega",
+"start": 29.3,
+"end": 29.86,
+"nota": 60,
+"ouvida": true
+},
+{
+"text": "cresce",
+"start": 29.9,
+"end": 30.58,
+"nota": 60,
+"ouvida": true
+},
+{
+"text": "Olha",
+"start": 30.58,
+"end": 30.94,
+"nota": 60,
+"ouvida": true
+},
+{
+"text": "a",
+"start": 30.94,
+"end": 31.24,
+"nota": 60,
+"ouvida": true
+},
+{
+"text": "plantinha",
+"start": 31.24,
+"end": 31.8,
+"nota": 60,
+"ouvida": true
+},
+{
+"text": "que",
+"start": 31.8,
+"end": 32.34,
+"nota": 60,
+"ouvida": true
+},
+{
+"text": "nasce",
+"start": 32.34,
+"end": 33.24,
+"nota": 60,
+"ouvida": true
+},
+{
+"text": "Uma",
+"start": 33.59,
+"end": 34.22,
+"nota": 60,
+"ouvida": true
+},
+{
+"text": "cenoura",
+"start": 34.22,
+"end": 34.76,
+"nota": 60,
+"ouvida": true
+},
+{
+"text": "laranjinha",
+"start": 34.76,
+"end": 35.8,
+"nota": 60,
+"ouvida": true
+},
+{
+"text": "Um",
+"start": 36.01,
+"end": 36.64,
+"nota": 60,
+"ouvida": true
+},
+{
+"text": "tomate",
+"start": 36.64,
+"end": 37.32,
+"nota": 60,
+"ouvida": true
+},
+{
+"text": "vermelhinho",
+"start": 37.32,
+"end": 38.46,
+"nota": 60,
+"ouvida": true
+},
+{
+"text": "Uma",
+"start": 38.69,
+"end": 39.32,
+"nota": 60,
+"ouvida": true
+},
+{
+"text": "alface",
+"start": 39.32,
+"end": 39.94,
+"nota": 60,
+"ouvida": true
+},
+{
+"text": "bem",
+"start": 39.94,
+"end": 40.2,
+"nota": 60,
+"ouvida": true
+},
+{
+"text": "verdinha",
+"start": 40.2,
+"end": 41.02,
+"nota": 60,
+"ouvida": true
+},
+{
+"text": "Tudo",
+"start": 41.02,
+"end": 41.58,
+"nota": 60,
+"ouvida": true
+},
+{
+"text": "cresce",
+"start": 41.58,
+"end": 42.2,
+"nota": 60,
+"ouvida": true
+},
+{
+"text": "devagarinho",
+"start": 42.2,
+"end": 43.6,
+"nota": 60,
+"ouvida": true
+},
+{
+"text": "Planta",
+"start": 43.6,
+"end": 44.44,
+"nota": 60,
+"ouvida": true
+},
+{
+"text": "rega",
+"start": 45.08,
+"end": 45.3,
+"nota": 60,
+"ouvida": true
+},
+{
+"text": "cresce",
+"start": 45.42,
+"end": 46.08,
+"nota": 60,
+"ouvida": true
+},
+{
+"text": "Sol",
+"start": 46.08,
+"end": 46.84,
+"nota": 60,
+"ouvida": true
+},
+{
+"text": "chuva",
+"start": 47.0,
+"end": 47.52,
+"nota": 60,
+"ouvida": true
+},
+{
+"text": "aparece",
+"start": 47.52,
+"end": 48.16,
+"nota": 60,
+"ouvida": true
+},
+{
+"text": "Planta",
+"start": 49.05,
+"end": 49.68,
+"nota": 60,
+"ouvida": true
+},
+{
+"text": "rega",
+"start": 50.36,
+"end": 50.58,
+"nota": 60,
+"ouvida": true
+},
+{
+"text": "cresce",
+"start": 50.6,
+"end": 51.26,
+"nota": 60,
+"ouvida": true
+},
+{
+"text": "Olha",
+"start": 51.26,
+"end": 51.68,
+"nota": 60,
+"ouvida": true
+},
+{
+"text": "a",
+"start": 51.68,
+"end": 51.98,
+"nota": 60,
+"ouvida": true
+},
+{
+"text": "plantinha",
+"start": 51.98,
+"end": 52.66,
+"nota": 60,
+"ouvida": true
+},
+{
+"text": "que",
+"start": 52.66,
+"end": 53.1,
+"nota": 60,
+"ouvida": true
+},
+{
+"text": "nasce",
+"start": 53.1,
+"end": 54.28,
+"nota": 60,
+"ouvida": true
+},
+{
+"text": "Cresce",
+"start": 63.06,
+"end": 63.16,
+"nota": 60,
+"ouvida": true
+},
+{
+"text": "cresce",
+"start": 63.3,
+"end": 63.78,
+"nota": 60,
+"ouvida": true
+},
+{
+"text": "cresce",
+"start": 63.8,
+"end": 64.5,
+"nota": 60,
+"ouvida": true
+},
+{
+"text": "bem",
+"start": 64.5,
+"end": 65.04,
+"nota": 60,
+"ouvida": true
+},
+{
+"text": "alto",
+"start": 65.04,
+"end": 65.62,
+"nota": 60,
+"ouvida": true
+}
+],
+"periodo": 0.6500000000000001,
+"fase": 0.04,
+"duracao": 75.04802721088436
+}

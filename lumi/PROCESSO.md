@@ -1,0 +1,133 @@
+# Lumi Bloquinhos: como fazer um episódio
+
+Canal infantil no YouTube (`UCNsf7THopI-HizZFYgaw4aQ`, conta no Chrome do usuário). Historinhas de 5 a 7 minutos,
+16:9, mundo de blocos original, com músicas para cantar e dançar. O projeto fica em `canal/lumi/` (repositório
+`Tanattos18/tik-tok_videos`). Comandos a partir da raiz do estúdio, salvo aviso; `LUMI=canal/lumi`.
+
+## 0. Regras de qualidade (07/11/2026)
+
+Adaptadas de um vídeo de referência sobre animação 3D com Claude, Three.js e Remotion. O que funciona lá não são os
+agentes em si, e sim **cada regra ter um dono e um arquivo próprio**. Aqui cada regra é um módulo do motor:
+
+| # | Regra | Como aplicar no Lumi | Onde fica |
+|---|---|---|---|
+| 1 | Forma: cabeça grande, formas arredondadas | Cabeça ~40% da altura, blocos arredondados | `src/turma/pessoa.ts`, `src/turma/visual3d.ts` |
+| 2 | Cenário cheio, luz suave, fundo desfocado | Nunca chão vazio; sol de lado; desfoque leve; névoa | `src/turma/visual3d.ts` |
+| 3 | Informação vira objeto | Todo número ou cor dito na narração aparece na cena, em 3D, no instante da palavra | `CONTAGEM` / objetos do episódio |
+| 4 | Muitas expressões | Trocar de expressão a cada fala, aproveitando a piscada | `src/turma/pessoa.ts` (expressões) |
+| 5 | Gesto termina antes da palavra | Gestos começam ~0,2 s antes da palavra que os pede | `gestos()` no tempo do episódio |
+| 6 | Câmera sempre viva | Plano novo a cada 2 a 3 s (crianças pequenas), sempre com leve movimento | câmera do episódio |
+
+Fluxo de produção:
+1. **Motor único** (em construção a partir do EP 08): cada episódio é só um roteiro com cenário, hora do dia e, por
+   fala, gesto, expressão e plano de câmera. O motor monta o resto. Até lá, copie o episódio mais parecido (EP 07).
+2. **Um comando** faz música → alinhamento → vozes/mixagem → folha de conferência → render → capa.
+3. **Conferência automática**: duração > 300 s, volume ~ -15 LUFS, sem quadro preto, personagem dentro do quadro.
+4. **Revisor separado** só no fim de cada episódio: um subagente olha as folhas de contato e o relatório e aponta
+   problemas antes do envio (olhos frescos, custo baixo).
+5. Sem voz paga (ElevenLabs etc.): voz do Edge (`falar_natural.py`) e canto no ACE-Step.
+
+## 1. Personagens e tom
+
+- **Lumi**: menina construtora, moletom coral, coques, lanterna. Voz `thalita +0%`, afinação 1.14.
+- **Eloá**: 7 anos, cabelo cacheado com faixa rosa, vestido amarelo de coração. Voz `francisca +4%`, 1.2.
+- **Miguel**: 9 anos, irmão mais velho da Eloá, tímido, boné azul, camiseta de dinossauro. Voz `antonio +2%`, 1.2.
+- Eloá e Miguel têm o mesmo tom de pele; o Miguel é mais alto.
+- Coadjuvantes: Bubu (sapinho, `src/ep2/bubu.ts`) e Tuca (tartaruga, `src/ep3/tuca.ts`). Personagem novo só se
+  o usuário pedir.
+- Narradora: `francisca -4%`.
+- Visual da turma em `src/turma/pessoa.ts` (`criarPessoa(LUMI | ELOA | MIGUEL)`), com gestos de palmas, pé, toc,
+  carregar, braços para cima (`maos`) e careta.
+- Cada episódio: um problema simples, a turma resolve junta, contagem ou cor para aprender, uma lição curta
+  dita pela narradora e a música no começo e no fim.
+- Nada do Minecraft (nome, personagens, texturas) no vídeo, título ou tags.
+
+## 2. Estrutura
+
+Pasta `audio/epN/historia.py` (roteiro, vozes, efeitos e letra) e `src/epN/` (tempo, mundo, camera, ui, Video).
+
+```
+ROTEIRO = [("musica", "nome"), ("cena1", [("N", "fala"), ...]), ..., ("musica", "final"), ("tchau", [...])]
+```
+
+- A música abre (cerca de 75 s) e volta no final como `"final"` com `"arquivo": "nome"`.
+- Falas com reticências e pontuação viram pausas naturais. Índices de fala são usados no `tempo.ts`:
+  ao inserir uma fala, acrescente no fim da cena para não mudar os índices.
+- Escreva a letra também como `letra("""...""")` em `historia.py`, um verso por linha (é o que aparece na tela).
+
+## 3. Música (ACE-Step, uns 5 a 7 min na CPU)
+
+1. Letra original em `audio/ace/NOME.txt` com `[intro]`, `[verse]`, `[chorus]`, `[outro]`. Refrão curto e repetido,
+   com gesto que a criança imita (bater palma, pé, pular, girar). Músicas grudentas, no clima de funk infantil.
+2. `python -I $LUMI/audio/ace/musica.py NOME 75 $LUMI/audio/ace/NOME.txt` (92 BPM e mixagem brilhante, aprovados).
+   Para outro clima, passe a descrição e o BPM (ex.: ninar a 72, dança eletrônica a 132).
+3. Referências que o usuário mandar servem só para medir números (velocidade, tom, equilíbrio de frequências);
+   nunca copiar letra, melodia ou voz, nem usar a gravação como referência de timbre.
+4. Normalize (`loudnorm=I=-14`), registre a letra em `audio/ace/alinhar.py` (`LETRAS`) e rode
+   `legendas/.venv/Scripts/python $LUMI/audio/ace/alinhar.py NOME`. Confira quantas palavras foram ouvidas e o
+   pulso (perto de 0,65 s a 92 BPM). Se o pulso sair errado, recalcule pela batida do bumbo.
+5. Quando o usuário pedir para ouvir, mande antes de seguir.
+
+## 4. Vozes e mixagem
+
+`voz/.venv/Scripts/python $LUMI/audio/gerar.py epN` gera `public/epN.wav` e `src/epN/linha.json`.
+O total precisa passar de 300 s; se faltar, acrescente falas no fim das cenas (nunca silêncio).
+O serviço de voz às vezes falha à toa: repita até 3 vezes antes de investigar.
+
+## 5. Cena
+
+- **Visual 3D padrão a partir do EP 07** (aprovado em 07/11/2026): `src/turma/visual3d.ts`. No mundo, chame
+  `aplicarVisual3d(raiz, { alvo, sol })` uma vez; no vídeo, `compositor3d(gl, scene, camera, size)`; a cada quadro,
+  `focar(composer, distância até o alvo da câmera)`; e passe `shadows` na `<ThreeCanvas>`.
+  Luz mais forte que no visual antigo (hemisfério ~2, sol ~2,6). Terra de horta marrom, não roxa.
+- Os personagens devem trabalhar **de frente para a câmera**: ponha o objeto da ação entre eles e a câmera.
+- Mundo: `construirCenario({ livre: [[x0, x1, z0, z1]] })` limpa árvores e flores onde vai a construção.
+  Terreno plano perto da trilha: x=24 (z de -12 a 9), x=-20 e x=128.
+- Câmera: planos por fala em `especial`; a câmera sobe só quando há barranco entre ela e o alvo.
+  Se uma planta ou objeto alto ficar na frente, use planos mais altos (`el` ~0,4) naquela cena.
+- Objetos grandes (caminhão, torre, fogueira) não podem ficar entre a câmera e os personagens.
+- Registre a composição em `src/Root.tsx`.
+- Conferência: `COMP=Id REBUILD=1 bash folha.sh NOME seg1 seg2 ...` (na pasta do projeto) e olhe a folha.
+  Procure: personagem cortado ou de costas, objeto na frente, sol por cima das coisas, legenda tapada, cena escura.
+- Render: `npx remotion render BUNDLE Id ../../renders/lumi-epNN-slug.mp4 --codec=h264 --crf=20 --gl=angle --audio-bitrate=192k`
+  com `--concurrency=8` no visual antigo e `--concurrency=4` no visual 3D (com 8 o Chrome fica sem memória).
+  O visual 3D com concorrência 4 levou 61 min para 5 min de vídeo (contra uns 17 min do antigo): rode em segundo plano.
+  Só a versão grande. Confira duração (mais de 5 min) e volume (cerca de -15 LUFS).
+
+## 6. Capa (1920x1080, menos de 2 MB)
+
+Composição `CapaEpN` em `src/marca/`: personagens grandes, ação do episódio, cores fortes, logo LUMI no canto e
+frase de curiosidade curta em Baloo (ex.: "A torre vai cair!", "Olha o que nasceu!"). Nenhum personagem atrás de
+objeto. Confira também em 240 px de largura. Salve em `renders/canal-lumi-bloquinhos/capa-epNN.jpg`.
+
+## 7. Envio e agendamento no YouTube Studio (Chrome do usuário)
+
+1. Abra `https://studio.youtube.com/channel/UCNsf7THopI-HizZFYgaw4aQ/videos/upload` e confira o canal ativo
+   (`ytcfg.get('CHANNEL_ID')`).
+2. Arquivo: o Studio não abre a janela "Abrir" por clique automatizado. Em segundo plano,
+   `node canal/scripts/servir_arquivo.mjs renders/ARQUIVO.mp4 60`, leia a URL e, na página de envio:
+   `fetch(URL)` → `blob` → `File` → `DataTransfer` → `input[type=file]` → evento `change`. A capa vai pelo
+   mesmo caminho no `#file-loader`. Encerre o servidor depois.
+   - Durante o envio a página trava por 1 a 2 minutos: espere "Envio concluído" antes de preencher.
+   - Se a tela parar de desenhar (sem `requestAnimationFrame`), o Chrome está minimizado ou o computador bloqueado:
+     peça ao usuário para deixar a aba visível. Não recarregue nem saia da página (o envio se perde).
+3. Detalhes: título, descrição com capítulos (tempos tirados de `linha.json`), capa.
+   - Público: **é conteúdo para crianças**. Sem promoção paga. Uso de IA: **Sim** (músicas geradas por IA).
+   - Mostrar mais: conceitos automáticos desligados; 14 tags do episódio; idioma do vídeo e do título português
+     (Brasil); licença padrão; remix **somente do áudio**; categoria **Filme e animação**.
+   - O idioma do título só aparece depois, na página de edição do vídeo: ajuste e salve lá.
+   - Comentários e notificações desativados é o normal para conteúdo infantil.
+4. Visibilidade: **Programar** no próximo horário livre entre os 4 fixos do dia: **06:00, 10:00, 14:00 e 18:00**
+   (fuso GMT-03:00, horário local). Só clique em programar depois de conferir todos os campos. Guarde o link.
+5. Atualize `painel/dados.json` (etapa `aprovado` quando agendado, com o link).
+6. Playlist "Historinhas da Lumi": ainda não existe; só criar com autorização do usuário.
+
+## 8. Armadilhas já vistas
+
+- `synth_model` do ACE-Step precisa do `.gguf` no nome; não rode dois downloads no mesmo arquivo.
+- Sprite do sol com `depthTest: false` fica por cima de tudo; use `depthTest: true`.
+- Blocos da pista de dança na frente da câmera viram borrões: só mostre os de trás.
+- Narração com "um, dois, três" tem que bater com a palavra (`palavraFala`).
+- Margem fixa da câmera sobre o terreno deixa os closes vistos de cima: só suba quando houver barranco.
+- Fogueira ou objeto brilhante entre a câmera e a turma estoura a imagem: ponha atrás deles.
+- Personagem que vai até um objeto atrás dele fica de costas: o objeto vai na frente.

@@ -1,0 +1,455 @@
+{
+"palavras": [
+{
+"text": "A",
+"start": 6.0,
+"end": 7.4,
+"nota": 60,
+"ouvida": true
+},
+{
+"text": "lua",
+"start": 7.4,
+"end": 8.14,
+"nota": 60,
+"ouvida": true
+},
+{
+"text": "acendeu",
+"start": 8.14,
+"end": 9.3,
+"nota": 60,
+"ouvida": true
+},
+{
+"text": "lá",
+"start": 9.3,
+"end": 10.1,
+"nota": 60,
+"ouvida": true
+},
+{
+"text": "no",
+"start": 10.1,
+"end": 10.32,
+"nota": 60,
+"ouvida": true
+},
+{
+"text": "céu",
+"start": 10.32,
+"end": 10.489,
+"nota": 60,
+"ouvida": true
+},
+{
+"text": "Os",
+"start": 10.489,
+"end": 10.589,
+"nota": 60,
+"ouvida": false
+},
+{
+"text": "bloquinhos",
+"start": 10.574,
+"end": 10.674,
+"nota": 60,
+"ouvida": false
+},
+{
+"text": "vão",
+"start": 10.658,
+"end": 10.758,
+"nota": 60,
+"ouvida": false
+},
+{
+"text": "descansar",
+"start": 10.743,
+"end": 10.92,
+"nota": 60,
+"ouvida": false
+},
+{
+"text": "Fecha",
+"start": 10.94,
+"end": 13.96,
+"nota": 60,
+"ouvida": true
+},
+{
+"text": "o",
+"start": 13.96,
+"end": 14.38,
+"nota": 60,
+"ouvida": true
+},
+{
+"text": "olho",
+"start": 14.38,
+"end": 15.08,
+"nota": 60,
+"ouvida": true
+},
+{
+"text": "devagarinho",
+"start": 15.08,
+"end": 18.38,
+"nota": 60,
+"ouvida": true
+},
+{
+"text": "Que",
+"start": 18.38,
+"end": 19.32,
+"nota": 60,
+"ouvida": true
+},
+{
+"text": "o",
+"start": 19.32,
+"end": 19.48,
+"nota": 60,
+"ouvida": true
+},
+{
+"text": "sonho",
+"start": 19.48,
+"end": 20.18,
+"nota": 60,
+"ouvida": true
+},
+{
+"text": "já",
+"start": 20.18,
+"end": 20.74,
+"nota": 60,
+"ouvida": true
+},
+{
+"text": "vai",
+"start": 20.74,
+"end": 20.84,
+"nota": 60,
+"ouvida": true
+},
+{
+"text": "chegar",
+"start": 20.807,
+"end": 20.99,
+"nota": 60,
+"ouvida": false
+},
+{
+"text": "Boa",
+"start": 21.01,
+"end": 21.145,
+"nota": 60,
+"ouvida": false
+},
+{
+"text": "noite",
+"start": 21.145,
+"end": 21.28,
+"nota": 60,
+"ouvida": false
+},
+{
+"text": "estrela",
+"start": 21.28,
+"end": 21.523,
+"nota": 60,
+"ouvida": false
+},
+{
+"text": "Boa",
+"start": 21.55,
+"end": 21.685,
+"nota": 60,
+"ouvida": false
+},
+{
+"text": "noite",
+"start": 21.685,
+"end": 21.82,
+"nota": 60,
+"ouvida": false
+},
+{
+"text": "luar",
+"start": 21.82,
+"end": 22.54,
+"nota": 60,
+"ouvida": true
+},
+{
+"text": "Boa",
+"start": 23.54,
+"end": 24.42,
+"nota": 60,
+"ouvida": true
+},
+{
+"text": "noite",
+"start": 24.42,
+"end": 25.1,
+"nota": 60,
+"ouvida": true
+},
+{
+"text": "turminha",
+"start": 27.18,
+"end": 27.96,
+"nota": 60,
+"ouvida": true
+},
+{
+"text": "É",
+"start": 27.96,
+"end": 29.58,
+"nota": 60,
+"ouvida": true
+},
+{
+"text": "hora",
+"start": 29.58,
+"end": 30.02,
+"nota": 60,
+"ouvida": true
+},
+{
+"text": "de",
+"start": 30.02,
+"end": 30.36,
+"nota": 60,
+"ouvida": true
+},
+{
+"text": "sonhar",
+"start": 30.36,
+"end": 31.42,
+"nota": 60,
+"ouvida": true
+},
+{
+"text": "Um",
+"start": 33.46,
+"end": 34.16,
+"nota": 60,
+"ouvida": true
+},
+{
+"text": "carneirinho",
+"start": 34.16,
+"end": 35.66,
+"nota": 60,
+"ouvida": true
+},
+{
+"text": "pulou",
+"start": 35.66,
+"end": 37.12,
+"nota": 60,
+"ouvida": true
+},
+{
+"text": "a",
+"start": 37.12,
+"end": 37.5,
+"nota": 60,
+"ouvida": true
+},
+{
+"text": "cerca",
+"start": 37.5,
+"end": 38.42,
+"nota": 60,
+"ouvida": true
+},
+{
+"text": "Dois",
+"start": 38.42,
+"end": 40.44,
+"nota": 60,
+"ouvida": true
+},
+{
+"text": "carneirinhos",
+"start": 40.44,
+"end": 42.16,
+"nota": 60,
+"ouvida": true
+},
+{
+"text": "vêm",
+"start": 42.16,
+"end": 43.82,
+"nota": 60,
+"ouvida": true
+},
+{
+"text": "atrás",
+"start": 43.82,
+"end": 44.58,
+"nota": 60,
+"ouvida": true
+},
+{
+"text": "Três",
+"start": 44.58,
+"end": 47.12,
+"nota": 60,
+"ouvida": true
+},
+{
+"text": "carneirinhos",
+"start": 47.12,
+"end": 50.26,
+"nota": 60,
+"ouvida": true
+},
+{
+"text": "dormindo",
+"start": 50.26,
+"end": 51.84,
+"nota": 60,
+"ouvida": true
+},
+{
+"text": "Tudo",
+"start": 51.84,
+"end": 53.66,
+"nota": 60,
+"ouvida": true
+},
+{
+"text": "em",
+"start": 53.66,
+"end": 54.08,
+"nota": 60,
+"ouvida": true
+},
+{
+"text": "silêncio",
+"start": 54.08,
+"end": 55.58,
+"nota": 60,
+"ouvida": true
+},
+{
+"text": "tudo",
+"start": 56.58,
+"end": 57.1,
+"nota": 60,
+"ouvida": true
+},
+{
+"text": "em",
+"start": 57.1,
+"end": 57.44,
+"nota": 60,
+"ouvida": true
+},
+{
+"text": "paz",
+"start": 57.44,
+"end": 58.2,
+"nota": 60,
+"ouvida": true
+},
+{
+"text": "Boa",
+"start": 59.099,
+"end": 59.999,
+"nota": 60,
+"ouvida": false
+},
+{
+"text": "noite",
+"start": 60.206,
+"end": 61.106,
+"nota": 60,
+"ouvida": false
+},
+{
+"text": "estrela",
+"start": 61.312,
+"end": 62.212,
+"nota": 60,
+"ouvida": false
+},
+{
+"text": "Boa",
+"start": 63.524,
+"end": 64.424,
+"nota": 60,
+"ouvida": false
+},
+{
+"text": "noite",
+"start": 64.631,
+"end": 65.531,
+"nota": 60,
+"ouvida": false
+},
+{
+"text": "luar",
+"start": 65.737,
+"end": 66.637,
+"nota": 60,
+"ouvida": false
+},
+{
+"text": "Boa",
+"start": 67.949,
+"end": 68.849,
+"nota": 60,
+"ouvida": false
+},
+{
+"text": "noite",
+"start": 69.055,
+"end": 69.955,
+"nota": 60,
+"ouvida": false
+},
+{
+"text": "turminha",
+"start": 70.162,
+"end": 71.062,
+"nota": 60,
+"ouvida": false
+},
+{
+"text": "É",
+"start": 72.374,
+"end": 73.121,
+"nota": 60,
+"ouvida": false
+},
+{
+"text": "hora",
+"start": 73.204,
+"end": 73.951,
+"nota": 60,
+"ouvida": false
+},
+{
+"text": "de",
+"start": 74.034,
+"end": 74.78,
+"nota": 60,
+"ouvida": false
+},
+{
+"text": "sonhar",
+"start": 74.863,
+"end": 75.763,
+"nota": 60,
+"ouvida": false
+}
+],
+"periodo": 0.6240000000000001,
+"fase": 0.58,
+"duracao": 80.01600907029479
+}

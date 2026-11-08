@@ -1,0 +1,94 @@
+import { useLayoutEffect, useMemo } from "react";
+import * as THREE from "three";
+import { AbsoluteFill, Composition, Html5Audio, staticFile, useCurrentFrame, useVideoConfig } from "remotion";
+import { ThreeCanvas } from "@remotion/three";
+import { useFrame, useThree } from "@react-three/fiber";
+import { EffectComposer } from "three/examples/jsm/postprocessing/EffectComposer.js";
+import { RenderPass } from "three/examples/jsm/postprocessing/RenderPass.js";
+import { UnrealBloomPass } from "three/examples/jsm/postprocessing/UnrealBloomPass.js";
+import { OutputPass } from "three/examples/jsm/postprocessing/OutputPass.js";
+import { posicionarCamera } from "./camera";
+import { construirMundo } from "./mundo";
+import { brilhoMundo, DUR } from "./tempo";
+import { Interface } from "./ui";
+import { Video as VideoEp2, DURACAO_EP2 } from "./ep2/Video";
+import { Video as VideoEp3, DURACAO_EP3 } from "./ep3/Video";
+import { Video as VideoEp4, DURACAO_EP4 } from "./ep4/Video";
+import { Video as VideoEp5, DURACAO_EP5 } from "./ep5/Video";
+import { Video as VideoEp6, DURACAO_EP6 } from "./ep6/Video";
+import { Video as VideoEp7, DURACAO_EP7 } from "./ep7/Video";
+import { Banner, Logo, LogoNome } from "./marca/Marca";
+import { CapaEp1 } from "./marca/CapaEp1";
+import { CapaEp2 } from "./marca/CapaEp2";
+import { CapaEp3 } from "./marca/CapaEp3";
+import { CapaEp4 } from "./marca/CapaEp4";
+import { CapaEp5 } from "./marca/CapaEp5";
+import { CapaEp6 } from "./marca/CapaEp6";
+import { CapaEp7 } from "./marca/CapaEp7";
+import { DemoAntes, DemoDepois } from "./marca/Demo3D";
+import { Turma } from "./marca/Turma";
+
+const FPS = 30;
+
+const Mundo = () => {
+  const frame = useCurrentFrame();
+  const t = frame / FPS;
+  const { gl, scene, camera, size } = useThree();
+  const w = useMemo(() => construirMundo(), []);
+  const composer = useMemo(() => {
+    const c = new EffectComposer(gl);
+    c.setPixelRatio(1);
+    c.setSize(size.width, size.height);
+    c.addPass(new RenderPass(scene, camera));
+    c.addPass(new UnrealBloomPass(new THREE.Vector2(size.width / 2, size.height / 2), 0.5, 0.6, 0.92));
+    c.addPass(new OutputPass());
+    return c;
+  }, [gl, scene, camera, size.width, size.height]);
+  useLayoutEffect(() => {
+    scene.fog = new THREE.FogExp2(0x2a2466, 0.0062);
+  }, [scene]);
+  const f = scene.fog as THREE.FogExp2 | null;
+  if (f) f.color.setRGB(0.06 + 0.05 * brilhoMundo(t), 0.05 + 0.05 * brilhoMundo(t), 0.2 + 0.1 * brilhoMundo(t));
+  posicionarCamera(camera as THREE.PerspectiveCamera, t);
+  w.atualizar(t, camera);
+  useFrame(() => composer.render(), 1);
+  return <primitive object={w.raiz} />;
+};
+
+const Video = () => {
+  const { width, height } = useVideoConfig();
+  return (
+    <AbsoluteFill style={{ background: "#0a0c2e" }}>
+      <ThreeCanvas width={width} height={height} camera={{ fov: 38, near: 0.1, far: 1300, position: [0, 8, 30] }} gl={{ antialias: true }}>
+        <Mundo />
+      </ThreeCanvas>
+      <Interface />
+      <Html5Audio src={staticFile("audio.wav")} />
+    </AbsoluteFill>
+  );
+};
+
+export const Root = () => (
+  <>
+    <Composition id="Lumi" component={Video} width={1920} height={1080} fps={FPS} durationInFrames={Math.ceil(DUR * FPS)} />
+    <Composition id="LumiEp7" component={VideoEp7} width={1920} height={1080} fps={FPS} durationInFrames={Math.ceil(DURACAO_EP7 * FPS)} />
+    <Composition id="LumiEp6" component={VideoEp6} width={1920} height={1080} fps={FPS} durationInFrames={Math.ceil(DURACAO_EP6 * FPS)} />
+    <Composition id="LumiEp5" component={VideoEp5} width={1920} height={1080} fps={FPS} durationInFrames={Math.ceil(DURACAO_EP5 * FPS)} />
+    <Composition id="LumiEp4" component={VideoEp4} width={1920} height={1080} fps={FPS} durationInFrames={Math.ceil(DURACAO_EP4 * FPS)} />
+    <Composition id="LumiTuca" component={VideoEp3} width={1920} height={1080} fps={FPS} durationInFrames={Math.ceil(DURACAO_EP3 * FPS)} />
+    <Composition id="LumiBubu" component={VideoEp2} width={1920} height={1080} fps={FPS} durationInFrames={Math.ceil(DURACAO_EP2 * FPS)} />
+    <Composition id="Banner" component={Banner} width={2560} height={1440} fps={FPS} durationInFrames={1} />
+    <Composition id="Turma" component={Turma} width={1920} height={1080} fps={FPS} durationInFrames={1} />
+    <Composition id="DemoAntes" component={DemoAntes} width={1920} height={1080} fps={FPS} durationInFrames={1} />
+    <Composition id="DemoDepois" component={DemoDepois} width={1920} height={1080} fps={FPS} durationInFrames={1} />
+    <Composition id="CapaEp7" component={CapaEp7} width={1920} height={1080} fps={FPS} durationInFrames={1} />
+    <Composition id="CapaEp6" component={CapaEp6} width={1920} height={1080} fps={FPS} durationInFrames={1} />
+    <Composition id="CapaEp5" component={CapaEp5} width={1920} height={1080} fps={FPS} durationInFrames={1} />
+    <Composition id="CapaEp4" component={CapaEp4} width={1920} height={1080} fps={FPS} durationInFrames={1} />
+    <Composition id="CapaEp3" component={CapaEp3} width={1920} height={1080} fps={FPS} durationInFrames={1} />
+    <Composition id="CapaEp2" component={CapaEp2} width={1920} height={1080} fps={FPS} durationInFrames={1} />
+    <Composition id="CapaEp1" component={CapaEp1} width={1920} height={1080} fps={FPS} durationInFrames={1} />
+    <Composition id="Logo" component={Logo} width={800} height={800} fps={FPS} durationInFrames={1} />
+    <Composition id="LogoNome" component={LogoNome} width={1080} height={1080} fps={FPS} durationInFrames={1} />
+  </>
+);
