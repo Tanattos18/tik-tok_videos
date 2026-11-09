@@ -7,7 +7,7 @@ Pedido do usuário (09/11): produzir até quinta, 4 temas por dia nos dois canai
 | Dia | 9h | 13h | 18h | 21h |
 | --- | --- | --- | --- | --- |
 | seg 09 | (hidrelétrica publicada) | foguete ✅ YT | burj-khalifa ✅ YT | boeing-747 (render) |
-| ter 10 | canal-do-panama (MP4 pronto; envio ao YT travou: conferir no Studio se ficou rascunho privado) | | | |
+| ter 10 | canal-do-panama ✅ YT | | | |
 | qua 11 | | | | |
 | qui 12 | | | | |
 
@@ -31,3 +31,10 @@ Pedido do usuário (09/11): produzir até quinta, 4 temas por dia nos dois canai
   (clipe + Short + capa em `renders/`). Registrar no painel em `revisao`.
 - Proposta de dias: ter 10 = pulo, dez, trem, bomdia; qua 11 = feira, chuva, bichos, formas;
   qui 12 = futebol, parabens, natal, dormir (horários do canal: 6h, 10h, 14h, 18h).
+
+## Estado em 09/11 10:30
+
+- Lumi: Pulo pronto (revisão). Uma fila automática em segundo plano prepara e renderiza cada música assim que o
+  ACE-Step termina (dez → dormir). Se a sessão cair, refazer: `bash audio/ace/preparar.sh NOME && bash render-clipes.sh Nome:nome`.
+- Akylla: Panamá agendado 10/11 9h. Boeing 747 renderizando (vai para 09/11 21h).
+- Chrome travou com um aviso "Sair do site?" do Studio: se acontecer, pedir ao usuário para fechar e abrir de novo.
