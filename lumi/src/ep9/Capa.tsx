@@ -10,9 +10,9 @@ const montar = (r: THREE.Group) => {
   l.aplicar({ ...POSE, boca: 1, alegria: 0.7, maos: 1 });
   r.add(l.raiz);
   // quadrado azul, triângulo amarelo em degraus e círculo vermelho de blocos
-  caixa(r, 0x46a6ff, 0.8, 0.8, 0.25, -1.7, 3.8, 0.2, 0.35).rotation.set(0.2, 0.4, 0.15);
-  [[0.9, 0], [0.6, 0.3], [0.3, 0.6]].forEach(([w, y]) => caixa(r, 0xffc928, w, 0.3, 0.25, 1.85, 3.5 + y, 0.2, 0.35));
-  for (let i = 0; i < 12; i++) { const a = (i / 12) * Math.PI * 2; caixa(r, 0xff4a4a, 0.16, 0.16, 0.2, 1.9 + Math.cos(a) * 0.45, 2.1 + Math.sin(a) * 0.45, 0.5, 0.35); }
+  caixa(r, 0x46a6ff, 0.8, 0.8, 0.25, -1.75, 3.2, 0.3, 0.35).rotation.set(0.2, 0.4, 0.15);
+  [[0.9, 0], [0.6, 0.3], [0.3, 0.6]].forEach(([w, y]) => caixa(r, 0xffc928, w, 0.3, 0.25, 1.85, 2.75 + y, 0.2, 0.35));
+  for (let i = 0; i < 12; i++) { const a = (i / 12) * Math.PI * 2; caixa(r, 0xff4a4a, 0.16, 0.16, 0.2, 1.95 + Math.cos(a) * 0.42, 1.75 + Math.sin(a) * 0.42, 0.5, 0.35); }
   const bubu = criarBubu();
   bubu.raiz.scale.setScalar(0.55);
   bubu.raiz.position.set(-1.7, 1.5, 0.6);
