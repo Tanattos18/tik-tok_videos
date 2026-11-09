@@ -1,0 +1,23 @@
+[intro]
+Ei, turminha! Que forma é essa?
+
+[chorus]
+Quadrado tem quatro: um, dois, três, quatro!
+Triângulo tem três: um, dois, três!
+E o círculo é redondo, roda, roda, roda!
+Square, triangle, circle! Olé!
+
+[verse]
+Procura, procura, onde é que está?
+A janela é quadrada, olha lá!
+O telhado é triângulo, ponta pra cima
+E a lagoa redondinha, que coisa linda!
+
+[chorus]
+Quadrado tem quatro: um, dois, três, quatro!
+Triângulo tem três: um, dois, três!
+E o círculo é redondo, roda, roda, roda!
+Square, triangle, circle! Olé!
+
+[outro]
+Achei as formas! Êêê!

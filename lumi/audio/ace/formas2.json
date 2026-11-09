@@ -1,0 +1,695 @@
+{
+"palavras": [
+{
+"text": "Ei",
+"start": 0.0,
+"end": 0.46,
+"nota": 60,
+"ouvida": true,
+"linha": 0
+},
+{
+"text": "turminha",
+"start": 0.9,
+"end": 2.14,
+"nota": 60,
+"ouvida": true,
+"linha": 0
+},
+{
+"text": "Que",
+"start": 2.3,
+"end": 3.86,
+"nota": 60,
+"ouvida": true,
+"linha": 0
+},
+{
+"text": "forma",
+"start": 3.86,
+"end": 4.628,
+"nota": 60,
+"ouvida": true,
+"linha": 0
+},
+{
+"text": "é",
+"start": 4.628,
+"end": 5.319,
+"nota": 60,
+"ouvida": false,
+"linha": 0
+},
+{
+"text": "essa",
+"start": 5.396,
+"end": 6.296,
+"nota": 60,
+"ouvida": false,
+"linha": 0
+},
+{
+"text": "Quadrado",
+"start": 7.7,
+"end": 8.56,
+"nota": 60,
+"ouvida": true,
+"linha": 1
+},
+{
+"text": "tem",
+"start": 8.56,
+"end": 8.88,
+"nota": 60,
+"ouvida": true,
+"linha": 1
+},
+{
+"text": "quatro:",
+"start": 8.88,
+"end": 9.48,
+"nota": 60,
+"ouvida": true,
+"linha": 1
+},
+{
+"text": "um",
+"start": 9.76,
+"end": 10.32,
+"nota": 60,
+"ouvida": true,
+"linha": 1
+},
+{
+"text": "dois",
+"start": 10.48,
+"end": 10.7,
+"nota": 60,
+"ouvida": true,
+"linha": 1
+},
+{
+"text": "três",
+"start": 10.73,
+"end": 10.955,
+"nota": 60,
+"ouvida": false,
+"linha": 1
+},
+{
+"text": "quatro",
+"start": 10.98,
+"end": 11.32,
+"nota": 60,
+"ouvida": true,
+"linha": 1
+},
+{
+"text": "Triângulo",
+"start": 11.32,
+"end": 12.34,
+"nota": 60,
+"ouvida": true,
+"linha": 2
+},
+{
+"text": "tem",
+"start": 12.34,
+"end": 12.9,
+"nota": 60,
+"ouvida": true,
+"linha": 2
+},
+{
+"text": "três:",
+"start": 12.9,
+"end": 13.48,
+"nota": 60,
+"ouvida": true,
+"linha": 2
+},
+{
+"text": "um",
+"start": 13.48,
+"end": 14.32,
+"nota": 60,
+"ouvida": true,
+"linha": 2
+},
+{
+"text": "dois",
+"start": 14.48,
+"end": 14.7,
+"nota": 60,
+"ouvida": true,
+"linha": 2
+},
+{
+"text": "três",
+"start": 15.0,
+"end": 15.22,
+"nota": 60,
+"ouvida": true,
+"linha": 2
+},
+{
+"text": "E",
+"start": 15.693,
+"end": 15.849,
+"nota": 60,
+"ouvida": false,
+"linha": 3
+},
+{
+"text": "o",
+"start": 15.867,
+"end": 16.023,
+"nota": 60,
+"ouvida": false,
+"linha": 3
+},
+{
+"text": "círculo",
+"start": 16.04,
+"end": 16.4,
+"nota": 60,
+"ouvida": true,
+"linha": 3
+},
+{
+"text": "é",
+"start": 16.4,
+"end": 16.78,
+"nota": 60,
+"ouvida": true,
+"linha": 3
+},
+{
+"text": "redondo",
+"start": 16.78,
+"end": 17.48,
+"nota": 60,
+"ouvida": true,
+"linha": 3
+},
+{
+"text": "roda",
+"start": 18.0,
+"end": 18.36,
+"nota": 60,
+"ouvida": true,
+"linha": 3
+},
+{
+"text": "roda",
+"start": 18.52,
+"end": 18.88,
+"nota": 60,
+"ouvida": true,
+"linha": 3
+},
+{
+"text": "roda",
+"start": 18.92,
+"end": 19.68,
+"nota": 60,
+"ouvida": true,
+"linha": 3
+},
+{
+"text": "Square",
+"start": 19.68,
+"end": 20.24,
+"nota": 60,
+"ouvida": true,
+"linha": 4
+},
+{
+"text": "triangle",
+"start": 20.64,
+"end": 21.06,
+"nota": 60,
+"ouvida": true,
+"linha": 4
+},
+{
+"text": "circle",
+"start": 21.54,
+"end": 21.9,
+"nota": 60,
+"ouvida": true,
+"linha": 4
+},
+{
+"text": "Olé",
+"start": 22.2,
+"end": 23.1,
+"nota": 60,
+"ouvida": false,
+"linha": 4
+},
+{
+"text": "Procura",
+"start": 23.74,
+"end": 24.6,
+"nota": 60,
+"ouvida": true,
+"linha": 5
+},
+{
+"text": "procura",
+"start": 24.82,
+"end": 25.6,
+"nota": 60,
+"ouvida": true,
+"linha": 5
+},
+{
+"text": "onde",
+"start": 25.6,
+"end": 26.0,
+"nota": 60,
+"ouvida": true,
+"linha": 5
+},
+{
+"text": "é",
+"start": 26.0,
+"end": 26.52,
+"nota": 60,
+"ouvida": true,
+"linha": 5
+},
+{
+"text": "que",
+"start": 26.52,
+"end": 26.64,
+"nota": 60,
+"ouvida": true,
+"linha": 5
+},
+{
+"text": "está",
+"start": 26.64,
+"end": 27.18,
+"nota": 60,
+"ouvida": true,
+"linha": 5
+},
+{
+"text": "A",
+"start": 27.18,
+"end": 27.92,
+"nota": 60,
+"ouvida": true,
+"linha": 6
+},
+{
+"text": "janela",
+"start": 27.92,
+"end": 28.54,
+"nota": 60,
+"ouvida": true,
+"linha": 6
+},
+{
+"text": "é",
+"start": 28.54,
+"end": 28.96,
+"nota": 60,
+"ouvida": true,
+"linha": 6
+},
+{
+"text": "quadrada",
+"start": 28.96,
+"end": 29.58,
+"nota": 60,
+"ouvida": true,
+"linha": 6
+},
+{
+"text": "olha",
+"start": 29.66,
+"end": 30.06,
+"nota": 60,
+"ouvida": true,
+"linha": 6
+},
+{
+"text": "lá",
+"start": 30.06,
+"end": 30.66,
+"nota": 60,
+"ouvida": true,
+"linha": 6
+},
+{
+"text": "O",
+"start": 31.51,
+"end": 31.9,
+"nota": 60,
+"ouvida": true,
+"linha": 7
+},
+{
+"text": "telhado",
+"start": 31.9,
+"end": 32.56,
+"nota": 60,
+"ouvida": true,
+"linha": 7
+},
+{
+"text": "é",
+"start": 32.56,
+"end": 32.94,
+"nota": 60,
+"ouvida": true,
+"linha": 7
+},
+{
+"text": "triângulo",
+"start": 32.94,
+"end": 33.66,
+"nota": 60,
+"ouvida": true,
+"linha": 7
+},
+{
+"text": "ponta",
+"start": 33.88,
+"end": 34.64,
+"nota": 60,
+"ouvida": true,
+"linha": 7
+},
+{
+"text": "pra",
+"start": 34.64,
+"end": 34.88,
+"nota": 60,
+"ouvida": true,
+"linha": 7
+},
+{
+"text": "cima",
+"start": 34.88,
+"end": 35.54,
+"nota": 60,
+"ouvida": true,
+"linha": 7
+},
+{
+"text": "E",
+"start": 36.111,
+"end": 36.443,
+"nota": 60,
+"ouvida": false,
+"linha": 8
+},
+{
+"text": "a",
+"start": 36.48,
+"end": 36.6,
+"nota": 60,
+"ouvida": true,
+"linha": 8
+},
+{
+"text": "lagoa",
+"start": 36.6,
+"end": 36.72,
+"nota": 60,
+"ouvida": false,
+"linha": 8
+},
+{
+"text": "redondinha",
+"start": 36.72,
+"end": 37.86,
+"nota": 60,
+"ouvida": true,
+"linha": 8
+},
+{
+"text": "que",
+"start": 37.9,
+"end": 38.14,
+"nota": 60,
+"ouvida": true,
+"linha": 8
+},
+{
+"text": "coisa",
+"start": 38.14,
+"end": 38.62,
+"nota": 60,
+"ouvida": true,
+"linha": 8
+},
+{
+"text": "linda",
+"start": 38.62,
+"end": 39.6,
+"nota": 60,
+"ouvida": true,
+"linha": 8
+},
+{
+"text": "Quadrado",
+"start": 39.6,
+"end": 40.54,
+"nota": 60,
+"ouvida": true,
+"linha": 9
+},
+{
+"text": "tem",
+"start": 40.54,
+"end": 40.9,
+"nota": 60,
+"ouvida": true,
+"linha": 9
+},
+{
+"text": "quatro:",
+"start": 40.9,
+"end": 41.6,
+"nota": 60,
+"ouvida": true,
+"linha": 9
+},
+{
+"text": "um",
+"start": 41.76,
+"end": 42.28,
+"nota": 60,
+"ouvida": true,
+"linha": 9
+},
+{
+"text": "dois",
+"start": 42.52,
+"end": 42.7,
+"nota": 60,
+"ouvida": true,
+"linha": 9
+},
+{
+"text": "três",
+"start": 42.76,
+"end": 42.976,
+"nota": 60,
+"ouvida": false,
+"linha": 9
+},
+{
+"text": "quatro",
+"start": 43.0,
+"end": 43.48,
+"nota": 60,
+"ouvida": true,
+"linha": 9
+},
+{
+"text": "Triângulo",
+"start": 43.48,
+"end": 44.56,
+"nota": 60,
+"ouvida": true,
+"linha": 10
+},
+{
+"text": "tem",
+"start": 44.56,
+"end": 44.9,
+"nota": 60,
+"ouvida": true,
+"linha": 10
+},
+{
+"text": "três:",
+"start": 44.9,
+"end": 45.22,
+"nota": 60,
+"ouvida": true,
+"linha": 10
+},
+{
+"text": "um",
+"start": 45.5,
+"end": 46.22,
+"nota": 60,
+"ouvida": true,
+"linha": 10
+},
+{
+"text": "dois",
+"start": 46.52,
+"end": 46.72,
+"nota": 60,
+"ouvida": true,
+"linha": 10
+},
+{
+"text": "três",
+"start": 47.0,
+"end": 47.22,
+"nota": 60,
+"ouvida": true,
+"linha": 10
+},
+{
+"text": "E",
+"start": 47.907,
+"end": 48.111,
+"nota": 60,
+"ouvida": false,
+"linha": 11
+},
+{
+"text": "o",
+"start": 48.133,
+"end": 48.337,
+"nota": 60,
+"ouvida": false,
+"linha": 11
+},
+{
+"text": "círculo",
+"start": 48.36,
+"end": 48.62,
+"nota": 60,
+"ouvida": true,
+"linha": 11
+},
+{
+"text": "é",
+"start": 48.62,
+"end": 48.8,
+"nota": 60,
+"ouvida": true,
+"linha": 11
+},
+{
+"text": "redondo",
+"start": 48.8,
+"end": 49.48,
+"nota": 60,
+"ouvida": true,
+"linha": 11
+},
+{
+"text": "roda",
+"start": 49.66,
+"end": 52.36,
+"nota": 60,
+"ouvida": true,
+"linha": 11
+},
+{
+"text": "roda",
+"start": 52.48,
+"end": 52.9,
+"nota": 60,
+"ouvida": true,
+"linha": 11
+},
+{
+"text": "roda",
+"start": 52.92,
+"end": 53.66,
+"nota": 60,
+"ouvida": true,
+"linha": 11
+},
+{
+"text": "Square",
+"start": 53.66,
+"end": 54.24,
+"nota": 60,
+"ouvida": true,
+"linha": 12
+},
+{
+"text": "triangle",
+"start": 54.56,
+"end": 55.14,
+"nota": 60,
+"ouvida": true,
+"linha": 12
+},
+{
+"text": "circle",
+"start": 55.44,
+"end": 55.92,
+"nota": 60,
+"ouvida": true,
+"linha": 12
+},
+{
+"text": "Olé",
+"start": 56.28,
+"end": 57.18,
+"nota": 60,
+"ouvida": false,
+"linha": 12
+},
+{
+"text": "Achei",
+"start": 58.24,
+"end": 58.996,
+"nota": 60,
+"ouvida": false,
+"linha": 13
+},
+{
+"text": "as",
+"start": 59.08,
+"end": 59.836,
+"nota": 60,
+"ouvida": false,
+"linha": 13
+},
+{
+"text": "formas",
+"start": 59.92,
+"end": 60.676,
+"nota": 60,
+"ouvida": false,
+"linha": 13
+},
+{
+"text": "Êêê",
+"start": 60.76,
+"end": 61.66,
+"nota": 60,
+"ouvida": false,
+"linha": 13
+}
+],
+"periodo": 0.5,
+"fase": 0.28,
+"duracao": 85.05600907029478
+}

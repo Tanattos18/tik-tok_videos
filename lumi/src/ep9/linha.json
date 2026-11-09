@@ -1,0 +1,3496 @@
+{
+"duracao": 348.95437641723345,
+"cenas": [
+{
+"id": "musica_formas",
+"de": 0.0,
+"ate": 85.0,
+"musica": "formas",
+"abre": 0.0,
+"periodo": 0.5,
+"fase": 0.28,
+"palavras": [
+{
+"text": "Ei",
+"start": 0.0,
+"end": 0.46,
+"nota": 60,
+"novaLinha": true
+},
+{
+"text": "turminha",
+"start": 0.9,
+"end": 2.14,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "Que",
+"start": 2.3,
+"end": 3.86,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "forma",
+"start": 3.86,
+"end": 4.628,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "é",
+"start": 4.628,
+"end": 5.319,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "essa",
+"start": 7.1,
+"end": 7.4,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "Quadrado",
+"start": 7.7,
+"end": 8.56,
+"nota": 60,
+"novaLinha": true
+},
+{
+"text": "tem",
+"start": 8.56,
+"end": 8.88,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "quatro:",
+"start": 8.88,
+"end": 9.48,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "um",
+"start": 9.76,
+"end": 10.32,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "dois",
+"start": 10.48,
+"end": 10.7,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "três",
+"start": 10.73,
+"end": 10.955,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "quatro",
+"start": 10.98,
+"end": 11.32,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "Triângulo",
+"start": 11.32,
+"end": 12.34,
+"nota": 60,
+"novaLinha": true
+},
+{
+"text": "tem",
+"start": 12.34,
+"end": 12.9,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "três:",
+"start": 12.9,
+"end": 13.48,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "um",
+"start": 13.48,
+"end": 14.32,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "dois",
+"start": 14.48,
+"end": 14.7,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "três",
+"start": 15.0,
+"end": 15.22,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "E",
+"start": 15.693,
+"end": 15.849,
+"nota": 60,
+"novaLinha": true
+},
+{
+"text": "o",
+"start": 15.867,
+"end": 16.023,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "círculo",
+"start": 16.04,
+"end": 16.4,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "é",
+"start": 16.4,
+"end": 16.78,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "redondo",
+"start": 16.78,
+"end": 17.48,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "roda",
+"start": 18.0,
+"end": 18.36,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "roda",
+"start": 18.52,
+"end": 18.88,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "roda",
+"start": 18.92,
+"end": 19.68,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "Square",
+"start": 19.68,
+"end": 20.24,
+"nota": 60,
+"novaLinha": true
+},
+{
+"text": "triangle",
+"start": 20.64,
+"end": 21.06,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "circle",
+"start": 21.54,
+"end": 21.9,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "Olé",
+"start": 22.2,
+"end": 23.1,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "Procura",
+"start": 23.74,
+"end": 24.6,
+"nota": 60,
+"novaLinha": true
+},
+{
+"text": "procura",
+"start": 24.82,
+"end": 25.6,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "onde",
+"start": 25.6,
+"end": 26.0,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "é",
+"start": 26.0,
+"end": 26.52,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "que",
+"start": 26.52,
+"end": 26.64,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "está",
+"start": 26.64,
+"end": 27.18,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "A",
+"start": 27.18,
+"end": 27.92,
+"nota": 60,
+"novaLinha": true
+},
+{
+"text": "janela",
+"start": 27.92,
+"end": 28.54,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "é",
+"start": 28.54,
+"end": 28.96,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "quadrada",
+"start": 28.96,
+"end": 29.58,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "olha",
+"start": 29.66,
+"end": 30.06,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "lá",
+"start": 30.06,
+"end": 30.66,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "O",
+"start": 31.51,
+"end": 31.9,
+"nota": 60,
+"novaLinha": true
+},
+{
+"text": "telhado",
+"start": 31.9,
+"end": 32.56,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "é",
+"start": 32.56,
+"end": 32.94,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "triângulo",
+"start": 32.94,
+"end": 33.66,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "ponta",
+"start": 33.88,
+"end": 34.64,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "pra",
+"start": 34.64,
+"end": 34.88,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "cima",
+"start": 34.88,
+"end": 35.54,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "E",
+"start": 36.111,
+"end": 36.443,
+"nota": 60,
+"novaLinha": true
+},
+{
+"text": "a",
+"start": 36.48,
+"end": 36.6,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "lagoa",
+"start": 36.6,
+"end": 36.72,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "redondinha",
+"start": 36.72,
+"end": 37.86,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "que",
+"start": 37.9,
+"end": 38.14,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "coisa",
+"start": 38.14,
+"end": 38.62,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "linda",
+"start": 38.62,
+"end": 39.6,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "Quadrado",
+"start": 39.6,
+"end": 40.54,
+"nota": 60,
+"novaLinha": true
+},
+{
+"text": "tem",
+"start": 40.54,
+"end": 40.9,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "quatro:",
+"start": 40.9,
+"end": 41.6,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "um",
+"start": 41.76,
+"end": 42.28,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "dois",
+"start": 42.52,
+"end": 42.7,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "três",
+"start": 42.76,
+"end": 42.976,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "quatro",
+"start": 43.0,
+"end": 43.48,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "Triângulo",
+"start": 43.48,
+"end": 44.56,
+"nota": 60,
+"novaLinha": true
+},
+{
+"text": "tem",
+"start": 44.56,
+"end": 44.9,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "três:",
+"start": 44.9,
+"end": 45.22,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "um",
+"start": 45.5,
+"end": 46.22,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "dois",
+"start": 46.52,
+"end": 46.72,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "três",
+"start": 47.0,
+"end": 47.22,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "E",
+"start": 47.907,
+"end": 48.111,
+"nota": 60,
+"novaLinha": true
+},
+{
+"text": "o",
+"start": 48.133,
+"end": 48.337,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "círculo",
+"start": 48.36,
+"end": 48.62,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "é",
+"start": 48.62,
+"end": 48.8,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "redondo",
+"start": 48.8,
+"end": 49.48,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "roda",
+"start": 51.88,
+"end": 52.36,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "roda",
+"start": 52.48,
+"end": 52.9,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "roda",
+"start": 52.92,
+"end": 53.66,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "Square",
+"start": 53.66,
+"end": 54.24,
+"nota": 60,
+"novaLinha": true
+},
+{
+"text": "triangle",
+"start": 54.56,
+"end": 55.14,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "circle",
+"start": 55.44,
+"end": 55.92,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "Olé",
+"start": 57.64,
+"end": 57.94,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "Achei",
+"start": 58.24,
+"end": 58.996,
+"nota": 60,
+"novaLinha": true
+},
+{
+"text": "as",
+"start": 59.08,
+"end": 59.836,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "formas",
+"start": 59.92,
+"end": 60.676,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "Êêê",
+"start": 60.76,
+"end": 61.66,
+"nota": 60,
+"novaLinha": false
+}
+]
+},
+{
+"id": "descoberta",
+"de": 85.3,
+"ate": 128.83190476190478,
+"falas": [
+{
+"quem": "N",
+"texto": "Numa manhã de sol, a turma estava brincando no cantinho de blocos.",
+"de": 86.0,
+"ate": 90.117,
+"palavras": [
+{
+"text": "Numa",
+"start": 86.05,
+"end": 86.284
+},
+{
+"text": "manhã",
+"start": 86.297,
+"end": 86.61
+},
+{
+"text": "de",
+"start": 86.623,
+"end": 86.74
+},
+{
+"text": "sol",
+"start": 86.753,
+"end": 87.144
+},
+{
+"text": "a",
+"start": 87.248,
+"end": 87.326
+},
+{
+"text": "turma",
+"start": 87.339,
+"end": 87.652
+},
+{
+"text": "estava",
+"start": 87.665,
+"end": 88.029
+},
+{
+"text": "brincando",
+"start": 88.042,
+"end": 88.615
+},
+{
+"text": "no",
+"start": 88.628,
+"end": 88.732
+},
+{
+"text": "cantinho",
+"start": 88.745,
+"end": 89.201
+},
+{
+"text": "de",
+"start": 89.214,
+"end": 89.318
+},
+{
+"text": "blocos",
+"start": 89.331,
+"end": 89.917
+}
+]
+},
+{
+"quem": "E",
+"texto": "Lumi, olha esse livro! Tem um monte de formas desenhadas!",
+"de": 90.667,
+"ate": 94.497,
+"palavras": [
+{
+"text": "Lumi",
+"start": 90.717,
+"end": 91.09
+},
+{
+"text": "olha",
+"start": 91.33,
+"end": 91.571
+},
+{
+"text": "esse",
+"start": 91.583,
+"end": 91.751
+},
+{
+"text": "livro",
+"start": 91.763,
+"end": 92.172
+},
+{
+"text": "Tem",
+"start": 92.422,
+"end": 92.578
+},
+{
+"text": "um",
+"start": 92.59,
+"end": 92.65
+},
+{
+"text": "monte",
+"start": 92.662,
+"end": 92.987
+},
+{
+"text": "de",
+"start": 92.999,
+"end": 93.095
+},
+{
+"text": "formas",
+"start": 93.107,
+"end": 93.504
+},
+{
+"text": "desenhadas",
+"start": 93.516,
+"end": 94.297
+}
+]
+},
+{
+"quem": "L",
+"texto": "Que legal! Aqui tem um quadrado, um triângulo... e esse redondo aqui, o que é?",
+"de": 94.917,
+"ate": 100.092,
+"palavras": [
+{
+"text": "Que",
+"start": 94.967,
+"end": 95.092
+},
+{
+"text": "legal",
+"start": 95.092,
+"end": 95.605
+},
+{
+"text": "Aqui",
+"start": 95.942,
+"end": 96.267
+},
+{
+"text": "tem",
+"start": 96.267,
+"end": 96.417
+},
+{
+"text": "um",
+"start": 96.417,
+"end": 96.48
+},
+{
+"text": "quadrado",
+"start": 96.48,
+"end": 97.105
+},
+{
+"text": "um",
+"start": 97.267,
+"end": 97.392
+},
+{
+"text": "triângulo",
+"start": 97.392,
+"end": 98.03
+},
+{
+"text": "e",
+"start": 98.205,
+"end": 98.33
+},
+{
+"text": "esse",
+"start": 98.33,
+"end": 98.542
+},
+{
+"text": "redondo",
+"start": 98.542,
+"end": 98.98
+},
+{
+"text": "aqui",
+"start": 98.98,
+"end": 99.33
+},
+{
+"text": "o",
+"start": 99.53,
+"end": 99.592
+},
+{
+"text": "que",
+"start": 99.592,
+"end": 99.717
+},
+{
+"text": "é",
+"start": 99.717,
+"end": 99.892
+}
+]
+},
+{
+"quem": "M",
+"texto": "Esse é o círculo. Mas no mundo de blocos, tudo é quadradinho.",
+"de": 100.512,
+"ate": 105.161,
+"palavras": [
+{
+"text": "Esse",
+"start": 100.562,
+"end": 100.856
+},
+{
+"text": "é",
+"start": 100.868,
+"end": 100.917
+},
+{
+"text": "o",
+"start": 100.93,
+"end": 100.991
+},
+{
+"text": "círculo",
+"start": 101.003,
+"end": 101.567
+},
+{
+"text": "Mas",
+"start": 102.412,
+"end": 102.718
+},
+{
+"text": "no",
+"start": 102.73,
+"end": 102.816
+},
+{
+"text": "mundo",
+"start": 102.828,
+"end": 103.122
+},
+{
+"text": "de",
+"start": 103.135,
+"end": 103.22
+},
+{
+"text": "blocos",
+"start": 103.233,
+"end": 103.723
+},
+{
+"text": "tudo",
+"start": 103.968,
+"end": 104.238
+},
+{
+"text": "é",
+"start": 104.25,
+"end": 104.311
+},
+{
+"text": "quadradinho",
+"start": 104.323,
+"end": 104.961
+}
+]
+},
+{
+"quem": "E",
+"texto": "Será que existe um círculo aqui no nosso mundo?",
+"de": 105.581,
+"ate": 108.162,
+"palavras": [
+{
+"text": "Será",
+"start": 105.631,
+"end": 105.979
+},
+{
+"text": "que",
+"start": 105.991,
+"end": 106.075
+},
+{
+"text": "existe",
+"start": 106.087,
+"end": 106.436
+},
+{
+"text": "um",
+"start": 106.448,
+"end": 106.508
+},
+{
+"text": "círculo",
+"start": 106.52,
+"end": 106.893
+},
+{
+"text": "aqui",
+"start": 106.905,
+"end": 107.121
+},
+{
+"text": "no",
+"start": 107.133,
+"end": 107.205
+},
+{
+"text": "nosso",
+"start": 107.217,
+"end": 107.518
+},
+{
+"text": "mundo",
+"start": 107.53,
+"end": 107.962
+}
+]
+},
+{
+"quem": "L",
+"texto": "Vamos descobrir!",
+"de": 108.582,
+"ate": 109.995,
+"palavras": [
+{
+"text": "Vamos",
+"start": 108.632,
+"end": 109.107
+},
+{
+"text": "descobrir",
+"start": 109.107,
+"end": 109.795
+}
+]
+},
+{
+"quem": "N",
+"texto": "E a turma saiu procurando formas por todo lado.",
+"de": 110.415,
+"ate": 113.49,
+"palavras": [
+{
+"text": "E",
+"start": 110.465,
+"end": 110.556
+},
+{
+"text": "a",
+"start": 110.569,
+"end": 110.66
+},
+{
+"text": "turma",
+"start": 110.673,
+"end": 111.051
+},
+{
+"text": "saiu",
+"start": 111.064,
+"end": 111.376
+},
+{
+"text": "procurando",
+"start": 111.389,
+"end": 111.923
+},
+{
+"text": "formas",
+"start": 111.936,
+"end": 112.379
+},
+{
+"text": "por",
+"start": 112.392,
+"end": 112.561
+},
+{
+"text": "todo",
+"start": 112.626,
+"end": 112.861
+},
+{
+"text": "lado",
+"start": 112.874,
+"end": 113.29
+}
+]
+},
+{
+"quem": "L",
+"texto": "Olha! Esse bloco tem quatro lados iguais. É um quadrado! Em inglês, quadrado é square!",
+"de": 114.04,
+"ate": 120.853,
+"palavras": [
+{
+"text": "Olha",
+"start": 114.09,
+"end": 114.303
+},
+{
+"text": "Esse",
+"start": 114.64,
+"end": 114.903
+},
+{
+"text": "bloco",
+"start": 114.903,
+"end": 115.353
+},
+{
+"text": "tem",
+"start": 115.353,
+"end": 115.553
+},
+{
+"text": "quatro",
+"start": 115.553,
+"end": 116.04
+},
+{
+"text": "lados",
+"start": 116.04,
+"end": 116.353
+},
+{
+"text": "iguais",
+"start": 116.353,
+"end": 116.99
+},
+{
+"text": "É",
+"start": 117.353,
+"end": 117.49
+},
+{
+"text": "um",
+"start": 117.49,
+"end": 117.615
+},
+{
+"text": "quadrado",
+"start": 117.615,
+"end": 118.315
+},
+{
+"text": "Em",
+"start": 118.653,
+"end": 118.865
+},
+{
+"text": "inglês",
+"start": 118.865,
+"end": 119.44
+},
+{
+"text": "quadrado",
+"start": 119.615,
+"end": 120.19
+},
+{
+"text": "é",
+"start": 120.19,
+"end": 120.253
+},
+{
+"text": "square",
+"start": 120.253,
+"end": 120.653
+}
+]
+},
+{
+"quem": "E",
+"texto": "Square!",
+"de": 121.273,
+"ate": 122.004,
+"palavras": [
+{
+"text": "Square",
+"start": 121.323,
+"end": 121.804
+}
+]
+},
+{
+"quem": "M",
+"texto": "Square!",
+"de": 122.424,
+"ate": 123.25,
+"palavras": [
+{
+"text": "Square",
+"start": 122.474,
+"end": 123.05
+}
+]
+},
+{
+"quem": "E",
+"texto": "Quadrado tem aos montes. Mas e o círculo? Não achei nenhum.",
+"de": 123.67,
+"ate": 127.812,
+"palavras": [
+{
+"text": "Quadrado",
+"start": 123.72,
+"end": 124.26
+},
+{
+"text": "tem",
+"start": 124.272,
+"end": 124.441
+},
+{
+"text": "aos",
+"start": 124.453,
+"end": 124.609
+},
+{
+"text": "montes",
+"start": 124.621,
+"end": 125.186
+},
+{
+"text": "Mas",
+"start": 125.436,
+"end": 125.605
+},
+{
+"text": "e",
+"start": 125.617,
+"end": 125.749
+},
+{
+"text": "o",
+"start": 125.761,
+"end": 125.821
+},
+{
+"text": "círculo",
+"start": 125.833,
+"end": 126.398
+},
+{
+"text": "Não",
+"start": 126.65,
+"end": 126.879
+},
+{
+"text": "achei",
+"start": 126.891,
+"end": 127.179
+},
+{
+"text": "nenhum",
+"start": 127.191,
+"end": 127.612
+}
+]
+}
+]
+},
+{
+"id": "tentativas",
+"de": 128.83190476190478,
+"ate": 178.41390022675733,
+"falas": [
+{
+"quem": "L",
+"texto": "Já sei! É só empilhar uns blocos bem rapidinho, e pronto, um círculo!",
+"de": 129.532,
+"ate": 134.669,
+"palavras": [
+{
+"text": "Já",
+"start": 129.582,
+"end": 129.819
+},
+{
+"text": "sei",
+"start": 129.819,
+"end": 130.257
+},
+{
+"text": "É",
+"start": 130.607,
+"end": 130.707
+},
+{
+"text": "só",
+"start": 130.707,
+"end": 130.957
+},
+{
+"text": "empilhar",
+"start": 130.957,
+"end": 131.419
+},
+{
+"text": "uns",
+"start": 131.419,
+"end": 131.544
+},
+{
+"text": "blocos",
+"start": 131.544,
+"end": 131.969
+},
+{
+"text": "bem",
+"start": 131.969,
+"end": 132.294
+},
+{
+"text": "rapidinho",
+"start": 132.294,
+"end": 132.894
+},
+{
+"text": "e",
+"start": 133.057,
+"end": 133.119
+},
+{
+"text": "pronto",
+"start": 133.119,
+"end": 133.644
+},
+{
+"text": "um",
+"start": 133.807,
+"end": 133.907
+},
+{
+"text": "círculo",
+"start": 133.907,
+"end": 134.469
+}
+]
+},
+{
+"quem": "N",
+"texto": "A Lumi empilhou os blocos correndo. Mas a pilha ficou... quadrada. Quadradinha!",
+"de": 135.089,
+"ate": 140.732,
+"palavras": [
+{
+"text": "A",
+"start": 135.139,
+"end": 135.231
+},
+{
+"text": "Lumi",
+"start": 135.244,
+"end": 135.53
+},
+{
+"text": "empilhou",
+"start": 135.543,
+"end": 135.973
+},
+{
+"text": "os",
+"start": 135.986,
+"end": 136.103
+},
+{
+"text": "blocos",
+"start": 136.116,
+"end": 136.546
+},
+{
+"text": "correndo",
+"start": 136.559,
+"end": 137.132
+},
+{
+"text": "Mas",
+"start": 137.407,
+"end": 137.563
+},
+{
+"text": "a",
+"start": 137.576,
+"end": 137.72
+},
+{
+"text": "pilha",
+"start": 137.733,
+"end": 138.032
+},
+{
+"text": "ficou",
+"start": 138.045,
+"end": 138.501
+},
+{
+"text": "quadrada",
+"start": 138.761,
+"end": 139.451
+},
+{
+"text": "Quadradinha",
+"start": 139.725,
+"end": 140.532
+}
+]
+},
+{
+"quem": "L",
+"texto": "Ih... Isso não é redondo. Fui apressada de novo.",
+"de": 141.282,
+"ate": 145.12,
+"palavras": [
+{
+"text": "Ih",
+"start": 141.332,
+"end": 141.432
+},
+{
+"text": "Isso",
+"start": 141.782,
+"end": 142.145
+},
+{
+"text": "não",
+"start": 142.145,
+"end": 142.395
+},
+{
+"text": "é",
+"start": 142.395,
+"end": 142.507
+},
+{
+"text": "redondo",
+"start": 142.507,
+"end": 143.12
+},
+{
+"text": "Fui",
+"start": 143.457,
+"end": 143.695
+},
+{
+"text": "apressada",
+"start": 143.695,
+"end": 144.407
+},
+{
+"text": "de",
+"start": 144.407,
+"end": 144.52
+},
+{
+"text": "novo",
+"start": 144.52,
+"end": 144.92
+}
+]
+},
+{
+"quem": "E",
+"texto": "Tive uma ideia! Eu faço um triângulo com três blocos, do meu jeito!",
+"de": 145.54,
+"ate": 149.706,
+"palavras": [
+{
+"text": "Tive",
+"start": 145.59,
+"end": 145.842
+},
+{
+"text": "uma",
+"start": 145.854,
+"end": 145.998
+},
+{
+"text": "ideia",
+"start": 146.01,
+"end": 146.479
+},
+{
+"text": "Eu",
+"start": 146.73,
+"end": 146.826
+},
+{
+"text": "faço",
+"start": 146.838,
+"end": 147.138
+},
+{
+"text": "um",
+"start": 147.15,
+"end": 147.198
+},
+{
+"text": "triângulo",
+"start": 147.21,
+"end": 147.715
+},
+{
+"text": "com",
+"start": 147.727,
+"end": 147.907
+},
+{
+"text": "três",
+"start": 147.919,
+"end": 148.172
+},
+{
+"text": "blocos",
+"start": 148.184,
+"end": 148.665
+},
+{
+"text": "do",
+"start": 148.761,
+"end": 148.869
+},
+{
+"text": "meu",
+"start": 148.881,
+"end": 149.037
+},
+{
+"text": "jeito",
+"start": 149.049,
+"end": 149.506
+}
+]
+},
+{
+"quem": "N",
+"texto": "A Eloá juntou três blocos. Mas eles ficaram tortos, e o triângulo desmontou!",
+"de": 150.126,
+"ate": 155.534,
+"palavras": [
+{
+"text": "A",
+"start": 150.176,
+"end": 150.306
+},
+{
+"text": "Eloá",
+"start": 150.319,
+"end": 150.619
+},
+{
+"text": "juntou",
+"start": 150.632,
+"end": 151.048
+},
+{
+"text": "três",
+"start": 151.061,
+"end": 151.374
+},
+{
+"text": "blocos",
+"start": 151.387,
+"end": 152.012
+},
+{
+"text": "Mas",
+"start": 152.287,
+"end": 152.431
+},
+{
+"text": "eles",
+"start": 152.444,
+"end": 152.756
+},
+{
+"text": "ficaram",
+"start": 152.769,
+"end": 153.212
+},
+{
+"text": "tortos",
+"start": 153.225,
+"end": 153.772
+},
+{
+"text": "e",
+"start": 153.915,
+"end": 153.98
+},
+{
+"text": "o",
+"start": 153.993,
+"end": 154.058
+},
+{
+"text": "triângulo",
+"start": 154.071,
+"end": 154.618
+},
+{
+"text": "desmontou",
+"start": 154.631,
+"end": 155.334
+}
+]
+},
+{
+"quem": "E",
+"texto": "Ah, não! Eu fiz do meu jeito e não escutei ninguém.",
+"de": 156.084,
+"ate": 159.217,
+"palavras": [
+{
+"text": "Ah",
+"start": 156.134,
+"end": 156.291
+},
+{
+"text": "não",
+"start": 156.327,
+"end": 156.651
+},
+{
+"text": "Eu",
+"start": 156.902,
+"end": 157.01
+},
+{
+"text": "fiz",
+"start": 157.022,
+"end": 157.238
+},
+{
+"text": "do",
+"start": 157.25,
+"end": 157.346
+},
+{
+"text": "meu",
+"start": 157.358,
+"end": 157.515
+},
+{
+"text": "jeito",
+"start": 157.527,
+"end": 157.947
+},
+{
+"text": "e",
+"start": 157.959,
+"end": 158.007
+},
+{
+"text": "não",
+"start": 158.019,
+"end": 158.2
+},
+{
+"text": "escutei",
+"start": 158.212,
+"end": 158.584
+},
+{
+"text": "ninguém",
+"start": 158.596,
+"end": 159.017
+}
+]
+},
+{
+"quem": "N",
+"texto": "O Miguel estava olhando, quietinho, com uma ideia na cabeça.",
+"de": 159.637,
+"ate": 163.233,
+"palavras": [
+{
+"text": "O",
+"start": 159.687,
+"end": 159.765
+},
+{
+"text": "Miguel",
+"start": 159.778,
+"end": 160.13
+},
+{
+"text": "estava",
+"start": 160.143,
+"end": 160.468
+},
+{
+"text": "olhando",
+"start": 160.481,
+"end": 160.976
+},
+{
+"text": "quietinho",
+"start": 161.015,
+"end": 161.679
+},
+{
+"text": "com",
+"start": 161.718,
+"end": 161.874
+},
+{
+"text": "uma",
+"start": 161.888,
+"end": 162.018
+},
+{
+"text": "ideia",
+"start": 162.031,
+"end": 162.343
+},
+{
+"text": "na",
+"start": 162.356,
+"end": 162.46
+},
+{
+"text": "cabeça",
+"start": 162.473,
+"end": 163.033
+}
+]
+},
+{
+"quem": "L",
+"texto": "Miguel, você está pensando em alguma coisa?",
+"de": 163.783,
+"ate": 166.396,
+"palavras": [
+{
+"text": "Miguel",
+"start": 163.833,
+"end": 164.246
+},
+{
+"text": "você",
+"start": 164.496,
+"end": 164.671
+},
+{
+"text": "está",
+"start": 164.671,
+"end": 164.846
+},
+{
+"text": "pensando",
+"start": 164.846,
+"end": 165.308
+},
+{
+"text": "em",
+"start": 165.308,
+"end": 165.371
+},
+{
+"text": "alguma",
+"start": 165.371,
+"end": 165.708
+},
+{
+"text": "coisa",
+"start": 165.708,
+"end": 166.196
+}
+]
+},
+{
+"quem": "M",
+"texto": "É que... se a gente usar blocos pequenininhos, bem juntinhos, dá pra fazer uma curva.",
+"de": 166.816,
+"ate": 172.041,
+"palavras": [
+{
+"text": "É",
+"start": 166.866,
+"end": 167.013
+},
+{
+"text": "que",
+"start": 167.025,
+"end": 167.27
+},
+{
+"text": "se",
+"start": 167.491,
+"end": 167.613
+},
+{
+"text": "a",
+"start": 167.626,
+"end": 167.699
+},
+{
+"text": "gente",
+"start": 167.711,
+"end": 167.993
+},
+{
+"text": "usar",
+"start": 168.006,
+"end": 168.3
+},
+{
+"text": "blocos",
+"start": 168.312,
+"end": 168.753
+},
+{
+"text": "pequenininhos",
+"start": 168.765,
+"end": 169.488
+},
+{
+"text": "bem",
+"start": 169.648,
+"end": 169.856
+},
+{
+"text": "juntinhos",
+"start": 169.868,
+"end": 170.506
+},
+{
+"text": "dá",
+"start": 170.653,
+"end": 170.8
+},
+{
+"text": "pra",
+"start": 170.812,
+"end": 170.947
+},
+{
+"text": "fazer",
+"start": 170.959,
+"end": 171.241
+},
+{
+"text": "uma",
+"start": 171.253,
+"end": 171.412
+},
+{
+"text": "curva",
+"start": 171.425,
+"end": 171.841
+}
+]
+},
+{
+"quem": "E",
+"texto": "Fala mais alto, Miguel! Essa ideia é ótima!",
+"de": 172.461,
+"ate": 175.474,
+"palavras": [
+{
+"text": "Fala",
+"start": 172.511,
+"end": 172.812
+},
+{
+"text": "mais",
+"start": 172.824,
+"end": 172.992
+},
+{
+"text": "alto",
+"start": 173.004,
+"end": 173.389
+},
+{
+"text": "Miguel",
+"start": 173.413,
+"end": 173.87
+},
+{
+"text": "Essa",
+"start": 174.12,
+"end": 174.384
+},
+{
+"text": "ideia",
+"start": 174.396,
+"end": 174.685
+},
+{
+"text": "é",
+"start": 174.697,
+"end": 174.769
+},
+{
+"text": "ótima",
+"start": 174.781,
+"end": 175.274
+}
+]
+},
+{
+"quem": "M",
+"texto": "Deixa que eu construo!",
+"de": 175.894,
+"ate": 177.394,
+"palavras": [
+{
+"text": "Deixa",
+"start": 175.944,
+"end": 176.385
+},
+{
+"text": "que",
+"start": 176.397,
+"end": 176.471
+},
+{
+"text": "eu",
+"start": 176.483,
+"end": 176.569
+},
+{
+"text": "construo",
+"start": 176.581,
+"end": 177.194
+}
+]
+}
+]
+},
+{
+"id": "juntos",
+"de": 178.41390022675733,
+"ate": 249.78873015873006,
+"falas": [
+{
+"quem": "N",
+"texto": "Primeiro, o triângulo. O Miguel pôs os blocos de baixo, a Eloá os do meio, e a Lumi a ponta.",
+"de": 179.114,
+"ate": 185.434,
+"palavras": [
+{
+"text": "Primeiro",
+"start": 179.164,
+"end": 179.698
+},
+{
+"text": "o",
+"start": 179.854,
+"end": 179.919
+},
+{
+"text": "triângulo",
+"start": 179.932,
+"end": 180.57
+},
+{
+"text": "O",
+"start": 180.846,
+"end": 180.924
+},
+{
+"text": "Miguel",
+"start": 180.937,
+"end": 181.34
+},
+{
+"text": "pôs",
+"start": 181.353,
+"end": 181.523
+},
+{
+"text": "os",
+"start": 181.536,
+"end": 181.744
+},
+{
+"text": "blocos",
+"start": 181.757,
+"end": 182.213
+},
+{
+"text": "de",
+"start": 182.226,
+"end": 182.33
+},
+{
+"text": "baixo",
+"start": 182.343,
+"end": 182.864
+},
+{
+"text": "a",
+"start": 182.994,
+"end": 183.085
+},
+{
+"text": "Eloá",
+"start": 183.098,
+"end": 183.463
+},
+{
+"text": "os",
+"start": 183.476,
+"end": 183.593
+},
+{
+"text": "do",
+"start": 183.606,
+"end": 183.71
+},
+{
+"text": "meio",
+"start": 183.723,
+"end": 184.166
+},
+{
+"text": "e",
+"start": 184.218,
+"end": 184.322
+},
+{
+"text": "a",
+"start": 184.335,
+"end": 184.387
+},
+{
+"text": "Lumi",
+"start": 184.4,
+"end": 184.648
+},
+{
+"text": "a",
+"start": 184.661,
+"end": 184.739
+},
+{
+"text": "ponta",
+"start": 184.752,
+"end": 185.234
+}
+]
+},
+{
+"quem": "L",
+"texto": "Vamos contar as pontas? Uma! Duas! Três!",
+"de": 185.984,
+"ate": 190.246,
+"palavras": [
+{
+"text": "Vamos",
+"start": 186.034,
+"end": 186.396
+},
+{
+"text": "contar",
+"start": 186.396,
+"end": 186.871
+},
+{
+"text": "as",
+"start": 186.871,
+"end": 187.009
+},
+{
+"text": "pontas",
+"start": 187.009,
+"end": 187.621
+},
+{
+"text": "Uma",
+"start": 187.971,
+"end": 188.384
+},
+{
+"text": "Duas",
+"start": 188.734,
+"end": 189.271
+},
+{
+"text": "Três",
+"start": 189.621,
+"end": 190.046
+}
+]
+},
+{
+"quem": "L",
+"texto": "Três pontas! É um triângulo! Em inglês, triângulo é triangle!",
+"de": 190.666,
+"ate": 195.741,
+"palavras": [
+{
+"text": "Três",
+"start": 190.716,
+"end": 191.054
+},
+{
+"text": "pontas",
+"start": 191.054,
+"end": 191.666
+},
+{
+"text": "É",
+"start": 192.016,
+"end": 192.191
+},
+{
+"text": "um",
+"start": 192.191,
+"end": 192.304
+},
+{
+"text": "triângulo",
+"start": 192.304,
+"end": 192.979
+},
+{
+"text": "Em",
+"start": 193.316,
+"end": 193.504
+},
+{
+"text": "inglês",
+"start": 193.504,
+"end": 194.104
+},
+{
+"text": "triângulo",
+"start": 194.291,
+"end": 194.816
+},
+{
+"text": "é",
+"start": 194.816,
+"end": 194.879
+},
+{
+"text": "triangle",
+"start": 194.879,
+"end": 195.541
+}
+]
+},
+{
+"quem": "E",
+"texto": "Triangle!",
+"de": 196.161,
+"ate": 197.024,
+"palavras": [
+{
+"text": "Triangle",
+"start": 196.211,
+"end": 196.824
+}
+]
+},
+{
+"quem": "M",
+"texto": "Triangle!",
+"de": 197.444,
+"ate": 198.356,
+"palavras": [
+{
+"text": "Triangle",
+"start": 197.494,
+"end": 198.156
+}
+]
+},
+{
+"quem": "N",
+"texto": "E agora, o mais difícil: o círculo. Bloquinho por bloquinho, bem juntinho, fazendo a curva.",
+"de": 198.776,
+"ate": 204.9,
+"palavras": [
+{
+"text": "E",
+"start": 198.826,
+"end": 198.93
+},
+{
+"text": "agora",
+"start": 198.943,
+"end": 199.399
+},
+{
+"text": "o",
+"start": 199.464,
+"end": 199.529
+},
+{
+"text": "mais",
+"start": 199.542,
+"end": 199.764
+},
+{
+"text": "difícil",
+"start": 199.777,
+"end": 200.349
+},
+{
+"text": "o",
+"start": 200.48,
+"end": 200.545
+},
+{
+"text": "círculo",
+"start": 200.558,
+"end": 201.131
+},
+{
+"text": "Bloquinho",
+"start": 201.406,
+"end": 201.992
+},
+{
+"text": "por",
+"start": 202.005,
+"end": 202.161
+},
+{
+"text": "bloquinho",
+"start": 202.174,
+"end": 202.812
+},
+{
+"text": "bem",
+"start": 202.878,
+"end": 203.073
+},
+{
+"text": "juntinho",
+"start": 203.086,
+"end": 203.672
+},
+{
+"text": "fazendo",
+"start": 203.711,
+"end": 204.141
+},
+{
+"text": "a",
+"start": 204.154,
+"end": 204.206
+},
+{
+"text": "curva",
+"start": 204.219,
+"end": 204.7
+}
+]
+},
+{
+"quem": "M",
+"texto": "Um pouquinho pra cá... um pouquinho pra lá...",
+"de": 205.45,
+"ate": 208.201,
+"palavras": [
+{
+"text": "Um",
+"start": 205.5,
+"end": 205.672
+},
+{
+"text": "pouquinho",
+"start": 205.684,
+"end": 206.175
+},
+{
+"text": "pra",
+"start": 206.187,
+"end": 206.358
+},
+{
+"text": "cá",
+"start": 206.371,
+"end": 206.64
+},
+{
+"text": "um",
+"start": 206.91,
+"end": 207.045
+},
+{
+"text": "pouquinho",
+"start": 207.057,
+"end": 207.535
+},
+{
+"text": "pra",
+"start": 207.547,
+"end": 207.706
+},
+{
+"text": "lá",
+"start": 207.719,
+"end": 208.001
+}
+]
+},
+{
+"quem": "E",
+"texto": "Está ficando redondo! Olha só!",
+"de": 208.621,
+"ate": 210.864,
+"palavras": [
+{
+"text": "Está",
+"start": 208.671,
+"end": 208.887
+},
+{
+"text": "ficando",
+"start": 208.899,
+"end": 209.284
+},
+{
+"text": "redondo",
+"start": 209.296,
+"end": 209.836
+},
+{
+"text": "Olha",
+"start": 210.087,
+"end": 210.375
+},
+{
+"text": "só",
+"start": 210.387,
+"end": 210.664
+}
+]
+},
+{
+"quem": "L",
+"texto": "É um círculo! Em inglês, círculo é circle!",
+"de": 211.284,
+"ate": 214.746,
+"palavras": [
+{
+"text": "É",
+"start": 211.334,
+"end": 211.471
+},
+{
+"text": "um",
+"start": 211.471,
+"end": 211.596
+},
+{
+"text": "círculo",
+"start": 211.596,
+"end": 212.221
+},
+{
+"text": "Em",
+"start": 212.559,
+"end": 212.746
+},
+{
+"text": "inglês",
+"start": 212.746,
+"end": 213.309
+},
+{
+"text": "círculo",
+"start": 213.534,
+"end": 213.921
+},
+{
+"text": "é",
+"start": 213.921,
+"end": 213.971
+},
+{
+"text": "circle",
+"start": 213.971,
+"end": 214.546
+}
+]
+},
+{
+"quem": "E",
+"texto": "Circle!",
+"de": 215.166,
+"ate": 216.029,
+"palavras": [
+{
+"text": "Circle",
+"start": 215.216,
+"end": 215.829
+}
+]
+},
+{
+"quem": "M",
+"texto": "Circle!",
+"de": 216.449,
+"ate": 217.373,
+"palavras": [
+{
+"text": "Circle",
+"start": 216.499,
+"end": 217.173
+}
+]
+},
+{
+"quem": "N",
+"texto": "E, no meio do círculo, a turma colocou água. Virou uma lagoa redondinha.",
+"de": 217.793,
+"ate": 222.616,
+"palavras": [
+{
+"text": "E",
+"start": 217.843,
+"end": 217.934
+},
+{
+"text": "no",
+"start": 217.961,
+"end": 218.065
+},
+{
+"text": "meio",
+"start": 218.078,
+"end": 218.351
+},
+{
+"text": "do",
+"start": 218.364,
+"end": 218.481
+},
+{
+"text": "círculo",
+"start": 218.494,
+"end": 219.067
+},
+{
+"text": "a",
+"start": 219.132,
+"end": 219.224
+},
+{
+"text": "turma",
+"start": 219.237,
+"end": 219.601
+},
+{
+"text": "colocou",
+"start": 219.614,
+"end": 220.07
+},
+{
+"text": "água",
+"start": 220.083,
+"end": 220.5
+},
+{
+"text": "Virou",
+"start": 220.775,
+"end": 221.075
+},
+{
+"text": "uma",
+"start": 221.088,
+"end": 221.218
+},
+{
+"text": "lagoa",
+"start": 221.231,
+"end": 221.661
+},
+{
+"text": "redondinha",
+"start": 221.674,
+"end": 222.416
+}
+]
+},
+{
+"quem": "E",
+"texto": "Olha quem chegou!",
+"de": 223.166,
+"ate": 224.305,
+"palavras": [
+{
+"text": "Olha",
+"start": 223.216,
+"end": 223.492
+},
+{
+"text": "quem",
+"start": 223.504,
+"end": 223.648
+},
+{
+"text": "chegou",
+"start": 223.66,
+"end": 224.105
+}
+]
+},
+{
+"quem": "N",
+"texto": "Era o Bubu! Ele pulou dentro da lagoa. Splash!",
+"de": 224.725,
+"ate": 228.532,
+"palavras": [
+{
+"text": "Era",
+"start": 224.775,
+"end": 224.997
+},
+{
+"text": "o",
+"start": 225.01,
+"end": 225.036
+},
+{
+"text": "Bubu",
+"start": 225.049,
+"end": 225.478
+},
+{
+"text": "Ele",
+"start": 225.754,
+"end": 225.936
+},
+{
+"text": "pulou",
+"start": 225.949,
+"end": 226.301
+},
+{
+"text": "dentro",
+"start": 226.314,
+"end": 226.678
+},
+{
+"text": "da",
+"start": 226.691,
+"end": 226.783
+},
+{
+"text": "lagoa",
+"start": 226.796,
+"end": 227.329
+},
+{
+"text": "Splash",
+"start": 227.603,
+"end": 228.332
+}
+]
+},
+{
+"quem": "M",
+"texto": "Ha, ha! O Bubu adorou o nosso círculo!",
+"de": 229.082,
+"ate": 233.008,
+"palavras": [
+{
+"text": "Ha",
+"start": 229.132,
+"end": 229.414
+},
+{
+"text": "ha",
+"start": 229.659,
+"end": 229.978
+},
+{
+"text": "O",
+"start": 230.822,
+"end": 230.957
+},
+{
+"text": "Bubu",
+"start": 230.969,
+"end": 231.398
+},
+{
+"text": "adorou",
+"start": 231.41,
+"end": 231.778
+},
+{
+"text": "o",
+"start": 231.79,
+"end": 231.839
+},
+{
+"text": "nosso",
+"start": 231.852,
+"end": 232.219
+},
+{
+"text": "círculo",
+"start": 232.232,
+"end": 232.808
+}
+]
+},
+{
+"quem": "L",
+"texto": "Sozinho, ninguém achou um círculo. Mas juntos, a gente construiu um!",
+"de": 233.428,
+"ate": 238.565,
+"palavras": [
+{
+"text": "Sozinho",
+"start": 233.478,
+"end": 234.14
+},
+{
+"text": "ninguém",
+"start": 234.378,
+"end": 234.815
+},
+{
+"text": "achou",
+"start": 234.815,
+"end": 235.165
+},
+{
+"text": "um",
+"start": 235.165,
+"end": 235.24
+},
+{
+"text": "círculo",
+"start": 235.24,
+"end": 235.778
+},
+{
+"text": "Mas",
+"start": 236.115,
+"end": 236.428
+},
+{
+"text": "juntos",
+"start": 236.428,
+"end": 236.965
+},
+{
+"text": "a",
+"start": 237.153,
+"end": 237.228
+},
+{
+"text": "gente",
+"start": 237.228,
+"end": 237.503
+},
+{
+"text": "construiu",
+"start": 237.503,
+"end": 238.115
+},
+{
+"text": "um",
+"start": 238.115,
+"end": 238.365
+}
+]
+},
+{
+"quem": "N",
+"texto": "Quadrado, triângulo e círculo. Quando a gente procura com atenção, as formas estão em todo lugar.",
+"de": 238.985,
+"ate": 245.175,
+"palavras": [
+{
+"text": "Quadrado",
+"start": 239.035,
+"end": 239.66
+},
+{
+"text": "triângulo",
+"start": 239.686,
+"end": 240.246
+},
+{
+"text": "e",
+"start": 240.259,
+"end": 240.298
+},
+{
+"text": "círculo",
+"start": 240.311,
+"end": 240.884
+},
+{
+"text": "Quando",
+"start": 241.16,
+"end": 241.407
+},
+{
+"text": "a",
+"start": 241.42,
+"end": 241.472
+},
+{
+"text": "gente",
+"start": 241.485,
+"end": 241.758
+},
+{
+"text": "procura",
+"start": 241.771,
+"end": 242.214
+},
+{
+"text": "com",
+"start": 242.227,
+"end": 242.37
+},
+{
+"text": "atenção",
+"start": 242.383,
+"end": 242.969
+},
+{
+"text": "as",
+"start": 243.204,
+"end": 243.334
+},
+{
+"text": "formas",
+"start": 243.347,
+"end": 243.777
+},
+{
+"text": "estão",
+"start": 243.79,
+"end": 244.141
+},
+{
+"text": "em",
+"start": 244.154,
+"end": 244.258
+},
+{
+"text": "todo",
+"start": 244.311,
+"end": 244.571
+},
+{
+"text": "lugar",
+"start": 244.584,
+"end": 244.975
+}
+]
+},
+{
+"quem": "M",
+"texto": "Agora, vamos dançar a música das formas!",
+"de": 245.725,
+"ate": 248.769,
+"palavras": [
+{
+"text": "Agora",
+"start": 245.775,
+"end": 246.289
+},
+{
+"text": "vamos",
+"start": 246.534,
+"end": 246.816
+},
+{
+"text": "dançar",
+"start": 246.829,
+"end": 247.245
+},
+{
+"text": "a",
+"start": 247.257,
+"end": 247.306
+},
+{
+"text": "música",
+"start": 247.319,
+"end": 247.797
+},
+{
+"text": "das",
+"start": 247.809,
+"end": 247.993
+},
+{
+"text": "formas",
+"start": 248.005,
+"end": 248.569
+}
+]
+}
+]
+},
+{
+"id": "musica_final",
+"de": 249.78873015873006,
+"ate": 334.78873015873006,
+"musica": "final",
+"abre": 0.0,
+"periodo": 0.5,
+"fase": 0.28,
+"palavras": [
+{
+"text": "Ei",
+"start": 249.789,
+"end": 250.249,
+"nota": 60,
+"novaLinha": true
+},
+{
+"text": "turminha",
+"start": 250.689,
+"end": 251.929,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "Que",
+"start": 252.089,
+"end": 253.649,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "forma",
+"start": 253.649,
+"end": 254.417,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "é",
+"start": 254.417,
+"end": 255.108,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "essa",
+"start": 256.889,
+"end": 257.189,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "Quadrado",
+"start": 257.489,
+"end": 258.349,
+"nota": 60,
+"novaLinha": true
+},
+{
+"text": "tem",
+"start": 258.349,
+"end": 258.669,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "quatro:",
+"start": 258.669,
+"end": 259.269,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "um",
+"start": 259.549,
+"end": 260.109,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "dois",
+"start": 260.269,
+"end": 260.489,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "três",
+"start": 260.519,
+"end": 260.744,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "quatro",
+"start": 260.769,
+"end": 261.109,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "Triângulo",
+"start": 261.109,
+"end": 262.129,
+"nota": 60,
+"novaLinha": true
+},
+{
+"text": "tem",
+"start": 262.129,
+"end": 262.689,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "três:",
+"start": 262.689,
+"end": 263.269,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "um",
+"start": 263.269,
+"end": 264.109,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "dois",
+"start": 264.269,
+"end": 264.489,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "três",
+"start": 264.789,
+"end": 265.009,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "E",
+"start": 265.482,
+"end": 265.638,
+"nota": 60,
+"novaLinha": true
+},
+{
+"text": "o",
+"start": 265.656,
+"end": 265.812,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "círculo",
+"start": 265.829,
+"end": 266.189,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "é",
+"start": 266.189,
+"end": 266.569,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "redondo",
+"start": 266.569,
+"end": 267.269,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "roda",
+"start": 267.789,
+"end": 268.149,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "roda",
+"start": 268.309,
+"end": 268.669,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "roda",
+"start": 268.709,
+"end": 269.469,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "Square",
+"start": 269.469,
+"end": 270.029,
+"nota": 60,
+"novaLinha": true
+},
+{
+"text": "triangle",
+"start": 270.429,
+"end": 270.849,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "circle",
+"start": 271.329,
+"end": 271.689,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "Olé",
+"start": 271.989,
+"end": 272.889,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "Procura",
+"start": 273.529,
+"end": 274.389,
+"nota": 60,
+"novaLinha": true
+},
+{
+"text": "procura",
+"start": 274.609,
+"end": 275.389,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "onde",
+"start": 275.389,
+"end": 275.789,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "é",
+"start": 275.789,
+"end": 276.309,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "que",
+"start": 276.309,
+"end": 276.429,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "está",
+"start": 276.429,
+"end": 276.969,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "A",
+"start": 276.969,
+"end": 277.709,
+"nota": 60,
+"novaLinha": true
+},
+{
+"text": "janela",
+"start": 277.709,
+"end": 278.329,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "é",
+"start": 278.329,
+"end": 278.749,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "quadrada",
+"start": 278.749,
+"end": 279.369,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "olha",
+"start": 279.449,
+"end": 279.849,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "lá",
+"start": 279.849,
+"end": 280.449,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "O",
+"start": 281.299,
+"end": 281.689,
+"nota": 60,
+"novaLinha": true
+},
+{
+"text": "telhado",
+"start": 281.689,
+"end": 282.349,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "é",
+"start": 282.349,
+"end": 282.729,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "triângulo",
+"start": 282.729,
+"end": 283.449,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "ponta",
+"start": 283.669,
+"end": 284.429,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "pra",
+"start": 284.429,
+"end": 284.669,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "cima",
+"start": 284.669,
+"end": 285.329,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "E",
+"start": 285.9,
+"end": 286.232,
+"nota": 60,
+"novaLinha": true
+},
+{
+"text": "a",
+"start": 286.269,
+"end": 286.389,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "lagoa",
+"start": 286.389,
+"end": 286.509,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "redondinha",
+"start": 286.509,
+"end": 287.649,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "que",
+"start": 287.689,
+"end": 287.929,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "coisa",
+"start": 287.929,
+"end": 288.409,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "linda",
+"start": 288.409,
+"end": 289.389,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "Quadrado",
+"start": 289.389,
+"end": 290.329,
+"nota": 60,
+"novaLinha": true
+},
+{
+"text": "tem",
+"start": 290.329,
+"end": 290.689,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "quatro:",
+"start": 290.689,
+"end": 291.389,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "um",
+"start": 291.549,
+"end": 292.069,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "dois",
+"start": 292.309,
+"end": 292.489,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "três",
+"start": 292.549,
+"end": 292.765,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "quatro",
+"start": 292.789,
+"end": 293.269,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "Triângulo",
+"start": 293.269,
+"end": 294.349,
+"nota": 60,
+"novaLinha": true
+},
+{
+"text": "tem",
+"start": 294.349,
+"end": 294.689,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "três:",
+"start": 294.689,
+"end": 295.009,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "um",
+"start": 295.289,
+"end": 296.009,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "dois",
+"start": 296.309,
+"end": 296.509,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "três",
+"start": 296.789,
+"end": 297.009,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "E",
+"start": 297.696,
+"end": 297.9,
+"nota": 60,
+"novaLinha": true
+},
+{
+"text": "o",
+"start": 297.922,
+"end": 298.126,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "círculo",
+"start": 298.149,
+"end": 298.409,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "é",
+"start": 298.409,
+"end": 298.589,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "redondo",
+"start": 298.589,
+"end": 299.269,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "roda",
+"start": 301.669,
+"end": 302.149,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "roda",
+"start": 302.269,
+"end": 302.689,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "roda",
+"start": 302.709,
+"end": 303.449,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "Square",
+"start": 303.449,
+"end": 304.029,
+"nota": 60,
+"novaLinha": true
+},
+{
+"text": "triangle",
+"start": 304.349,
+"end": 304.929,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "circle",
+"start": 305.229,
+"end": 305.709,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "Olé",
+"start": 307.429,
+"end": 307.729,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "Achei",
+"start": 308.029,
+"end": 308.785,
+"nota": 60,
+"novaLinha": true
+},
+{
+"text": "as",
+"start": 308.869,
+"end": 309.625,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "formas",
+"start": 309.709,
+"end": 310.465,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "Êêê",
+"start": 310.549,
+"end": 311.449,
+"nota": 60,
+"novaLinha": false
+}
+]
+},
+{
+"id": "tchau",
+"de": 335.0887301587301,
+"ate": 346.95437641723345,
+"falas": [
+{
+"quem": "L",
+"texto": "Até logo, turminha! Agora procura um círculo aí na sua casa!",
+"de": 335.789,
+"ate": 340.489,
+"palavras": [
+{
+"text": "Até",
+"start": 335.839,
+"end": 336.214
+},
+{
+"text": "logo",
+"start": 336.214,
+"end": 336.714
+},
+{
+"text": "turminha",
+"start": 336.876,
+"end": 337.526
+},
+{
+"text": "Agora",
+"start": 337.876,
+"end": 338.426
+},
+{
+"text": "procura",
+"start": 338.426,
+"end": 338.789
+},
+{
+"text": "um",
+"start": 338.789,
+"end": 338.876
+},
+{
+"text": "círculo",
+"start": 338.876,
+"end": 339.351
+},
+{
+"text": "aí",
+"start": 339.351,
+"end": 339.576
+},
+{
+"text": "na",
+"start": 339.576,
+"end": 339.689
+},
+{
+"text": "sua",
+"start": 339.689,
+"end": 339.876
+},
+{
+"text": "casa",
+"start": 339.876,
+"end": 340.289
+}
+]
+},
+{
+"quem": "E",
+"texto": "E um quadrado!",
+"de": 340.909,
+"ate": 341.976,
+"palavras": [
+{
+"text": "E",
+"start": 340.959,
+"end": 341.067
+},
+{
+"text": "um",
+"start": 341.079,
+"end": 341.163
+},
+{
+"text": "quadrado",
+"start": 341.175,
+"end": 341.776
+}
+]
+},
+{
+"quem": "M",
+"texto": "E um triângulo!",
+"de": 342.396,
+"ate": 343.602,
+"palavras": [
+{
+"text": "E",
+"start": 342.446,
+"end": 342.569
+},
+{
+"text": "um",
+"start": 342.581,
+"end": 342.716
+},
+{
+"text": "triângulo",
+"start": 342.728,
+"end": 343.402
+}
+]
+},
+{
+"quem": "L",
+"texto": "Até a próxima aventura!",
+"de": 344.022,
+"ate": 345.934,
+"palavras": [
+{
+"text": "Até",
+"start": 344.072,
+"end": 344.472
+},
+{
+"text": "a",
+"start": 344.472,
+"end": 344.534
+},
+{
+"text": "próxima",
+"start": 344.534,
+"end": 345.147
+},
+{
+"text": "aventura",
+"start": 345.147,
+"end": 345.734
+}
+]
+}
+]
+}
+]
+}
