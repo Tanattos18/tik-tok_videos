@@ -6,8 +6,8 @@ Pedido do usuário (09/11): produzir até quinta, 4 temas por dia nos dois canai
 
 | Dia | 9h | 13h | 18h | 21h |
 | --- | --- | --- | --- | --- |
-| seg 09 | (hidrelétrica publicada) | foguete ✅ YT | burj-khalifa ✅ YT | boeing-747 (render) |
-| ter 10 | canal-do-panama ✅ YT | | | |
+| seg 09 | (hidrelétrica publicada) | foguete ✅ YT+TT | burj-khalifa ✅ YT+TT | boeing-747 (render) |
+| ter 10 | canal-do-panama ✅ YT+TT | | | |
 | qua 11 | | | | |
 | qui 12 | | | | |
 
