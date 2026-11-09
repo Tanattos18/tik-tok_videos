@@ -36,7 +36,6 @@ Detalhes técnicos de cada etapa: `PROCESSO.md`. Estudos: `ESTUDO-NICHO.md`, `NI
 ## 5. Som
 - Efeitos reais CC0 da Openverse (skill `sons-openverse`) junto dos sintetizados; trilha leve só com licença registrada.
 - Áudio final: -14 LUFS, pico até -1 dBTP, voz acima de tudo.
-- TESTE de regra (09/11/2026)
 
 ## 6. Conferência antes do render (portão de qualidade)
 - Folha de contato com 1 quadro por plano; corrigir antes de renderizar.
@@ -59,4 +58,3 @@ Detalhes técnicos de cada etapa: `PROCESSO.md`. Estudos: `ESTUDO-NICHO.md`, `NI
 <!-- novas regras entram aqui pelo script, com data; depois de aplicadas na seção certa, podem ser resumidas -->
 - 09/11/2026: dar mais vida ao 3D, modelos mais refinados, tela sem poluição; melhorar aos poucos, um degrau por lote (`ESTRATEGIA-VISUAL.md`).
 - 09/11/2026: sempre ler estas políticas antes de criar um vídeo, para não precisar repetir instruções.
-- 09/11/2026: TESTE de regra → seção 5
