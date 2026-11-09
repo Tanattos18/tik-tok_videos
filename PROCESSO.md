@@ -4,6 +4,8 @@ Tudo automático e **sem pedir aprovação** (decisão do usuário em 06/11/2026
 
 Comandos a partir de `canal/`. Python: `../voz/.venv/Scripts/python`.
 
+Estratégia visual (09/11/2026): `ESTRATEGIA-VISUAL.md` — acabamento 3D obrigatório, biblioteca de peças, tela com 1 informação por vez.
+
 Estudo do nicho (08/11/2026): `ESTUDO-NICHO.md` — concorrentes, como abrir o Short (o resultado no 1º segundo),
 20 temas do dia a dia/corpo fora da fila e 15 títulos.
 
