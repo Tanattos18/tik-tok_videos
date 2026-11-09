@@ -5,7 +5,11 @@ Tudo automático e **sem pedir aprovação** (decisão do usuário em 06/11/2026
 Comandos a partir de `canal/`. Python: `../voz/.venv/Scripts/python`.
 
 Estudo do nicho (08/11/2026): `ESTUDO-NICHO.md` — concorrentes, como abrir o Short (o resultado no 1º segundo),
-20 temas do dia a dia/corpo fora da fila e 15 títulos. Ainda não aplicado à fila: depende do usuário.
+20 temas do dia a dia/corpo fora da fila e 15 títulos.
+
+**Nicho aprovado pelo usuário em 09/11/2026** (`NICHO-AKYLLA.md`): "as máquinas do seu dia a dia", 60% carro e moto,
+30% casa, 10% teste. A fila foi reordenada nesse padrão; megaestruturas foram para o fim. Prefira reaproveitar
+peças 3D (carro, motor, cozinha) entre vídeos.
 
 ## 1. Pegar o tema
 
