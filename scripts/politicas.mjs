@@ -3,11 +3,16 @@
 //   node scripts/politicas.mjs adicionar SECAO "regra"  acrescenta a regra na seção (número 1-9 ou parte do título)
 //                                                      e registra no histórico (seção 9) com a data de hoje
 //   node scripts/politicas.mjs secoes                  lista as seções
+//   --lumi antes do comando: as mesmas operações nas políticas da Lumi
 import fs from "node:fs";
 
-const ARQ = new URL("../POLITICAS.md", import.meta.url);
+// --lumi: políticas do canal Lumi Bloquinhos (lumi/POLITICAS.md)
+const args = process.argv.slice(2);
+const lumi = args[0] === "--lumi";
+if (lumi) args.shift();
+const ARQ = new URL(lumi ? "../lumi/POLITICAS.md" : "../POLITICAS.md", import.meta.url);
 const texto = fs.readFileSync(ARQ, "utf8");
-const [cmd, secao, ...resto] = process.argv.slice(2);
+const [cmd, secao, ...resto] = args;
 const hoje = new Date().toLocaleDateString("pt-BR", { timeZone: "America/Sao_Paulo" });
 
 const titulos = [...texto.matchAll(/^## (\d+)\. (.+)$/gm)].map((m) => ({ n: m[1], nome: m[2], at: m.index }));
@@ -30,7 +35,8 @@ if (!cmd) {
   const corpo = texto.slice(0, fim).replace(/\n+$/, "");
   let novo = `${corpo}\n- ${regra} (${hoje})\n\n${texto.slice(fim)}`;
   // Histórico na seção 9 (se a regra não foi posta nela)
-  if (s.n !== "9") novo = novo.replace(/\n*$/, `\n- ${hoje}: ${regra} → seção ${s.n}\n`);
+  const hist = titulos[titulos.length - 1].n;
+  if (s.n !== hist) novo = novo.replace(/\n*$/, `\n- ${hoje}: ${regra} → seção ${s.n}\n`);
   fs.writeFileSync(ARQ, novo);
   console.log(`ok: regra na seção ${s.n} (${s.nome})`);
 } else {

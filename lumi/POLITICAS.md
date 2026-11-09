@@ -1,0 +1,51 @@
+# Políticas do canal Lumi Bloquinhos
+
+Lido **antes de criar qualquer episódio ou Short** (`node scripts/politicas.mjs --lumi`, a partir de `canal/`).
+Toda ideia ou correção nova do usuário entra aqui (`node scripts/politicas.mjs --lumi adicionar SEÇÃO "regra"`).
+Se uma regra nova contradiz uma antiga, a nova vale: atualize ou remova a antiga.
+Detalhes técnicos: `lumi/PROCESSO.md`. Estratégia: `lumi/ESTRATEGIA-2.md` (aprovada em 09/11/2026).
+
+## 1. Nicho e temas
+- "A turma da Lumi": aventuras de amizade com música, mundo de blocos, crianças de 3 a 6 anos.
+- Aprendizado dentro da história (cor, número, forma, bicho, rotina, sentimento), nunca aula.
+- Rodízio: seg rotina, ter aprender brincando, qua bichos e natureza, qui sentimentos e amizade, sex festa e dança,
+  sáb aventura, dom coletânea dos Shorts.
+- Nada do Minecraft (nome, personagens, texturas) no vídeo, título ou tags.
+
+## 2. Personagens
+- Trio fixo e modelo 3D atual aprovado: Lumi (líder curiosa, lanterna, "Vamos descobrir!", apressada),
+  Eloá (7, criativa e cantora, "Tive uma ideia!", quer tudo do jeito dela), Miguel (9, irmão mais velho,
+  construtor forte e tímido, "Deixa que eu construo!", vergonha de falar).
+- Bubu (sapinho) e Tuca (tartaruga): participações curtas. Personagem novo só se o usuário pedir.
+- Toda história tem cena com os três falando entre si; a narradora fala pouco.
+- Fórmula: problema → cada um tenta do seu jeito → não dá sozinho → juntam as forças → música de celebração.
+
+## 3. Música
+- Nada de vídeo só de música (decisão de 09/11/2026); a música faz parte do episódio.
+- Animada: 110 a 128 BPM (testar antes de mudar o padrão), funk/forró/axé infantil, pergunta e resposta entre
+  o trio, palmas e onomatopeias, refrão de 4 versos com gesto para imitar.
+- Letra e melodia sempre originais; referência só para medir números. Não afinar voz falada.
+- Vinheta de abertura fixa (marca do canal).
+
+## 4. Formato
+- 1 episódio longo por dia (6 a 8 min, 16:9) + 4 Shorts (9:16, 30 a 50 s) do mesmo episódio:
+  refrão com a dança, momento engraçado, pergunta para a criança, cena da solução.
+- Começar com 1 episódio a cada 2 dias até o modelo de episódio ficar pronto.
+- Cenários reaproveitáveis: casa da turma, fazenda, floresta, praia, cidade de blocos.
+- Câmera calma: planos longos, turma inteira no quadro, nada cortado (crítica de 09/11/2026).
+
+## 5. Capa
+- Rosto grande de um personagem com expressão forte, 1 a 3 palavras, fundo de uma cor; título visível no 1º quadro.
+
+## 6. Conferência
+- Folha de contato com 1 quadro por plano antes do render; corrigir antes de renderizar.
+- Depois: duração, -14 LUFS, quadros do MP4 e dos Shorts.
+
+## 7. Publicação
+- **Nada é publicado ou agendado antes da revisão do usuário**: pronto = `revisao` no painel.
+- Conferir que o canal ativo é o Lumi Bloquinhos antes de mexer no YouTube.
+- Só a versão grande do MP4.
+
+## 8. Ideias e ajustes do usuário (histórico)
+- 09/11/2026: estratégia 2 aprovada (episódio diário + 4 Shorts, turma em foco, músicas mais animadas).
+- 09/11/2026: não gostou das mudanças dos clipes; cortes e enquadramento precisam ser corrigidos como combinado.
