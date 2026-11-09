@@ -1,0 +1,647 @@
+{
+"palavras": [
+{
+"text": "Ei",
+"start": 2.06,
+"end": 2.16,
+"nota": 60,
+"ouvida": true,
+"linha": 0
+},
+{
+"text": "turminha",
+"start": 2.38,
+"end": 3.1,
+"nota": 60,
+"ouvida": true,
+"linha": 0
+},
+{
+"text": "Bora",
+"start": 3.76,
+"end": 4.34,
+"nota": 60,
+"ouvida": true,
+"linha": 0
+},
+{
+"text": "arrumar",
+"start": 4.34,
+"end": 5.5,
+"nota": 60,
+"ouvida": true,
+"linha": 0
+},
+{
+"text": "Arruma",
+"start": 7.74,
+"end": 8.6,
+"nota": 60,
+"ouvida": true,
+"linha": 1
+},
+{
+"text": "arruma",
+"start": 8.78,
+"end": 9.3,
+"nota": 60,
+"ouvida": true,
+"linha": 1
+},
+{
+"text": "cada",
+"start": 9.3,
+"end": 9.7,
+"nota": 60,
+"ouvida": true,
+"linha": 1
+},
+{
+"text": "um",
+"start": 9.7,
+"end": 10.24,
+"nota": 60,
+"ouvida": true,
+"linha": 1
+},
+{
+"text": "no",
+"start": 10.24,
+"end": 10.38,
+"nota": 60,
+"ouvida": true,
+"linha": 1
+},
+{
+"text": "seu",
+"start": 10.38,
+"end": 10.66,
+"nota": 60,
+"ouvida": true,
+"linha": 1
+},
+{
+"text": "lugar",
+"start": 10.66,
+"end": 11.22,
+"nota": 60,
+"ouvida": true,
+"linha": 1
+},
+{
+"text": "Quem",
+"start": 11.22,
+"end": 11.86,
+"nota": 60,
+"ouvida": true,
+"linha": 2
+},
+{
+"text": "vai",
+"start": 11.86,
+"end": 12.16,
+"nota": 60,
+"ouvida": true,
+"linha": 2
+},
+{
+"text": "guardar",
+"start": 12.16,
+"end": 12.7,
+"nota": 60,
+"ouvida": true,
+"linha": 2
+},
+{
+"text": "Eu",
+"start": 14.26,
+"end": 14.58,
+"nota": 60,
+"ouvida": true,
+"linha": 2
+},
+{
+"text": "Eu",
+"start": 14.58,
+"end": 14.98,
+"nota": 60,
+"ouvida": true,
+"linha": 2
+},
+{
+"text": "Eu",
+"start": 14.98,
+"end": 15.18,
+"nota": 60,
+"ouvida": true,
+"linha": 2
+},
+{
+"text": "Bloco",
+"start": 15.18,
+"end": 15.56,
+"nota": 60,
+"ouvida": true,
+"linha": 3
+},
+{
+"text": "no",
+"start": 15.56,
+"end": 15.86,
+"nota": 60,
+"ouvida": true,
+"linha": 3
+},
+{
+"text": "cesto",
+"start": 15.86,
+"end": 16.48,
+"nota": 60,
+"ouvida": true,
+"linha": 3
+},
+{
+"text": "plim",
+"start": 16.48,
+"end": 17.28,
+"nota": 60,
+"ouvida": true,
+"linha": 3
+},
+{
+"text": "plim",
+"start": 17.62,
+"end": 17.74,
+"nota": 60,
+"ouvida": true,
+"linha": 3
+},
+{
+"text": "plim",
+"start": 18.04,
+"end": 18.38,
+"nota": 60,
+"ouvida": true,
+"linha": 3
+},
+{
+"text": "Arruma",
+"start": 18.38,
+"end": 19.54,
+"nota": 60,
+"ouvida": true,
+"linha": 4
+},
+{
+"text": "arruma",
+"start": 19.82,
+"end": 20.54,
+"nota": 60,
+"ouvida": true,
+"linha": 4
+},
+{
+"text": "e",
+"start": 20.54,
+"end": 20.94,
+"nota": 60,
+"ouvida": true,
+"linha": 4
+},
+{
+"text": "vamos",
+"start": 20.94,
+"end": 21.36,
+"nota": 60,
+"ouvida": true,
+"linha": 4
+},
+{
+"text": "brincar",
+"start": 21.36,
+"end": 22.58,
+"nota": 60,
+"ouvida": true,
+"linha": 4
+},
+{
+"text": "O",
+"start": 23.01,
+"end": 23.44,
+"nota": 60,
+"ouvida": true,
+"linha": 5
+},
+{
+"text": "vermelho",
+"start": 23.44,
+"end": 24.12,
+"nota": 60,
+"ouvida": true,
+"linha": 5
+},
+{
+"text": "vai",
+"start": 24.12,
+"end": 24.46,
+"nota": 60,
+"ouvida": true,
+"linha": 5
+},
+{
+"text": "aqui",
+"start": 24.46,
+"end": 24.9,
+"nota": 60,
+"ouvida": true,
+"linha": 5
+},
+{
+"text": "o",
+"start": 24.9,
+"end": 25.48,
+"nota": 60,
+"ouvida": true,
+"linha": 5
+},
+{
+"text": "azul",
+"start": 25.48,
+"end": 25.8,
+"nota": 60,
+"ouvida": true,
+"linha": 5
+},
+{
+"text": "vai",
+"start": 25.8,
+"end": 26.26,
+"nota": 60,
+"ouvida": true,
+"linha": 5
+},
+{
+"text": "acolá",
+"start": 26.26,
+"end": 26.96,
+"nota": 60,
+"ouvida": true,
+"linha": 5
+},
+{
+"text": "O",
+"start": 26.96,
+"end": 27.36,
+"nota": 60,
+"ouvida": true,
+"linha": 6
+},
+{
+"text": "amarelo",
+"start": 27.36,
+"end": 28.02,
+"nota": 60,
+"ouvida": true,
+"linha": 6
+},
+{
+"text": "na",
+"start": 28.02,
+"end": 28.22,
+"nota": 60,
+"ouvida": true,
+"linha": 6
+},
+{
+"text": "prateleira",
+"start": 28.22,
+"end": 29.14,
+"nota": 60,
+"ouvida": true,
+"linha": 6
+},
+{
+"text": "um",
+"start": 29.14,
+"end": 29.42,
+"nota": 60,
+"ouvida": true,
+"linha": 6
+},
+{
+"text": "dois",
+"start": 29.42,
+"end": 29.54,
+"nota": 60,
+"ouvida": true,
+"linha": 6
+},
+{
+"text": "três",
+"start": 29.7,
+"end": 29.92,
+"nota": 60,
+"ouvida": true,
+"linha": 6
+},
+{
+"text": "já",
+"start": 30.08,
+"end": 30.46,
+"nota": 60,
+"ouvida": true,
+"linha": 6
+},
+{
+"text": "Bate",
+"start": 31.44,
+"end": 32.16,
+"nota": 60,
+"ouvida": true,
+"linha": 7
+},
+{
+"text": "palma",
+"start": 32.16,
+"end": 32.88,
+"nota": 60,
+"ouvida": true,
+"linha": 7
+},
+{
+"text": "bate",
+"start": 33.08,
+"end": 33.54,
+"nota": 60,
+"ouvida": true,
+"linha": 7
+},
+{
+"text": "o",
+"start": 33.54,
+"end": 33.7,
+"nota": 60,
+"ouvida": true,
+"linha": 7
+},
+{
+"text": "pé",
+"start": 33.7,
+"end": 34.4,
+"nota": 60,
+"ouvida": true,
+"linha": 7
+},
+{
+"text": "Arrumar",
+"start": 35.82,
+"end": 36.54,
+"nota": 60,
+"ouvida": true,
+"linha": 8
+},
+{
+"text": "é",
+"start": 36.74,
+"end": 36.9,
+"nota": 60,
+"ouvida": true,
+"linha": 8
+},
+{
+"text": "bom",
+"start": 36.9,
+"end": 37.32,
+"nota": 60,
+"ouvida": true,
+"linha": 8
+},
+{
+"text": "olé",
+"start": 37.62,
+"end": 38.12,
+"nota": 60,
+"ouvida": true,
+"linha": 8
+},
+{
+"text": "Arruma",
+"start": 38.616,
+"end": 38.836,
+"nota": 60,
+"ouvida": false,
+"linha": 9
+},
+{
+"text": "arruma",
+"start": 38.86,
+"end": 39.58,
+"nota": 60,
+"ouvida": true,
+"linha": 9
+},
+{
+"text": "cada",
+"start": 39.58,
+"end": 40.24,
+"nota": 60,
+"ouvida": true,
+"linha": 9
+},
+{
+"text": "um",
+"start": 40.24,
+"end": 40.72,
+"nota": 60,
+"ouvida": true,
+"linha": 9
+},
+{
+"text": "no",
+"start": 40.72,
+"end": 40.86,
+"nota": 60,
+"ouvida": true,
+"linha": 9
+},
+{
+"text": "seu",
+"start": 40.86,
+"end": 41.16,
+"nota": 60,
+"ouvida": true,
+"linha": 9
+},
+{
+"text": "lugar",
+"start": 41.16,
+"end": 41.68,
+"nota": 60,
+"ouvida": true,
+"linha": 9
+},
+{
+"text": "Quem",
+"start": 41.68,
+"end": 42.36,
+"nota": 60,
+"ouvida": true,
+"linha": 10
+},
+{
+"text": "vai",
+"start": 42.36,
+"end": 42.66,
+"nota": 60,
+"ouvida": true,
+"linha": 10
+},
+{
+"text": "guardar",
+"start": 42.66,
+"end": 43.24,
+"nota": 60,
+"ouvida": true,
+"linha": 10
+},
+{
+"text": "Eu",
+"start": 44.72,
+"end": 45.08,
+"nota": 60,
+"ouvida": true,
+"linha": 10
+},
+{
+"text": "Eu",
+"start": 45.08,
+"end": 45.36,
+"nota": 60,
+"ouvida": true,
+"linha": 10
+},
+{
+"text": "Eu",
+"start": 45.36,
+"end": 45.72,
+"nota": 60,
+"ouvida": true,
+"linha": 10
+},
+{
+"text": "Bloco",
+"start": 45.72,
+"end": 46.56,
+"nota": 60,
+"ouvida": true,
+"linha": 11
+},
+{
+"text": "no",
+"start": 46.56,
+"end": 46.86,
+"nota": 60,
+"ouvida": true,
+"linha": 11
+},
+{
+"text": "cesto",
+"start": 46.86,
+"end": 47.56,
+"nota": 60,
+"ouvida": true,
+"linha": 11
+},
+{
+"text": "plim",
+"start": 47.56,
+"end": 48.28,
+"nota": 60,
+"ouvida": true,
+"linha": 11
+},
+{
+"text": "plim",
+"start": 48.6,
+"end": 48.74,
+"nota": 60,
+"ouvida": true,
+"linha": 11
+},
+{
+"text": "plim",
+"start": 48.98,
+"end": 49.34,
+"nota": 60,
+"ouvida": true,
+"linha": 11
+},
+{
+"text": "Arruma",
+"start": 50.84,
+"end": 51.56,
+"nota": 60,
+"ouvida": true,
+"linha": 12
+},
+{
+"text": "arruma",
+"start": 51.84,
+"end": 52.58,
+"nota": 60,
+"ouvida": true,
+"linha": 12
+},
+{
+"text": "e",
+"start": 52.58,
+"end": 52.94,
+"nota": 60,
+"ouvida": true,
+"linha": 12
+},
+{
+"text": "vamos",
+"start": 52.94,
+"end": 53.34,
+"nota": 60,
+"ouvida": true,
+"linha": 12
+},
+{
+"text": "brincar",
+"start": 53.34,
+"end": 54.3,
+"nota": 60,
+"ouvida": true,
+"linha": 12
+},
+{
+"text": "Tudo",
+"start": 59.66,
+"end": 61.06,
+"nota": 60,
+"ouvida": true,
+"linha": 13
+},
+{
+"text": "arrumadinho",
+"start": 61.06,
+"end": 62.173,
+"nota": 60,
+"ouvida": true,
+"linha": 13
+},
+{
+"text": "Êêê",
+"start": 62.173,
+"end": 63.073,
+"nota": 60,
+"ouvida": false,
+"linha": 13
+}
+],
+"periodo": 0.5,
+"fase": 0.02,
+"duracao": 80.01600907029479
+}

@@ -17,6 +17,7 @@ import { Video as VideoEp4, DURACAO_EP4 } from "./ep4/Video";
 import { Video as VideoEp5, DURACAO_EP5 } from "./ep5/Video";
 import { Video as VideoEp6, DURACAO_EP6 } from "./ep6/Video";
 import { Video as VideoEp7, DURACAO_EP7 } from "./ep7/Video";
+import { Video as VideoEp8, DURACAO_EP8, SHORTS_EP8, ShortEp8 } from "./ep8/Video";
 import { Banner, Logo, LogoNome } from "./marca/Marca";
 import { CapaEp1 } from "./marca/CapaEp1";
 import { CapaEp2 } from "./marca/CapaEp2";
@@ -25,6 +26,7 @@ import { CapaEp4 } from "./marca/CapaEp4";
 import { CapaEp5 } from "./marca/CapaEp5";
 import { CapaEp6 } from "./marca/CapaEp6";
 import { CapaEp7 } from "./marca/CapaEp7";
+import { CapaEp8 } from "./ep8/Capa";
 import { DemoAntes, DemoDepois } from "./marca/Demo3D";
 import { Turma } from "./marca/Turma";
 import { CapaBanho, CapaBloquinho, CapaVaquinha } from "./clipe/Capas";
@@ -80,6 +82,8 @@ const Video = () => {
 export const Root = () => (
   <>
     <Composition id="Lumi" component={Video} width={1920} height={1080} fps={FPS} durationInFrames={Math.ceil(DUR * FPS)} />
+    {SHORTS_EP8.map((s) => <Composition key={s.id} id={`ShortEp8${s.id}`} component={() => <ShortEp8 de={s.de} />} width={1080} height={1920} fps={FPS} durationInFrames={Math.ceil((s.ate - s.de) * FPS)} />)}
+    <Composition id="LumiEp8" component={VideoEp8} width={1920} height={1080} fps={FPS} durationInFrames={Math.ceil(DURACAO_EP8 * FPS)} />
     <Composition id="LumiEp7" component={VideoEp7} width={1920} height={1080} fps={FPS} durationInFrames={Math.ceil(DURACAO_EP7 * FPS)} />
     <Composition id="LumiEp6" component={VideoEp6} width={1920} height={1080} fps={FPS} durationInFrames={Math.ceil(DURACAO_EP6 * FPS)} />
     <Composition id="LumiEp5" component={VideoEp5} width={1920} height={1080} fps={FPS} durationInFrames={Math.ceil(DURACAO_EP5 * FPS)} />
@@ -96,6 +100,7 @@ export const Root = () => (
     <Composition id="CapaVaquinha" component={CapaVaquinha} width={1920} height={1080} fps={FPS} durationInFrames={1} />
     {CAPAS_NOVAS.map(([n, C]) => <Composition key={`c${n}`} id={`Capa${n}`} component={C} width={1920} height={1080} fps={FPS} durationInFrames={1} />)}
     <Composition id="CapaBanho" component={CapaBanho} width={1920} height={1080} fps={FPS} durationInFrames={1} />
+    <Composition id="CapaEp8" component={CapaEp8} width={1920} height={1080} fps={FPS} durationInFrames={1} />
     <Composition id="CapaEp7" component={CapaEp7} width={1920} height={1080} fps={FPS} durationInFrames={1} />
     <Composition id="CapaEp6" component={CapaEp6} width={1920} height={1080} fps={FPS} durationInFrames={1} />
     <Composition id="CapaEp5" component={CapaEp5} width={1920} height={1080} fps={FPS} durationInFrames={1} />
