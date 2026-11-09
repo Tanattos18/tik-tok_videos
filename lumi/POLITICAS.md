@@ -48,6 +48,7 @@ Detalhes técnicos: `lumi/PROCESSO.md`. Estratégia: `lumi/ESTRATEGIA-2.md` (apr
 - **Nada é publicado ou agendado antes da revisão do usuário**: pronto = `revisao` no painel.
 - Conferir que o canal ativo é o Lumi Bloquinhos antes de mexer no YouTube.
 - Só a versão grande do MP4.
+- Antes de publicar, configurar tudo no YouTube Studio: título, descrição com capítulos, capa, conteúdo para crianças, uso de IA sim, idioma Português (Brasil), categoria Filme e animação, conceitos automáticos desligados, remix só do áudio; episódio no horário e os 4 Shorts espalhados no mesmo dia; esperar a verificação do YouTube (programar 30 min à frente em vez de publicar na hora) (09/11/2026)
 
 ## 8. Ideias e ajustes do usuário (histórico)
 - 09/11/2026: estratégia 2 aprovada (episódio diário + 4 Shorts, turma em foco, músicas mais animadas).
@@ -55,3 +56,4 @@ Detalhes técnicos: `lumi/PROCESSO.md`. Estratégia: `lumi/ESTRATEGIA-2.md` (apr
 - 09/11/2026: Quadro fixo 'Lumi ensina': nos momentos de alegria ou de ideia a Lumi solta 1 a 3 frases curtas em inglês ligadas ao tema; sempre inglês, depois o significado em português, depois a turma repete junto; a palavra aparece grande e colorida na tela com a tradução embaixo → seção 2
 - 09/11/2026: Um dos 4 Shorts de cada episódio é 'A palavra em inglês da Lumi' (20 a 30 s) → seção 4
 - 09/11/2026: O EP 08 'Arruma, Arruma!' é o modelo aprovado do formato novo: copiar src/ep8 e audio/ep8 para o próximo episódio; alongar a história para 6 a 8 min e cada Short para 30 a 50 s; o 1º quadro do Short do refrão começa perto da turma → seção 4
+- 09/11/2026: Antes de publicar, configurar tudo no YouTube Studio: título, descrição com capítulos, capa, conteúdo para crianças, uso de IA sim, idioma Português (Brasil), categoria Filme e animação, conceitos automáticos desligados, remix só do áudio; episódio no horário e os 4 Shorts espalhados no mesmo dia; esperar a verificação do YouTube (programar 30 min à frente em vez de publicar na hora) → seção 7
