@@ -1,0 +1,18 @@
+Por que o carro morre quando você solta a embreagem rápido demais?
+A resposta está num disco do tamanho de um prato, escondido entre o motor e o câmbio
+Vamos entrar na embreagem
+Do lado do motor gira o volante, um disco pesado de aço preso ao virabrequim
+Encostado nele fica o disco de embreagem, com material de atrito nas duas faces
+O centro desse disco encaixa no eixo do câmbio, que leva o giro até as rodas
+Por cima vem o platô, que aperta tudo com uma mola em forma de prato, com força de centenas de quilos
+Apertado assim, o disco gira junto com o volante: motor e rodas viram uma peça só
+Quando você pisa no pedal, um rolamento empurra o centro dessa mola
+A mola se curva, o platô recua, e o disco fica solto
+O motor continua girando, mas as rodas não recebem nada, e dá para trocar de marcha
+Ao soltar o pedal devagar, o disco encosta e escorrega um pouco
+Esse escorregão iguala, aos poucos, o giro do motor com o giro das rodas
+Agora o carro está parado: rodas em zero, motor a uns oitocentos giros por minuto
+Se você solta o pedal de uma vez, o disco agarra e as rodas paradas freiam o motor na hora
+O giro cai tanto que ele não consegue fazer a próxima queima de combustível, e apaga
+É por isso que a embreagem gasta: cada saída é um pouco de atrito virando calor
+Um disco que liga e solta o motor das rodas, e é por isso que o carro morre

@@ -34,5 +34,32 @@
   "pagina": "https://freesound.org/people/pan14/sounds/334031",
   "fonte": "freesound",
   "duracao_s": 0.77
+ },
+ "motor-lenta-56f2dff2.mp3": {
+  "id": "56f2dff2-4362-4803-aaa4-ba7632f6bdd1",
+  "titulo": "120621 Car engine idle variations, 'turn it off', Blyth.wav",
+  "autor": "TRP",
+  "licenca": "cc0 1.0",
+  "pagina": "https://freesound.org/people/TRP/sounds/616598",
+  "fonte": "freesound",
+  "duracao_s": 52.94
+ },
+ "pedal-embreagem-a47c5b22.mp3": {
+  "id": "a47c5b22-5ffb-4a34-8f42-811c0a49ad43",
+  "titulo": "carclutch2.wav",
+  "autor": "j1987",
+  "licenca": "cc0 1.0",
+  "pagina": "https://freesound.org/people/j1987/sounds/123016",
+  "fonte": "freesound",
+  "duracao_s": 1.4
+ },
+ "motor-desliga-88ee76d7.mp3": {
+  "id": "88ee76d7-a76c-4b75-bfe4-c03595068243",
+  "titulo": "engine_stop.wav",
+  "autor": "ReadeOnly",
+  "licenca": "cc0 1.0",
+  "pagina": "https://freesound.org/people/ReadeOnly/sounds/186966",
+  "fonte": "freesound",
+  "duracao_s": 3.32
  }
 }
