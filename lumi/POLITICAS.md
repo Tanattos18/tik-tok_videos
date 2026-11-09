@@ -19,6 +19,7 @@ Detalhes técnicos: `lumi/PROCESSO.md`. Estratégia: `lumi/ESTRATEGIA-2.md` (apr
 - Bubu (sapinho) e Tuca (tartaruga): participações curtas. Personagem novo só se o usuário pedir.
 - Toda história tem cena com os três falando entre si; a narradora fala pouco.
 - Fórmula: problema → cada um tenta do seu jeito → não dá sozinho → juntam as forças → música de celebração.
+- Quadro fixo 'Lumi ensina': nos momentos de alegria ou de ideia a Lumi solta 1 a 3 frases curtas em inglês ligadas ao tema; sempre inglês, depois o significado em português, depois a turma repete junto; a palavra aparece grande e colorida na tela com a tradução embaixo (09/11/2026)
 
 ## 3. Música
 - Nada de vídeo só de música (decisão de 09/11/2026); a música faz parte do episódio.
@@ -33,6 +34,7 @@ Detalhes técnicos: `lumi/PROCESSO.md`. Estratégia: `lumi/ESTRATEGIA-2.md` (apr
 - Começar com 1 episódio a cada 2 dias até o modelo de episódio ficar pronto.
 - Cenários reaproveitáveis: casa da turma, fazenda, floresta, praia, cidade de blocos.
 - Câmera calma: planos longos, turma inteira no quadro, nada cortado (crítica de 09/11/2026).
+- Um dos 4 Shorts de cada episódio é 'A palavra em inglês da Lumi' (20 a 30 s) (09/11/2026)
 
 ## 5. Capa
 - Rosto grande de um personagem com expressão forte, 1 a 3 palavras, fundo de uma cor; título visível no 1º quadro.
@@ -49,3 +51,5 @@ Detalhes técnicos: `lumi/PROCESSO.md`. Estratégia: `lumi/ESTRATEGIA-2.md` (apr
 ## 8. Ideias e ajustes do usuário (histórico)
 - 09/11/2026: estratégia 2 aprovada (episódio diário + 4 Shorts, turma em foco, músicas mais animadas).
 - 09/11/2026: não gostou das mudanças dos clipes; cortes e enquadramento precisam ser corrigidos como combinado.
+- 09/11/2026: Quadro fixo 'Lumi ensina': nos momentos de alegria ou de ideia a Lumi solta 1 a 3 frases curtas em inglês ligadas ao tema; sempre inglês, depois o significado em português, depois a turma repete junto; a palavra aparece grande e colorida na tela com a tradução embaixo → seção 2
+- 09/11/2026: Um dos 4 Shorts de cada episódio é 'A palavra em inglês da Lumi' (20 a 30 s) → seção 4
