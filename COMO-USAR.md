@@ -7,12 +7,16 @@ conversar nem repetir instruções.
 ## Uma vez só (preparação)
 
 1. O Claude Code de terminal já está instalado (comando `claude`, versão 2.1.321, instalado em 09/11/2026).
-2. Abra o PowerShell, rode `claude`, digite `/login` e entre com a mesma conta do Claude (plano Pro).
+2. Abra o PowerShell, rode `claude`, digite `/login`, escolha **"Claude account with subscription"** (não a "Anthropic Console account", que cobra crédito à parte) e entre com a mesma conta do Claude (plano Pro). Feito em 09/11/2026.
    Depois feche com `/exit`. Esse login fica salvo.
 
 ## Todo dia
 
-Abra o PowerShell na pasta do estúdio (`Vide_Macker`) e rode:
+**Jeito mais fácil:** na pasta do estúdio (`Vide_Macker`), dê dois cliques em **`Fazer video Lumi.bat`** ou
+**`Fazer video Akylla.bat`**. A janela mostra o andamento e fica aberta no fim.
+
+Importante: é um comando do **PowerShell**, não do Claude. Não digite o comando dentro do `claude` (lá ele não
+acha a pasta). Pelo PowerShell, na pasta do estúdio (`Vide_Macker`):
 
 ```powershell
 .\canal\fazer-video.ps1 lumi       # próximo episódio da Lumi (com os 4 Shorts e a capa)
