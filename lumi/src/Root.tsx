@@ -32,8 +32,10 @@ import { DUR_SHORT, VideoClipe, duracaoClipe } from "./clipe/Clipe";
 import { BLOQUINHO } from "./clipe/bloquinho";
 import { VAQUINHA } from "./clipe/vaquinha";
 import { BANHO } from "./clipe/banho";
+import { NOVOS } from "./clipe/novos";
+import { CAPAS_NOVAS } from "./clipe/capasNovas";
 
-const CLIPES = [["Bloquinho", BLOQUINHO], ["Vaquinha", VAQUINHA], ["Banho", BANHO]] as const;
+const CLIPES = [["Bloquinho", BLOQUINHO], ["Vaquinha", VAQUINHA], ["Banho", BANHO], ...NOVOS] as const;
 
 const FPS = 30;
 
@@ -92,6 +94,7 @@ export const Root = () => (
     {CLIPES.map(([n, c]) => <Composition key={`s${n}`} id={`Short${n}`} component={() => <VideoClipe clipe={c} short />} width={1080} height={1920} fps={FPS} durationInFrames={DUR_SHORT * FPS} />)}
     <Composition id="CapaBloquinho" component={CapaBloquinho} width={1920} height={1080} fps={FPS} durationInFrames={1} />
     <Composition id="CapaVaquinha" component={CapaVaquinha} width={1920} height={1080} fps={FPS} durationInFrames={1} />
+    {CAPAS_NOVAS.map(([n, C]) => <Composition key={`c${n}`} id={`Capa${n}`} component={C} width={1920} height={1080} fps={FPS} durationInFrames={1} />)}
     <Composition id="CapaBanho" component={CapaBanho} width={1920} height={1080} fps={FPS} durationInFrames={1} />
     <Composition id="CapaEp7" component={CapaEp7} width={1920} height={1080} fps={FPS} durationInFrames={1} />
     <Composition id="CapaEp6" component={CapaEp6} width={1920} height={1080} fps={FPS} durationInFrames={1} />

@@ -11,10 +11,10 @@ import { Palavra } from "../marca/Marca";
 
 // Capas no padrão do estudo do nicho: um rosto enorme olhando para a câmera, 1 a 3 palavras, fundo de uma cor só.
 const BALOO = loadFont("normal", { weights: ["800"], subsets: ["latin"] }).fontFamily;
-const POSE = { t: 1, fase: 0, andar: 0, danca: 0, batida: 0, fala: 0, ergue: 0, aceno: 0, piscar: 0, medo: 0, triste: 0, pitch: 0, olhaX: 0, olhaY: 0, luz: 0, salto: 0 };
+export const POSE = { t: 1, fase: 0, andar: 0, danca: 0, batida: 0, fala: 0, ergue: 0, aceno: 0, piscar: 0, medo: 0, triste: 0, pitch: 0, olhaX: 0, olhaY: 0, luz: 0, salto: 0 };
 type V = [number, number, number];
 
-const caixa = (pai: THREE.Object3D, cor: number, w: number, h: number, d: number, x: number, y: number, z: number, brilho = 0.15) => {
+export const caixa = (pai: THREE.Object3D, cor: number, w: number, h: number, d: number, x: number, y: number, z: number, brilho = 0.15) => {
   const m = new THREE.Mesh(new THREE.BoxGeometry(w, h, d), new THREE.MeshLambertMaterial({ color: cor, emissive: cor, emissiveIntensity: brilho }));
   m.position.set(x, y, z);
   pai.add(m);
@@ -39,7 +39,7 @@ const Cena = ({ montar, cam, alvo, fov }: { montar: (raiz: THREE.Group) => void;
   return <primitive object={raiz} />;
 };
 
-const Capa = ({ fundo, montar, cam, alvo, fov, linhas, cores, lado }: { fundo: string; montar: (r: THREE.Group) => void; cam: V; alvo: V; fov: number; linhas: string[]; cores: string[]; lado: "esq" | "dir" }) => (
+export const Capa = ({ fundo, montar, cam, alvo, fov, linhas, cores, lado }: { fundo: string; montar: (r: THREE.Group) => void; cam: V; alvo: V; fov: number; linhas: string[]; cores: string[]; lado: "esq" | "dir" }) => (
   <AbsoluteFill style={{ background: fundo }}>
     <AbsoluteFill style={{ background: "radial-gradient(circle at 50% 55%, rgba(255,255,255,.35) 0%, rgba(255,255,255,0) 55%)" }} />
     <ThreeCanvas width={1920} height={1080} camera={{ fov, near: 0.1, far: 200 }} gl={{ antialias: true, alpha: true }} shadows>

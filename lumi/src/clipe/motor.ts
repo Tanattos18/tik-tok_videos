@@ -217,24 +217,30 @@ export const cameraDe = (c: Clipe, T: Tempo, focoC: V | ((t: number) => V), even
   const meio = (): V => { const xs = Object.values(c.trio); return [xs.reduce((a, p) => a + p[0], 0) / 3, Y0 + 1.8, xs.reduce((a, p) => a + p[1], 0) / 3]; };
   const foco = (t0: number): V => (typeof focoC === "function" ? focoC(t0) : focoC);
   const k = vertical ? 0.78 : 1;
+  // Planos longos (crítica do usuário, 09/11/2026): corte só no início de um verso, de 6 a 12 s cada;
+  // closes a 7+ m para não cortar cabeça; plano de objeto sempre com a turma junto; aproximação lenta.
+  const junto = (t0: number): V => { const m = meio(), f = foco(t0); return [m[0] * 0.45 + f[0] * 0.55, Math.max(m[1], f[1] * 0.8), m[2] * 0.45 + f[2] * 0.55]; };
   const tipos: Plano[] = [
-    { alvo: meio, dist: 11 * k, az: -0.2, el: 0.08, drift: 0.02 },
-    { alvo: () => pos("L", 2.1), dist: 6.4 * k, az: 0.25, el: 0.03, drift: 0.01 },
-    { alvo: foco, dist: 9 * k, az: -0.3, el: 0.2, drift: 0.02 },
-    { alvo: () => pos("E", 1.9), dist: 6.2 * k, az: -0.25, el: 0.03, drift: -0.01 },
-    { alvo: meio, dist: 15 * k, az: 0.22, el: 0.3, drift: -0.015 },
-    { alvo: () => pos("M", 2.3), dist: 6.6 * k, az: 0.2, el: 0.02, drift: 0.01 },
-    { alvo: foco, dist: 12 * k, az: 0.28, el: 0.12, drift: -0.02 },
-    { alvo: meio, dist: 10 * k, az: 0.05, el: -0.02, drift: 0.03 },
+    { alvo: meio, dist: 12 * k, az: -0.15, el: 0.1, drift: 0.008 },
+    { alvo: meio, dist: 8.8 * k, az: 0.28, el: 0.06, drift: -0.006 },
+    { alvo: () => pos("L", 1.9), dist: 7.6 * k, az: 0.15, el: 0.05, drift: 0.005 },
+    { alvo: meio, dist: 14.5 * k, az: -0.05, el: 0.28, drift: 0.006 },
+    { alvo: () => pos("E", 1.8), dist: 7.4 * k, az: -0.2, el: 0.05, drift: -0.005 },
+    { alvo: meio, dist: 10 * k, az: -0.32, el: 0.04, drift: 0.007 },
+    { alvo: () => pos("M", 2.1), dist: 7.6 * k, az: 0.22, el: 0.05, drift: 0.005 },
   ];
-  const passo = T.per * 4;
-  const cortes: { t: number; p: Plano }[] = [{ t: 0, p: { ...tipos[0], dist: 12.5 * k, el: 0.12 } }];
-  let i = 1;
-  for (let tc = T.fase + passo * Math.max(1, Math.round(4 / passo)); tc < T.dur; tc += passo) {
-    const ev = eventos.find((e) => e >= tc - 0.3 && e < tc + passo - 0.6);
-    const p = ev !== undefined ? (i % 2 ? tipos[2] : tipos[6]) : tipos[i % tipos.length];
-    cortes.push({ t: tc, p });
-    i++;
+  const planoObj: Plano = { alvo: junto, dist: 12.5 * k, az: 0.12, el: 0.16, drift: -0.006 };
+  const linhas = [...new Set(T.P.filter((p) => !p.oculta).map((p) => p.linha ?? -1))].filter((l) => l >= 0).map((l) => T.linhaIni(l) - 0.15).sort((x, y) => x - y);
+  const cortes: { t: number; p: Plano }[] = [{ t: 0, p: { ...tipos[0], dist: 13 * k, el: 0.12 } }];
+  let i = 1, ult = 0;
+  const marca = (tc: number) => {
+    const ev = eventos.find((e) => e >= tc - 0.3 && e < tc + 6);
+    cortes.push({ t: tc, p: ev !== undefined && i % 2 === 0 ? planoObj : tipos[i % tipos.length] });
+    i++; ult = tc;
+  };
+  for (const tc of linhas) {
+    while (tc - ult > 12) marca(ult + 8);
+    if (tc - ult >= 6 && tc < T.fimCanto - 3) marca(tc);
   }
   // Short: o 1º quadro é sempre a turma (é a miniatura)
   if (t0Short > 0) {
@@ -250,7 +256,8 @@ export const cameraDe = (c: Clipe, T: Tempo, focoC: V | ((t: number) => V), even
     const { p, t: t0 } = cortes[j];
     const a = p.alvo(t0);
     const az = p.az + p.drift * (t - t0);
-    const ps: V = [a[0] + Math.sin(az) * Math.cos(p.el) * p.dist, a[1] + Math.sin(p.el) * p.dist, a[2] + Math.cos(az) * Math.cos(p.el) * p.dist];
+    const dist = p.dist * Math.max(0.88, 1 - 0.012 * (t - t0));
+    const ps: V = [a[0] + Math.sin(az) * Math.cos(p.el) * dist, a[1] + Math.sin(p.el) * dist, a[2] + Math.cos(az) * Math.cos(p.el) * dist];
     const yMin = altura(Math.round(ps[0]), Math.round(ps[2])) + 1;
     cam.position.set(ps[0], Math.max(ps[1], yMin), ps[2]);
     cam.lookAt(a[0], a[1] + (vertical ? 0.9 : 0), a[2]);
