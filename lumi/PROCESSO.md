@@ -142,6 +142,8 @@ objeto. Confira também em 240 px de largura. Salve em `renders/canal-lumi-bloqu
 
 ## 9. Clipe musical (formato principal desde 08/11/2026)
 
+> **Corrigir antes do próximo clipe (crítica do usuário, 09/11/2026):** cortes rápidos demais (hoje a cada 4 batidas) e enquadramento ruim em vários planos. Fazer planos de 8 a 16 batidas cortando na troca de verso, menos planos de foco em objeto, e conferir cada plano numa folha de contato antes do render.
+
 Motor em `src/clipe/`: `motor.ts` (mundo, turma, gestos pela letra, câmera com corte a cada 4 batidas),
 `Clipe.tsx` (título no 1º quadro, karaokê, contagem, Short), `Capas.tsx` e uma cenografia por música
 (`bloquinho.ts`, `vaquinha.ts`, `banho.ts`). Um clipe novo = letra + cenografia + 1 linha no `CLIPES` do `Root.tsx`.
