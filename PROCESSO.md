@@ -1,5 +1,7 @@
 # Processo de um vídeo novo
 
+Antes de tudo: `node scripts/politicas.mjs` (políticas do canal; ideias novas do usuário entram lá com `adicionar`).
+
 Tudo automático e **sem pedir aprovação** (decisão do usuário em 06/11/2026). Só pare se uma conferência falhar ou algo depender dele. Foco só em vídeos novos. Kwai fora do plano.
 
 Comandos a partir de `canal/`. Python: `../voz/.venv/Scripts/python`.
