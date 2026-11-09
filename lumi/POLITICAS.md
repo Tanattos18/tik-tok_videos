@@ -35,6 +35,7 @@ Detalhes técnicos: `lumi/PROCESSO.md`. Estratégia: `lumi/ESTRATEGIA-2.md` (apr
 - Cenários reaproveitáveis: casa da turma, fazenda, floresta, praia, cidade de blocos.
 - Câmera calma: planos longos, turma inteira no quadro, nada cortado (crítica de 09/11/2026).
 - Um dos 4 Shorts de cada episódio é 'A palavra em inglês da Lumi' (20 a 30 s) (09/11/2026)
+- O EP 08 'Arruma, Arruma!' é o modelo aprovado do formato novo: copiar src/ep8 e audio/ep8 para o próximo episódio; alongar a história para 6 a 8 min e cada Short para 30 a 50 s; o 1º quadro do Short do refrão começa perto da turma (09/11/2026)
 
 ## 5. Capa
 - Rosto grande de um personagem com expressão forte, 1 a 3 palavras, fundo de uma cor; título visível no 1º quadro.
@@ -53,3 +54,4 @@ Detalhes técnicos: `lumi/PROCESSO.md`. Estratégia: `lumi/ESTRATEGIA-2.md` (apr
 - 09/11/2026: não gostou das mudanças dos clipes; cortes e enquadramento precisam ser corrigidos como combinado.
 - 09/11/2026: Quadro fixo 'Lumi ensina': nos momentos de alegria ou de ideia a Lumi solta 1 a 3 frases curtas em inglês ligadas ao tema; sempre inglês, depois o significado em português, depois a turma repete junto; a palavra aparece grande e colorida na tela com a tradução embaixo → seção 2
 - 09/11/2026: Um dos 4 Shorts de cada episódio é 'A palavra em inglês da Lumi' (20 a 30 s) → seção 4
+- 09/11/2026: O EP 08 'Arruma, Arruma!' é o modelo aprovado do formato novo: copiar src/ep8 e audio/ep8 para o próximo episódio; alongar a história para 6 a 8 min e cada Short para 30 a 50 s; o 1º quadro do Short do refrão começa perto da turma → seção 4
