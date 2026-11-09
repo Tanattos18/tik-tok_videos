@@ -16,9 +16,9 @@ const montar = (obj: Objeto, k: number) => (r: THREE.Group) => {
   obj.partes.forEach(([c, w, h, d, x, y, z]) => caixa(g, c, w, h, d, x, y, z, 0.3));
   const alto = Math.max(...obj.partes.map((q) => q[5] + q[2] / 2));
   const larg = Math.max(...obj.partes.map((q) => Math.abs(q[4]) * 2 + q[1]));
-  const s = 1.7 / Math.max(alto, larg);
+  const s = 1.25 / Math.max(alto, larg);
   g.scale.setScalar(s);
-  g.position.set(k % 2 ? -1.75 : 1.75, 3.2 - (alto * s) / 2, 0.4);
+  g.position.set(k % 2 ? -1.6 : 1.6, 2.5 - (alto * s) / 2, 0.4);
   g.rotation.set(0.15, k % 2 ? 0.5 : -0.5, 0);
   r.add(g);
 };

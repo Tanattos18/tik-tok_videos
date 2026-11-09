@@ -20,7 +20,7 @@ export const palco = (objs: Objeto[], noite = 0) => ({ raiz, peca, T, explodir }
     raiz.add(g);
     const marcas = T.marcas(...o.palavras);
     const ini = marcas[0] ?? 1e9;
-    const alto = Math.max(...o.partes.map((p) => p[5] + p[2] / 2)) * (o.escala ?? 1);
+    const alto = Math.max(...o.partes.map((p) => p[5] + p[2] / 2)) * (o.escala ?? 1.6);
     explodir({ t: ini, p: [x, y0 + alto / 2, z + 0.5], n: 50, v: 5, vida: 1, cor: [o.partes[0][0], 0xffffff, 0xffd84a], g: 4, s: 0.18 });
     return { o, g, y0, marcas, ini, alto };
   });
@@ -35,7 +35,7 @@ export const palco = (objs: Objeto[], noite = 0) => ({ raiz, peca, T, explodir }
     atualizar: (t: number) => {
       const bt = T.batida(t);
       itens.forEach(({ o, g, y0, marcas, ini }, k) => {
-        const s = pop(t, ini, 0.45) * (o.escala ?? 1);
+        const s = pop(t, ini, 0.45) * (o.escala ?? 1.6);
         g.visible = s > 0.01;
         g.scale.setScalar(Math.max(0.001, s));
         const ultima = marcas.filter((m) => m <= t).pop() ?? -9;
