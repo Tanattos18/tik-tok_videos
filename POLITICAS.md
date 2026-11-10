@@ -49,6 +49,7 @@ Detalhes técnicos de cada etapa: `PROCESSO.md`. Estudos: `ESTUDO-NICHO.md`, `NI
 - Descrição: pergunta do gancho + "Entre em … e veja o que acontece lá dentro." + `#comofunciona #pordentro #animacao3d #tema`.
 - Registrar na fila (`fila.mjs marcar`), no painel (`../painel/registrar.mjs`) e fazer commit.
 - Posts da comunidade (aba Posts do YouTube): 2 a 3 por semana, alternando enquete ('qual máquina você quer ver por dentro?', com temas do nicho no começo da fila) e prévia com imagem do próximo vídeo; texto curto, uma pergunta só; o tema mais votado sobe na fila. 1ª enquete publicada em 09/11/2026: https://www.youtube.com/post/UgkxRYw9WUtjZIIyMBVY99NCOqtt1dWEecLK (09/11/2026)
+- Facebook: Página 'Akylla Studio' (https://www.facebook.com/profile.php?id=61596215889143, criada em 09/11/2026, categoria Criador de conteúdo digital). Só o Akylla vai para o Facebook, só vídeos 9:16, como Reels, no mesmo horário do YouTube e do TikTok (agendar pelo Meta Business Suite/Planner da Página). Postar como a Página, nunca pelo perfil pessoal. O envio do arquivo precisa do clique do usuário (o Facebook bloqueia o envio automático, igual ao TikTok) (09/11/2026)
 
 ## 8. Custo zero e limites
 - Nada pago, sem conta ou chave de API. Modelos/texturas/sons só CC0 ou licença livre, com crédito registrado.
@@ -60,3 +61,4 @@ Detalhes técnicos de cada etapa: `PROCESSO.md`. Estudos: `ESTUDO-NICHO.md`, `NI
 - 09/11/2026: dar mais vida ao 3D, modelos mais refinados, tela sem poluição; melhorar aos poucos, um degrau por lote (`ESTRATEGIA-VISUAL.md`).
 - 09/11/2026: sempre ler estas políticas antes de criar um vídeo, para não precisar repetir instruções.
 - 09/11/2026: Posts da comunidade (aba Posts do YouTube): 2 a 3 por semana, alternando enquete ('qual máquina você quer ver por dentro?', com temas do nicho no começo da fila) e prévia com imagem do próximo vídeo; texto curto, uma pergunta só; o tema mais votado sobe na fila. 1ª enquete publicada em 09/11/2026: https://www.youtube.com/post/UgkxRYw9WUtjZIIyMBVY99NCOqtt1dWEecLK → seção 7
+- 09/11/2026: Facebook: Página 'Akylla Studio' (https://www.facebook.com/profile.php?id=61596215889143, criada em 09/11/2026, categoria Criador de conteúdo digital). Só o Akylla vai para o Facebook, só vídeos 9:16, como Reels, no mesmo horário do YouTube e do TikTok (agendar pelo Meta Business Suite/Planner da Página). Postar como a Página, nunca pelo perfil pessoal. O envio do arquivo precisa do clique do usuário (o Facebook bloqueia o envio automático, igual ao TikTok) → seção 7
