@@ -1,0 +1,647 @@
+{
+"palavras": [
+{
+"text": "Ei",
+"start": 0.0,
+"end": 0.46,
+"nota": 60,
+"ouvida": true,
+"linha": 0
+},
+{
+"text": "turminha",
+"start": 0.84,
+"end": 1.82,
+"nota": 60,
+"ouvida": true,
+"linha": 0
+},
+{
+"text": "Que",
+"start": 2.0,
+"end": 3.64,
+"nota": 60,
+"ouvida": true,
+"linha": 0
+},
+{
+"text": "bicho",
+"start": 3.64,
+"end": 4.16,
+"nota": 60,
+"ouvida": true,
+"linha": 0
+},
+{
+"text": "é",
+"start": 4.16,
+"end": 4.48,
+"nota": 60,
+"ouvida": true,
+"linha": 0
+},
+{
+"text": "esse",
+"start": 4.48,
+"end": 5.0,
+"nota": 60,
+"ouvida": true,
+"linha": 0
+},
+{
+"text": "A",
+"start": 7.38,
+"end": 7.48,
+"nota": 60,
+"ouvida": true,
+"linha": 1
+},
+{
+"text": "vaca",
+"start": 7.46,
+"end": 9.54,
+"nota": 60,
+"ouvida": true,
+"linha": 1
+},
+{
+"text": "faz",
+"start": 9.54,
+"end": 9.96,
+"nota": 60,
+"ouvida": true,
+"linha": 1
+},
+{
+"text": "muuu",
+"start": 9.96,
+"end": 10.26,
+"nota": 60,
+"ouvida": true,
+"linha": 1
+},
+{
+"text": "Muuu",
+"start": 10.82,
+"end": 11.26,
+"nota": 60,
+"ouvida": true,
+"linha": 1
+},
+{
+"text": "O",
+"start": 11.74,
+"end": 12.2,
+"nota": 60,
+"ouvida": true,
+"linha": 2
+},
+{
+"text": "porquinho",
+"start": 12.2,
+"end": 12.78,
+"nota": 60,
+"ouvida": true,
+"linha": 2
+},
+{
+"text": "faz",
+"start": 12.78,
+"end": 13.24,
+"nota": 60,
+"ouvida": true,
+"linha": 2
+},
+{
+"text": "oinc",
+"start": 13.24,
+"end": 13.82,
+"nota": 60,
+"ouvida": true,
+"linha": 2
+},
+{
+"text": "oinc",
+"start": 13.96,
+"end": 14.54,
+"nota": 60,
+"ouvida": true,
+"linha": 2
+},
+{
+"text": "A",
+"start": 15.42,
+"end": 15.96,
+"nota": 60,
+"ouvida": true,
+"linha": 3
+},
+{
+"text": "galinha",
+"start": 15.96,
+"end": 16.58,
+"nota": 60,
+"ouvida": true,
+"linha": 3
+},
+{
+"text": "bate",
+"start": 16.701,
+"end": 17.367,
+"nota": 60,
+"ouvida": false,
+"linha": 3
+},
+{
+"text": "a",
+"start": 17.441,
+"end": 18.108,
+"nota": 60,
+"ouvida": false,
+"linha": 3
+},
+{
+"text": "asa:",
+"start": 18.182,
+"end": 18.848,
+"nota": 60,
+"ouvida": false,
+"linha": 3
+},
+{
+"text": "có",
+"start": 18.922,
+"end": 19.589,
+"nota": 60,
+"ouvida": false,
+"linha": 3
+},
+{
+"text": "có",
+"start": 19.663,
+"end": 20.329,
+"nota": 60,
+"ouvida": false,
+"linha": 3
+},
+{
+"text": "có",
+"start": 20.403,
+"end": 21.303,
+"nota": 60,
+"ouvida": false,
+"linha": 3
+},
+{
+"text": "Cow",
+"start": 23.119,
+"end": 24.019,
+"nota": 60,
+"ouvida": false,
+"linha": 4
+},
+{
+"text": "pig",
+"start": 24.6,
+"end": 24.96,
+"nota": 60,
+"ouvida": true,
+"linha": 4
+},
+{
+"text": "chicken",
+"start": 24.96,
+"end": 25.78,
+"nota": 60,
+"ouvida": true,
+"linha": 4
+},
+{
+"text": "Olé",
+"start": 26.5,
+"end": 27.12,
+"nota": 60,
+"ouvida": true,
+"linha": 4
+},
+{
+"text": "Piu",
+"start": 27.12,
+"end": 28.06,
+"nota": 60,
+"ouvida": true,
+"linha": 5
+},
+{
+"text": "piu",
+"start": 28.42,
+"end": 28.54,
+"nota": 60,
+"ouvida": true,
+"linha": 5
+},
+{
+"text": "piu",
+"start": 28.76,
+"end": 29.12,
+"nota": 60,
+"ouvida": true,
+"linha": 5
+},
+{
+"text": "quem",
+"start": 29.12,
+"end": 29.96,
+"nota": 60,
+"ouvida": true,
+"linha": 5
+},
+{
+"text": "é",
+"start": 29.96,
+"end": 30.22,
+"nota": 60,
+"ouvida": true,
+"linha": 5
+},
+{
+"text": "que",
+"start": 30.22,
+"end": 30.34,
+"nota": 60,
+"ouvida": true,
+"linha": 5
+},
+{
+"text": "chora",
+"start": 30.34,
+"end": 31.1,
+"nota": 60,
+"ouvida": true,
+"linha": 5
+},
+{
+"text": "É",
+"start": 31.3,
+"end": 32.0,
+"nota": 60,
+"ouvida": true,
+"linha": 6
+},
+{
+"text": "o",
+"start": 32.0,
+"end": 32.16,
+"nota": 60,
+"ouvida": true,
+"linha": 6
+},
+{
+"text": "pintinho",
+"start": 32.16,
+"end": 32.92,
+"nota": 60,
+"ouvida": true,
+"linha": 6
+},
+{
+"text": "sem",
+"start": 33.24,
+"end": 33.72,
+"nota": 60,
+"ouvida": true,
+"linha": 6
+},
+{
+"text": "a",
+"start": 33.72,
+"end": 34.0,
+"nota": 60,
+"ouvida": true,
+"linha": 6
+},
+{
+"text": "mamãe",
+"start": 34.0,
+"end": 34.58,
+"nota": 60,
+"ouvida": true,
+"linha": 6
+},
+{
+"text": "agora",
+"start": 34.58,
+"end": 35.0,
+"nota": 60,
+"ouvida": true,
+"linha": 6
+},
+{
+"text": "Bate",
+"start": 35.54,
+"end": 36.02,
+"nota": 60,
+"ouvida": true,
+"linha": 7
+},
+{
+"text": "palma",
+"start": 36.02,
+"end": 36.64,
+"nota": 60,
+"ouvida": true,
+"linha": 7
+},
+{
+"text": "chama",
+"start": 37.08,
+"end": 37.52,
+"nota": 60,
+"ouvida": true,
+"linha": 7
+},
+{
+"text": "junto",
+"start": 37.52,
+"end": 38.12,
+"nota": 60,
+"ouvida": true,
+"linha": 7
+},
+{
+"text": "comigo",
+"start": 38.12,
+"end": 38.96,
+"nota": 60,
+"ouvida": true,
+"linha": 7
+},
+{
+"text": "Vem",
+"start": 39.5,
+"end": 39.98,
+"nota": 60,
+"ouvida": true,
+"linha": 8
+},
+{
+"text": "mamãe",
+"start": 39.98,
+"end": 40.82,
+"nota": 60,
+"ouvida": true,
+"linha": 8
+},
+{
+"text": "que",
+"start": 40.84,
+"end": 41.1,
+"nota": 60,
+"ouvida": true,
+"linha": 8
+},
+{
+"text": "eu",
+"start": 41.1,
+"end": 41.22,
+"nota": 60,
+"ouvida": true,
+"linha": 8
+},
+{
+"text": "tô",
+"start": 41.22,
+"end": 41.42,
+"nota": 60,
+"ouvida": true,
+"linha": 8
+},
+{
+"text": "aqui",
+"start": 41.42,
+"end": 41.94,
+"nota": 60,
+"ouvida": true,
+"linha": 8
+},
+{
+"text": "amigo",
+"start": 42.2,
+"end": 42.6,
+"nota": 60,
+"ouvida": true,
+"linha": 8
+},
+{
+"text": "A",
+"start": 43.62,
+"end": 44.18,
+"nota": 60,
+"ouvida": true,
+"linha": 9
+},
+{
+"text": "vaca",
+"start": 44.18,
+"end": 44.76,
+"nota": 60,
+"ouvida": true,
+"linha": 9
+},
+{
+"text": "faz",
+"start": 44.76,
+"end": 45.22,
+"nota": 60,
+"ouvida": true,
+"linha": 9
+},
+{
+"text": "muuu",
+"start": 45.94,
+"end": 46.38,
+"nota": 60,
+"ouvida": true,
+"linha": 9
+},
+{
+"text": "Muuu",
+"start": 46.84,
+"end": 47.74,
+"nota": 60,
+"ouvida": true,
+"linha": 9
+},
+{
+"text": "O",
+"start": 47.74,
+"end": 48.22,
+"nota": 60,
+"ouvida": true,
+"linha": 10
+},
+{
+"text": "porquinho",
+"start": 48.22,
+"end": 48.78,
+"nota": 60,
+"ouvida": true,
+"linha": 10
+},
+{
+"text": "faz",
+"start": 48.78,
+"end": 49.26,
+"nota": 60,
+"ouvida": true,
+"linha": 10
+},
+{
+"text": "oinc",
+"start": 49.26,
+"end": 49.86,
+"nota": 60,
+"ouvida": true,
+"linha": 10
+},
+{
+"text": "oinc",
+"start": 49.86,
+"end": 50.54,
+"nota": 60,
+"ouvida": true,
+"linha": 10
+},
+{
+"text": "A",
+"start": 50.94,
+"end": 51.42,
+"nota": 60,
+"ouvida": true,
+"linha": 11
+},
+{
+"text": "galinha",
+"start": 51.42,
+"end": 51.72,
+"nota": 60,
+"ouvida": true,
+"linha": 11
+},
+{
+"text": "bate",
+"start": 51.72,
+"end": 51.99,
+"nota": 60,
+"ouvida": false,
+"linha": 11
+},
+{
+"text": "a",
+"start": 52.02,
+"end": 52.5,
+"nota": 60,
+"ouvida": true,
+"linha": 11
+},
+{
+"text": "asa:",
+"start": 52.92,
+"end": 53.73,
+"nota": 60,
+"ouvida": false,
+"linha": 11
+},
+{
+"text": "có",
+"start": 53.82,
+"end": 54.63,
+"nota": 60,
+"ouvida": false,
+"linha": 11
+},
+{
+"text": "có",
+"start": 54.72,
+"end": 55.53,
+"nota": 60,
+"ouvida": false,
+"linha": 11
+},
+{
+"text": "có",
+"start": 55.62,
+"end": 56.52,
+"nota": 60,
+"ouvida": false,
+"linha": 11
+},
+{
+"text": "Cow",
+"start": 58.92,
+"end": 59.82,
+"nota": 60,
+"ouvida": false,
+"linha": 12
+},
+{
+"text": "pig",
+"start": 60.72,
+"end": 61.96,
+"nota": 60,
+"ouvida": true,
+"linha": 12
+},
+{
+"text": "chicken",
+"start": 61.96,
+"end": 62.74,
+"nota": 60,
+"ouvida": true,
+"linha": 12
+},
+{
+"text": "Olé",
+"start": 62.74,
+"end": 64.14,
+"nota": 60,
+"ouvida": true,
+"linha": 12
+},
+{
+"text": "Achou",
+"start": 65.512,
+"end": 66.412,
+"nota": 60,
+"ouvida": false,
+"linha": 13
+},
+{
+"text": "a",
+"start": 66.7,
+"end": 67.64,
+"nota": 60,
+"ouvida": true,
+"linha": 13
+},
+{
+"text": "mamãe",
+"start": 67.94,
+"end": 68.64,
+"nota": 60,
+"ouvida": true,
+"linha": 13
+},
+{
+"text": "Êêê",
+"start": 68.892,
+"end": 69.792,
+"nota": 60,
+"ouvida": false,
+"linha": 13
+}
+],
+"periodo": 0.5,
+"fase": 0.28,
+"duracao": 85.05600907029478
+}

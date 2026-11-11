@@ -272,7 +272,27 @@ def sob(n, inicio, mood="calmo"):
     return reverb(x, 2.0, 0.35)
 
 
+BIBLIOTECA = AQUI.parents[1] / "sons" / "biblioteca"
+
+
+def amostra(nome, dur=None):
+    """Som real CC0 da Openverse (canal/sons/biblioteca, créditos em creditos.json), mono, normalizado."""
+    arq = next(BIBLIOTECA.glob(f"{nome}*.mp3"))
+    with tempfile.TemporaryDirectory() as d:
+        w = Path(d) / "a.wav"
+        filtro = ["-t", str(dur)] if dur else []
+        subprocess.run(["ffmpeg", "-y", "-v", "error", "-i", str(arq), *filtro, "-ac", "1", "-ar", str(SR), str(w)], check=True)
+        with wave.open(str(w)) as f:
+            x = np.frombuffer(f.readframes(f.getnframes()), np.int16).astype(float) / 32767
+    k = min(len(x), int(0.25 * SR))
+    x[-k:] *= np.linspace(1, 0, k)
+    return x / (np.abs(x).max() + 1e-9) * 0.8
+
+
 def efeito(tipo):
+    if tipo.startswith("som:"):
+        partes = tipo.split(":")
+        return amostra(partes[1], float(partes[2]) if len(partes) > 2 else None)
     if tipo == "pisca":
         return sino(midi(96), 0.7) * 0.5 + sino(midi(103), 0.7) * 0.3
     if tipo == "queda":
@@ -339,7 +359,8 @@ async def principal():
         ini = t
         falas = []
         t += 0.7
-        for quem, texto in linhas:
+        for k_fala, (quem, texto) in enumerate(linhas):
+            t += getattr(historia, "PAUSAS", {}).get((cid, k_fala - 1), 0.0)  # espaço para o som real depois da fala anterior
             voz, vel, afin = VOZES[quem]
             x, pal = await tts(texto, voz, vel)
             x = para_sr(x)
@@ -382,8 +403,10 @@ async def principal():
     def fala_t(cid, i):
         return pega[cid]["falas"][i]["de"]
     if hasattr(historia, "EFEITOS"):
-        for tipo, cid, i, atraso, ganho in historia.EFEITOS:
-            por(ef, (fala_t(cid, i) + atraso) * SR, efeito(tipo), ganho)
+        for tipo, cid, i, atraso, ganho, *ref in historia.EFEITOS:
+            # ref "fim": o atraso conta a partir do fim da fala (som real depois da onomatopeia dita)
+            base = pega[cid]["falas"][i]["ate"] if ref == ["fim"] else fala_t(cid, i)
+            por(ef, (base + atraso) * SR, efeito(tipo), ganho)
     else:
         por(ef, fala_t("queda", 2) * SR, efeito("queda"), 0.8)
         for i in [3, 4, 5]:

@@ -106,5 +106,50 @@
   "pagina": "https://freesound.org/people/jmagiera/sounds/440508",
   "fonte": "freesound",
   "duracao_s": 20.62
+ },
+ "vaca-muu-d267f9f3.mp3": {
+  "id": "d267f9f3-0a07-43ab-ac34-d4770a503fdc",
+  "titulo": "Cow - Moo 5 - 96kHz.wav",
+  "autor": "JarredGibb",
+  "licenca": "cc0 1.0",
+  "pagina": "https://freesound.org/people/JarredGibb/sounds/233134",
+  "fonte": "freesound",
+  "duracao_s": 2.97
+ },
+ "porco-oinc-0df6ff93.mp3": {
+  "id": "0df6ff93-413c-4faf-abcf-3f357f65af86",
+  "titulo": "Pig - Grunt 4 - 96kHz.wav",
+  "autor": "JarredGibb",
+  "licenca": "cc0 1.0",
+  "pagina": "https://freesound.org/people/JarredGibb/sounds/233172",
+  "fonte": "freesound",
+  "duracao_s": 1.09
+ },
+ "galinha-co-a959f982.mp3": {
+  "id": "a959f982-47d9-421f-beec-648734f88f21",
+  "titulo": "Chicken clucking 3",
+  "autor": "MBPL",
+  "licenca": "cc0 1.0",
+  "pagina": "https://freesound.org/people/MBPL/sounds/668803",
+  "fonte": "freesound",
+  "duracao_s": 0.99
+ },
+ "pintinhos-piu-e79d3766.mp3": {
+  "id": "e79d3766-4d2c-45f8-a058-e45d522e4aee",
+  "titulo": "Baby Chicks Chirping, Rustling, and Pecking",
+  "autor": "YostPeter",
+  "licenca": "cc0 1.0",
+  "pagina": "https://freesound.org/people/YostPeter/sounds/468451",
+  "fonte": "freesound",
+  "duracao_s": 37.98
+ },
+ "sapo-croac-ff848bb2.mp3": {
+  "id": "ff848bb2-513c-432e-8aa3-7583e79f3105",
+  "titulo": "Frog croaking sound effect",
+  "autor": "betterchinese",
+  "licenca": "cc0 1.0",
+  "pagina": "https://freesound.org/people/betterchinese/sounds/354132",
+  "fonte": "freesound",
+  "duracao_s": 1.97
  }
 }

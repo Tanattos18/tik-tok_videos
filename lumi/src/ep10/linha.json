@@ -1,0 +1,4497 @@
+{
+"duracao": 437.384671201814,
+"cenas": [
+{
+"id": "musica_fazenda",
+"de": 0.0,
+"ate": 85.0,
+"musica": "fazenda",
+"abre": 0.0,
+"periodo": 0.5,
+"fase": 0.28,
+"palavras": [
+{
+"text": "Ei",
+"start": 0.0,
+"end": 0.46,
+"nota": 60,
+"novaLinha": true
+},
+{
+"text": "turminha",
+"start": 0.84,
+"end": 1.82,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "Que",
+"start": 3.04,
+"end": 3.64,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "bicho",
+"start": 3.64,
+"end": 4.16,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "é",
+"start": 4.16,
+"end": 4.48,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "esse",
+"start": 6.78,
+"end": 7.08,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "A",
+"start": 7.38,
+"end": 7.46,
+"nota": 60,
+"novaLinha": true
+},
+{
+"text": "vaca",
+"start": 8.94,
+"end": 9.54,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "faz",
+"start": 9.54,
+"end": 9.96,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "muuu",
+"start": 9.96,
+"end": 10.26,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "Muuu",
+"start": 10.82,
+"end": 11.26,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "O",
+"start": 11.74,
+"end": 12.2,
+"nota": 60,
+"novaLinha": true
+},
+{
+"text": "porquinho",
+"start": 12.2,
+"end": 12.78,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "faz",
+"start": 12.78,
+"end": 13.24,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "oinc",
+"start": 13.24,
+"end": 13.82,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "oinc",
+"start": 13.96,
+"end": 14.54,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "A",
+"start": 15.42,
+"end": 15.96,
+"nota": 60,
+"novaLinha": true
+},
+{
+"text": "galinha",
+"start": 15.96,
+"end": 16.58,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "bate",
+"start": 16.701,
+"end": 17.367,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "a",
+"start": 17.441,
+"end": 18.108,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "asa:",
+"start": 18.182,
+"end": 18.848,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "có",
+"start": 18.922,
+"end": 19.589,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "có",
+"start": 19.663,
+"end": 20.329,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "có",
+"start": 22.519,
+"end": 22.819,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "Cow",
+"start": 23.119,
+"end": 24.019,
+"nota": 60,
+"novaLinha": true
+},
+{
+"text": "pig",
+"start": 24.6,
+"end": 24.96,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "chicken",
+"start": 24.96,
+"end": 25.78,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "Olé",
+"start": 26.5,
+"end": 27.12,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "Piu",
+"start": 27.12,
+"end": 28.06,
+"nota": 60,
+"novaLinha": true
+},
+{
+"text": "piu",
+"start": 28.42,
+"end": 28.54,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "piu",
+"start": 28.76,
+"end": 29.12,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "quem",
+"start": 29.12,
+"end": 29.96,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "é",
+"start": 29.96,
+"end": 30.22,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "que",
+"start": 30.22,
+"end": 30.34,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "chora",
+"start": 30.34,
+"end": 31.1,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "É",
+"start": 31.3,
+"end": 32.0,
+"nota": 60,
+"novaLinha": true
+},
+{
+"text": "o",
+"start": 32.0,
+"end": 32.16,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "pintinho",
+"start": 32.16,
+"end": 32.92,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "sem",
+"start": 33.24,
+"end": 33.72,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "a",
+"start": 33.72,
+"end": 34.0,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "mamãe",
+"start": 34.0,
+"end": 34.58,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "agora",
+"start": 34.58,
+"end": 35.0,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "Bate",
+"start": 35.54,
+"end": 36.02,
+"nota": 60,
+"novaLinha": true
+},
+{
+"text": "palma",
+"start": 36.02,
+"end": 36.64,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "chama",
+"start": 37.08,
+"end": 37.52,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "junto",
+"start": 37.52,
+"end": 38.12,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "comigo",
+"start": 38.12,
+"end": 38.96,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "Vem",
+"start": 39.5,
+"end": 39.98,
+"nota": 60,
+"novaLinha": true
+},
+{
+"text": "mamãe",
+"start": 39.98,
+"end": 40.82,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "que",
+"start": 40.84,
+"end": 41.1,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "eu",
+"start": 41.1,
+"end": 41.22,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "tô",
+"start": 41.22,
+"end": 41.42,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "aqui",
+"start": 41.42,
+"end": 41.94,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "amigo",
+"start": 42.2,
+"end": 42.6,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "A",
+"start": 43.62,
+"end": 44.18,
+"nota": 60,
+"novaLinha": true
+},
+{
+"text": "vaca",
+"start": 44.18,
+"end": 44.76,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "faz",
+"start": 44.76,
+"end": 45.22,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "muuu",
+"start": 45.94,
+"end": 46.38,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "Muuu",
+"start": 46.84,
+"end": 47.74,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "O",
+"start": 47.74,
+"end": 48.22,
+"nota": 60,
+"novaLinha": true
+},
+{
+"text": "porquinho",
+"start": 48.22,
+"end": 48.78,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "faz",
+"start": 48.78,
+"end": 49.26,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "oinc",
+"start": 49.26,
+"end": 49.86,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "oinc",
+"start": 49.86,
+"end": 50.54,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "A",
+"start": 50.94,
+"end": 51.42,
+"nota": 60,
+"novaLinha": true
+},
+{
+"text": "galinha",
+"start": 51.42,
+"end": 51.72,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "bate",
+"start": 51.72,
+"end": 51.99,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "a",
+"start": 52.02,
+"end": 52.5,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "asa:",
+"start": 52.92,
+"end": 53.73,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "có",
+"start": 53.82,
+"end": 54.63,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "có",
+"start": 54.72,
+"end": 55.53,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "có",
+"start": 58.32,
+"end": 58.62,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "Cow",
+"start": 60.12,
+"end": 60.42,
+"nota": 60,
+"novaLinha": true
+},
+{
+"text": "pig",
+"start": 60.72,
+"end": 61.96,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "chicken",
+"start": 61.96,
+"end": 62.74,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "Olé",
+"start": 64.912,
+"end": 65.212,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "Achou",
+"start": 65.512,
+"end": 66.412,
+"nota": 60,
+"novaLinha": true
+},
+{
+"text": "a",
+"start": 66.7,
+"end": 67.64,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "mamãe",
+"start": 67.94,
+"end": 68.64,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "Êêê",
+"start": 68.892,
+"end": 69.792,
+"nota": 60,
+"novaLinha": false
+}
+]
+},
+{
+"id": "descoberta",
+"de": 85.3,
+"ate": 138.55809523809523,
+"falas": [
+{
+"quem": "N",
+"texto": "Numa manhã bem fresquinha, a turma foi passear na fazenda.",
+"de": 86.0,
+"ate": 89.531,
+"palavras": [
+{
+"text": "Numa",
+"start": 86.05,
+"end": 86.271
+},
+{
+"text": "manhã",
+"start": 86.284,
+"end": 86.558
+},
+{
+"text": "bem",
+"start": 86.571,
+"end": 86.779
+},
+{
+"text": "fresquinha",
+"start": 86.792,
+"end": 87.404
+},
+{
+"text": "a",
+"start": 87.534,
+"end": 87.612
+},
+{
+"text": "turma",
+"start": 87.626,
+"end": 87.977
+},
+{
+"text": "foi",
+"start": 87.99,
+"end": 88.146
+},
+{
+"text": "passear",
+"start": 88.159,
+"end": 88.589
+},
+{
+"text": "na",
+"start": 88.602,
+"end": 88.732
+},
+{
+"text": "fazenda",
+"start": 88.745,
+"end": 89.331
+}
+]
+},
+{
+"quem": "E",
+"texto": "Que lugar lindo! Olha o celeiro vermelho, e a cerca de madeira!",
+"de": 90.081,
+"ate": 93.995,
+"palavras": [
+{
+"text": "Que",
+"start": 90.131,
+"end": 90.239
+},
+{
+"text": "lugar",
+"start": 90.251,
+"end": 90.576
+},
+{
+"text": "lindo",
+"start": 90.588,
+"end": 91.057
+},
+{
+"text": "Olha",
+"start": 91.307,
+"end": 91.548
+},
+{
+"text": "o",
+"start": 91.56,
+"end": 91.596
+},
+{
+"text": "celeiro",
+"start": 91.608,
+"end": 92.004
+},
+{
+"text": "vermelho",
+"start": 92.016,
+"end": 92.581
+},
+{
+"text": "e",
+"start": 92.617,
+"end": 92.726
+},
+{
+"text": "a",
+"start": 92.738,
+"end": 92.798
+},
+{
+"text": "cerca",
+"start": 92.81,
+"end": 93.182
+},
+{
+"text": "de",
+"start": 93.194,
+"end": 93.278
+},
+{
+"text": "madeira",
+"start": 93.29,
+"end": 93.795
+}
+]
+},
+{
+"quem": "M",
+"texto": "Aqui tem um monte de bichos. Dá pra ouvir de longe.",
+"de": 94.415,
+"ate": 98.463,
+"palavras": [
+{
+"text": "Aqui",
+"start": 94.465,
+"end": 94.808
+},
+{
+"text": "tem",
+"start": 94.821,
+"end": 94.98
+},
+{
+"text": "um",
+"start": 94.992,
+"end": 95.09
+},
+{
+"text": "monte",
+"start": 95.103,
+"end": 95.433
+},
+{
+"text": "de",
+"start": 95.446,
+"end": 95.544
+},
+{
+"text": "bichos",
+"start": 95.556,
+"end": 96.107
+},
+{
+"text": "Dá",
+"start": 96.952,
+"end": 97.185
+},
+{
+"text": "pra",
+"start": 97.197,
+"end": 97.381
+},
+{
+"text": "ouvir",
+"start": 97.393,
+"end": 97.7
+},
+{
+"text": "de",
+"start": 97.712,
+"end": 97.81
+},
+{
+"text": "longe",
+"start": 97.822,
+"end": 98.263
+}
+]
+},
+{
+"quem": "L",
+"texto": "Psiu! Escutem... Vocês ouviram isso?",
+"de": 98.883,
+"ate": 102.233,
+"palavras": [
+{
+"text": "Psiu",
+"start": 98.933,
+"end": 99.396
+},
+{
+"text": "Escutem",
+"start": 99.758,
+"end": 100.358
+},
+{
+"text": "Vocês",
+"start": 100.696,
+"end": 101.083
+},
+{
+"text": "ouviram",
+"start": 101.083,
+"end": 101.671
+},
+{
+"text": "isso",
+"start": 101.671,
+"end": 102.033
+}
+]
+},
+{
+"quem": "N",
+"texto": "No meio da grama, alguém fazia um barulhinho bem fininho. Piu, piu, piu!",
+"de": 102.653,
+"ate": 107.215,
+"palavras": [
+{
+"text": "No",
+"start": 102.703,
+"end": 102.833
+},
+{
+"text": "meio",
+"start": 102.847,
+"end": 103.094
+},
+{
+"text": "da",
+"start": 103.107,
+"end": 103.25
+},
+{
+"text": "grama",
+"start": 103.263,
+"end": 103.667
+},
+{
+"text": "alguém",
+"start": 103.693,
+"end": 103.966
+},
+{
+"text": "fazia",
+"start": 103.979,
+"end": 104.357
+},
+{
+"text": "um",
+"start": 104.37,
+"end": 104.435
+},
+{
+"text": "barulhinho",
+"start": 104.448,
+"end": 104.995
+},
+{
+"text": "bem",
+"start": 105.008,
+"end": 105.19
+},
+{
+"text": "fininho",
+"start": 105.203,
+"end": 105.711
+},
+{
+"text": "Piu",
+"start": 105.987,
+"end": 106.312
+},
+{
+"text": "piu",
+"start": 106.351,
+"end": 106.651
+},
+{
+"text": "piu",
+"start": 106.69,
+"end": 107.015
+}
+]
+},
+{
+"quem": "E",
+"texto": "Olha ali! Um pintinho amarelinho! Que fofo!",
+"de": 109.965,
+"ate": 113.158,
+"palavras": [
+{
+"text": "Olha",
+"start": 110.015,
+"end": 110.256
+},
+{
+"text": "ali",
+"start": 110.268,
+"end": 110.58
+},
+{
+"text": "Um",
+"start": 110.831,
+"end": 110.951
+},
+{
+"text": "pintinho",
+"start": 110.963,
+"end": 111.372
+},
+{
+"text": "amarelinho",
+"start": 111.384,
+"end": 112.045
+},
+{
+"text": "Que",
+"start": 112.297,
+"end": 112.429
+},
+{
+"text": "fofo",
+"start": 112.441,
+"end": 112.958
+}
+]
+},
+{
+"quem": "M",
+"texto": "Ele está sozinho... e parece assustado.",
+"de": 113.578,
+"ate": 116.169,
+"palavras": [
+{
+"text": "Ele",
+"start": 113.628,
+"end": 113.8
+},
+{
+"text": "está",
+"start": 113.812,
+"end": 114.008
+},
+{
+"text": "sozinho",
+"start": 114.02,
+"end": 114.608
+},
+{
+"text": "e",
+"start": 114.854,
+"end": 114.939
+},
+{
+"text": "parece",
+"start": 114.952,
+"end": 115.356
+},
+{
+"text": "assustado",
+"start": 115.368,
+"end": 115.969
+}
+]
+},
+{
+"quem": "L",
+"texto": "Oi, pintinho! Cadê a sua mamãe?",
+"de": 116.589,
+"ate": 119.539,
+"palavras": [
+{
+"text": "Oi",
+"start": 116.639,
+"end": 116.989
+},
+{
+"text": "pintinho",
+"start": 117.001,
+"end": 117.764
+},
+{
+"text": "Cadê",
+"start": 118.114,
+"end": 118.601
+},
+{
+"text": "a",
+"start": 118.601,
+"end": 118.664
+},
+{
+"text": "sua",
+"start": 118.664,
+"end": 118.864
+},
+{
+"text": "mamãe",
+"start": 118.864,
+"end": 119.339
+}
+]
+},
+{
+"quem": "N",
+"texto": "O pintinho só piava. Piu, piu! Ele tinha se perdido da mamãe.",
+"de": 119.959,
+"ate": 124.508,
+"palavras": [
+{
+"text": "O",
+"start": 120.009,
+"end": 120.113
+},
+{
+"text": "pintinho",
+"start": 120.126,
+"end": 120.634
+},
+{
+"text": "só",
+"start": 120.647,
+"end": 120.816
+},
+{
+"text": "piava",
+"start": 120.829,
+"end": 121.376
+},
+{
+"text": "Piu",
+"start": 121.652,
+"end": 121.951
+},
+{
+"text": "piu",
+"start": 121.977,
+"end": 122.316
+},
+{
+"text": "Ele",
+"start": 122.589,
+"end": 122.797
+},
+{
+"text": "tinha",
+"start": 122.81,
+"end": 123.084
+},
+{
+"text": "se",
+"start": 123.097,
+"end": 123.214
+},
+{
+"text": "perdido",
+"start": 123.227,
+"end": 123.735
+},
+{
+"text": "da",
+"start": 123.748,
+"end": 123.865
+},
+{
+"text": "mamãe",
+"start": 123.878,
+"end": 124.308
+}
+]
+},
+{
+"quem": "E",
+"texto": "Coitadinho! A gente precisa ajudar!",
+"de": 125.058,
+"ate": 127.578,
+"palavras": [
+{
+"text": "Coitadinho",
+"start": 125.108,
+"end": 125.853
+},
+{
+"text": "A",
+"start": 126.103,
+"end": 126.2
+},
+{
+"text": "gente",
+"start": 126.212,
+"end": 126.5
+},
+{
+"text": "precisa",
+"start": 126.512,
+"end": 126.933
+},
+{
+"text": "ajudar",
+"start": 126.945,
+"end": 127.378
+}
+]
+},
+{
+"quem": "M",
+"texto": "Mas a fazenda é muito grande. Onde será que ela está?",
+"de": 127.998,
+"ate": 132.119,
+"palavras": [
+{
+"text": "Mas",
+"start": 128.048,
+"end": 128.231
+},
+{
+"text": "a",
+"start": 128.244,
+"end": 128.378
+},
+{
+"text": "fazenda",
+"start": 128.391,
+"end": 128.82
+},
+{
+"text": "é",
+"start": 128.832,
+"end": 128.856
+},
+{
+"text": "muito",
+"start": 128.869,
+"end": 129.285
+},
+{
+"text": "grande",
+"start": 129.298,
+"end": 129.751
+},
+{
+"text": "Onde",
+"start": 130.596,
+"end": 130.939
+},
+{
+"text": "será",
+"start": 130.951,
+"end": 131.319
+},
+{
+"text": "que",
+"start": 131.331,
+"end": 131.417
+},
+{
+"text": "ela",
+"start": 131.429,
+"end": 131.551
+},
+{
+"text": "está",
+"start": 131.564,
+"end": 131.919
+}
+]
+},
+{
+"quem": "L",
+"texto": "Vamos descobrir!",
+"de": 132.539,
+"ate": 133.952,
+"palavras": [
+{
+"text": "Vamos",
+"start": 132.589,
+"end": 133.064
+},
+{
+"text": "descobrir",
+"start": 133.064,
+"end": 133.752
+}
+]
+},
+{
+"quem": "N",
+"texto": "E a turma começou a procurar a mamãe do pintinho.",
+"de": 134.372,
+"ate": 137.408,
+"palavras": [
+{
+"text": "E",
+"start": 134.422,
+"end": 134.526
+},
+{
+"text": "a",
+"start": 134.539,
+"end": 134.63
+},
+{
+"text": "turma",
+"start": 134.656,
+"end": 134.995
+},
+{
+"text": "começou",
+"start": 135.008,
+"end": 135.463
+},
+{
+"text": "a",
+"start": 135.476,
+"end": 135.541
+},
+{
+"text": "procurar",
+"start": 135.554,
+"end": 136.036
+},
+{
+"text": "a",
+"start": 136.049,
+"end": 136.101
+},
+{
+"text": "mamãe",
+"start": 136.114,
+"end": 136.492
+},
+{
+"text": "do",
+"start": 136.505,
+"end": 136.609
+},
+{
+"text": "pintinho",
+"start": 136.622,
+"end": 137.208
+}
+]
+}
+]
+},
+{
+"id": "tentativas",
+"de": 138.55809523809523,
+"ate": 230.65834467120177,
+"falas": [
+{
+"quem": "L",
+"texto": "Já sei! A mamãe dele é aquela ali, bem grandona! Vem, pintinho, rapidinho!",
+"de": 139.258,
+"ate": 145.646,
+"palavras": [
+{
+"text": "Já",
+"start": 139.308,
+"end": 139.558
+},
+{
+"text": "sei",
+"start": 139.558,
+"end": 139.996
+},
+{
+"text": "A",
+"start": 140.333,
+"end": 140.421
+},
+{
+"text": "mamãe",
+"start": 140.421,
+"end": 140.808
+},
+{
+"text": "dele",
+"start": 140.808,
+"end": 141.096
+},
+{
+"text": "é",
+"start": 141.096,
+"end": 141.146
+},
+{
+"text": "aquela",
+"start": 141.146,
+"end": 141.408
+},
+{
+"text": "ali",
+"start": 141.408,
+"end": 141.671
+},
+{
+"text": "bem",
+"start": 141.908,
+"end": 142.171
+},
+{
+"text": "grandona",
+"start": 142.171,
+"end": 142.833
+},
+{
+"text": "Vem",
+"start": 143.183,
+"end": 143.608
+},
+{
+"text": "pintinho",
+"start": 143.796,
+"end": 144.458
+},
+{
+"text": "rapidinho",
+"start": 144.696,
+"end": 145.446
+}
+]
+},
+{
+"quem": "N",
+"texto": "A Lumi saiu correndo com o pintinho até o bicho grandão, de manchas pretas.",
+"de": 146.066,
+"ate": 150.56,
+"palavras": [
+{
+"text": "A",
+"start": 146.116,
+"end": 146.22
+},
+{
+"text": "Lumi",
+"start": 146.233,
+"end": 146.48
+},
+{
+"text": "saiu",
+"start": 146.493,
+"end": 146.806
+},
+{
+"text": "correndo",
+"start": 146.819,
+"end": 147.274
+},
+{
+"text": "com",
+"start": 147.287,
+"end": 147.431
+},
+{
+"text": "o",
+"start": 147.444,
+"end": 147.483
+},
+{
+"text": "pintinho",
+"start": 147.496,
+"end": 148.03
+},
+{
+"text": "até",
+"start": 148.043,
+"end": 148.251
+},
+{
+"text": "o",
+"start": 148.264,
+"end": 148.329
+},
+{
+"text": "bicho",
+"start": 148.342,
+"end": 148.629
+},
+{
+"text": "grandão",
+"start": 148.642,
+"end": 149.136
+},
+{
+"text": "de",
+"start": 149.228,
+"end": 149.345
+},
+{
+"text": "manchas",
+"start": 149.358,
+"end": 149.787
+},
+{
+"text": "pretas",
+"start": 149.8,
+"end": 150.36
+}
+]
+},
+{
+"quem": "L",
+"texto": "Com licença! Você é a mamãe desse pintinho?",
+"de": 151.11,
+"ate": 154.36,
+"palavras": [
+{
+"text": "Com",
+"start": 151.16,
+"end": 151.335
+},
+{
+"text": "licença",
+"start": 151.335,
+"end": 152.085
+},
+{
+"text": "Você",
+"start": 152.435,
+"end": 152.773
+},
+{
+"text": "é",
+"start": 152.773,
+"end": 152.898
+},
+{
+"text": "a",
+"start": 152.898,
+"end": 152.935
+},
+{
+"text": "mamãe",
+"start": 152.935,
+"end": 153.335
+},
+{
+"text": "desse",
+"start": 153.335,
+"end": 153.548
+},
+{
+"text": "pintinho",
+"start": 153.548,
+"end": 154.16
+}
+]
+},
+{
+"quem": "N",
+"texto": "E o bicho grandão respondeu: Muuu!",
+"de": 154.78,
+"ate": 157.192,
+"palavras": [
+{
+"text": "E",
+"start": 154.83,
+"end": 154.948
+},
+{
+"text": "o",
+"start": 154.961,
+"end": 155.013
+},
+{
+"text": "bicho",
+"start": 155.026,
+"end": 155.325
+},
+{
+"text": "grandão",
+"start": 155.338,
+"end": 155.742
+},
+{
+"text": "respondeu",
+"start": 155.755,
+"end": 156.38
+},
+{
+"text": "Muuu",
+"start": 156.627,
+"end": 156.992
+}
+]
+},
+{
+"quem": "E",
+"texto": "Ha, ha! Lumi, isso é uma vaca! Vaca faz muuu!",
+"de": 160.542,
+"ate": 164.324,
+"palavras": [
+{
+"text": "Ha",
+"start": 160.592,
+"end": 160.796
+},
+{
+"text": "ha",
+"start": 160.989,
+"end": 161.265
+},
+{
+"text": "Lumi",
+"start": 161.539,
+"end": 161.9
+},
+{
+"text": "isso",
+"start": 162.116,
+"end": 162.297
+},
+{
+"text": "é",
+"start": 162.309,
+"end": 162.333
+},
+{
+"text": "uma",
+"start": 162.345,
+"end": 162.513
+},
+{
+"text": "vaca",
+"start": 162.525,
+"end": 162.958
+},
+{
+"text": "Vaca",
+"start": 163.21,
+"end": 163.559
+},
+{
+"text": "faz",
+"start": 163.571,
+"end": 163.775
+},
+{
+"text": "muuu",
+"start": 163.787,
+"end": 164.124
+}
+]
+},
+{
+"quem": "L",
+"texto": "Cow! Cow quer dizer vaca!",
+"de": 164.744,
+"ate": 166.869,
+"palavras": [
+{
+"text": "Cow",
+"start": 164.794,
+"end": 165.044
+},
+{
+"text": "Cow",
+"start": 165.394,
+"end": 165.531
+},
+{
+"text": "quer",
+"start": 165.531,
+"end": 165.781
+},
+{
+"text": "dizer",
+"start": 165.781,
+"end": 166.181
+},
+{
+"text": "vaca",
+"start": 166.181,
+"end": 166.669
+}
+]
+},
+{
+"quem": "E",
+"texto": "Cow!",
+"de": 167.289,
+"ate": 167.875,
+"palavras": [
+{
+"text": "Cow",
+"start": 167.339,
+"end": 167.675
+}
+]
+},
+{
+"quem": "M",
+"texto": "Cow!",
+"de": 168.295,
+"ate": 168.864,
+"palavras": [
+{
+"text": "Cow",
+"start": 168.345,
+"end": 168.664
+}
+]
+},
+{
+"quem": "L",
+"texto": "Ih... Fui apressada de novo. A vaca não é a mamãe do pintinho.",
+"de": 169.284,
+"ate": 173.709,
+"palavras": [
+{
+"text": "Ih",
+"start": 169.334,
+"end": 169.446
+},
+{
+"text": "Fui",
+"start": 169.796,
+"end": 170.046
+},
+{
+"text": "apressada",
+"start": 170.046,
+"end": 170.746
+},
+{
+"text": "de",
+"start": 170.746,
+"end": 170.846
+},
+{
+"text": "novo",
+"start": 170.846,
+"end": 171.271
+},
+{
+"text": "A",
+"start": 171.609,
+"end": 171.771
+},
+{
+"text": "vaca",
+"start": 171.771,
+"end": 172.184
+},
+{
+"text": "não",
+"start": 172.184,
+"end": 172.384
+},
+{
+"text": "é",
+"start": 172.384,
+"end": 172.496
+},
+{
+"text": "a",
+"start": 172.496,
+"end": 172.521
+},
+{
+"text": "mamãe",
+"start": 172.521,
+"end": 172.846
+},
+{
+"text": "do",
+"start": 172.846,
+"end": 172.934
+},
+{
+"text": "pintinho",
+"start": 172.934,
+"end": 173.509
+}
+]
+},
+{
+"quem": "E",
+"texto": "Tive uma ideia! Eu vou cantar bem alto, do meu jeito, e a mamãe vai escutar!",
+"de": 174.129,
+"ate": 178.596,
+"palavras": [
+{
+"text": "Tive",
+"start": 174.179,
+"end": 174.431
+},
+{
+"text": "uma",
+"start": 174.443,
+"end": 174.587
+},
+{
+"text": "ideia",
+"start": 174.599,
+"end": 175.068
+},
+{
+"text": "Eu",
+"start": 175.319,
+"end": 175.403
+},
+{
+"text": "vou",
+"start": 175.415,
+"end": 175.547
+},
+{
+"text": "cantar",
+"start": 175.559,
+"end": 175.872
+},
+{
+"text": "bem",
+"start": 175.884,
+"end": 176.136
+},
+{
+"text": "alto",
+"start": 176.148,
+"end": 176.484
+},
+{
+"text": "do",
+"start": 176.509,
+"end": 176.605
+},
+{
+"text": "meu",
+"start": 176.617,
+"end": 176.761
+},
+{
+"text": "jeito",
+"start": 176.773,
+"end": 177.206
+},
+{
+"text": "e",
+"start": 177.266,
+"end": 177.35
+},
+{
+"text": "a",
+"start": 177.362,
+"end": 177.41
+},
+{
+"text": "mamãe",
+"start": 177.422,
+"end": 177.759
+},
+{
+"text": "vai",
+"start": 177.771,
+"end": 177.903
+},
+{
+"text": "escutar",
+"start": 177.915,
+"end": 178.396
+}
+]
+},
+{
+"quem": "N",
+"texto": "A Eloá encheu o peito e cantou com toda a força. Lá, lá, lá, mamãe, cadê você?",
+"de": 179.016,
+"ate": 184.137,
+"palavras": [
+{
+"text": "A",
+"start": 179.066,
+"end": 179.196
+},
+{
+"text": "Eloá",
+"start": 179.209,
+"end": 179.508
+},
+{
+"text": "encheu",
+"start": 179.521,
+"end": 179.834
+},
+{
+"text": "o",
+"start": 179.847,
+"end": 179.899
+},
+{
+"text": "peito",
+"start": 179.912,
+"end": 180.276
+},
+{
+"text": "e",
+"start": 180.289,
+"end": 180.342
+},
+{
+"text": "cantou",
+"start": 180.355,
+"end": 180.706
+},
+{
+"text": "com",
+"start": 180.719,
+"end": 180.941
+},
+{
+"text": "toda",
+"start": 180.954,
+"end": 181.201
+},
+{
+"text": "a",
+"start": 181.214,
+"end": 181.266
+},
+{
+"text": "força",
+"start": 181.279,
+"end": 181.813
+},
+{
+"text": "Lá",
+"start": 182.088,
+"end": 182.297
+},
+{
+"text": "lá",
+"start": 182.323,
+"end": 182.505
+},
+{
+"text": "lá",
+"start": 182.544,
+"end": 182.7
+},
+{
+"text": "mamãe",
+"start": 182.726,
+"end": 183.156
+},
+{
+"text": "cadê",
+"start": 183.182,
+"end": 183.469
+},
+{
+"text": "você",
+"start": 183.482,
+"end": 183.937
+}
+]
+},
+{
+"quem": "N",
+"texto": "Mas quem acordou foi alguém que estava dormindo na lama.",
+"de": 184.687,
+"ate": 187.893,
+"palavras": [
+{
+"text": "Mas",
+"start": 184.737,
+"end": 184.959
+},
+{
+"text": "quem",
+"start": 184.972,
+"end": 185.154
+},
+{
+"text": "acordou",
+"start": 185.167,
+"end": 185.662
+},
+{
+"text": "foi",
+"start": 185.675,
+"end": 185.844
+},
+{
+"text": "alguém",
+"start": 185.857,
+"end": 186.209
+},
+{
+"text": "que",
+"start": 186.222,
+"end": 186.3
+},
+{
+"text": "estava",
+"start": 186.313,
+"end": 186.678
+},
+{
+"text": "dormindo",
+"start": 186.691,
+"end": 187.146
+},
+{
+"text": "na",
+"start": 187.159,
+"end": 187.277
+},
+{
+"text": "lama",
+"start": 187.29,
+"end": 187.693
+}
+]
+},
+{
+"quem": "N",
+"texto": "Oinc, oinc! Era um porquinho cor de rosa, todo sujinho!",
+"de": 188.443,
+"ate": 192.471,
+"palavras": [
+{
+"text": "Oinc",
+"start": 188.493,
+"end": 188.923
+},
+{
+"text": "oinc",
+"start": 189.092,
+"end": 189.431
+},
+{
+"text": "Era",
+"start": 189.706,
+"end": 189.889
+},
+{
+"text": "um",
+"start": 189.902,
+"end": 189.98
+},
+{
+"text": "porquinho",
+"start": 189.993,
+"end": 190.474
+},
+{
+"text": "cor",
+"start": 190.487,
+"end": 190.67
+},
+{
+"text": "de",
+"start": 190.683,
+"end": 190.8
+},
+{
+"text": "rosa",
+"start": 190.813,
+"end": 191.282
+},
+{
+"text": "todo",
+"start": 191.412,
+"end": 191.672
+},
+{
+"text": "sujinho",
+"start": 191.685,
+"end": 192.271
+}
+]
+},
+{
+"quem": "E",
+"texto": "Ah, não! Eu acordei o porquinho. E ele também não é a mamãe.",
+"de": 194.021,
+"ate": 197.851,
+"palavras": [
+{
+"text": "Ah",
+"start": 194.071,
+"end": 194.228
+},
+{
+"text": "não",
+"start": 194.264,
+"end": 194.588
+},
+{
+"text": "Eu",
+"start": 194.839,
+"end": 194.959
+},
+{
+"text": "acordei",
+"start": 194.971,
+"end": 195.392
+},
+{
+"text": "o",
+"start": 195.404,
+"end": 195.452
+},
+{
+"text": "porquinho",
+"start": 195.464,
+"end": 195.992
+},
+{
+"text": "E",
+"start": 196.245,
+"end": 196.365
+},
+{
+"text": "ele",
+"start": 196.377,
+"end": 196.545
+},
+{
+"text": "também",
+"start": 196.557,
+"end": 196.918
+},
+{
+"text": "não",
+"start": 196.93,
+"end": 197.11
+},
+{
+"text": "é",
+"start": 197.122,
+"end": 197.194
+},
+{
+"text": "a",
+"start": 197.206,
+"end": 197.242
+},
+{
+"text": "mamãe",
+"start": 197.255,
+"end": 197.651
+}
+]
+},
+{
+"quem": "L",
+"texto": "Pig! Pig quer dizer porco!",
+"de": 198.271,
+"ate": 200.471,
+"palavras": [
+{
+"text": "Pig",
+"start": 198.321,
+"end": 198.646
+},
+{
+"text": "Pig",
+"start": 199.021,
+"end": 199.309
+},
+{
+"text": "quer",
+"start": 199.309,
+"end": 199.496
+},
+{
+"text": "dizer",
+"start": 199.496,
+"end": 199.809
+},
+{
+"text": "porco",
+"start": 199.809,
+"end": 200.271
+}
+]
+},
+{
+"quem": "E",
+"texto": "Pig!",
+"de": 200.891,
+"ate": 201.562,
+"palavras": [
+{
+"text": "Pig",
+"start": 200.941,
+"end": 201.362
+}
+]
+},
+{
+"quem": "M",
+"texto": "Pig!",
+"de": 201.982,
+"ate": 202.661,
+"palavras": [
+{
+"text": "Pig",
+"start": 202.032,
+"end": 202.461
+}
+]
+},
+{
+"quem": "E",
+"texto": "Eu cantei do meu jeito e não perguntei pra ninguém como chamar a mamãe.",
+"de": 203.081,
+"ate": 206.672,
+"palavras": [
+{
+"text": "Eu",
+"start": 203.131,
+"end": 203.227
+},
+{
+"text": "cantei",
+"start": 203.239,
+"end": 203.563
+},
+{
+"text": "do",
+"start": 203.575,
+"end": 203.672
+},
+{
+"text": "meu",
+"start": 203.684,
+"end": 203.84
+},
+{
+"text": "jeito",
+"start": 203.852,
+"end": 204.237
+},
+{
+"text": "e",
+"start": 204.249,
+"end": 204.273
+},
+{
+"text": "não",
+"start": 204.285,
+"end": 204.441
+},
+{
+"text": "perguntei",
+"start": 204.453,
+"end": 204.946
+},
+{
+"text": "pra",
+"start": 204.958,
+"end": 205.09
+},
+{
+"text": "ninguém",
+"start": 205.102,
+"end": 205.45
+},
+{
+"text": "como",
+"start": 205.462,
+"end": 205.679
+},
+{
+"text": "chamar",
+"start": 205.691,
+"end": 206.015
+},
+{
+"text": "a",
+"start": 206.027,
+"end": 206.075
+},
+{
+"text": "mamãe",
+"start": 206.087,
+"end": 206.472
+}
+]
+},
+{
+"quem": "N",
+"texto": "O Miguel estava quietinho, olhando o pintinho com atenção.",
+"de": 207.092,
+"ate": 210.806,
+"palavras": [
+{
+"text": "O",
+"start": 207.142,
+"end": 207.22
+},
+{
+"text": "Miguel",
+"start": 207.233,
+"end": 207.624
+},
+{
+"text": "estava",
+"start": 207.637,
+"end": 208.001
+},
+{
+"text": "quietinho",
+"start": 208.015,
+"end": 208.653
+},
+{
+"text": "olhando",
+"start": 208.913,
+"end": 209.278
+},
+{
+"text": "o",
+"start": 209.291,
+"end": 209.317
+},
+{
+"text": "pintinho",
+"start": 209.33,
+"end": 209.824
+},
+{
+"text": "com",
+"start": 209.837,
+"end": 209.981
+},
+{
+"text": "atenção",
+"start": 209.994,
+"end": 210.606
+}
+]
+},
+{
+"quem": "L",
+"texto": "Miguel, você está pensando em alguma coisa?",
+"de": 211.356,
+"ate": 213.968,
+"palavras": [
+{
+"text": "Miguel",
+"start": 211.406,
+"end": 211.818
+},
+{
+"text": "você",
+"start": 212.068,
+"end": 212.243
+},
+{
+"text": "está",
+"start": 212.243,
+"end": 212.418
+},
+{
+"text": "pensando",
+"start": 212.418,
+"end": 212.881
+},
+{
+"text": "em",
+"start": 212.881,
+"end": 212.943
+},
+{
+"text": "alguma",
+"start": 212.943,
+"end": 213.281
+},
+{
+"text": "coisa",
+"start": 213.281,
+"end": 213.768
+}
+]
+},
+{
+"quem": "M",
+"texto": "É que... o pintinho faz piu, piu. Então a mamãe dele... deve ser uma galinha.",
+"de": 214.388,
+"ate": 220.25,
+"palavras": [
+{
+"text": "É",
+"start": 214.438,
+"end": 214.573
+},
+{
+"text": "que",
+"start": 214.585,
+"end": 214.879
+},
+{
+"text": "o",
+"start": 215.039,
+"end": 215.112
+},
+{
+"text": "pintinho",
+"start": 215.124,
+"end": 215.639
+},
+{
+"text": "faz",
+"start": 215.651,
+"end": 216.007
+},
+{
+"text": "piu",
+"start": 216.019,
+"end": 216.313
+},
+{
+"text": "piu",
+"start": 216.534,
+"end": 216.791
+},
+{
+"text": "Então",
+"start": 217.636,
+"end": 218.052
+},
+{
+"text": "a",
+"start": 218.065,
+"end": 218.089
+},
+{
+"text": "mamãe",
+"start": 218.101,
+"end": 218.469
+},
+{
+"text": "dele",
+"start": 218.481,
+"end": 218.849
+},
+{
+"text": "deve",
+"start": 219.021,
+"end": 219.266
+},
+{
+"text": "ser",
+"start": 219.278,
+"end": 219.462
+},
+{
+"text": "uma",
+"start": 219.474,
+"end": 219.621
+},
+{
+"text": "galinha",
+"start": 219.633,
+"end": 220.05
+}
+]
+},
+{
+"quem": "E",
+"texto": "E a galinha faz có, có, có! Fala mais alto, Miguel, essa ideia é ótima!",
+"de": 220.67,
+"ate": 225.353,
+"palavras": [
+{
+"text": "E",
+"start": 220.72,
+"end": 220.816
+},
+{
+"text": "a",
+"start": 220.828,
+"end": 220.888
+},
+{
+"text": "galinha",
+"start": 220.9,
+"end": 221.261
+},
+{
+"text": "faz",
+"start": 221.273,
+"end": 221.513
+},
+{
+"text": "có",
+"start": 221.525,
+"end": 221.778
+},
+{
+"text": "có",
+"start": 221.826,
+"end": 222.042
+},
+{
+"text": "có",
+"start": 222.078,
+"end": 222.331
+},
+{
+"text": "Fala",
+"start": 222.581,
+"end": 222.869
+},
+{
+"text": "mais",
+"start": 222.881,
+"end": 223.062
+},
+{
+"text": "alto",
+"start": 223.074,
+"end": 223.47
+},
+{
+"text": "Miguel",
+"start": 223.494,
+"end": 223.951
+},
+{
+"text": "essa",
+"start": 224.107,
+"end": 224.288
+},
+{
+"text": "ideia",
+"start": 224.3,
+"end": 224.576
+},
+{
+"text": "é",
+"start": 224.588,
+"end": 224.648
+},
+{
+"text": "ótima",
+"start": 224.66,
+"end": 225.153
+}
+]
+},
+{
+"quem": "M",
+"texto": "Mas... imitar a galinha na frente de todo mundo me dá vergonha.",
+"de": 225.773,
+"ate": 229.638,
+"palavras": [
+{
+"text": "Mas",
+"start": 225.823,
+"end": 226.252
+},
+{
+"text": "imitar",
+"start": 226.534,
+"end": 226.951
+},
+{
+"text": "a",
+"start": 226.963,
+"end": 227.0
+},
+{
+"text": "galinha",
+"start": 227.012,
+"end": 227.331
+},
+{
+"text": "na",
+"start": 227.343,
+"end": 227.453
+},
+{
+"text": "frente",
+"start": 227.465,
+"end": 227.821
+},
+{
+"text": "de",
+"start": 227.833,
+"end": 227.968
+},
+{
+"text": "todo",
+"start": 227.98,
+"end": 228.262
+},
+{
+"text": "mundo",
+"start": 228.274,
+"end": 228.617
+},
+{
+"text": "me",
+"start": 228.63,
+"end": 228.715
+},
+{
+"text": "dá",
+"start": 228.728,
+"end": 228.875
+},
+{
+"text": "vergonha",
+"start": 228.887,
+"end": 229.438
+}
+]
+}
+]
+},
+{
+"id": "juntos",
+"de": 230.65834467120177,
+"ate": 333.96433106575955,
+"falas": [
+{
+"quem": "L",
+"texto": "Então a gente imita junto com você! Ninguém fica sozinho!",
+"de": 231.358,
+"ate": 235.433,
+"palavras": [
+{
+"text": "Então",
+"start": 231.408,
+"end": 231.858
+},
+{
+"text": "a",
+"start": 231.858,
+"end": 231.896
+},
+{
+"text": "gente",
+"start": 231.896,
+"end": 232.196
+},
+{
+"text": "imita",
+"start": 232.196,
+"end": 232.671
+},
+{
+"text": "junto",
+"start": 232.671,
+"end": 233.033
+},
+{
+"text": "com",
+"start": 233.033,
+"end": 233.158
+},
+{
+"text": "você",
+"start": 233.158,
+"end": 233.533
+},
+{
+"text": "Ninguém",
+"start": 233.871,
+"end": 234.346
+},
+{
+"text": "fica",
+"start": 234.346,
+"end": 234.646
+},
+{
+"text": "sozinho",
+"start": 234.646,
+"end": 235.233
+}
+]
+},
+{
+"quem": "E",
+"texto": "E eu ajudo a cantar no tom da galinha!",
+"de": 235.853,
+"ate": 238.123,
+"palavras": [
+{
+"text": "E",
+"start": 235.903,
+"end": 235.999
+},
+{
+"text": "eu",
+"start": 236.012,
+"end": 236.144
+},
+{
+"text": "ajudo",
+"start": 236.156,
+"end": 236.576
+},
+{
+"text": "a",
+"start": 236.588,
+"end": 236.624
+},
+{
+"text": "cantar",
+"start": 236.637,
+"end": 236.973
+},
+{
+"text": "no",
+"start": 236.985,
+"end": 237.141
+},
+{
+"text": "tom",
+"start": 237.153,
+"end": 237.322
+},
+{
+"text": "da",
+"start": 237.334,
+"end": 237.442
+},
+{
+"text": "galinha",
+"start": 237.454,
+"end": 237.923
+}
+]
+},
+{
+"quem": "M",
+"texto": "Tá bom! Mas primeiro... deixa que eu construo!",
+"de": 238.543,
+"ate": 242.382,
+"palavras": [
+{
+"text": "Tá",
+"start": 238.593,
+"end": 238.727
+},
+{
+"text": "bom",
+"start": 238.74,
+"end": 239.107
+},
+{
+"text": "Mas",
+"start": 239.952,
+"end": 240.246
+},
+{
+"text": "primeiro",
+"start": 240.258,
+"end": 240.748
+},
+{
+"text": "deixa",
+"start": 240.981,
+"end": 241.398
+},
+{
+"text": "que",
+"start": 241.41,
+"end": 241.484
+},
+{
+"text": "eu",
+"start": 241.496,
+"end": 241.582
+},
+{
+"text": "construo",
+"start": 241.594,
+"end": 242.182
+}
+]
+},
+{
+"quem": "N",
+"texto": "O Miguel juntou uns bloquinhos de palha e construiu um ninho bem quentinho para o pintinho.",
+"de": 242.802,
+"ate": 247.922,
+"palavras": [
+{
+"text": "O",
+"start": 242.852,
+"end": 242.93
+},
+{
+"text": "Miguel",
+"start": 242.943,
+"end": 243.334
+},
+{
+"text": "juntou",
+"start": 243.347,
+"end": 243.712
+},
+{
+"text": "uns",
+"start": 243.725,
+"end": 243.842
+},
+{
+"text": "bloquinhos",
+"start": 243.855,
+"end": 244.454
+},
+{
+"text": "de",
+"start": 244.467,
+"end": 244.558
+},
+{
+"text": "palha",
+"start": 244.571,
+"end": 244.975
+},
+{
+"text": "e",
+"start": 245.027,
+"end": 245.092
+},
+{
+"text": "construiu",
+"start": 245.105,
+"end": 245.717
+},
+{
+"text": "um",
+"start": 245.73,
+"end": 245.795
+},
+{
+"text": "ninho",
+"start": 245.808,
+"end": 246.055
+},
+{
+"text": "bem",
+"start": 246.068,
+"end": 246.316
+},
+{
+"text": "quentinho",
+"start": 246.329,
+"end": 246.863
+},
+{
+"text": "para",
+"start": 246.876,
+"end": 247.045
+},
+{
+"text": "o",
+"start": 247.058,
+"end": 247.097
+},
+{
+"text": "pintinho",
+"start": 247.11,
+"end": 247.722
+}
+]
+},
+{
+"quem": "E",
+"texto": "E eu enfeito o ninho com flores! Ficou lindo!",
+"de": 248.472,
+"ate": 251.4,
+"palavras": [
+{
+"text": "E",
+"start": 248.522,
+"end": 248.642
+},
+{
+"text": "eu",
+"start": 248.654,
+"end": 248.787
+},
+{
+"text": "enfeito",
+"start": 248.799,
+"end": 249.219
+},
+{
+"text": "o",
+"start": 249.231,
+"end": 249.255
+},
+{
+"text": "ninho",
+"start": 249.267,
+"end": 249.472
+},
+{
+"text": "com",
+"start": 249.484,
+"end": 249.628
+},
+{
+"text": "flores",
+"start": 249.64,
+"end": 250.193
+},
+{
+"text": "Ficou",
+"start": 250.443,
+"end": 250.768
+},
+{
+"text": "lindo",
+"start": 250.78,
+"end": 251.2
+}
+]
+},
+{
+"quem": "L",
+"texto": "Agora, todo mundo junto, bem alto! Um, dois, três!",
+"de": 251.82,
+"ate": 256.62,
+"palavras": [
+{
+"text": "Agora",
+"start": 251.87,
+"end": 252.483
+},
+{
+"text": "todo",
+"start": 252.67,
+"end": 252.908
+},
+{
+"text": "mundo",
+"start": 252.908,
+"end": 253.208
+},
+{
+"text": "junto",
+"start": 253.208,
+"end": 253.62
+},
+{
+"text": "bem",
+"start": 253.87,
+"end": 254.145
+},
+{
+"text": "alto",
+"start": 254.145,
+"end": 254.533
+},
+{
+"text": "Um",
+"start": 254.87,
+"end": 255.145
+},
+{
+"text": "dois",
+"start": 255.383,
+"end": 255.82
+},
+{
+"text": "três",
+"start": 255.97,
+"end": 256.42
+}
+]
+},
+{
+"quem": "M",
+"texto": "Có, có, có! Có, có, có!",
+"de": 257.04,
+"ate": 261.444,
+"palavras": [
+{
+"text": "Có",
+"start": 257.09,
+"end": 257.421
+},
+{
+"text": "có",
+"start": 257.74,
+"end": 258.083
+},
+{
+"text": "có",
+"start": 258.389,
+"end": 258.745
+},
+{
+"text": "Có",
+"start": 259.589,
+"end": 259.92
+},
+{
+"text": "có",
+"start": 260.239,
+"end": 260.582
+},
+{
+"text": "có",
+"start": 260.888,
+"end": 261.244
+}
+]
+},
+{
+"quem": "E",
+"texto": "Có, có, có!",
+"de": 261.864,
+"ate": 263.148,
+"palavras": [
+{
+"text": "Có",
+"start": 261.914,
+"end": 262.202
+},
+{
+"text": "có",
+"start": 262.299,
+"end": 262.599
+},
+{
+"text": "có",
+"start": 262.683,
+"end": 262.948
+}
+]
+},
+{
+"quem": "L",
+"texto": "Có, có, có!",
+"de": 263.568,
+"ate": 265.043,
+"palavras": [
+{
+"text": "Có",
+"start": 263.618,
+"end": 263.905
+},
+{
+"text": "có",
+"start": 264.055,
+"end": 264.38
+},
+{
+"text": "có",
+"start": 264.53,
+"end": 264.843
+}
+]
+},
+{
+"quem": "N",
+"texto": "E, lá de dentro do galinheiro, alguém respondeu. Có, có, có!",
+"de": 265.463,
+"ate": 269.738,
+"palavras": [
+{
+"text": "E",
+"start": 265.513,
+"end": 265.617
+},
+{
+"text": "lá",
+"start": 265.643,
+"end": 265.786
+},
+{
+"text": "de",
+"start": 265.799,
+"end": 265.942
+},
+{
+"text": "dentro",
+"start": 265.955,
+"end": 266.32
+},
+{
+"text": "do",
+"start": 266.333,
+"end": 266.437
+},
+{
+"text": "galinheiro",
+"start": 266.45,
+"end": 267.088
+},
+{
+"text": "alguém",
+"start": 267.166,
+"end": 267.492
+},
+{
+"text": "respondeu",
+"start": 267.505,
+"end": 268.143
+},
+{
+"text": "Có",
+"start": 268.418,
+"end": 268.731
+},
+{
+"text": "có",
+"start": 268.835,
+"end": 269.16
+},
+{
+"text": "có",
+"start": 269.252,
+"end": 269.538
+}
+]
+},
+{
+"quem": "N",
+"texto": "Era a mamãe galinha! Ela veio correndo, batendo as asas!",
+"de": 271.188,
+"ate": 274.969,
+"palavras": [
+{
+"text": "Era",
+"start": 271.238,
+"end": 271.433
+},
+{
+"text": "a",
+"start": 271.446,
+"end": 271.472
+},
+{
+"text": "mamãe",
+"start": 271.485,
+"end": 271.85
+},
+{
+"text": "galinha",
+"start": 271.863,
+"end": 272.423
+},
+{
+"text": "Ela",
+"start": 272.698,
+"end": 272.92
+},
+{
+"text": "veio",
+"start": 272.933,
+"end": 273.141
+},
+{
+"text": "correndo",
+"start": 273.154,
+"end": 273.662
+},
+{
+"text": "batendo",
+"start": 273.688,
+"end": 274.092
+},
+{
+"text": "as",
+"start": 274.105,
+"end": 274.157
+},
+{
+"text": "asas",
+"start": 274.17,
+"end": 274.769
+}
+]
+},
+{
+"quem": "E",
+"texto": "É ela! É a mamãe do pintinho!",
+"de": 275.519,
+"ate": 277.714,
+"palavras": [
+{
+"text": "É",
+"start": 275.569,
+"end": 275.701
+},
+{
+"text": "ela",
+"start": 275.713,
+"end": 276.062
+},
+{
+"text": "É",
+"start": 276.312,
+"end": 276.432
+},
+{
+"text": "a",
+"start": 276.444,
+"end": 276.492
+},
+{
+"text": "mamãe",
+"start": 276.504,
+"end": 276.829
+},
+{
+"text": "do",
+"start": 276.841,
+"end": 276.937
+},
+{
+"text": "pintinho",
+"start": 276.949,
+"end": 277.514
+}
+]
+},
+{
+"quem": "L",
+"texto": "Chicken! Chicken quer dizer galinha!",
+"de": 278.134,
+"ate": 280.622,
+"palavras": [
+{
+"text": "Chicken",
+"start": 278.184,
+"end": 278.659
+},
+{
+"text": "Chicken",
+"start": 278.997,
+"end": 279.334
+},
+{
+"text": "quer",
+"start": 279.334,
+"end": 279.572
+},
+{
+"text": "dizer",
+"start": 279.572,
+"end": 279.884
+},
+{
+"text": "galinha",
+"start": 279.884,
+"end": 280.422
+}
+]
+},
+{
+"quem": "E",
+"texto": "Chicken!",
+"de": 281.042,
+"ate": 281.796,
+"palavras": [
+{
+"text": "Chicken",
+"start": 281.092,
+"end": 281.596
+}
+]
+},
+{
+"quem": "M",
+"texto": "Chicken!",
+"de": 282.216,
+"ate": 283.055,
+"palavras": [
+{
+"text": "Chicken",
+"start": 282.266,
+"end": 282.855
+}
+]
+},
+{
+"quem": "N",
+"texto": "O pintinho correu para debaixo da asa da mamãe. E não estava sozinho: atrás dela vinham os irmãozinhos!",
+"de": 283.475,
+"ate": 290.315,
+"palavras": [
+{
+"text": "O",
+"start": 283.525,
+"end": 283.629
+},
+{
+"text": "pintinho",
+"start": 283.642,
+"end": 284.163
+},
+{
+"text": "correu",
+"start": 284.176,
+"end": 284.54
+},
+{
+"text": "para",
+"start": 284.553,
+"end": 284.762
+},
+{
+"text": "debaixo",
+"start": 284.775,
+"end": 285.321
+},
+{
+"text": "da",
+"start": 285.334,
+"end": 285.439
+},
+{
+"text": "asa",
+"start": 285.452,
+"end": 285.777
+},
+{
+"text": "da",
+"start": 285.79,
+"end": 285.894
+},
+{
+"text": "mamãe",
+"start": 285.907,
+"end": 286.35
+},
+{
+"text": "E",
+"start": 286.626,
+"end": 286.704
+},
+{
+"text": "não",
+"start": 286.717,
+"end": 286.873
+},
+{
+"text": "estava",
+"start": 286.886,
+"end": 287.212
+},
+{
+"text": "sozinho",
+"start": 287.225,
+"end": 287.811
+},
+{
+"text": "atrás",
+"start": 288.097,
+"end": 288.475
+},
+{
+"text": "dela",
+"start": 288.488,
+"end": 288.774
+},
+{
+"text": "vinham",
+"start": 288.787,
+"end": 289.113
+},
+{
+"text": "os",
+"start": 289.126,
+"end": 289.165
+},
+{
+"text": "irmãozinhos",
+"start": 289.178,
+"end": 290.115
+}
+]
+},
+{
+"quem": "L",
+"texto": "Vamos contar os pintinhos? Um! Dois! Três!",
+"de": 293.065,
+"ate": 297.303,
+"palavras": [
+{
+"text": "Vamos",
+"start": 293.115,
+"end": 293.465
+},
+{
+"text": "contar",
+"start": 293.465,
+"end": 293.903
+},
+{
+"text": "os",
+"start": 293.903,
+"end": 294.003
+},
+{
+"text": "pintinhos",
+"start": 294.003,
+"end": 294.74
+},
+{
+"text": "Um",
+"start": 295.128,
+"end": 295.415
+},
+{
+"text": "Dois",
+"start": 295.765,
+"end": 296.315
+},
+{
+"text": "Três",
+"start": 296.653,
+"end": 297.103
+}
+]
+},
+{
+"quem": "E",
+"texto": "Três pintinhos! Agora a família está completa!",
+"de": 297.723,
+"ate": 300.903,
+"palavras": [
+{
+"text": "Três",
+"start": 297.773,
+"end": 298.061
+},
+{
+"text": "pintinhos",
+"start": 298.073,
+"end": 298.758
+},
+{
+"text": "Agora",
+"start": 299.009,
+"end": 299.345
+},
+{
+"text": "a",
+"start": 299.357,
+"end": 299.393
+},
+{
+"text": "família",
+"start": 299.405,
+"end": 299.802
+},
+{
+"text": "está",
+"start": 299.814,
+"end": 300.03
+},
+{
+"text": "completa",
+"start": 300.042,
+"end": 300.703
+}
+]
+},
+{
+"quem": "N",
+"texto": "E bem nessa hora, quem apareceu pulando no ninho? O Bubu! Croac!",
+"de": 301.323,
+"ate": 305.938,
+"palavras": [
+{
+"text": "E",
+"start": 301.373,
+"end": 301.491
+},
+{
+"text": "bem",
+"start": 301.504,
+"end": 301.699
+},
+{
+"text": "nessa",
+"start": 301.712,
+"end": 302.038
+},
+{
+"text": "hora",
+"start": 302.051,
+"end": 302.363
+},
+{
+"text": "quem",
+"start": 302.389,
+"end": 302.597
+},
+{
+"text": "apareceu",
+"start": 302.61,
+"end": 303.118
+},
+{
+"text": "pulando",
+"start": 303.131,
+"end": 303.522
+},
+{
+"text": "no",
+"start": 303.535,
+"end": 303.626
+},
+{
+"text": "ninho",
+"start": 303.639,
+"end": 304.043
+},
+{
+"text": "O",
+"start": 304.318,
+"end": 304.435
+},
+{
+"text": "Bubu",
+"start": 304.448,
+"end": 304.943
+},
+{
+"text": "Croac",
+"start": 305.217,
+"end": 305.738
+}
+]
+},
+{
+"quem": "M",
+"texto": "Ha, ha! Bubu, você não é pintinho! Sapo faz croac!",
+"de": 308.088,
+"ate": 314.182,
+"palavras": [
+{
+"text": "Ha",
+"start": 308.138,
+"end": 308.419
+},
+{
+"text": "ha",
+"start": 308.665,
+"end": 308.983
+},
+{
+"text": "Bubu",
+"start": 309.828,
+"end": 310.318
+},
+{
+"text": "você",
+"start": 310.6,
+"end": 310.931
+},
+{
+"text": "não",
+"start": 310.943,
+"end": 311.139
+},
+{
+"text": "é",
+"start": 311.151,
+"end": 311.237
+},
+{
+"text": "pintinho",
+"start": 311.249,
+"end": 311.874
+},
+{
+"text": "Sapo",
+"start": 312.72,
+"end": 313.186
+},
+{
+"text": "faz",
+"start": 313.198,
+"end": 313.504
+},
+{
+"text": "croac",
+"start": 313.516,
+"end": 313.982
+}
+]
+},
+{
+"quem": "M",
+"texto": "Sabe... eu fiquei com vergonha, mas valeu a pena falar alto.",
+"de": 314.602,
+"ate": 318.492,
+"palavras": [
+{
+"text": "Sabe",
+"start": 314.652,
+"end": 315.167
+},
+{
+"text": "eu",
+"start": 315.387,
+"end": 315.498
+},
+{
+"text": "fiquei",
+"start": 315.51,
+"end": 315.829
+},
+{
+"text": "com",
+"start": 315.841,
+"end": 315.976
+},
+{
+"text": "vergonha",
+"start": 315.988,
+"end": 316.49
+},
+{
+"text": "mas",
+"start": 316.772,
+"end": 316.956
+},
+{
+"text": "valeu",
+"start": 316.968,
+"end": 317.262
+},
+{
+"text": "a",
+"start": 317.275,
+"end": 317.348
+},
+{
+"text": "pena",
+"start": 317.36,
+"end": 317.63
+},
+{
+"text": "falar",
+"start": 317.642,
+"end": 317.936
+},
+{
+"text": "alto",
+"start": 317.949,
+"end": 318.292
+}
+]
+},
+{
+"quem": "L",
+"texto": "Sozinho, ninguém achou a mamãe. Mas juntos, a gente conseguiu!",
+"de": 318.912,
+"ate": 323.762,
+"palavras": [
+{
+"text": "Sozinho",
+"start": 318.962,
+"end": 319.649
+},
+{
+"text": "ninguém",
+"start": 319.887,
+"end": 320.299
+},
+{
+"text": "achou",
+"start": 320.299,
+"end": 320.737
+},
+{
+"text": "a",
+"start": 320.737,
+"end": 320.774
+},
+{
+"text": "mamãe",
+"start": 320.774,
+"end": 321.212
+},
+{
+"text": "Mas",
+"start": 321.562,
+"end": 321.849
+},
+{
+"text": "juntos",
+"start": 321.849,
+"end": 322.387
+},
+{
+"text": "a",
+"start": 322.549,
+"end": 322.637
+},
+{
+"text": "gente",
+"start": 322.637,
+"end": 322.899
+},
+{
+"text": "conseguiu",
+"start": 322.899,
+"end": 323.562
+}
+]
+},
+{
+"quem": "N",
+"texto": "Cada bicho tem o seu jeitinho de falar. E a mamãe sempre reconhece a voz do seu filhote.",
+"de": 324.182,
+"ate": 329.825,
+"palavras": [
+{
+"text": "Cada",
+"start": 324.232,
+"end": 324.531
+},
+{
+"text": "bicho",
+"start": 324.544,
+"end": 324.948
+},
+{
+"text": "tem",
+"start": 324.961,
+"end": 325.117
+},
+{
+"text": "o",
+"start": 325.13,
+"end": 325.182
+},
+{
+"text": "seu",
+"start": 325.195,
+"end": 325.365
+},
+{
+"text": "jeitinho",
+"start": 325.378,
+"end": 325.833
+},
+{
+"text": "de",
+"start": 325.846,
+"end": 325.938
+},
+{
+"text": "falar",
+"start": 325.951,
+"end": 326.354
+},
+{
+"text": "E",
+"start": 326.63,
+"end": 326.734
+},
+{
+"text": "a",
+"start": 326.747,
+"end": 326.812
+},
+{
+"text": "mamãe",
+"start": 326.825,
+"end": 327.216
+},
+{
+"text": "sempre",
+"start": 327.229,
+"end": 327.619
+},
+{
+"text": "reconhece",
+"start": 327.632,
+"end": 328.27
+},
+{
+"text": "a",
+"start": 328.283,
+"end": 328.349
+},
+{
+"text": "voz",
+"start": 328.362,
+"end": 328.622
+},
+{
+"text": "do",
+"start": 328.635,
+"end": 328.739
+},
+{
+"text": "seu",
+"start": 328.752,
+"end": 328.921
+},
+{
+"text": "filhote",
+"start": 328.934,
+"end": 329.625
+}
+]
+},
+{
+"quem": "E",
+"texto": "Agora, vamos dançar a música dos bichos!",
+"de": 330.375,
+"ate": 332.944,
+"palavras": [
+{
+"text": "Agora",
+"start": 330.425,
+"end": 330.869
+},
+{
+"text": "vamos",
+"start": 330.893,
+"end": 331.17
+},
+{
+"text": "dançar",
+"start": 331.182,
+"end": 331.53
+},
+{
+"text": "a",
+"start": 331.542,
+"end": 331.603
+},
+{
+"text": "música",
+"start": 331.615,
+"end": 332.011
+},
+{
+"text": "dos",
+"start": 332.023,
+"end": 332.191
+},
+{
+"text": "bichos",
+"start": 332.203,
+"end": 332.744
+}
+]
+}
+]
+},
+{
+"id": "musica_final",
+"de": 333.96433106575955,
+"ate": 418.96433106575955,
+"musica": "final",
+"abre": 0.0,
+"periodo": 0.5,
+"fase": 0.28,
+"palavras": [
+{
+"text": "Ei",
+"start": 333.964,
+"end": 334.424,
+"nota": 60,
+"novaLinha": true
+},
+{
+"text": "turminha",
+"start": 334.804,
+"end": 335.784,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "Que",
+"start": 337.004,
+"end": 337.604,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "bicho",
+"start": 337.604,
+"end": 338.124,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "é",
+"start": 338.124,
+"end": 338.444,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "esse",
+"start": 340.744,
+"end": 341.044,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "A",
+"start": 341.344,
+"end": 341.424,
+"nota": 60,
+"novaLinha": true
+},
+{
+"text": "vaca",
+"start": 342.904,
+"end": 343.504,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "faz",
+"start": 343.504,
+"end": 343.924,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "muuu",
+"start": 343.924,
+"end": 344.224,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "Muuu",
+"start": 344.784,
+"end": 345.224,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "O",
+"start": 345.704,
+"end": 346.164,
+"nota": 60,
+"novaLinha": true
+},
+{
+"text": "porquinho",
+"start": 346.164,
+"end": 346.744,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "faz",
+"start": 346.744,
+"end": 347.204,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "oinc",
+"start": 347.204,
+"end": 347.784,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "oinc",
+"start": 347.924,
+"end": 348.504,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "A",
+"start": 349.384,
+"end": 349.924,
+"nota": 60,
+"novaLinha": true
+},
+{
+"text": "galinha",
+"start": 349.924,
+"end": 350.544,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "bate",
+"start": 350.665,
+"end": 351.331,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "a",
+"start": 351.405,
+"end": 352.072,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "asa:",
+"start": 352.146,
+"end": 352.812,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "có",
+"start": 352.886,
+"end": 353.553,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "có",
+"start": 353.627,
+"end": 354.293,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "có",
+"start": 356.483,
+"end": 356.783,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "Cow",
+"start": 357.083,
+"end": 357.983,
+"nota": 60,
+"novaLinha": true
+},
+{
+"text": "pig",
+"start": 358.564,
+"end": 358.924,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "chicken",
+"start": 358.924,
+"end": 359.744,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "Olé",
+"start": 360.464,
+"end": 361.084,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "Piu",
+"start": 361.084,
+"end": 362.024,
+"nota": 60,
+"novaLinha": true
+},
+{
+"text": "piu",
+"start": 362.384,
+"end": 362.504,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "piu",
+"start": 362.724,
+"end": 363.084,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "quem",
+"start": 363.084,
+"end": 363.924,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "é",
+"start": 363.924,
+"end": 364.184,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "que",
+"start": 364.184,
+"end": 364.304,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "chora",
+"start": 364.304,
+"end": 365.064,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "É",
+"start": 365.264,
+"end": 365.964,
+"nota": 60,
+"novaLinha": true
+},
+{
+"text": "o",
+"start": 365.964,
+"end": 366.124,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "pintinho",
+"start": 366.124,
+"end": 366.884,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "sem",
+"start": 367.204,
+"end": 367.684,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "a",
+"start": 367.684,
+"end": 367.964,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "mamãe",
+"start": 367.964,
+"end": 368.544,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "agora",
+"start": 368.544,
+"end": 368.964,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "Bate",
+"start": 369.504,
+"end": 369.984,
+"nota": 60,
+"novaLinha": true
+},
+{
+"text": "palma",
+"start": 369.984,
+"end": 370.604,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "chama",
+"start": 371.044,
+"end": 371.484,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "junto",
+"start": 371.484,
+"end": 372.084,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "comigo",
+"start": 372.084,
+"end": 372.924,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "Vem",
+"start": 373.464,
+"end": 373.944,
+"nota": 60,
+"novaLinha": true
+},
+{
+"text": "mamãe",
+"start": 373.944,
+"end": 374.784,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "que",
+"start": 374.804,
+"end": 375.064,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "eu",
+"start": 375.064,
+"end": 375.184,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "tô",
+"start": 375.184,
+"end": 375.384,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "aqui",
+"start": 375.384,
+"end": 375.904,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "amigo",
+"start": 376.164,
+"end": 376.564,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "A",
+"start": 377.584,
+"end": 378.144,
+"nota": 60,
+"novaLinha": true
+},
+{
+"text": "vaca",
+"start": 378.144,
+"end": 378.724,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "faz",
+"start": 378.724,
+"end": 379.184,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "muuu",
+"start": 379.904,
+"end": 380.344,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "Muuu",
+"start": 380.804,
+"end": 381.704,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "O",
+"start": 381.704,
+"end": 382.184,
+"nota": 60,
+"novaLinha": true
+},
+{
+"text": "porquinho",
+"start": 382.184,
+"end": 382.744,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "faz",
+"start": 382.744,
+"end": 383.224,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "oinc",
+"start": 383.224,
+"end": 383.824,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "oinc",
+"start": 383.824,
+"end": 384.504,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "A",
+"start": 384.904,
+"end": 385.384,
+"nota": 60,
+"novaLinha": true
+},
+{
+"text": "galinha",
+"start": 385.384,
+"end": 385.684,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "bate",
+"start": 385.684,
+"end": 385.954,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "a",
+"start": 385.984,
+"end": 386.464,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "asa:",
+"start": 386.884,
+"end": 387.694,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "có",
+"start": 387.784,
+"end": 388.594,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "có",
+"start": 388.684,
+"end": 389.494,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "có",
+"start": 392.284,
+"end": 392.584,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "Cow",
+"start": 394.084,
+"end": 394.384,
+"nota": 60,
+"novaLinha": true
+},
+{
+"text": "pig",
+"start": 394.684,
+"end": 395.924,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "chicken",
+"start": 395.924,
+"end": 396.704,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "Olé",
+"start": 398.876,
+"end": 399.176,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "Achou",
+"start": 399.476,
+"end": 400.376,
+"nota": 60,
+"novaLinha": true
+},
+{
+"text": "a",
+"start": 400.664,
+"end": 401.604,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "mamãe",
+"start": 401.904,
+"end": 402.604,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "Êêê",
+"start": 402.856,
+"end": 403.756,
+"nota": 60,
+"novaLinha": false
+}
+]
+},
+{
+"id": "tchau",
+"de": 419.26433106575956,
+"ate": 435.384671201814,
+"falas": [
+{
+"quem": "L",
+"texto": "Até logo, turminha! Agora é a sua vez: como faz a vaca?",
+"de": 419.964,
+"ate": 424.602,
+"palavras": [
+{
+"text": "Até",
+"start": 420.014,
+"end": 420.377
+},
+{
+"text": "logo",
+"start": 420.377,
+"end": 420.839
+},
+{
+"text": "turminha",
+"start": 421.014,
+"end": 421.639
+},
+{
+"text": "Agora",
+"start": 421.989,
+"end": 422.452
+},
+{
+"text": "é",
+"start": 422.452,
+"end": 422.527
+},
+{
+"text": "a",
+"start": 422.527,
+"end": 422.564
+},
+{
+"text": "sua",
+"start": 422.564,
+"end": 422.814
+},
+{
+"text": "vez",
+"start": 422.814,
+"end": 423.177
+},
+{
+"text": "como",
+"start": 423.402,
+"end": 423.614
+},
+{
+"text": "faz",
+"start": 423.614,
+"end": 423.839
+},
+{
+"text": "a",
+"start": 423.839,
+"end": 423.989
+},
+{
+"text": "vaca",
+"start": 423.989,
+"end": 424.402
+}
+]
+},
+{
+"quem": "E",
+"texto": "E o porquinho?",
+"de": 425.022,
+"ate": 426.053,
+"palavras": [
+{
+"text": "E",
+"start": 425.072,
+"end": 425.168
+},
+{
+"text": "o",
+"start": 425.18,
+"end": 425.24
+},
+{
+"text": "porquinho",
+"start": 425.252,
+"end": 425.853
+}
+]
+},
+{
+"quem": "M",
+"texto": "E a galinha? Có, có, có!",
+"de": 426.473,
+"ate": 429.97,
+"palavras": [
+{
+"text": "E",
+"start": 426.523,
+"end": 426.646
+},
+{
+"text": "a",
+"start": 426.658,
+"end": 426.719
+},
+{
+"text": "galinha",
+"start": 426.731,
+"end": 427.271
+},
+{
+"text": "Có",
+"start": 428.115,
+"end": 428.446
+},
+{
+"text": "có",
+"start": 428.765,
+"end": 429.108
+},
+{
+"text": "có",
+"start": 429.414,
+"end": 429.77
+}
+]
+},
+{
+"quem": "L",
+"texto": "Cow, pig, chicken! Até a próxima aventura!",
+"de": 430.39,
+"ate": 434.365,
+"palavras": [
+{
+"text": "Cow",
+"start": 430.44,
+"end": 430.84
+},
+{
+"text": "pig",
+"start": 431.04,
+"end": 431.402
+},
+{
+"text": "chicken",
+"start": 431.652,
+"end": 432.165
+},
+{
+"text": "Até",
+"start": 432.515,
+"end": 432.952
+},
+{
+"text": "a",
+"start": 432.952,
+"end": 433.002
+},
+{
+"text": "próxima",
+"start": 433.002,
+"end": 433.577
+},
+{
+"text": "aventura",
+"start": 433.577,
+"end": 434.165
+}
+]
+}
+]
+}
+]
+}
