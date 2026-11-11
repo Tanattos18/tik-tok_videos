@@ -61,5 +61,50 @@
   "pagina": "https://freesound.org/people/ReadeOnly/sounds/186966",
   "fonte": "freesound",
   "duracao_s": 3.32
+ },
+ "chuveiro-agua-87af868e.mp3": {
+  "id": "87af868e-c219-4fa6-a84b-c031dda089b2",
+  "titulo": "Shower water running",
+  "autor": "Caitlin_100",
+  "licenca": "cc0 1.0",
+  "pagina": "https://freesound.org/people/Caitlin_100/sounds/384411",
+  "fonte": "freesound",
+  "duracao_s": 8.46
+ },
+ "chave-clique-88d6dd16.mp3": {
+  "id": "88d6dd16-dea4-4709-bd5e-b1813e4046d9",
+  "titulo": "Switch click 4.wav",
+  "autor": "deleted_user_2104797",
+  "licenca": "cc0 1.0",
+  "pagina": "https://freesound.org/people/deleted_user_2104797/sounds/164549",
+  "fonte": "freesound",
+  "duracao_s": 0.75
+ },
+ "queimando-75e910b5.mp3": {
+  "id": "75e910b5-d87c-47c5-a680-85251e93c62e",
+  "titulo": "cig_extinguish.wav",
+  "autor": "the_semen_incident",
+  "licenca": "cc0 1.0",
+  "pagina": "https://freesound.org/people/the_semen_incident/sounds/155660",
+  "fonte": "freesound",
+  "duracao_s": 1.06
+ },
+ "carro-acelera-dda3987f.mp3": {
+  "id": "dda3987f-fac7-4283-a5d0-74b65b94b01b",
+  "titulo": "Car accelerating on Hervannan valtaväylä",
+  "autor": "smushy34",
+  "licenca": "cc0 1.0",
+  "pagina": "https://freesound.org/people/smushy34/sounds/837023",
+  "fonte": "freesound",
+  "duracao_s": 5.31
+ },
+ "turbo-lenta-6c0ddbc4.mp3": {
+  "id": "6c0ddbc4-380d-4afb-aae7-4f609c63b306",
+  "titulo": "MB trac 1400 turbo running idle",
+  "autor": "jmagiera",
+  "licenca": "cc0 1.0",
+  "pagina": "https://freesound.org/people/jmagiera/sounds/440508",
+  "fonte": "freesound",
+  "duracao_s": 20.62
  }
 }

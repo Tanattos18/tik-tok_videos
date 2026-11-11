@@ -1,0 +1,16 @@
+Essa rodinha gira a até duzentas mil voltas por minuto, e quem empurra é o escapamento do carro
+Ela fica dentro do turbo, um caracol de metal preso ao motor
+Vamos abrir o turbo
+O motor queima combustível e solta gás quente, que chega a uns novecentos graus
+Em vez de sair direto, esse gás entra no caracol quente e bate nas pás da turbina
+A turbina gira e, pelo mesmo eixo, leva junto uma segunda roda do outro lado
+Essa é o compressor: ela puxa o ar de fora e espreme dentro do caracol frio
+O ar sai apertado, com até o dobro da pressão de fora
+Só que ar apertado esquenta, então ele passa pelo intercooler, um radiador que esfria o ar
+Ar frio é mais denso, e cabe ainda mais ar dentro do cilindro
+Com mais ar, o motor pode queimar mais combustível em cada explosão
+É assim que um motor pequeno, de mil cilindradas, chega perto da força de um bem maior
+E o eixo no meio? Ele gira apoiado num filme de óleo, que também leva o calor embora
+Se a pressão sobe demais, uma válvula, a wastegate, abre um desvio e parte do gás passa por fora da turbina
+E aquele atraso quando você pisa fundo? É o tempo de a turbina ganhar giro com mais gás
+Um motor que reaproveita a própria fumaça para girar essa rodinha a duzentas mil voltas por minuto
