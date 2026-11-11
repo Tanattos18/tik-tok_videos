@@ -60,7 +60,8 @@ if ($Canal -eq 'lumi') {
   $nn = '{0:D2}' -f $Ep
   $decisao = "Lumi EP $Ep para $dia (pilar: $pilar)" + $(if ($SemShorts) { ', sem Shorts' } else { '' })
   $shorts = if ($SemShorts) { 'NÃO faça os Shorts desta vez (pedido do usuário em 11/11/2026): só o episódio longo 16:9 e a capa' } else { 'e os 4 Shorts' }
-  $pedido = @"
+  $aviso = if ($SemShorts) { "REGRA DESTA RODADA, ACIMA DA SKILL E DAS POLÍTICAS: não crie, não renderize e não liste Shorts (o usuário pediu só o episódio longo). Escreva tudo em português.`n" } else { '' }
+  $pedido = $aviso + @"
 Use a skill lumi-bloquinhos. Antes de tudo rode, a partir de canal/: node scripts/politicas.mjs --lumi
 e siga as políticas à risca. Produza o EP $Ep da Lumi Bloquinhos para $dia ($nomeDia), pilar "$pilar":
 escolha um tema original desse pilar que ainda não foi feito (confira os episódios anteriores em canal/lumi/audio/ep*/historia.py),

@@ -13,13 +13,15 @@
 param(
   [datetime]$Inicio = '2026-11-12',
   [datetime]$Fim = '2026-11-18',
-  [switch]$SoListar
+  [switch]$SoListar,
+  [switch]$SoAkylla
 )
 $ErrorActionPreference = 'Stop'
 $raiz = Split-Path $PSScriptRoot -Parent
 Set-Location $raiz
 [Console]::OutputEncoding = [Text.Encoding]::UTF8
 $fazer = Join-Path $PSScriptRoot 'fazer-video.ps1'
+if (-not $SoListar) { New-Item -ItemType Directory -Force logs | Out-Null; Start-Transcript -Append -Path ('logs\fila-{0}.txt' -f (Get-Date -Format 'yyyy-MM-dd')) | Out-Null }
 $horas = 9, 13, 18, 21
 # Vídeos do Akylla que já estavam prontos ou em produção antes da fila (só falta o .txt, se faltar)
 $jaFeitos = @{ '2026-11-12 09' = 'chuveiro-eletrico'; '2026-11-12 13' = 'turbo' }
@@ -57,6 +59,7 @@ function Nome($j) {
   return $s
 }
 
+if ($SoAkylla) { $fila = @($fila | Where-Object { $_.canal -eq 'akylla' }) }
 $faltam = @($fila | Where-Object { -not (Pronto $_) })
 Write-Host ("Fila: {0} itens, faltam {1}." -f $fila.Count, $faltam.Count) -ForegroundColor Cyan
 $faltam | ForEach-Object { Write-Host ('  - ' + (Nome $_)) }
