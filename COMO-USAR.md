@@ -32,6 +32,14 @@ Opções:
 
 Se o PowerShell bloquear o script, rode uma vez: `Set-ExecutionPolicy -Scope CurrentUser RemoteSigned`.
 
+## Vários vídeos em sequência (fila)
+
+`Fila de producao.bat` (ou `.\canal\fila-producao.ps1`) produz, um por vez e sem publicar, o lote combinado em
+11/11/2026: Lumi EP 10 a 17 (só o episódio longo, sem Shorts) e Akylla 4 por dia (9h, 13h, 18h, 21h) de 12/11 a 18/11.
+Cada vídeo ganha um `.txt` ao lado do MP4 com tema, horário, título e descrição para postar
+(Lumi em `renders\`, Akylla em `canal\renders\`). Pode fechar e abrir de novo: ele pula o que já tem `.txt`.
+Se o limite de uso acabar, ele espera 30 min e tenta de novo. `-SoListar` mostra o que falta.
+
 ## Como ele decide
 
 - **Lumi:** um episódio por dia. O EP 08 saiu em 09/11/2026, então o EP N é do dia 09/11 + (N − 8). O tema segue
