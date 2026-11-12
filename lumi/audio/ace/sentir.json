@@ -1,0 +1,599 @@
+{
+"palavras": [
+{
+"text": "Ei",
+"start": 0.0,
+"end": 0.52,
+"nota": 60,
+"ouvida": true,
+"linha": 0
+},
+{
+"text": "turminha",
+"start": 0.88,
+"end": 1.56,
+"nota": 60,
+"ouvida": true,
+"linha": 0
+},
+{
+"text": "Como",
+"start": 2.0,
+"end": 2.38,
+"nota": 60,
+"ouvida": true,
+"linha": 0
+},
+{
+"text": "você",
+"start": 2.38,
+"end": 2.78,
+"nota": 60,
+"ouvida": true,
+"linha": 0
+},
+{
+"text": "tá",
+"start": 2.78,
+"end": 3.2,
+"nota": 60,
+"ouvida": true,
+"linha": 0
+},
+{
+"text": "Feliz",
+"start": 7.7,
+"end": 8.48,
+"nota": 60,
+"ouvida": true,
+"linha": 1
+},
+{
+"text": "feliz",
+"start": 8.6,
+"end": 9.32,
+"nota": 60,
+"ouvida": true,
+"linha": 1
+},
+{
+"text": "Pula",
+"start": 9.68,
+"end": 10.32,
+"nota": 60,
+"ouvida": true,
+"linha": 1
+},
+{
+"text": "pula",
+"start": 10.52,
+"end": 10.82,
+"nota": 60,
+"ouvida": true,
+"linha": 1
+},
+{
+"text": "Iê",
+"start": 10.885,
+"end": 11.763,
+"nota": 60,
+"ouvida": false,
+"linha": 1
+},
+{
+"text": "Triste",
+"start": 11.86,
+"end": 12.52,
+"nota": 60,
+"ouvida": true,
+"linha": 2
+},
+{
+"text": "triste",
+"start": 12.94,
+"end": 13.48,
+"nota": 60,
+"ouvida": true,
+"linha": 2
+},
+{
+"text": "Buá",
+"start": 14.0,
+"end": 14.66,
+"nota": 60,
+"ouvida": true,
+"linha": 2
+},
+{
+"text": "buá",
+"start": 14.9,
+"end": 15.26,
+"nota": 60,
+"ouvida": true,
+"linha": 2
+},
+{
+"text": "Bravo",
+"start": 16.551,
+"end": 16.915,
+"nota": 60,
+"ouvida": false,
+"linha": 3
+},
+{
+"text": "bravo",
+"start": 16.956,
+"end": 17.32,
+"nota": 60,
+"ouvida": false,
+"linha": 3
+},
+{
+"text": "Bate",
+"start": 17.36,
+"end": 17.78,
+"nota": 60,
+"ouvida": true,
+"linha": 3
+},
+{
+"text": "o",
+"start": 17.78,
+"end": 17.96,
+"nota": 60,
+"ouvida": true,
+"linha": 3
+},
+{
+"text": "pé",
+"start": 17.96,
+"end": 18.2,
+"nota": 60,
+"ouvida": true,
+"linha": 3
+},
+{
+"text": "Tum",
+"start": 18.56,
+"end": 18.7,
+"nota": 60,
+"ouvida": true,
+"linha": 3
+},
+{
+"text": "tum",
+"start": 19.04,
+"end": 19.24,
+"nota": 60,
+"ouvida": true,
+"linha": 3
+},
+{
+"text": "Happy",
+"start": 19.96,
+"end": 20.3,
+"nota": 60,
+"ouvida": true,
+"linha": 4
+},
+{
+"text": "sad",
+"start": 20.5,
+"end": 20.986,
+"nota": 60,
+"ouvida": false,
+"linha": 4
+},
+{
+"text": "friends",
+"start": 21.04,
+"end": 21.34,
+"nota": 60,
+"ouvida": true,
+"linha": 4
+},
+{
+"text": "Abraço",
+"start": 21.76,
+"end": 22.38,
+"nota": 60,
+"ouvida": true,
+"linha": 4
+},
+{
+"text": "vem",
+"start": 22.4,
+"end": 22.74,
+"nota": 60,
+"ouvida": true,
+"linha": 4
+},
+{
+"text": "cá",
+"start": 22.74,
+"end": 23.18,
+"nota": 60,
+"ouvida": true,
+"linha": 4
+},
+{
+"text": "Todo",
+"start": 23.82,
+"end": 24.24,
+"nota": 60,
+"ouvida": true,
+"linha": 5
+},
+{
+"text": "mundo",
+"start": 24.24,
+"end": 24.56,
+"nota": 60,
+"ouvida": true,
+"linha": 5
+},
+{
+"text": "sente",
+"start": 24.56,
+"end": 25.04,
+"nota": 60,
+"ouvida": true,
+"linha": 5
+},
+{
+"text": "todo",
+"start": 25.85,
+"end": 26.24,
+"nota": 60,
+"ouvida": true,
+"linha": 5
+},
+{
+"text": "mundo",
+"start": 26.24,
+"end": 26.56,
+"nota": 60,
+"ouvida": true,
+"linha": 5
+},
+{
+"text": "chora",
+"start": 26.56,
+"end": 27.34,
+"nota": 60,
+"ouvida": true,
+"linha": 5
+},
+{
+"text": "Pode",
+"start": 27.48,
+"end": 28.28,
+"nota": 60,
+"ouvida": true,
+"linha": 6
+},
+{
+"text": "falar",
+"start": 28.28,
+"end": 28.82,
+"nota": 60,
+"ouvida": true,
+"linha": 6
+},
+{
+"text": "a",
+"start": 28.82,
+"end": 29.44,
+"nota": 60,
+"ouvida": true,
+"linha": 6
+},
+{
+"text": "gente",
+"start": 29.44,
+"end": 29.72,
+"nota": 60,
+"ouvida": true,
+"linha": 6
+},
+{
+"text": "não",
+"start": 29.72,
+"end": 30.22,
+"nota": 60,
+"ouvida": true,
+"linha": 6
+},
+{
+"text": "vai",
+"start": 30.22,
+"end": 30.52,
+"nota": 60,
+"ouvida": true,
+"linha": 6
+},
+{
+"text": "embora",
+"start": 30.52,
+"end": 31.34,
+"nota": 60,
+"ouvida": true,
+"linha": 6
+},
+{
+"text": "Conta",
+"start": 31.96,
+"end": 32.38,
+"nota": 60,
+"ouvida": true,
+"linha": 7
+},
+{
+"text": "pra",
+"start": 32.38,
+"end": 32.66,
+"nota": 60,
+"ouvida": true,
+"linha": 7
+},
+{
+"text": "mim",
+"start": 32.66,
+"end": 32.98,
+"nota": 60,
+"ouvida": true,
+"linha": 7
+},
+{
+"text": "o",
+"start": 32.98,
+"end": 33.66,
+"nota": 60,
+"ouvida": true,
+"linha": 7
+},
+{
+"text": "que",
+"start": 33.66,
+"end": 33.92,
+"nota": 60,
+"ouvida": true,
+"linha": 7
+},
+{
+"text": "você",
+"start": 33.92,
+"end": 34.3,
+"nota": 60,
+"ouvida": true,
+"linha": 7
+},
+{
+"text": "tá",
+"start": 34.3,
+"end": 34.64,
+"nota": 60,
+"ouvida": true,
+"linha": 7
+},
+{
+"text": "sentindo",
+"start": 34.64,
+"end": 35.64,
+"nota": 60,
+"ouvida": true,
+"linha": 7
+},
+{
+"text": "Com",
+"start": 35.64,
+"end": 36.14,
+"nota": 60,
+"ouvida": true,
+"linha": 8
+},
+{
+"text": "um",
+"start": 36.14,
+"end": 36.59,
+"nota": 60,
+"ouvida": false,
+"linha": 8
+},
+{
+"text": "abraço",
+"start": 36.64,
+"end": 37.09,
+"nota": 60,
+"ouvida": true,
+"linha": 8
+},
+{
+"text": "o",
+"start": 37.09,
+"end": 37.495,
+"nota": 60,
+"ouvida": false,
+"linha": 8
+},
+{
+"text": "dia",
+"start": 37.54,
+"end": 37.88,
+"nota": 60,
+"ouvida": true,
+"linha": 8
+},
+{
+"text": "fica",
+"start": 38.02,
+"end": 38.54,
+"nota": 60,
+"ouvida": true,
+"linha": 8
+},
+{
+"text": "lindo",
+"start": 38.54,
+"end": 39.6,
+"nota": 60,
+"ouvida": true,
+"linha": 8
+},
+{
+"text": "Feliz",
+"start": 40.0,
+"end": 40.52,
+"nota": 60,
+"ouvida": true,
+"linha": 9
+},
+{
+"text": "feliz",
+"start": 40.76,
+"end": 41.26,
+"nota": 60,
+"ouvida": true,
+"linha": 9
+},
+{
+"text": "Pula",
+"start": 41.58,
+"end": 42.34,
+"nota": 60,
+"ouvida": true,
+"linha": 9
+},
+{
+"text": "pula",
+"start": 42.54,
+"end": 42.86,
+"nota": 60,
+"ouvida": true,
+"linha": 9
+},
+{
+"text": "Iê",
+"start": 42.878,
+"end": 43.69,
+"nota": 60,
+"ouvida": false,
+"linha": 9
+},
+{
+"text": "Triste",
+"start": 43.78,
+"end": 44.5,
+"nota": 60,
+"ouvida": true,
+"linha": 10
+},
+{
+"text": "triste",
+"start": 44.98,
+"end": 45.44,
+"nota": 60,
+"ouvida": true,
+"linha": 10
+},
+{
+"text": "Buá",
+"start": 45.74,
+"end": 46.7,
+"nota": 60,
+"ouvida": true,
+"linha": 10
+},
+{
+"text": "buá",
+"start": 46.84,
+"end": 47.209,
+"nota": 60,
+"ouvida": true,
+"linha": 10
+},
+{
+"text": "Happy",
+"start": 47.88,
+"end": 48.3,
+"nota": 60,
+"ouvida": true,
+"linha": 12
+},
+{
+"text": "sad",
+"start": 48.43,
+"end": 48.925,
+"nota": 60,
+"ouvida": false,
+"linha": 12
+},
+{
+"text": "friends",
+"start": 48.98,
+"end": 49.34,
+"nota": 60,
+"ouvida": true,
+"linha": 12
+},
+{
+"text": "Abraço",
+"start": 49.74,
+"end": 50.42,
+"nota": 60,
+"ouvida": true,
+"linha": 12
+},
+{
+"text": "vem",
+"start": 50.48,
+"end": 50.78,
+"nota": 60,
+"ouvida": true,
+"linha": 12
+},
+{
+"text": "cá",
+"start": 50.78,
+"end": 51.24,
+"nota": 60,
+"ouvida": true,
+"linha": 12
+},
+{
+"text": "Abraço",
+"start": 66.8,
+"end": 68.2,
+"nota": 60,
+"ouvida": true,
+"linha": 13
+},
+{
+"text": "da",
+"start": 68.24,
+"end": 68.52,
+"nota": 60,
+"ouvida": true,
+"linha": 13
+},
+{
+"text": "turma",
+"start": 68.52,
+"end": 69.481,
+"nota": 60,
+"ouvida": true,
+"linha": 13
+},
+{
+"text": "Êêê",
+"start": 69.481,
+"end": 70.381,
+"nota": 60,
+"ouvida": false,
+"linha": 13
+}
+],
+"periodo": 0.5,
+"fase": 0.28,
+"duracao": 85.05600907029478
+}

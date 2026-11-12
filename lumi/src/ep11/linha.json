@@ -1,0 +1,4499 @@
+{
+"duracao": 426.2008163265305,
+"cenas": [
+{
+"id": "musica_sentir",
+"de": 0.0,
+"ate": 70.9809977324263,
+"musica": "sentir",
+"abre": 0.0,
+"periodo": 0.5,
+"fase": 0.28,
+"palavras": [
+{
+"text": "Ei",
+"start": 0.0,
+"end": 0.52,
+"nota": 60,
+"novaLinha": true
+},
+{
+"text": "turminha",
+"start": 0.88,
+"end": 1.56,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "Como",
+"start": 2.0,
+"end": 2.38,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "você",
+"start": 2.38,
+"end": 2.78,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "tá",
+"start": 7.1,
+"end": 7.4,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "Feliz",
+"start": 7.7,
+"end": 8.48,
+"nota": 60,
+"novaLinha": true
+},
+{
+"text": "feliz",
+"start": 8.6,
+"end": 9.32,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "Pula",
+"start": 9.68,
+"end": 10.32,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "pula",
+"start": 10.52,
+"end": 10.82,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "Iê",
+"start": 10.885,
+"end": 11.763,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "Triste",
+"start": 11.86,
+"end": 12.52,
+"nota": 60,
+"novaLinha": true
+},
+{
+"text": "triste",
+"start": 12.94,
+"end": 13.48,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "Buá",
+"start": 14.0,
+"end": 14.66,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "buá",
+"start": 15.951,
+"end": 16.251,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "Bravo",
+"start": 16.551,
+"end": 16.915,
+"nota": 60,
+"novaLinha": true
+},
+{
+"text": "bravo",
+"start": 16.956,
+"end": 17.32,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "Bate",
+"start": 17.36,
+"end": 17.78,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "o",
+"start": 17.78,
+"end": 17.96,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "pé",
+"start": 17.96,
+"end": 18.2,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "Tum",
+"start": 18.56,
+"end": 18.7,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "tum",
+"start": 19.04,
+"end": 19.24,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "Happy",
+"start": 19.96,
+"end": 20.3,
+"nota": 60,
+"novaLinha": true
+},
+{
+"text": "sad",
+"start": 20.5,
+"end": 20.986,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "friends",
+"start": 21.04,
+"end": 21.34,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "Abraço",
+"start": 21.76,
+"end": 22.38,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "vem",
+"start": 22.4,
+"end": 22.74,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "cá",
+"start": 22.74,
+"end": 23.18,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "Todo",
+"start": 23.82,
+"end": 24.24,
+"nota": 60,
+"novaLinha": true
+},
+{
+"text": "mundo",
+"start": 24.24,
+"end": 24.56,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "sente",
+"start": 24.56,
+"end": 25.04,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "todo",
+"start": 25.85,
+"end": 26.24,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "mundo",
+"start": 26.24,
+"end": 26.56,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "chora",
+"start": 26.56,
+"end": 27.34,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "Pode",
+"start": 27.48,
+"end": 28.28,
+"nota": 60,
+"novaLinha": true
+},
+{
+"text": "falar",
+"start": 28.28,
+"end": 28.82,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "a",
+"start": 28.82,
+"end": 29.44,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "gente",
+"start": 29.44,
+"end": 29.72,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "não",
+"start": 29.72,
+"end": 30.22,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "vai",
+"start": 30.22,
+"end": 30.52,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "embora",
+"start": 30.52,
+"end": 31.34,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "Conta",
+"start": 31.96,
+"end": 32.38,
+"nota": 60,
+"novaLinha": true
+},
+{
+"text": "pra",
+"start": 32.38,
+"end": 32.66,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "mim",
+"start": 32.66,
+"end": 32.98,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "o",
+"start": 32.98,
+"end": 33.66,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "que",
+"start": 33.66,
+"end": 33.92,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "você",
+"start": 33.92,
+"end": 34.3,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "tá",
+"start": 34.3,
+"end": 34.64,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "sentindo",
+"start": 34.64,
+"end": 35.64,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "Com",
+"start": 35.64,
+"end": 36.14,
+"nota": 60,
+"novaLinha": true
+},
+{
+"text": "um",
+"start": 36.14,
+"end": 36.59,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "abraço",
+"start": 36.64,
+"end": 37.09,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "o",
+"start": 37.09,
+"end": 37.495,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "dia",
+"start": 37.54,
+"end": 37.88,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "fica",
+"start": 38.02,
+"end": 38.54,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "lindo",
+"start": 38.54,
+"end": 39.6,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "Feliz",
+"start": 40.0,
+"end": 40.52,
+"nota": 60,
+"novaLinha": true
+},
+{
+"text": "feliz",
+"start": 40.76,
+"end": 41.26,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "Pula",
+"start": 41.58,
+"end": 42.34,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "pula",
+"start": 42.54,
+"end": 42.86,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "Iê",
+"start": 42.878,
+"end": 43.69,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "Triste",
+"start": 43.78,
+"end": 44.5,
+"nota": 60,
+"novaLinha": true
+},
+{
+"text": "triste",
+"start": 44.98,
+"end": 45.44,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "Buá",
+"start": 45.74,
+"end": 46.7,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "buá",
+"start": 46.84,
+"end": 47.209,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "Happy",
+"start": 47.88,
+"end": 48.3,
+"nota": 60,
+"novaLinha": true
+},
+{
+"text": "sad",
+"start": 48.43,
+"end": 48.925,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "friends",
+"start": 48.98,
+"end": 49.34,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "Abraço",
+"start": 49.74,
+"end": 50.42,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "vem",
+"start": 50.48,
+"end": 50.78,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "cá",
+"start": 66.2,
+"end": 66.5,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "Abraço",
+"start": 66.8,
+"end": 68.2,
+"nota": 60,
+"novaLinha": true
+},
+{
+"text": "da",
+"start": 68.24,
+"end": 68.52,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "turma",
+"start": 68.52,
+"end": 69.481,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "Êêê",
+"start": 69.481,
+"end": 70.381,
+"nota": 60,
+"novaLinha": false
+}
+]
+},
+{
+"id": "descoberta",
+"de": 71.2809977324263,
+"ate": 135.3515419501134,
+"falas": [
+{
+"quem": "N",
+"texto": "Numa tarde de sol, o Miguel estava construindo uma coisa muito especial no quintal.",
+"de": 71.981,
+"ate": 77.036,
+"palavras": [
+{
+"text": "Numa",
+"start": 72.031,
+"end": 72.291
+},
+{
+"text": "tarde",
+"start": 72.304,
+"end": 72.656
+},
+{
+"text": "de",
+"start": 72.669,
+"end": 72.773
+},
+{
+"text": "sol",
+"start": 72.786,
+"end": 73.177
+},
+{
+"text": "o",
+"start": 73.359,
+"end": 73.398
+},
+{
+"text": "Miguel",
+"start": 73.411,
+"end": 73.776
+},
+{
+"text": "estava",
+"start": 73.789,
+"end": 74.14
+},
+{
+"text": "construindo",
+"start": 74.153,
+"end": 74.778
+},
+{
+"text": "uma",
+"start": 74.791,
+"end": 74.948
+},
+{
+"text": "coisa",
+"start": 74.961,
+"end": 75.286
+},
+{
+"text": "muito",
+"start": 75.299,
+"end": 75.612
+},
+{
+"text": "especial",
+"start": 75.625,
+"end": 76.185
+},
+{
+"text": "no",
+"start": 76.198,
+"end": 76.302
+},
+{
+"text": "quintal",
+"start": 76.315,
+"end": 76.836
+}
+]
+},
+{
+"quem": "E",
+"texto": "Uau, Miguel! O que você está fazendo?",
+"de": 77.586,
+"ate": 80.19,
+"palavras": [
+{
+"text": "Uau",
+"start": 77.636,
+"end": 77.96
+},
+{
+"text": "Miguel",
+"start": 78.02,
+"end": 78.477
+},
+{
+"text": "O",
+"start": 78.728,
+"end": 78.836
+},
+{
+"text": "que",
+"start": 78.848,
+"end": 78.98
+},
+{
+"text": "você",
+"start": 78.992,
+"end": 79.208
+},
+{
+"text": "está",
+"start": 79.22,
+"end": 79.413
+},
+{
+"text": "fazendo",
+"start": 79.425,
+"end": 79.99
+}
+]
+},
+{
+"quem": "M",
+"texto": "Um dinossauro de blocos! Falta só a cabeça... Pronto!",
+"de": 80.61,
+"ate": 85.993,
+"palavras": [
+{
+"text": "Um",
+"start": 80.66,
+"end": 80.831
+},
+{
+"text": "dinossauro",
+"start": 80.843,
+"end": 81.554
+},
+{
+"text": "de",
+"start": 81.566,
+"end": 81.664
+},
+{
+"text": "blocos",
+"start": 81.677,
+"end": 82.289
+},
+{
+"text": "Falta",
+"start": 83.134,
+"end": 83.563
+},
+{
+"text": "só",
+"start": 83.575,
+"end": 83.784
+},
+{
+"text": "a",
+"start": 83.796,
+"end": 83.833
+},
+{
+"text": "cabeça",
+"start": 83.845,
+"end": 84.445
+},
+{
+"text": "Pronto",
+"start": 85.291,
+"end": 85.793
+}
+]
+},
+{
+"quem": "E",
+"texto": "Ficou lindo! Ele parece de verdade!",
+"de": 86.413,
+"ate": 88.993,
+"palavras": [
+{
+"text": "Ficou",
+"start": 86.463,
+"end": 86.788
+},
+{
+"text": "lindo",
+"start": 86.8,
+"end": 87.221
+},
+{
+"text": "Ele",
+"start": 87.471,
+"end": 87.639
+},
+{
+"text": "parece",
+"start": 87.651,
+"end": 88.06
+},
+{
+"text": "de",
+"start": 88.072,
+"end": 88.156
+},
+{
+"text": "verdade",
+"start": 88.168,
+"end": 88.793
+}
+]
+},
+{
+"quem": "M",
+"texto": "Eu demorei a manhã inteira. É o meu dinossauro preferido.",
+"de": 89.413,
+"ate": 93.633,
+"palavras": [
+{
+"text": "Eu",
+"start": 89.463,
+"end": 89.635
+},
+{
+"text": "demorei",
+"start": 89.647,
+"end": 90.064
+},
+{
+"text": "a",
+"start": 90.076,
+"end": 90.137
+},
+{
+"text": "manhã",
+"start": 90.149,
+"end": 90.456
+},
+{
+"text": "inteira",
+"start": 90.468,
+"end": 90.983
+},
+{
+"text": "É",
+"start": 91.827,
+"end": 91.962
+},
+{
+"text": "o",
+"start": 91.974,
+"end": 92.023
+},
+{
+"text": "meu",
+"start": 92.036,
+"end": 92.22
+},
+{
+"text": "dinossauro",
+"start": 92.232,
+"end": 92.82
+},
+{
+"text": "preferido",
+"start": 92.832,
+"end": 93.433
+}
+]
+},
+{
+"quem": "N",
+"texto": "Bem nessa hora, lá vinha a Lumi, correndo toda apressada.",
+"de": 94.053,
+"ate": 97.753,
+"palavras": [
+{
+"text": "Bem",
+"start": 94.103,
+"end": 94.337
+},
+{
+"text": "nessa",
+"start": 94.35,
+"end": 94.689
+},
+{
+"text": "hora",
+"start": 94.702,
+"end": 95.027
+},
+{
+"text": "lá",
+"start": 95.21,
+"end": 95.353
+},
+{
+"text": "vinha",
+"start": 95.366,
+"end": 95.626
+},
+{
+"text": "a",
+"start": 95.639,
+"end": 95.665
+},
+{
+"text": "Lumi",
+"start": 95.678,
+"end": 96.043
+},
+{
+"text": "correndo",
+"start": 96.069,
+"end": 96.538
+},
+{
+"text": "toda",
+"start": 96.564,
+"end": 96.837
+},
+{
+"text": "apressada",
+"start": 96.85,
+"end": 97.553
+}
+]
+},
+{
+"quem": "L",
+"texto": "Gente! Gente! Vem ver, eu achei uma borboleta azul!",
+"de": 98.303,
+"ate": 102.766,
+"palavras": [
+{
+"text": "Gente",
+"start": 98.353,
+"end": 98.891
+},
+{
+"text": "Gente",
+"start": 99.241,
+"end": 99.803
+},
+{
+"text": "Vem",
+"start": 100.141,
+"end": 100.441
+},
+{
+"text": "ver",
+"start": 100.441,
+"end": 100.666
+},
+{
+"text": "eu",
+"start": 100.991,
+"end": 101.066
+},
+{
+"text": "achei",
+"start": 101.066,
+"end": 101.378
+},
+{
+"text": "uma",
+"start": 101.378,
+"end": 101.491
+},
+{
+"text": "borboleta",
+"start": 101.491,
+"end": 102.078
+},
+{
+"text": "azul",
+"start": 102.078,
+"end": 102.566
+}
+]
+},
+{
+"quem": "N",
+"texto": "E, sem olhar pra frente, a Lumi esbarrou no dinossauro. Cataploft!",
+"de": 103.186,
+"ate": 107.5,
+"palavras": [
+{
+"text": "E",
+"start": 103.236,
+"end": 103.314
+},
+{
+"text": "sem",
+"start": 103.34,
+"end": 103.574
+},
+{
+"text": "olhar",
+"start": 103.587,
+"end": 103.9
+},
+{
+"text": "pra",
+"start": 103.913,
+"end": 104.095
+},
+{
+"text": "frente",
+"start": 104.108,
+"end": 104.564
+},
+{
+"text": "a",
+"start": 104.59,
+"end": 104.642
+},
+{
+"text": "Lumi",
+"start": 104.655,
+"end": 104.903
+},
+{
+"text": "esbarrou",
+"start": 104.916,
+"end": 105.384
+},
+{
+"text": "no",
+"start": 105.397,
+"end": 105.501
+},
+{
+"text": "dinossauro",
+"start": 105.515,
+"end": 106.218
+},
+{
+"text": "Cataploft",
+"start": 106.493,
+"end": 107.3
+}
+]
+},
+{
+"quem": "E",
+"texto": "Ai, não! O dinossauro caiu todinho!",
+"de": 109.65,
+"ate": 112.206,
+"palavras": [
+{
+"text": "Ai",
+"start": 109.7,
+"end": 109.881
+},
+{
+"text": "não",
+"start": 109.905,
+"end": 110.217
+},
+{
+"text": "O",
+"start": 110.468,
+"end": 110.564
+},
+{
+"text": "dinossauro",
+"start": 110.576,
+"end": 111.153
+},
+{
+"text": "caiu",
+"start": 111.165,
+"end": 111.453
+},
+{
+"text": "todinho",
+"start": 111.465,
+"end": 112.006
+}
+]
+},
+{
+"quem": "L",
+"texto": "Ops... Eu não vi que ele estava ali.",
+"de": 112.626,
+"ate": 115.076,
+"palavras": [
+{
+"text": "Ops",
+"start": 112.676,
+"end": 113.051
+},
+{
+"text": "Eu",
+"start": 113.389,
+"end": 113.576
+},
+{
+"text": "não",
+"start": 113.576,
+"end": 113.776
+},
+{
+"text": "vi",
+"start": 113.776,
+"end": 114.076
+},
+{
+"text": "que",
+"start": 114.076,
+"end": 114.176
+},
+{
+"text": "ele",
+"start": 114.176,
+"end": 114.289
+},
+{
+"text": "estava",
+"start": 114.289,
+"end": 114.614
+},
+{
+"text": "ali",
+"start": 114.614,
+"end": 114.876
+}
+]
+},
+{
+"quem": "N",
+"texto": "O Miguel ficou olhando os bloquinhos no chão. E não disse nada.",
+"de": 115.496,
+"ate": 119.472,
+"palavras": [
+{
+"text": "O",
+"start": 115.546,
+"end": 115.637
+},
+{
+"text": "Miguel",
+"start": 115.65,
+"end": 116.015
+},
+{
+"text": "ficou",
+"start": 116.028,
+"end": 116.341
+},
+{
+"text": "olhando",
+"start": 116.354,
+"end": 116.757
+},
+{
+"text": "os",
+"start": 116.77,
+"end": 116.861
+},
+{
+"text": "bloquinhos",
+"start": 116.874,
+"end": 117.421
+},
+{
+"text": "no",
+"start": 117.434,
+"end": 117.525
+},
+{
+"text": "chão",
+"start": 117.538,
+"end": 117.942
+},
+{
+"text": "E",
+"start": 118.218,
+"end": 118.296
+},
+{
+"text": "não",
+"start": 118.309,
+"end": 118.478
+},
+{
+"text": "disse",
+"start": 118.491,
+"end": 118.804
+},
+{
+"text": "nada",
+"start": 118.817,
+"end": 119.272
+}
+]
+},
+{
+"quem": "E",
+"texto": "Miguel? Você está bem?",
+"de": 120.022,
+"ate": 121.869,
+"palavras": [
+{
+"text": "Miguel",
+"start": 120.072,
+"end": 120.589
+},
+{
+"text": "Você",
+"start": 120.84,
+"end": 121.116
+},
+{
+"text": "está",
+"start": 121.128,
+"end": 121.356
+},
+{
+"text": "bem",
+"start": 121.368,
+"end": 121.669
+}
+]
+},
+{
+"quem": "M",
+"texto": "Hum... Eu não quero falar agora.",
+"de": 122.889,
+"ate": 125.687,
+"palavras": [
+{
+"text": "Hum",
+"start": 122.939,
+"end": 123.245
+},
+{
+"text": "Eu",
+"start": 124.09,
+"end": 124.262
+},
+{
+"text": "não",
+"start": 124.274,
+"end": 124.47
+},
+{
+"text": "quero",
+"start": 124.482,
+"end": 124.739
+},
+{
+"text": "falar",
+"start": 124.752,
+"end": 125.058
+},
+{
+"text": "agora",
+"start": 125.07,
+"end": 125.487
+}
+]
+},
+{
+"quem": "N",
+"texto": "O Miguel abaixou a cabeça. Ele estava se sentindo muito, muito triste.",
+"de": 126.107,
+"ate": 130.982,
+"palavras": [
+{
+"text": "O",
+"start": 126.157,
+"end": 126.235
+},
+{
+"text": "Miguel",
+"start": 126.248,
+"end": 126.652
+},
+{
+"text": "abaixou",
+"start": 126.665,
+"end": 127.108
+},
+{
+"text": "a",
+"start": 127.121,
+"end": 127.173
+},
+{
+"text": "cabeça",
+"start": 127.186,
+"end": 127.772
+},
+{
+"text": "Ele",
+"start": 128.047,
+"end": 128.216
+},
+{
+"text": "estava",
+"start": 128.229,
+"end": 128.607
+},
+{
+"text": "se",
+"start": 128.62,
+"end": 128.737
+},
+{
+"text": "sentindo",
+"start": 128.75,
+"end": 129.245
+},
+{
+"text": "muito",
+"start": 129.258,
+"end": 129.74
+},
+{
+"text": "muito",
+"start": 129.935,
+"end": 130.222
+},
+{
+"text": "triste",
+"start": 130.235,
+"end": 130.782
+}
+]
+},
+{
+"quem": "L",
+"texto": "Ih... E agora? O que a gente faz?",
+"de": 131.532,
+"ate": 134.332,
+"palavras": [
+{
+"text": "Ih",
+"start": 131.582,
+"end": 131.682
+},
+{
+"text": "E",
+"start": 132.044,
+"end": 132.132
+},
+{
+"text": "agora",
+"start": 132.132,
+"end": 132.657
+},
+{
+"text": "O",
+"start": 132.994,
+"end": 133.082
+},
+{
+"text": "que",
+"start": 133.082,
+"end": 133.232
+},
+{
+"text": "a",
+"start": 133.232,
+"end": 133.294
+},
+{
+"text": "gente",
+"start": 133.294,
+"end": 133.594
+},
+{
+"text": "faz",
+"start": 133.594,
+"end": 134.132
+}
+]
+}
+]
+},
+{
+"id": "tentativas",
+"de": 135.3515419501134,
+"ate": 237.12573696145117,
+"falas": [
+{
+"quem": "L",
+"texto": "Já sei! Eu monto de novo, rapidinho! Rapidinho mesmo!",
+"de": 136.052,
+"ate": 140.814,
+"palavras": [
+{
+"text": "Já",
+"start": 136.102,
+"end": 136.339
+},
+{
+"text": "sei",
+"start": 136.339,
+"end": 136.764
+},
+{
+"text": "Eu",
+"start": 137.102,
+"end": 137.264
+},
+{
+"text": "monto",
+"start": 137.264,
+"end": 137.652
+},
+{
+"text": "de",
+"start": 137.652,
+"end": 137.752
+},
+{
+"text": "novo",
+"start": 137.752,
+"end": 138.139
+},
+{
+"text": "rapidinho",
+"start": 138.352,
+"end": 139.089
+},
+{
+"text": "Rapidinho",
+"start": 139.439,
+"end": 140.139
+},
+{
+"text": "mesmo",
+"start": 140.139,
+"end": 140.614
+}
+]
+},
+{
+"quem": "N",
+"texto": "A Lumi pegou os blocos e foi empilhando bem depressa, sem prestar atenção.",
+"de": 141.234,
+"ate": 145.781,
+"palavras": [
+{
+"text": "A",
+"start": 141.284,
+"end": 141.388
+},
+{
+"text": "Lumi",
+"start": 141.401,
+"end": 141.662
+},
+{
+"text": "pegou",
+"start": 141.675,
+"end": 142.0
+},
+{
+"text": "os",
+"start": 142.013,
+"end": 142.13
+},
+{
+"text": "blocos",
+"start": 142.143,
+"end": 142.547
+},
+{
+"text": "e",
+"start": 142.56,
+"end": 142.69
+},
+{
+"text": "foi",
+"start": 142.703,
+"end": 142.899
+},
+{
+"text": "empilhando",
+"start": 142.912,
+"end": 143.485
+},
+{
+"text": "bem",
+"start": 143.498,
+"end": 143.706
+},
+{
+"text": "depressa",
+"start": 143.719,
+"end": 144.318
+},
+{
+"text": "sem",
+"start": 144.357,
+"end": 144.578
+},
+{
+"text": "prestar",
+"start": 144.591,
+"end": 144.956
+},
+{
+"text": "atenção",
+"start": 144.969,
+"end": 145.581
+}
+]
+},
+{
+"quem": "L",
+"texto": "Pronto! Ficou... hum... um pouquinho diferente.",
+"de": 146.331,
+"ate": 149.843,
+"palavras": [
+{
+"text": "Pronto",
+"start": 146.381,
+"end": 146.843
+},
+{
+"text": "Ficou",
+"start": 147.193,
+"end": 147.706
+},
+{
+"text": "hum",
+"start": 147.931,
+"end": 148.256
+},
+{
+"text": "um",
+"start": 148.406,
+"end": 148.518
+},
+{
+"text": "pouquinho",
+"start": 148.518,
+"end": 149.006
+},
+{
+"text": "diferente",
+"start": 149.006,
+"end": 149.643
+}
+]
+},
+{
+"quem": "E",
+"texto": "Lumi, a cabeça ficou embaixo, e as patas ficaram lá em cima!",
+"de": 150.263,
+"ate": 153.891,
+"palavras": [
+{
+"text": "Lumi",
+"start": 150.313,
+"end": 150.638
+},
+{
+"text": "a",
+"start": 150.662,
+"end": 150.71
+},
+{
+"text": "cabeça",
+"start": 150.722,
+"end": 151.107
+},
+{
+"text": "ficou",
+"start": 151.119,
+"end": 151.395
+},
+{
+"text": "embaixo",
+"start": 151.407,
+"end": 151.924
+},
+{
+"text": "e",
+"start": 152.044,
+"end": 152.104
+},
+{
+"text": "as",
+"start": 152.116,
+"end": 152.261
+},
+{
+"text": "patas",
+"start": 152.273,
+"end": 152.645
+},
+{
+"text": "ficaram",
+"start": 152.657,
+"end": 153.054
+},
+{
+"text": "lá",
+"start": 153.066,
+"end": 153.198
+},
+{
+"text": "em",
+"start": 153.21,
+"end": 153.306
+},
+{
+"text": "cima",
+"start": 153.318,
+"end": 153.691
+}
+]
+},
+{
+"quem": "M",
+"texto": "Não é assim... Não era assim o meu dinossauro.",
+"de": 154.311,
+"ate": 158.016,
+"palavras": [
+{
+"text": "Não",
+"start": 154.361,
+"end": 154.667
+},
+{
+"text": "é",
+"start": 154.679,
+"end": 154.79
+},
+{
+"text": "assim",
+"start": 154.802,
+"end": 155.206
+},
+{
+"text": "Não",
+"start": 156.051,
+"end": 156.357
+},
+{
+"text": "era",
+"start": 156.37,
+"end": 156.553
+},
+{
+"text": "assim",
+"start": 156.566,
+"end": 156.909
+},
+{
+"text": "o",
+"start": 156.921,
+"end": 156.958
+},
+{
+"text": "meu",
+"start": 156.97,
+"end": 157.154
+},
+{
+"text": "dinossauro",
+"start": 157.166,
+"end": 157.816
+}
+]
+},
+{
+"quem": "L",
+"texto": "Ih... Fui apressada de novo. Eu só queria consertar logo.",
+"de": 158.436,
+"ate": 162.661,
+"palavras": [
+{
+"text": "Ih",
+"start": 158.486,
+"end": 158.598
+},
+{
+"text": "Fui",
+"start": 158.948,
+"end": 159.223
+},
+{
+"text": "apressada",
+"start": 159.223,
+"end": 159.873
+},
+{
+"text": "de",
+"start": 159.873,
+"end": 159.986
+},
+{
+"text": "novo",
+"start": 159.986,
+"end": 160.398
+},
+{
+"text": "Eu",
+"start": 160.748,
+"end": 160.973
+},
+{
+"text": "só",
+"start": 160.973,
+"end": 161.186
+},
+{
+"text": "queria",
+"start": 161.186,
+"end": 161.498
+},
+{
+"text": "consertar",
+"start": 161.498,
+"end": 162.073
+},
+{
+"text": "logo",
+"start": 162.073,
+"end": 162.461
+}
+]
+},
+{
+"quem": "E",
+"texto": "Tive uma ideia! Eu faço o Miguel rir, do meu jeito! Olha a minha careta!",
+"de": 163.081,
+"ate": 167.608,
+"palavras": [
+{
+"text": "Tive",
+"start": 163.131,
+"end": 163.383
+},
+{
+"text": "uma",
+"start": 163.395,
+"end": 163.539
+},
+{
+"text": "ideia",
+"start": 163.551,
+"end": 164.02
+},
+{
+"text": "Eu",
+"start": 164.271,
+"end": 164.367
+},
+{
+"text": "faço",
+"start": 164.379,
+"end": 164.692
+},
+{
+"text": "o",
+"start": 164.704,
+"end": 164.716
+},
+{
+"text": "Miguel",
+"start": 164.728,
+"end": 165.04
+},
+{
+"text": "rir",
+"start": 165.052,
+"end": 165.269
+},
+{
+"text": "do",
+"start": 165.377,
+"end": 165.485
+},
+{
+"text": "meu",
+"start": 165.497,
+"end": 165.665
+},
+{
+"text": "jeito",
+"start": 165.677,
+"end": 166.146
+},
+{
+"text": "Olha",
+"start": 166.398,
+"end": 166.638
+},
+{
+"text": "a",
+"start": 166.65,
+"end": 166.686
+},
+{
+"text": "minha",
+"start": 166.699,
+"end": 166.879
+},
+{
+"text": "careta",
+"start": 166.891,
+"end": 167.408
+}
+]
+},
+{
+"quem": "N",
+"texto": "A Eloá fez careta, dançou e cantou uma música bem engraçada.",
+"de": 168.028,
+"ate": 172.132,
+"palavras": [
+{
+"text": "A",
+"start": 168.078,
+"end": 168.195
+},
+{
+"text": "Eloá",
+"start": 168.208,
+"end": 168.468
+},
+{
+"text": "fez",
+"start": 168.481,
+"end": 168.69
+},
+{
+"text": "careta",
+"start": 168.703,
+"end": 169.21
+},
+{
+"text": "dançou",
+"start": 169.328,
+"end": 169.848
+},
+{
+"text": "e",
+"start": 169.862,
+"end": 169.927
+},
+{
+"text": "cantou",
+"start": 169.94,
+"end": 170.291
+},
+{
+"text": "uma",
+"start": 170.304,
+"end": 170.447
+},
+{
+"text": "música",
+"start": 170.46,
+"end": 170.942
+},
+{
+"text": "bem",
+"start": 170.955,
+"end": 171.203
+},
+{
+"text": "engraçada",
+"start": 171.216,
+"end": 171.932
+}
+]
+},
+{
+"quem": "E",
+"texto": "Lá, lá, lá, o dinossauro caiu, mas tudo bem, lá, lá, lá!",
+"de": 172.682,
+"ate": 176.357,
+"palavras": [
+{
+"text": "Lá",
+"start": 172.732,
+"end": 172.948
+},
+{
+"text": "lá",
+"start": 172.984,
+"end": 173.189
+},
+{
+"text": "lá",
+"start": 173.249,
+"end": 173.441
+},
+{
+"text": "o",
+"start": 173.513,
+"end": 173.573
+},
+{
+"text": "dinossauro",
+"start": 173.585,
+"end": 174.102
+},
+{
+"text": "caiu",
+"start": 174.114,
+"end": 174.523
+},
+{
+"text": "mas",
+"start": 174.703,
+"end": 174.871
+},
+{
+"text": "tudo",
+"start": 174.883,
+"end": 175.136
+},
+{
+"text": "bem",
+"start": 175.148,
+"end": 175.412
+},
+{
+"text": "lá",
+"start": 175.496,
+"end": 175.665
+},
+{
+"text": "lá",
+"start": 175.701,
+"end": 175.881
+},
+{
+"text": "lá",
+"start": 175.929,
+"end": 176.157
+}
+]
+},
+{
+"quem": "M",
+"texto": "Eloá... Eu não quero rir agora.",
+"de": 176.777,
+"ate": 179.784,
+"palavras": [
+{
+"text": "Eloá",
+"start": 176.827,
+"end": 177.379
+},
+{
+"text": "Eu",
+"start": 178.223,
+"end": 178.395
+},
+{
+"text": "não",
+"start": 178.407,
+"end": 178.603
+},
+{
+"text": "quero",
+"start": 178.616,
+"end": 178.91
+},
+{
+"text": "rir",
+"start": 178.922,
+"end": 179.13
+},
+{
+"text": "agora",
+"start": 179.143,
+"end": 179.584
+}
+]
+},
+{
+"quem": "E",
+"texto": "Ah... Eu fiz do meu jeito, mas não perguntei o que ele queria.",
+"de": 180.204,
+"ate": 183.865,
+"palavras": [
+{
+"text": "Ah",
+"start": 180.254,
+"end": 180.53
+},
+{
+"text": "Eu",
+"start": 180.793,
+"end": 180.901
+},
+{
+"text": "fiz",
+"start": 180.913,
+"end": 181.141
+},
+{
+"text": "do",
+"start": 181.153,
+"end": 181.249
+},
+{
+"text": "meu",
+"start": 181.261,
+"end": 181.418
+},
+{
+"text": "jeito",
+"start": 181.43,
+"end": 181.862
+},
+{
+"text": "mas",
+"start": 182.079,
+"end": 182.259
+},
+{
+"text": "não",
+"start": 182.271,
+"end": 182.427
+},
+{
+"text": "perguntei",
+"start": 182.439,
+"end": 182.92
+},
+{
+"text": "o",
+"start": 182.932,
+"end": 182.992
+},
+{
+"text": "que",
+"start": 183.004,
+"end": 183.088
+},
+{
+"text": "ele",
+"start": 183.1,
+"end": 183.221
+},
+{
+"text": "queria",
+"start": 183.233,
+"end": 183.665
+}
+]
+},
+{
+"quem": "N",
+"texto": "As meninas ficaram quietinhas. Ninguém sabia o que fazer.",
+"de": 184.285,
+"ate": 188.339,
+"palavras": [
+{
+"text": "As",
+"start": 184.335,
+"end": 184.518
+},
+{
+"text": "meninas",
+"start": 184.531,
+"end": 185.025
+},
+{
+"text": "ficaram",
+"start": 185.038,
+"end": 185.481
+},
+{
+"text": "quietinhas",
+"start": 185.494,
+"end": 186.354
+},
+{
+"text": "Ninguém",
+"start": 186.629,
+"end": 187.072
+},
+{
+"text": "sabia",
+"start": 187.085,
+"end": 187.527
+},
+{
+"text": "o",
+"start": 187.54,
+"end": 187.58
+},
+{
+"text": "que",
+"start": 187.593,
+"end": 187.684
+},
+{
+"text": "fazer",
+"start": 187.697,
+"end": 188.139
+}
+]
+},
+{
+"quem": "L",
+"texto": "Espera... A gente tentou consertar, tentou fazer rir... mas a gente esqueceu de perguntar.",
+"de": 188.889,
+"ate": 194.302,
+"palavras": [
+{
+"text": "Espera",
+"start": 188.939,
+"end": 189.277
+},
+{
+"text": "A",
+"start": 189.614,
+"end": 189.702
+},
+{
+"text": "gente",
+"start": 189.702,
+"end": 189.964
+},
+{
+"text": "tentou",
+"start": 189.964,
+"end": 190.277
+},
+{
+"text": "consertar",
+"start": 190.277,
+"end": 191.002
+},
+{
+"text": "tentou",
+"start": 191.214,
+"end": 191.502
+},
+{
+"text": "fazer",
+"start": 191.502,
+"end": 191.839
+},
+{
+"text": "rir",
+"start": 191.839,
+"end": 192.139
+},
+{
+"text": "mas",
+"start": 192.464,
+"end": 192.564
+},
+{
+"text": "a",
+"start": 192.564,
+"end": 192.689
+},
+{
+"text": "gente",
+"start": 192.689,
+"end": 192.927
+},
+{
+"text": "esqueceu",
+"start": 192.927,
+"end": 193.514
+},
+{
+"text": "de",
+"start": 193.514,
+"end": 193.589
+},
+{
+"text": "perguntar",
+"start": 193.589,
+"end": 194.102
+}
+]
+},
+{
+"quem": "E",
+"texto": "Perguntar o quê?",
+"de": 194.722,
+"ate": 195.861,
+"palavras": [
+{
+"text": "Perguntar",
+"start": 194.772,
+"end": 195.301
+},
+{
+"text": "o",
+"start": 195.313,
+"end": 195.361
+},
+{
+"text": "quê",
+"start": 195.373,
+"end": 195.661
+}
+]
+},
+{
+"quem": "L",
+"texto": "Como o Miguel está se sentindo!",
+"de": 196.281,
+"ate": 198.206,
+"palavras": [
+{
+"text": "Como",
+"start": 196.331,
+"end": 196.531
+},
+{
+"text": "o",
+"start": 196.531,
+"end": 196.556
+},
+{
+"text": "Miguel",
+"start": 196.556,
+"end": 196.994
+},
+{
+"text": "está",
+"start": 196.994,
+"end": 197.219
+},
+{
+"text": "se",
+"start": 197.219,
+"end": 197.331
+},
+{
+"text": "sentindo",
+"start": 197.331,
+"end": 198.006
+}
+]
+},
+{
+"quem": "L",
+"texto": "Miguel... como você está se sentindo?",
+"de": 198.626,
+"ate": 200.976,
+"palavras": [
+{
+"text": "Miguel",
+"start": 198.676,
+"end": 199.164
+},
+{
+"text": "como",
+"start": 199.364,
+"end": 199.576
+},
+{
+"text": "você",
+"start": 199.576,
+"end": 199.814
+},
+{
+"text": "está",
+"start": 199.814,
+"end": 200.051
+},
+{
+"text": "se",
+"start": 200.051,
+"end": 200.151
+},
+{
+"text": "sentindo",
+"start": 200.151,
+"end": 200.776
+}
+]
+},
+{
+"quem": "M",
+"texto": "Eu... Eu estou triste. E um pouco bravo também.",
+"de": 201.396,
+"ate": 206.143,
+"palavras": [
+{
+"text": "Eu",
+"start": 201.446,
+"end": 201.777
+},
+{
+"text": "Eu",
+"start": 202.622,
+"end": 202.83
+},
+{
+"text": "estou",
+"start": 202.842,
+"end": 203.137
+},
+{
+"text": "triste",
+"start": 203.149,
+"end": 203.664
+},
+{
+"text": "E",
+"start": 204.509,
+"end": 204.632
+},
+{
+"text": "um",
+"start": 204.644,
+"end": 204.791
+},
+{
+"text": "pouco",
+"start": 204.803,
+"end": 205.134
+},
+{
+"text": "bravo",
+"start": 205.146,
+"end": 205.514
+},
+{
+"text": "também",
+"start": 205.526,
+"end": 205.943
+}
+]
+},
+{
+"quem": "M",
+"texto": "Eu demorei muito pra construir. E caiu tudo de uma vez.",
+"de": 206.563,
+"ate": 210.93,
+"palavras": [
+{
+"text": "Eu",
+"start": 206.613,
+"end": 206.772
+},
+{
+"text": "demorei",
+"start": 206.785,
+"end": 207.177
+},
+{
+"text": "muito",
+"start": 207.189,
+"end": 207.593
+},
+{
+"text": "pra",
+"start": 207.606,
+"end": 207.753
+},
+{
+"text": "construir",
+"start": 207.765,
+"end": 208.316
+},
+{
+"text": "E",
+"start": 209.161,
+"end": 209.271
+},
+{
+"text": "caiu",
+"start": 209.284,
+"end": 209.639
+},
+{
+"text": "tudo",
+"start": 209.651,
+"end": 209.982
+},
+{
+"text": "de",
+"start": 209.994,
+"end": 210.105
+},
+{
+"text": "uma",
+"start": 210.117,
+"end": 210.301
+},
+{
+"text": "vez",
+"start": 210.313,
+"end": 210.73
+}
+]
+},
+{
+"quem": "L",
+"texto": "Faz sentido ficar triste, Miguel. Eu também ficaria.",
+"de": 211.35,
+"ate": 215.337,
+"palavras": [
+{
+"text": "Faz",
+"start": 211.4,
+"end": 211.6
+},
+{
+"text": "sentido",
+"start": 211.6,
+"end": 212.087
+},
+{
+"text": "ficar",
+"start": 212.087,
+"end": 212.462
+},
+{
+"text": "triste",
+"start": 212.462,
+"end": 212.9
+},
+{
+"text": "Miguel",
+"start": 213.125,
+"end": 213.55
+},
+{
+"text": "Eu",
+"start": 213.887,
+"end": 214.087
+},
+{
+"text": "também",
+"start": 214.087,
+"end": 214.55
+},
+{
+"text": "ficaria",
+"start": 214.55,
+"end": 215.137
+}
+]
+},
+{
+"quem": "L",
+"texto": "Sad! Sad quer dizer triste!",
+"de": 215.757,
+"ate": 217.982,
+"palavras": [
+{
+"text": "Sad",
+"start": 215.807,
+"end": 215.932
+},
+{
+"text": "Sad",
+"start": 216.27,
+"end": 216.757
+},
+{
+"text": "quer",
+"start": 216.757,
+"end": 216.97
+},
+{
+"text": "dizer",
+"start": 216.97,
+"end": 217.282
+},
+{
+"text": "triste",
+"start": 217.282,
+"end": 217.782
+}
+]
+},
+{
+"quem": "E",
+"texto": "Sad!",
+"de": 218.402,
+"ate": 219.253,
+"palavras": [
+{
+"text": "Sad",
+"start": 218.452,
+"end": 219.053
+}
+]
+},
+{
+"quem": "M",
+"texto": "Sad...",
+"de": 219.673,
+"ate": 220.536,
+"palavras": [
+{
+"text": "Sad",
+"start": 219.723,
+"end": 220.336
+}
+]
+},
+{
+"quem": "L",
+"texto": "Miguel, me desculpa. Eu estava correndo e não olhei. Sorry!",
+"de": 220.956,
+"ate": 225.743,
+"palavras": [
+{
+"text": "Miguel",
+"start": 221.006,
+"end": 221.481
+},
+{
+"text": "me",
+"start": 221.743,
+"end": 221.843
+},
+{
+"text": "desculpa",
+"start": 221.843,
+"end": 222.493
+},
+{
+"text": "Eu",
+"start": 222.831,
+"end": 222.981
+},
+{
+"text": "estava",
+"start": 222.981,
+"end": 223.318
+},
+{
+"text": "correndo",
+"start": 223.318,
+"end": 224.006
+},
+{
+"text": "e",
+"start": 224.006,
+"end": 224.056
+},
+{
+"text": "não",
+"start": 224.056,
+"end": 224.256
+},
+{
+"text": "olhei",
+"start": 224.256,
+"end": 224.681
+},
+{
+"text": "Sorry",
+"start": 225.043,
+"end": 225.543
+}
+]
+},
+{
+"quem": "L",
+"texto": "Sorry quer dizer desculpa!",
+"de": 226.163,
+"ate": 227.988,
+"palavras": [
+{
+"text": "Sorry",
+"start": 226.213,
+"end": 226.588
+},
+{
+"text": "quer",
+"start": 226.588,
+"end": 226.763
+},
+{
+"text": "dizer",
+"start": 226.763,
+"end": 227.113
+},
+{
+"text": "desculpa",
+"start": 227.126,
+"end": 227.788
+}
+]
+},
+{
+"quem": "E",
+"texto": "Sorry!",
+"de": 228.408,
+"ate": 229.211,
+"palavras": [
+{
+"text": "Sorry",
+"start": 228.458,
+"end": 229.011
+}
+]
+},
+{
+"quem": "M",
+"texto": "Tudo bem, Lumi. Obrigado por perguntar. Já estou me sentindo um pouquinho melhor.",
+"de": 229.631,
+"ate": 236.106,
+"palavras": [
+{
+"text": "Tudo",
+"start": 229.681,
+"end": 229.926
+},
+{
+"text": "bem",
+"start": 229.939,
+"end": 230.184
+},
+{
+"text": "Lumi",
+"start": 230.392,
+"end": 230.784
+},
+{
+"text": "Obrigado",
+"start": 231.629,
+"end": 232.278
+},
+{
+"text": "por",
+"start": 232.291,
+"end": 232.45
+},
+{
+"text": "perguntar",
+"start": 232.462,
+"end": 233.05
+},
+{
+"text": "Já",
+"start": 233.896,
+"end": 234.067
+},
+{
+"text": "estou",
+"start": 234.08,
+"end": 234.362
+},
+{
+"text": "me",
+"start": 234.374,
+"end": 234.472
+},
+{
+"text": "sentindo",
+"start": 234.484,
+"end": 234.987
+},
+{
+"text": "um",
+"start": 234.999,
+"end": 235.072
+},
+{
+"text": "pouquinho",
+"start": 235.085,
+"end": 235.526
+},
+{
+"text": "melhor",
+"start": 235.538,
+"end": 235.906
+}
+]
+}
+]
+},
+{
+"id": "juntos",
+"de": 237.12573696145117,
+"ate": 336.5054195011337,
+"falas": [
+{
+"quem": "E",
+"texto": "Abraço da turma! Todo mundo junto!",
+"de": 237.826,
+"ate": 240.454,
+"palavras": [
+{
+"text": "Abraço",
+"start": 237.876,
+"end": 238.356
+},
+{
+"text": "da",
+"start": 238.369,
+"end": 238.513
+},
+{
+"text": "turma",
+"start": 238.537,
+"end": 238.945
+},
+{
+"text": "Todo",
+"start": 239.196,
+"end": 239.484
+},
+{
+"text": "mundo",
+"start": 239.496,
+"end": 239.797
+},
+{
+"text": "junto",
+"start": 239.809,
+"end": 240.254
+}
+]
+},
+{
+"quem": "N",
+"texto": "E os três se abraçaram bem apertado.",
+"de": 240.874,
+"ate": 243.298,
+"palavras": [
+{
+"text": "E",
+"start": 240.924,
+"end": 241.015
+},
+{
+"text": "os",
+"start": 241.028,
+"end": 241.145
+},
+{
+"text": "três",
+"start": 241.158,
+"end": 241.47
+},
+{
+"text": "se",
+"start": 241.484,
+"end": 241.575
+},
+{
+"text": "abraçaram",
+"start": 241.588,
+"end": 242.187
+},
+{
+"text": "bem",
+"start": 242.2,
+"end": 242.408
+},
+{
+"text": "apertado",
+"start": 242.421,
+"end": 243.098
+}
+]
+},
+{
+"quem": "M",
+"texto": "Sabe de uma coisa? Deixa que eu construo! Mas... vocês me ajudam?",
+"de": 243.848,
+"ate": 249.759,
+"palavras": [
+{
+"text": "Sabe",
+"start": 243.898,
+"end": 244.229
+},
+{
+"text": "de",
+"start": 244.241,
+"end": 244.303
+},
+{
+"text": "uma",
+"start": 244.315,
+"end": 244.474
+},
+{
+"text": "coisa",
+"start": 244.486,
+"end": 244.879
+},
+{
+"text": "Deixa",
+"start": 245.723,
+"end": 246.164
+},
+{
+"text": "que",
+"start": 246.177,
+"end": 246.25
+},
+{
+"text": "eu",
+"start": 246.262,
+"end": 246.348
+},
+{
+"text": "construo",
+"start": 246.36,
+"end": 246.973
+},
+{
+"text": "Mas",
+"start": 247.819,
+"end": 248.284
+},
+{
+"text": "vocês",
+"start": 248.493,
+"end": 248.897
+},
+{
+"text": "me",
+"start": 248.909,
+"end": 248.995
+},
+{
+"text": "ajudam",
+"start": 249.007,
+"end": 249.559
+}
+]
+},
+{
+"quem": "L",
+"texto": "Claro! Agora a gente vai devagarinho, do jeito que você ensinar.",
+"de": 250.179,
+"ate": 254.466,
+"palavras": [
+{
+"text": "Claro",
+"start": 250.229,
+"end": 250.691
+},
+{
+"text": "Agora",
+"start": 251.041,
+"end": 251.516
+},
+{
+"text": "a",
+"start": 251.516,
+"end": 251.541
+},
+{
+"text": "gente",
+"start": 251.541,
+"end": 251.816
+},
+{
+"text": "vai",
+"start": 251.816,
+"end": 251.991
+},
+{
+"text": "devagarinho",
+"start": 251.991,
+"end": 252.854
+},
+{
+"text": "do",
+"start": 253.054,
+"end": 253.166
+},
+{
+"text": "jeito",
+"start": 253.166,
+"end": 253.516
+},
+{
+"text": "que",
+"start": 253.516,
+"end": 253.604
+},
+{
+"text": "você",
+"start": 253.604,
+"end": 253.816
+},
+{
+"text": "ensinar",
+"start": 253.816,
+"end": 254.266
+}
+]
+},
+{
+"quem": "M",
+"texto": "Primeiro as patas, embaixo. Depois a barriga. E o pescoço bem comprido!",
+"de": 254.886,
+"ate": 261.287,
+"palavras": [
+{
+"text": "Primeiro",
+"start": 254.936,
+"end": 255.39
+},
+{
+"text": "as",
+"start": 255.402,
+"end": 255.537
+},
+{
+"text": "patas",
+"start": 255.549,
+"end": 256.003
+},
+{
+"text": "embaixo",
+"start": 256.162,
+"end": 256.701
+},
+{
+"text": "Depois",
+"start": 257.546,
+"end": 257.975
+},
+{
+"text": "a",
+"start": 257.987,
+"end": 258.073
+},
+{
+"text": "barriga",
+"start": 258.085,
+"end": 258.6
+},
+{
+"text": "E",
+"start": 259.445,
+"end": 259.568
+},
+{
+"text": "o",
+"start": 259.58,
+"end": 259.629
+},
+{
+"text": "pescoço",
+"start": 259.641,
+"end": 260.23
+},
+{
+"text": "bem",
+"start": 260.242,
+"end": 260.499
+},
+{
+"text": "comprido",
+"start": 260.511,
+"end": 261.087
+}
+]
+},
+{
+"quem": "N",
+"texto": "O Miguel mostrava, a Lumi segurava, e bloquinho por bloquinho o dinossauro foi subindo de novo.",
+"de": 261.707,
+"ate": 267.648,
+"palavras": [
+{
+"text": "O",
+"start": 261.757,
+"end": 261.862
+},
+{
+"text": "Miguel",
+"start": 261.875,
+"end": 262.213
+},
+{
+"text": "mostrava",
+"start": 262.226,
+"end": 262.89
+},
+{
+"text": "a",
+"start": 262.955,
+"end": 263.007
+},
+{
+"text": "Lumi",
+"start": 263.02,
+"end": 263.281
+},
+{
+"text": "segurava",
+"start": 263.294,
+"end": 263.971
+},
+{
+"text": "e",
+"start": 264.205,
+"end": 264.283
+},
+{
+"text": "bloquinho",
+"start": 264.297,
+"end": 264.843
+},
+{
+"text": "por",
+"start": 264.856,
+"end": 265.013
+},
+{
+"text": "bloquinho",
+"start": 265.026,
+"end": 265.573
+},
+{
+"text": "o",
+"start": 265.586,
+"end": 265.625
+},
+{
+"text": "dinossauro",
+"start": 265.638,
+"end": 266.276
+},
+{
+"text": "foi",
+"start": 266.289,
+"end": 266.458
+},
+{
+"text": "subindo",
+"start": 266.471,
+"end": 266.901
+},
+{
+"text": "de",
+"start": 266.914,
+"end": 267.018
+},
+{
+"text": "novo",
+"start": 267.031,
+"end": 267.448
+}
+]
+},
+{
+"quem": "M",
+"texto": "Agora a cabeça... Lá em cima!",
+"de": 268.198,
+"ate": 271.302,
+"palavras": [
+{
+"text": "Agora",
+"start": 268.248,
+"end": 268.676
+},
+{
+"text": "a",
+"start": 268.689,
+"end": 268.713
+},
+{
+"text": "cabeça",
+"start": 268.726,
+"end": 269.338
+},
+{
+"text": "Lá",
+"start": 270.183,
+"end": 270.44
+},
+{
+"text": "em",
+"start": 270.452,
+"end": 270.575
+},
+{
+"text": "cima",
+"start": 270.587,
+"end": 271.102
+}
+]
+},
+{
+"quem": "E",
+"texto": "Tive uma ideia! Posso colocar espinhos coloridos nas costas dele?",
+"de": 271.722,
+"ate": 275.78,
+"palavras": [
+{
+"text": "Tive",
+"start": 271.772,
+"end": 272.024
+},
+{
+"text": "uma",
+"start": 272.036,
+"end": 272.181
+},
+{
+"text": "ideia",
+"start": 272.193,
+"end": 272.661
+},
+{
+"text": "Posso",
+"start": 272.912,
+"end": 273.2
+},
+{
+"text": "colocar",
+"start": 273.212,
+"end": 273.609
+},
+{
+"text": "espinhos",
+"start": 273.621,
+"end": 274.054
+},
+{
+"text": "coloridos",
+"start": 274.066,
+"end": 274.631
+},
+{
+"text": "nas",
+"start": 274.643,
+"end": 274.811
+},
+{
+"text": "costas",
+"start": 274.823,
+"end": 275.208
+},
+{
+"text": "dele",
+"start": 275.22,
+"end": 275.58
+}
+]
+},
+{
+"quem": "M",
+"texto": "Pode! Vai ficar ainda mais bonito!",
+"de": 276.2,
+"ate": 279.39,
+"palavras": [
+{
+"text": "Pode",
+"start": 276.25,
+"end": 276.704
+},
+{
+"text": "Vai",
+"start": 277.548,
+"end": 277.781
+},
+{
+"text": "ficar",
+"start": 277.793,
+"end": 278.112
+},
+{
+"text": "ainda",
+"start": 278.124,
+"end": 278.394
+},
+{
+"text": "mais",
+"start": 278.406,
+"end": 278.651
+},
+{
+"text": "bonito",
+"start": 278.663,
+"end": 279.19
+}
+]
+},
+{
+"quem": "L",
+"texto": "Vamos contar os espinhos? Um! Dois! Três! Quatro! Cinco!",
+"de": 279.81,
+"ate": 285.835,
+"palavras": [
+{
+"text": "Vamos",
+"start": 279.86,
+"end": 280.223
+},
+{
+"text": "contar",
+"start": 280.223,
+"end": 280.698
+},
+{
+"text": "os",
+"start": 280.698,
+"end": 280.735
+},
+{
+"text": "espinhos",
+"start": 280.735,
+"end": 281.485
+},
+{
+"text": "Um",
+"start": 281.885,
+"end": 282.198
+},
+{
+"text": "Dois",
+"start": 282.548,
+"end": 283.085
+},
+{
+"text": "Três",
+"start": 283.435,
+"end": 283.848
+},
+{
+"text": "Quatro",
+"start": 284.185,
+"end": 284.723
+},
+{
+"text": "Cinco",
+"start": 285.085,
+"end": 285.635
+}
+]
+},
+{
+"quem": "E",
+"texto": "Cinco espinhos coloridos! Ficou o dinossauro mais lindo do mundo!",
+"de": 286.255,
+"ate": 290.35,
+"palavras": [
+{
+"text": "Cinco",
+"start": 286.305,
+"end": 286.702
+},
+{
+"text": "espinhos",
+"start": 286.714,
+"end": 287.111
+},
+{
+"text": "coloridos",
+"start": 287.123,
+"end": 287.82
+},
+{
+"text": "Ficou",
+"start": 288.07,
+"end": 288.407
+},
+{
+"text": "o",
+"start": 288.419,
+"end": 288.467
+},
+{
+"text": "dinossauro",
+"start": 288.479,
+"end": 289.032
+},
+{
+"text": "mais",
+"start": 289.044,
+"end": 289.332
+},
+{
+"text": "lindo",
+"start": 289.344,
+"end": 289.621
+},
+{
+"text": "do",
+"start": 289.633,
+"end": 289.741
+},
+{
+"text": "mundo",
+"start": 289.753,
+"end": 290.15
+}
+]
+},
+{
+"quem": "M",
+"texto": "Ficou melhor do que o primeiro. Porque agora foi todo mundo junto!",
+"de": 291.77,
+"ate": 296.467,
+"palavras": [
+{
+"text": "Ficou",
+"start": 291.82,
+"end": 292.212
+},
+{
+"text": "melhor",
+"start": 292.224,
+"end": 292.604
+},
+{
+"text": "do",
+"start": 292.616,
+"end": 292.763
+},
+{
+"text": "que",
+"start": 292.776,
+"end": 292.886
+},
+{
+"text": "o",
+"start": 292.898,
+"end": 292.947
+},
+{
+"text": "primeiro",
+"start": 292.959,
+"end": 293.388
+},
+{
+"text": "Porque",
+"start": 294.233,
+"end": 294.539
+},
+{
+"text": "agora",
+"start": 294.551,
+"end": 294.956
+},
+{
+"text": "foi",
+"start": 294.968,
+"end": 295.164
+},
+{
+"text": "todo",
+"start": 295.176,
+"end": 295.483
+},
+{
+"text": "mundo",
+"start": 295.495,
+"end": 295.838
+},
+{
+"text": "junto",
+"start": 295.851,
+"end": 296.267
+}
+]
+},
+{
+"quem": "L",
+"texto": "Happy! Happy quer dizer feliz!",
+"de": 296.887,
+"ate": 299.362,
+"palavras": [
+{
+"text": "Happy",
+"start": 296.937,
+"end": 297.375
+},
+{
+"text": "Happy",
+"start": 297.712,
+"end": 298.125
+},
+{
+"text": "quer",
+"start": 298.125,
+"end": 298.312
+},
+{
+"text": "dizer",
+"start": 298.312,
+"end": 298.612
+},
+{
+"text": "feliz",
+"start": 298.612,
+"end": 299.162
+}
+]
+},
+{
+"quem": "E",
+"texto": "Happy!",
+"de": 299.782,
+"ate": 300.513,
+"palavras": [
+{
+"text": "Happy",
+"start": 299.832,
+"end": 300.313
+}
+]
+},
+{
+"quem": "M",
+"texto": "Happy!",
+"de": 300.933,
+"ate": 301.722,
+"palavras": [
+{
+"text": "Happy",
+"start": 300.983,
+"end": 301.522
+}
+]
+},
+{
+"quem": "N",
+"texto": "E bem nessa hora, quem apareceu pulando na cabeça do dinossauro? O Bubu!",
+"de": 302.142,
+"ate": 306.925,
+"palavras": [
+{
+"text": "E",
+"start": 302.192,
+"end": 302.309
+},
+{
+"text": "bem",
+"start": 302.322,
+"end": 302.518
+},
+{
+"text": "nessa",
+"start": 302.531,
+"end": 302.869
+},
+{
+"text": "hora",
+"start": 302.882,
+"end": 303.182
+},
+{
+"text": "quem",
+"start": 303.221,
+"end": 303.416
+},
+{
+"text": "apareceu",
+"start": 303.429,
+"end": 303.937
+},
+{
+"text": "pulando",
+"start": 303.95,
+"end": 304.38
+},
+{
+"text": "na",
+"start": 304.393,
+"end": 304.51
+},
+{
+"text": "cabeça",
+"start": 304.523,
+"end": 304.966
+},
+{
+"text": "do",
+"start": 304.979,
+"end": 305.083
+},
+{
+"text": "dinossauro",
+"start": 305.096,
+"end": 305.825
+},
+{
+"text": "O",
+"start": 306.1,
+"end": 306.218
+},
+{
+"text": "Bubu",
+"start": 306.231,
+"end": 306.725
+}
+]
+},
+{
+"quem": "M",
+"texto": "Ha, ha! Cuidado, Bubu! Mas pode ficar, tem lugar pra você também!",
+"de": 308.875,
+"ate": 315.718,
+"palavras": [
+{
+"text": "Ha",
+"start": 308.925,
+"end": 309.207
+},
+{
+"text": "ha",
+"start": 309.452,
+"end": 309.771
+},
+{
+"text": "Cuidado",
+"start": 310.616,
+"end": 311.192
+},
+{
+"text": "Bubu",
+"start": 311.461,
+"end": 311.939
+},
+{
+"text": "Mas",
+"start": 312.785,
+"end": 313.091
+},
+{
+"text": "pode",
+"start": 313.103,
+"end": 313.41
+},
+{
+"text": "ficar",
+"start": 313.422,
+"end": 313.802
+},
+{
+"text": "tem",
+"start": 314.047,
+"end": 314.17
+},
+{
+"text": "lugar",
+"start": 314.182,
+"end": 314.537
+},
+{
+"text": "pra",
+"start": 314.55,
+"end": 314.709
+},
+{
+"text": "você",
+"start": 314.721,
+"end": 315.04
+},
+{
+"text": "também",
+"start": 315.052,
+"end": 315.518
+}
+]
+},
+{
+"quem": "M",
+"texto": "Sabe... eu fiquei triste, e tudo bem. Foi bom contar pra vocês.",
+"de": 316.138,
+"ate": 321.534,
+"palavras": [
+{
+"text": "Sabe",
+"start": 316.188,
+"end": 316.715
+},
+{
+"text": "eu",
+"start": 316.984,
+"end": 317.095
+},
+{
+"text": "fiquei",
+"start": 317.107,
+"end": 317.462
+},
+{
+"text": "triste",
+"start": 317.474,
+"end": 317.928
+},
+{
+"text": "e",
+"start": 318.112,
+"end": 318.234
+},
+{
+"text": "tudo",
+"start": 318.246,
+"end": 318.516
+},
+{
+"text": "bem",
+"start": 318.528,
+"end": 318.798
+},
+{
+"text": "Foi",
+"start": 319.643,
+"end": 319.863
+},
+{
+"text": "bom",
+"start": 319.875,
+"end": 320.133
+},
+{
+"text": "contar",
+"start": 320.145,
+"end": 320.586
+},
+{
+"text": "pra",
+"start": 320.598,
+"end": 320.745
+},
+{
+"text": "vocês",
+"start": 320.758,
+"end": 321.334
+}
+]
+},
+{
+"quem": "L",
+"texto": "Quando um amigo fica triste, a gente pergunta, escuta e ajuda!",
+"de": 321.954,
+"ate": 326.179,
+"palavras": [
+{
+"text": "Quando",
+"start": 322.004,
+"end": 322.204
+},
+{
+"text": "um",
+"start": 322.204,
+"end": 322.266
+},
+{
+"text": "amigo",
+"start": 322.266,
+"end": 322.554
+},
+{
+"text": "fica",
+"start": 322.554,
+"end": 322.804
+},
+{
+"text": "triste",
+"start": 322.804,
+"end": 323.241
+},
+{
+"text": "a",
+"start": 323.429,
+"end": 323.491
+},
+{
+"text": "gente",
+"start": 323.491,
+"end": 323.729
+},
+{
+"text": "pergunta",
+"start": 323.729,
+"end": 324.379
+},
+{
+"text": "escuta",
+"start": 324.616,
+"end": 325.354
+},
+{
+"text": "e",
+"start": 325.354,
+"end": 325.441
+},
+{
+"text": "ajuda",
+"start": 325.441,
+"end": 325.979
+}
+]
+},
+{
+"quem": "N",
+"texto": "Todo mundo fica triste às vezes. E falar o que a gente sente deixa o coração mais leve.",
+"de": 326.599,
+"ate": 332.137,
+"palavras": [
+{
+"text": "Todo",
+"start": 326.649,
+"end": 326.948
+},
+{
+"text": "mundo",
+"start": 326.961,
+"end": 327.287
+},
+{
+"text": "fica",
+"start": 327.3,
+"end": 327.599
+},
+{
+"text": "triste",
+"start": 327.612,
+"end": 327.951
+},
+{
+"text": "às",
+"start": 327.964,
+"end": 328.107
+},
+{
+"text": "vezes",
+"start": 328.12,
+"end": 328.628
+},
+{
+"text": "E",
+"start": 328.904,
+"end": 328.995
+},
+{
+"text": "falar",
+"start": 329.008,
+"end": 329.385
+},
+{
+"text": "o",
+"start": 329.398,
+"end": 329.45
+},
+{
+"text": "que",
+"start": 329.463,
+"end": 329.555
+},
+{
+"text": "a",
+"start": 329.568,
+"end": 329.62
+},
+{
+"text": "gente",
+"start": 329.633,
+"end": 329.932
+},
+{
+"text": "sente",
+"start": 329.945,
+"end": 330.349
+},
+{
+"text": "deixa",
+"start": 330.362,
+"end": 330.7
+},
+{
+"text": "o",
+"start": 330.713,
+"end": 330.752
+},
+{
+"text": "coração",
+"start": 330.765,
+"end": 331.221
+},
+{
+"text": "mais",
+"start": 331.234,
+"end": 331.482
+},
+{
+"text": "leve",
+"start": 331.495,
+"end": 331.937
+}
+]
+},
+{
+"quem": "E",
+"texto": "Agora, vamos dançar a música dos sentimentos!",
+"de": 332.687,
+"ate": 335.485,
+"palavras": [
+{
+"text": "Agora",
+"start": 332.737,
+"end": 333.182
+},
+{
+"text": "vamos",
+"start": 333.206,
+"end": 333.483
+},
+{
+"text": "dançar",
+"start": 333.495,
+"end": 333.843
+},
+{
+"text": "a",
+"start": 333.855,
+"end": 333.915
+},
+{
+"text": "música",
+"start": 333.927,
+"end": 334.36
+},
+{
+"text": "dos",
+"start": 334.372,
+"end": 334.504
+},
+{
+"text": "sentimentos",
+"start": 334.516,
+"end": 335.285
+}
+]
+}
+]
+},
+{
+"id": "musica_final",
+"de": 336.5054195011337,
+"ate": 407.48641723356,
+"musica": "final",
+"abre": 0.0,
+"periodo": 0.5,
+"fase": 0.28,
+"palavras": [
+{
+"text": "Ei",
+"start": 336.505,
+"end": 337.025,
+"nota": 60,
+"novaLinha": true
+},
+{
+"text": "turminha",
+"start": 337.385,
+"end": 338.065,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "Como",
+"start": 338.505,
+"end": 338.885,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "você",
+"start": 338.885,
+"end": 339.285,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "tá",
+"start": 343.605,
+"end": 343.905,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "Feliz",
+"start": 344.205,
+"end": 344.985,
+"nota": 60,
+"novaLinha": true
+},
+{
+"text": "feliz",
+"start": 345.105,
+"end": 345.825,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "Pula",
+"start": 346.185,
+"end": 346.825,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "pula",
+"start": 347.025,
+"end": 347.325,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "Iê",
+"start": 347.39,
+"end": 348.268,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "Triste",
+"start": 348.365,
+"end": 349.025,
+"nota": 60,
+"novaLinha": true
+},
+{
+"text": "triste",
+"start": 349.445,
+"end": 349.985,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "Buá",
+"start": 350.505,
+"end": 351.165,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "buá",
+"start": 352.456,
+"end": 352.756,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "Bravo",
+"start": 353.056,
+"end": 353.42,
+"nota": 60,
+"novaLinha": true
+},
+{
+"text": "bravo",
+"start": 353.461,
+"end": 353.825,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "Bate",
+"start": 353.865,
+"end": 354.285,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "o",
+"start": 354.285,
+"end": 354.465,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "pé",
+"start": 354.465,
+"end": 354.705,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "Tum",
+"start": 355.065,
+"end": 355.205,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "tum",
+"start": 355.545,
+"end": 355.745,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "Happy",
+"start": 356.465,
+"end": 356.805,
+"nota": 60,
+"novaLinha": true
+},
+{
+"text": "sad",
+"start": 357.005,
+"end": 357.491,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "friends",
+"start": 357.545,
+"end": 357.845,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "Abraço",
+"start": 358.265,
+"end": 358.885,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "vem",
+"start": 358.905,
+"end": 359.245,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "cá",
+"start": 359.245,
+"end": 359.685,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "Todo",
+"start": 360.325,
+"end": 360.745,
+"nota": 60,
+"novaLinha": true
+},
+{
+"text": "mundo",
+"start": 360.745,
+"end": 361.065,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "sente",
+"start": 361.065,
+"end": 361.545,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "todo",
+"start": 362.355,
+"end": 362.745,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "mundo",
+"start": 362.745,
+"end": 363.065,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "chora",
+"start": 363.065,
+"end": 363.845,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "Pode",
+"start": 363.985,
+"end": 364.785,
+"nota": 60,
+"novaLinha": true
+},
+{
+"text": "falar",
+"start": 364.785,
+"end": 365.325,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "a",
+"start": 365.325,
+"end": 365.945,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "gente",
+"start": 365.945,
+"end": 366.225,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "não",
+"start": 366.225,
+"end": 366.725,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "vai",
+"start": 366.725,
+"end": 367.025,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "embora",
+"start": 367.025,
+"end": 367.845,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "Conta",
+"start": 368.465,
+"end": 368.885,
+"nota": 60,
+"novaLinha": true
+},
+{
+"text": "pra",
+"start": 368.885,
+"end": 369.165,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "mim",
+"start": 369.165,
+"end": 369.485,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "o",
+"start": 369.485,
+"end": 370.165,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "que",
+"start": 370.165,
+"end": 370.425,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "você",
+"start": 370.425,
+"end": 370.805,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "tá",
+"start": 370.805,
+"end": 371.145,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "sentindo",
+"start": 371.145,
+"end": 372.145,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "Com",
+"start": 372.145,
+"end": 372.645,
+"nota": 60,
+"novaLinha": true
+},
+{
+"text": "um",
+"start": 372.645,
+"end": 373.095,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "abraço",
+"start": 373.145,
+"end": 373.595,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "o",
+"start": 373.595,
+"end": 374.0,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "dia",
+"start": 374.045,
+"end": 374.385,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "fica",
+"start": 374.525,
+"end": 375.045,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "lindo",
+"start": 375.045,
+"end": 376.105,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "Feliz",
+"start": 376.505,
+"end": 377.025,
+"nota": 60,
+"novaLinha": true
+},
+{
+"text": "feliz",
+"start": 377.265,
+"end": 377.765,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "Pula",
+"start": 378.085,
+"end": 378.845,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "pula",
+"start": 379.045,
+"end": 379.365,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "Iê",
+"start": 379.383,
+"end": 380.195,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "Triste",
+"start": 380.285,
+"end": 381.005,
+"nota": 60,
+"novaLinha": true
+},
+{
+"text": "triste",
+"start": 381.485,
+"end": 381.945,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "Buá",
+"start": 382.245,
+"end": 383.205,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "buá",
+"start": 383.345,
+"end": 383.714,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "Happy",
+"start": 384.385,
+"end": 384.805,
+"nota": 60,
+"novaLinha": true
+},
+{
+"text": "sad",
+"start": 384.935,
+"end": 385.43,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "friends",
+"start": 385.485,
+"end": 385.845,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "Abraço",
+"start": 386.245,
+"end": 386.925,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "vem",
+"start": 386.985,
+"end": 387.285,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "cá",
+"start": 402.705,
+"end": 403.005,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "Abraço",
+"start": 403.305,
+"end": 404.705,
+"nota": 60,
+"novaLinha": true
+},
+{
+"text": "da",
+"start": 404.745,
+"end": 405.025,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "turma",
+"start": 405.025,
+"end": 405.986,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "Êêê",
+"start": 405.986,
+"end": 406.886,
+"nota": 60,
+"novaLinha": false
+}
+]
+},
+{
+"id": "tchau",
+"de": 407.78641723356,
+"ate": 424.2008163265305,
+"falas": [
+{
+"quem": "L",
+"texto": "Até logo, turminha! E você, como está se sentindo hoje?",
+"de": 408.486,
+"ate": 412.774,
+"palavras": [
+{
+"text": "Até",
+"start": 408.536,
+"end": 408.886
+},
+{
+"text": "logo",
+"start": 408.886,
+"end": 409.374
+},
+{
+"text": "turminha",
+"start": 409.561,
+"end": 410.174
+},
+{
+"text": "E",
+"start": 410.511,
+"end": 410.599
+},
+{
+"text": "você",
+"start": 410.599,
+"end": 411.036
+},
+{
+"text": "como",
+"start": 411.236,
+"end": 411.411
+},
+{
+"text": "está",
+"start": 411.411,
+"end": 411.649
+},
+{
+"text": "se",
+"start": 411.649,
+"end": 411.761
+},
+{
+"text": "sentindo",
+"start": 411.761,
+"end": 412.224
+},
+{
+"text": "hoje",
+"start": 412.224,
+"end": 412.574
+}
+]
+},
+{
+"quem": "E",
+"texto": "Feliz? Triste? Tudo bem sentir!",
+"de": 413.194,
+"ate": 416.002,
+"palavras": [
+{
+"text": "Feliz",
+"start": 413.244,
+"end": 413.797
+},
+{
+"text": "Triste",
+"start": 414.059,
+"end": 414.612
+},
+{
+"text": "Tudo",
+"start": 414.865,
+"end": 415.105
+},
+{
+"text": "bem",
+"start": 415.117,
+"end": 415.321
+},
+{
+"text": "sentir",
+"start": 415.333,
+"end": 415.802
+}
+]
+},
+{
+"quem": "M",
+"texto": "E se precisar, é só pedir um abraço!",
+"de": 416.422,
+"ate": 419.111,
+"palavras": [
+{
+"text": "E",
+"start": 416.472,
+"end": 416.582
+},
+{
+"text": "se",
+"start": 416.595,
+"end": 416.729
+},
+{
+"text": "precisar",
+"start": 416.742,
+"end": 417.305
+},
+{
+"text": "é",
+"start": 417.575,
+"end": 417.636
+},
+{
+"text": "só",
+"start": 417.649,
+"end": 417.857
+},
+{
+"text": "pedir",
+"start": 417.869,
+"end": 418.212
+},
+{
+"text": "um",
+"start": 418.225,
+"end": 418.347
+},
+{
+"text": "abraço",
+"start": 418.359,
+"end": 418.911
+}
+]
+},
+{
+"quem": "L",
+"texto": "Sad, sorry, happy! Até a próxima aventura!",
+"de": 419.531,
+"ate": 423.181,
+"palavras": [
+{
+"text": "Sad",
+"start": 419.581,
+"end": 419.968
+},
+{
+"text": "sorry",
+"start": 419.968,
+"end": 420.306
+},
+{
+"text": "happy",
+"start": 420.493,
+"end": 420.981
+},
+{
+"text": "Até",
+"start": 421.318,
+"end": 421.743
+},
+{
+"text": "a",
+"start": 421.743,
+"end": 421.793
+},
+{
+"text": "próxima",
+"start": 421.793,
+"end": 422.381
+},
+{
+"text": "aventura",
+"start": 422.381,
+"end": 422.981
+}
+]
+}
+]
+}
+]
+}

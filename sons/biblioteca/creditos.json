@@ -358,5 +358,32 @@
   "pagina": "https://freesound.org/people/Rogga55/sounds/667437",
   "fonte": "freesound",
   "duracao_s": 44.1
+ },
+ "bomba-combustivel-e5400281.mp3": {
+  "id": "e5400281-a96d-49d0-aa61-393ba065c176",
+  "titulo": "NZP BMW 1150GS Fuel pump.wav",
+  "autor": "Noizemaker",
+  "licenca": "cc0 1.0",
+  "pagina": "https://freesound.org/people/Noizemaker/sounds/23216",
+  "fonte": "freesound",
+  "duracao_s": 1.56
+ },
+ "blocos-caindo-da7667f9.mp3": {
+  "id": "da7667f9-f3ef-4ba6-b53c-5697767855ed",
+  "titulo": "Lego falling on wooden floor.wav",
+  "autor": "LiezelDippenaar",
+  "licenca": "cc0 1.0",
+  "pagina": "https://freesound.org/people/LiezelDippenaar/sounds/707543",
+  "fonte": "freesound",
+  "duracao_s": 4.38
+ },
+ "eba-a2211d5d.mp3": {
+  "id": "a2211d5d-4fb7-4691-a347-b142acc39680",
+  "titulo": "yay.mp3",
+  "autor": "Disarmenemyships",
+  "licenca": "cc0 1.0",
+  "pagina": "https://freesound.org/people/Disarmenemyships/sounds/563845",
+  "fonte": "freesound",
+  "duracao_s": 2.41
  }
 }
