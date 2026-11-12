@@ -6,6 +6,7 @@
     .\canal\fazer-video.ps1 lumi -Data 2026-11-12    episódio de um dia específico
     .\canal\fazer-video.ps1 lumi -SemShorts          só o episódio longo (sem os 4 Shorts)
     .\canal\fazer-video.ps1 akylla -Data 2026-11-13 -Hora 18     vídeo para um horário de postagem
+    .\canal\fazer-video.ps1 akylla -Slug airbag -Data 2026-11-12 -Hora 18   produz um tema escolhido (ou termina um interrompido)
     .\canal\fazer-video.ps1 akylla -Txt turbo        só escreve o .txt de postagem de um vídeo já renderizado
     .\canal\fazer-video.ps1 akylla -SoDecidir        só mostra o que seria feito, sem gastar limite
 
@@ -21,6 +22,7 @@ param(
   [int]$Hora = 9,
   [int]$Ep = 0,
   [string]$Txt = '',
+  [string]$Slug = '',
   [switch]$SemShorts,
   [switch]$SoDecidir
 )
@@ -94,8 +96,14 @@ Se o MP4 não existir, termine a produção desse tema seguindo canal/PROCESSO.m
 a partir de canal/), sem publicar, e registre no painel com etapa "revisao". Faça commit e push no repositório canal.
 "@
   } else {
-    $prox = node canal\scripts\fila.mjs proximo | ConvertFrom-Json
-    $tema = $prox.tema
+    if ($Slug) {
+      $lista = Get-Content canal\temas\temas.json -Raw -Encoding UTF8 | ConvertFrom-Json
+      $tema = $lista | Where-Object { $_.slug -eq $Slug } | Select-Object -First 1
+      if (-not $tema) { throw "Tema não encontrado na fila: $Slug" }
+    } else {
+      $prox = node canal\scripts\fila.mjs proximo | ConvertFrom-Json
+      $tema = $prox.tema
+    }
     $decisao = "Akylla Studio: $($tema.slug) - $($tema.titulo) ($($tema.categoria)), para $quando"
     $pedido = @"
 Use a skill canal-por-dentro. Antes de tudo rode, a partir de canal/: node scripts/politicas.mjs
@@ -103,6 +111,7 @@ e siga as políticas à risca (nicho, visual 3D completo, tela limpa, som). Prod
 $($tema.titulo). Ângulo: $($tema.angulo). Siga canal/PROCESSO.md até o render e a conferência (folha de quadros, duração, -14 LUFS).
 NÃO publique nem agende: deixe o MP4 em canal/renders/, registre no painel (node painel/registrar.mjs) com etapa "revisao",
 título e descrição prontos, e marque o tema como "produzindo" na fila logo no começo.
+Se canal/videos/$($tema.slug) já existir (produção interrompida), continue de onde parou. O vídeo só está pronto quando canal/renders/$($tema.slug).mp4 existir e for conferido.
 $($modeloTxt -replace 'SLUG', $tema.slug)
 Faça commit e push no repositório canal. No fim, escreva um resumo curto do que foi feito e do que ficou pendente.
 "@

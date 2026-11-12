@@ -33,7 +33,7 @@ function Pronto($job) {
   if ($job.txt) { return Test-Path "canal\renders\$($job.txt).txt" }
   $marca = '{0} às {1:D2}h' -f $job.data.ToString('dd/MM/yyyy'), $job.hora
   foreach ($f in Get-ChildItem canal\renders -Filter *.txt -ErrorAction SilentlyContinue) {
-    if ((Get-Content $f.FullName -Raw -Encoding UTF8) -match [regex]::Escape($marca)) { return $true }
+    if ((Get-Content $f.FullName -Raw -Encoding UTF8) -match [regex]::Escape($marca) -and (Test-Path ($f.FullName -replace '\.txt$', '.mp4'))) { return $true }
   }
   return $false
 }
