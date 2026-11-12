@@ -277,5 +277,86 @@
   "pagina": "https://freesound.org/people/corkob/sounds/392670",
   "fonte": "freesound",
   "duracao_s": 59.2
+ },
+ "panela-chiando-00e50f85.mp3": {
+  "id": "00e50f85-61ed-4596-aa63-0a8fd967eb23",
+  "titulo": "PRESSURE COOKER",
+  "autor": "SamuelGremaud",
+  "licenca": "cc0 1.0",
+  "pagina": "https://freesound.org/people/SamuelGremaud/sounds/462922",
+  "fonte": "freesound",
+  "duracao_s": 46.29
+ },
+ "panela-soltando-f0abf392.mp3": {
+  "id": "f0abf392-e815-4077-87c4-e8396c83ad03",
+  "titulo": "pressure cooker losing pressure.wav",
+  "autor": "hatchetgirl",
+  "licenca": "cc0 1.0",
+  "pagina": "https://freesound.org/people/hatchetgirl/sounds/185144",
+  "fonte": "freesound",
+  "duracao_s": 15.0
+ },
+ "panela-bolhas-d815f669.mp3": {
+  "id": "d815f669-fa3f-494f-825e-3845df182ae0",
+  "titulo": "PressureCooker_Bubbles.wav",
+  "autor": "eduardogon",
+  "licenca": "cc0 1.0",
+  "pagina": "https://freesound.org/people/eduardogon/sounds/383369",
+  "fonte": "freesound",
+  "duracao_s": 36.35
+ },
+ "fogao-gas-65d76f16.mp3": {
+  "id": "65d76f16-b1ab-4439-9ae5-9bc829ce0561",
+  "titulo": "Close Up Turning On Gas Stove Top Then Turning Off.mp3",
+  "autor": "shelbyshark",
+  "licenca": "cc0 1.0",
+  "pagina": "https://freesound.org/people/shelbyshark/sounds/513888",
+  "fonte": "freesound",
+  "duracao_s": 7.18
+ },
+ "pneu-chiando-de4f3e1c.mp3": {
+  "id": "de4f3e1c-f464-45fd-b741-7566c497646f",
+  "titulo": "Chrysler LHS tire squeal 02 (04-25-2009).wav",
+  "autor": "audible-edge",
+  "licenca": "cc0 1.0",
+  "pagina": "https://freesound.org/people/audible-edge/sounds/71737",
+  "fonte": "freesound",
+  "duracao_s": 11.14
+ },
+ "solenoide-5e58efbf.mp3": {
+  "id": "5e58efbf-eee1-4439-8c14-71ead2cedfd0",
+  "titulo": "12 Volt Solenoid Clicks",
+  "autor": "shdwtek",
+  "licenca": "cc0 1.0",
+  "pagina": "https://freesound.org/people/shdwtek/sounds/679204",
+  "fonte": "freesound",
+  "duracao_s": 5.35
+ },
+ "rele-2830a92e.mp3": {
+  "id": "2830a92e-6db8-4e76-9a31-c02c33cfce1a",
+  "titulo": "A relay switch being activated.",
+  "autor": "bassmosphere",
+  "licenca": "cc0 1.0",
+  "pagina": "https://freesound.org/people/bassmosphere/sounds/384698",
+  "fonte": "freesound",
+  "duracao_s": 0.19
+ },
+ "cascalho-9de64e12.mp3": {
+  "id": "9de64e12-6f69-40ae-bbcc-4a3c94d1e073",
+  "titulo": "gravel crunch - walk on gravel.wav",
+  "autor": "Widds",
+  "licenca": "cc0 1.0",
+  "pagina": "https://freesound.org/people/Widds/sounds/330521",
+  "fonte": "freesound",
+  "duracao_s": 10.11
+ },
+ "bomba-ar-893e7f96.mp3": {
+  "id": "893e7f96-5eb0-4bc0-b2fc-5cfa8486dbc2",
+  "titulo": "Broken air pump.m4a",
+  "autor": "Rogga55",
+  "licenca": "cc0 1.0",
+  "pagina": "https://freesound.org/people/Rogga55/sounds/667437",
+  "fonte": "freesound",
+  "duracao_s": 44.1
  }
 }

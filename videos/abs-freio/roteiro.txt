@@ -1,0 +1,20 @@
+Pisou fundo e o pedal do freio tremeu? É o ABS soltando a roda até quinze vezes por segundo
+Sem ABS, numa freada forte, a roda pode travar
+O pneu para de girar e escorrega, e escorregando ele segura menos
+Pior: roda travada não obedece o volante, o carro segue reto
+O ABS começa em cada roda, com um anel dentado que gira junto com ela
+Na frente dele, um sensor magnético: cada dente que passa vira um pulso elétrico
+Contando os pulsos, a central sabe a velocidade de cada roda, o tempo todo
+Roda perdendo velocidade rápido demais é sinal de que vai travar
+Aí entra a unidade hidráulica: um bloco de alumínio cheio de válvulas
+Cada roda tem duas: uma deixa o fluido entrar, a outra deixa sair
+Primeiro, a central fecha a entrada, e a pressão na roda fica parada
+Se ela ainda quer travar, a central abre a saída, e o freio alivia
+Uma bombinha devolve esse fluido, e é isso que você sente tremendo no pedal
+A roda volta a girar, a central aperta de novo, e o ciclo recomeça
+Segura, alivia, aperta, várias vezes por segundo, em cada roda separada
+Assim o pneu fica no limite: quase travando, mas girando
+Na terra solta ou no cascalho, a freada pode até ficar mais longa
+O grande ganho é outro: você freia com tudo e ainda consegue desviar
+Então, se o pedal tremer, mantenha o pé firme
+É o ABS soltando a roda até quinze vezes por segundo
