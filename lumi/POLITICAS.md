@@ -27,6 +27,7 @@ Detalhes técnicos: `lumi/PROCESSO.md`. Estratégia: `lumi/ESTRATEGIA-2.md` (apr
   o trio, palmas e onomatopeias, refrão de 4 versos com gesto para imitar.
 - Letra e melodia sempre originais; referência só para medir números. Não afinar voz falada.
 - Vinheta de abertura fixa (marca do canal).
+- A música termina junto com o canto: o fim de cada música é cortado no começo do silêncio (o ACE-Step deixa 7 a 10 s mudos no fim); a turma nunca fica dançando sem som. O corte é automático em audio/gerar.py (crítica de 12/11/2026) (12/11/2026)
 
 ## 4. Formato
 - 1 episódio longo por dia (6 a 8 min, 16:9) + 4 Shorts (9:16, 30 a 50 s) do mesmo episódio:
@@ -59,3 +60,4 @@ Detalhes técnicos: `lumi/PROCESSO.md`. Estratégia: `lumi/ESTRATEGIA-2.md` (apr
 - 09/11/2026: O EP 08 'Arruma, Arruma!' é o modelo aprovado do formato novo: copiar src/ep8 e audio/ep8 para o próximo episódio; alongar a história para 6 a 8 min e cada Short para 30 a 50 s; o 1º quadro do Short do refrão começa perto da turma → seção 4
 - 09/11/2026: Antes de publicar, configurar tudo no YouTube Studio: título, descrição com capítulos, capa, conteúdo para crianças, uso de IA sim, idioma Português (Brasil), categoria Filme e animação, conceitos automáticos desligados, remix só do áudio; episódio no horário e os 4 Shorts espalhados no mesmo dia; esperar a verificação do YouTube (programar 30 min à frente em vez de publicar na hora) → seção 7
 - 09/11/2026: No YouTube Studio, a hora do agendamento às vezes não pega na primeira tentativa: conferir o valor do campo de hora antes de clicar em Programar e, no fim, abrir cada vídeo e conferir a hora salva → seção 7
+- 12/11/2026: A música termina junto com o canto: o fim de cada música é cortado no começo do silêncio (o ACE-Step deixa 7 a 10 s mudos no fim); a turma nunca fica dançando sem som. O corte é automático em audio/gerar.py (crítica de 12/11/2026) → seção 3

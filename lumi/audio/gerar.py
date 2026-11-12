@@ -149,6 +149,20 @@ def musica_ace(nome, total):
         with wave.open(str(w)) as f:
             x = np.frombuffer(f.readframes(f.getnframes()), np.int16).astype(float) / 32767
     info = json.loads((AQUI / "ace" / f"{base}.json").read_text(encoding="utf-8"))
+    # O ACE-Step deixa 7 a 10 s de silêncio no fim da faixa: a turma ficava dançando sem som (crítica de 12/11/2026).
+    # Corta a música no começo do primeiro silêncio longo depois da última palavra cantada.
+    win = int(0.05 * SR)
+    rms = np.sqrt(np.convolve(x ** 2, np.ones(win) / win, mode="same") + 1e-12)
+    pico = rms.max()
+    ultima = int(max(p["end"] for p in info["palavras"]) * SR)
+    calado = rms < pico * 0.03  # cerca de -30 dB abaixo do pico
+    seguido = int(1.5 * SR)
+    i = ultima
+    while i < len(x) - seguido:
+        if calado[i] and calado[i:i + seguido].all():
+            total = min(total, i / SR + 0.4)
+            break
+        i += win
     n = int(total * SR)
     x = np.pad(x, (0, max(0, n - len(x))))[:n]
     x = x / (np.abs(x).max() + 1e-9) * 0.8 # as músicas têm volumes diferentes
