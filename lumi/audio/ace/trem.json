@@ -1,0 +1,1167 @@
+{
+"palavras": [
+{
+"text": "Piuí",
+"start": 0.98,
+"end": 6.5,
+"nota": 60,
+"ouvida": true,
+"linha": 0
+},
+{
+"text": "Lá",
+"start": 6.52,
+"end": 7.04,
+"nota": 60,
+"ouvida": true,
+"linha": 0
+},
+{
+"text": "vem",
+"start": 7.04,
+"end": 7.46,
+"nota": 60,
+"ouvida": true,
+"linha": 0
+},
+{
+"text": "o",
+"start": 7.46,
+"end": 7.66,
+"nota": 60,
+"ouvida": true,
+"linha": 0
+},
+{
+"text": "trem",
+"start": 7.66,
+"end": 8.14,
+"nota": 60,
+"ouvida": true,
+"linha": 0
+},
+{
+"text": "Piuí",
+"start": 9.0,
+"end": 9.9,
+"nota": 60,
+"ouvida": true,
+"linha": 1
+},
+{
+"text": "piuí",
+"start": 10.1,
+"end": 10.6,
+"nota": 60,
+"ouvida": true,
+"linha": 1
+},
+{
+"text": "o",
+"start": 10.8,
+"end": 10.9,
+"nota": 60,
+"ouvida": true,
+"linha": 1
+},
+{
+"text": "trem",
+"start": 10.9,
+"end": 11.22,
+"nota": 60,
+"ouvida": true,
+"linha": 1
+},
+{
+"text": "das",
+"start": 11.22,
+"end": 11.56,
+"nota": 60,
+"ouvida": true,
+"linha": 1
+},
+{
+"text": "cores",
+"start": 11.56,
+"end": 12.08,
+"nota": 60,
+"ouvida": true,
+"linha": 1
+},
+{
+"text": "Cada",
+"start": 13.54,
+"end": 14.56,
+"nota": 60,
+"ouvida": true,
+"linha": 2
+},
+{
+"text": "vagão",
+"start": 14.56,
+"end": 15.58,
+"nota": 60,
+"ouvida": true,
+"linha": 2
+},
+{
+"text": "tem",
+"start": 15.58,
+"end": 16.26,
+"nota": 60,
+"ouvida": true,
+"linha": 2
+},
+{
+"text": "uma",
+"start": 16.26,
+"end": 16.7,
+"nota": 60,
+"ouvida": true,
+"linha": 2
+},
+{
+"text": "cor",
+"start": 16.7,
+"end": 17.3,
+"nota": 60,
+"ouvida": true,
+"linha": 2
+},
+{
+"text": "Vermelho",
+"start": 18.0,
+"end": 18.66,
+"nota": 60,
+"ouvida": true,
+"linha": 3
+},
+{
+"text": "azul",
+"start": 20.16,
+"end": 20.96,
+"nota": 60,
+"ouvida": true,
+"linha": 3
+},
+{
+"text": "e",
+"start": 20.96,
+"end": 21.62,
+"nota": 60,
+"ouvida": true,
+"linha": 3
+},
+{
+"text": "amarelo",
+"start": 21.62,
+"end": 23.16,
+"nota": 60,
+"ouvida": true,
+"linha": 3
+},
+{
+"text": "O",
+"start": 23.57,
+"end": 24.08,
+"nota": 60,
+"ouvida": true,
+"linha": 4
+},
+{
+"text": "trem",
+"start": 24.08,
+"end": 24.4,
+"nota": 60,
+"ouvida": true,
+"linha": 4
+},
+{
+"text": "das",
+"start": 24.4,
+"end": 24.8,
+"nota": 60,
+"ouvida": true,
+"linha": 4
+},
+{
+"text": "cores",
+"start": 24.8,
+"end": 25.94,
+"nota": 60,
+"ouvida": true,
+"linha": 4
+},
+{
+"text": "que",
+"start": 25.94,
+"end": 26.78,
+"nota": 60,
+"ouvida": true,
+"linha": 4
+},
+{
+"text": "amor",
+"start": 26.78,
+"end": 27.56,
+"nota": 60,
+"ouvida": true,
+"linha": 4
+},
+{
+"text": "O",
+"start": 30.0,
+"end": 30.74,
+"nota": 60,
+"ouvida": true,
+"linha": 5
+},
+{
+"text": "vagão",
+"start": 30.74,
+"end": 31.0,
+"nota": 60,
+"ouvida": true,
+"linha": 5
+},
+{
+"text": "vermelho",
+"start": 31.0,
+"end": 31.66,
+"nota": 60,
+"ouvida": true,
+"linha": 5
+},
+{
+"text": "leva",
+"start": 31.66,
+"end": 32.06,
+"nota": 60,
+"ouvida": true,
+"linha": 5
+},
+{
+"text": "maçã",
+"start": 32.4,
+"end": 32.96,
+"nota": 60,
+"ouvida": true,
+"linha": 5
+},
+{
+"text": "O",
+"start": 32.96,
+"end": 33.98,
+"nota": 60,
+"ouvida": true,
+"linha": 6
+},
+{
+"text": "vagão",
+"start": 33.98,
+"end": 34.32,
+"nota": 60,
+"ouvida": true,
+"linha": 6
+},
+{
+"text": "laranja",
+"start": 34.32,
+"end": 34.72,
+"nota": 60,
+"ouvida": true,
+"linha": 6
+},
+{
+"text": "leva",
+"start": 34.72,
+"end": 35.02,
+"nota": 60,
+"ouvida": true,
+"linha": 6
+},
+{
+"text": "o",
+"start": 35.02,
+"end": 35.2,
+"nota": 60,
+"ouvida": true,
+"linha": 6
+},
+{
+"text": "pão",
+"start": 35.2,
+"end": 35.58,
+"nota": 60,
+"ouvida": true,
+"linha": 6
+},
+{
+"text": "O",
+"start": 35.58,
+"end": 36.16,
+"nota": 60,
+"ouvida": true,
+"linha": 7
+},
+{
+"text": "amarelo",
+"start": 36.16,
+"end": 36.88,
+"nota": 60,
+"ouvida": true,
+"linha": 7
+},
+{
+"text": "leva",
+"start": 36.88,
+"end": 37.32,
+"nota": 60,
+"ouvida": true,
+"linha": 7
+},
+{
+"text": "banana",
+"start": 37.66,
+"end": 38.14,
+"nota": 60,
+"ouvida": true,
+"linha": 7
+},
+{
+"text": "Tchu",
+"start": 38.14,
+"end": 38.74,
+"nota": 60,
+"ouvida": true,
+"linha": 8
+},
+{
+"text": "tchu",
+"start": 38.78,
+"end": 39.08,
+"nota": 60,
+"ouvida": true,
+"linha": 8
+},
+{
+"text": "tchu",
+"start": 39.12,
+"end": 39.5,
+"nota": 60,
+"ouvida": true,
+"linha": 8
+},
+{
+"text": "lá",
+"start": 39.5,
+"end": 39.96,
+"nota": 60,
+"ouvida": true,
+"linha": 8
+},
+{
+"text": "vai",
+"start": 39.96,
+"end": 40.24,
+"nota": 60,
+"ouvida": true,
+"linha": 8
+},
+{
+"text": "o",
+"start": 42.08,
+"end": 42.26,
+"nota": 60,
+"ouvida": true,
+"linha": 8
+},
+{
+"text": "trem",
+"start": 42.26,
+"end": 42.58,
+"nota": 60,
+"ouvida": true,
+"linha": 8
+},
+{
+"text": "Piuí",
+"start": 43.4,
+"end": 43.92,
+"nota": 60,
+"ouvida": true,
+"linha": 9
+},
+{
+"text": "piuí",
+"start": 44.18,
+"end": 44.32,
+"nota": 60,
+"ouvida": true,
+"linha": 9
+},
+{
+"text": "o",
+"start": 44.32,
+"end": 44.9,
+"nota": 60,
+"ouvida": true,
+"linha": 9
+},
+{
+"text": "trem",
+"start": 44.9,
+"end": 45.24,
+"nota": 60,
+"ouvida": true,
+"linha": 9
+},
+{
+"text": "das",
+"start": 45.24,
+"end": 45.54,
+"nota": 60,
+"ouvida": true,
+"linha": 9
+},
+{
+"text": "cores",
+"start": 45.54,
+"end": 46.12,
+"nota": 60,
+"ouvida": true,
+"linha": 9
+},
+{
+"text": "Cada",
+"start": 48.58,
+"end": 49.14,
+"nota": 60,
+"ouvida": true,
+"linha": 10
+},
+{
+"text": "vagão",
+"start": 49.14,
+"end": 49.84,
+"nota": 60,
+"ouvida": true,
+"linha": 10
+},
+{
+"text": "tem",
+"start": 49.84,
+"end": 50.22,
+"nota": 60,
+"ouvida": true,
+"linha": 10
+},
+{
+"text": "uma",
+"start": 50.22,
+"end": 50.7,
+"nota": 60,
+"ouvida": true,
+"linha": 10
+},
+{
+"text": "cor",
+"start": 50.7,
+"end": 51.28,
+"nota": 60,
+"ouvida": true,
+"linha": 10
+},
+{
+"text": "Vermelho",
+"start": 51.28,
+"end": 52.0,
+"nota": 60,
+"ouvida": true,
+"linha": 11
+},
+{
+"text": "azul",
+"start": 52.12,
+"end": 52.44,
+"nota": 60,
+"ouvida": true,
+"linha": 11
+},
+{
+"text": "e",
+"start": 52.44,
+"end": 52.98,
+"nota": 60,
+"ouvida": true,
+"linha": 11
+},
+{
+"text": "amarelo",
+"start": 52.98,
+"end": 54.04,
+"nota": 60,
+"ouvida": true,
+"linha": 11
+},
+{
+"text": "O",
+"start": 54.04,
+"end": 54.28,
+"nota": 60,
+"ouvida": true,
+"linha": 12
+},
+{
+"text": "trem",
+"start": 54.28,
+"end": 54.44,
+"nota": 60,
+"ouvida": true,
+"linha": 12
+},
+{
+"text": "das",
+"start": 54.44,
+"end": 54.78,
+"nota": 60,
+"ouvida": true,
+"linha": 12
+},
+{
+"text": "cores",
+"start": 54.78,
+"end": 55.32,
+"nota": 60,
+"ouvida": true,
+"linha": 12
+},
+{
+"text": "que",
+"start": 55.32,
+"end": 55.76,
+"nota": 60,
+"ouvida": true,
+"linha": 12
+},
+{
+"text": "amor",
+"start": 58.5,
+"end": 59.06,
+"nota": 60,
+"ouvida": true,
+"linha": 12
+},
+{
+"text": "O",
+"start": 61.52,
+"end": 62.32,
+"nota": 60,
+"ouvida": true,
+"linha": 13
+},
+{
+"text": "vagão",
+"start": 62.32,
+"end": 62.66,
+"nota": 60,
+"ouvida": true,
+"linha": 13
+},
+{
+"text": "verde",
+"start": 62.66,
+"end": 63.16,
+"nota": 60,
+"ouvida": true,
+"linha": 13
+},
+{
+"text": "leva",
+"start": 63.16,
+"end": 63.54,
+"nota": 60,
+"ouvida": true,
+"linha": 13
+},
+{
+"text": "a",
+"start": 63.54,
+"end": 63.882,
+"nota": 60,
+"ouvida": false,
+"linha": 13
+},
+{
+"text": "alface",
+"start": 63.92,
+"end": 64.38,
+"nota": 60,
+"ouvida": true,
+"linha": 13
+},
+{
+"text": "O",
+"start": 64.38,
+"end": 65.18,
+"nota": 60,
+"ouvida": true,
+"linha": 14
+},
+{
+"text": "azul",
+"start": 65.18,
+"end": 65.56,
+"nota": 60,
+"ouvida": true,
+"linha": 14
+},
+{
+"text": "leva",
+"start": 65.56,
+"end": 66.1,
+"nota": 60,
+"ouvida": true,
+"linha": 14
+},
+{
+"text": "o",
+"start": 66.1,
+"end": 66.36,
+"nota": 60,
+"ouvida": true,
+"linha": 14
+},
+{
+"text": "peixinho",
+"start": 66.36,
+"end": 66.76,
+"nota": 60,
+"ouvida": true,
+"linha": 14
+},
+{
+"text": "O",
+"start": 67.18,
+"end": 67.76,
+"nota": 60,
+"ouvida": true,
+"linha": 15
+},
+{
+"text": "roxo",
+"start": 67.76,
+"end": 68.0,
+"nota": 60,
+"ouvida": true,
+"linha": 15
+},
+{
+"text": "leva",
+"start": 68.0,
+"end": 68.4,
+"nota": 60,
+"ouvida": true,
+"linha": 15
+},
+{
+"text": "uva",
+"start": 68.44,
+"end": 68.836,
+"nota": 60,
+"ouvida": false,
+"linha": 15
+},
+{
+"text": "doce",
+"start": 68.88,
+"end": 69.78,
+"nota": 60,
+"ouvida": true,
+"linha": 15
+},
+{
+"text": "Tchu",
+"start": 69.78,
+"end": 70.3,
+"nota": 60,
+"ouvida": true,
+"linha": 16
+},
+{
+"text": "tchu",
+"start": 70.4,
+"end": 70.72,
+"nota": 60,
+"ouvida": true,
+"linha": 16
+},
+{
+"text": "tchu",
+"start": 70.74,
+"end": 71.24,
+"nota": 60,
+"ouvida": true,
+"linha": 16
+},
+{
+"text": "no",
+"start": 71.48,
+"end": 71.58,
+"nota": 60,
+"ouvida": true,
+"linha": 16
+},
+{
+"text": "trilhinho",
+"start": 71.52,
+"end": 72.5,
+"nota": 60,
+"ouvida": true,
+"linha": 16
+},
+{
+"text": "Piuí",
+"start": 80.0,
+"end": 80.5,
+"nota": 60,
+"ouvida": true,
+"linha": 17
+},
+{
+"text": "piuí",
+"start": 80.92,
+"end": 81.04,
+"nota": 60,
+"ouvida": true,
+"linha": 17
+},
+{
+"text": "o",
+"start": 81.32,
+"end": 81.46,
+"nota": 60,
+"ouvida": true,
+"linha": 17
+},
+{
+"text": "trem",
+"start": 81.46,
+"end": 81.78,
+"nota": 60,
+"ouvida": true,
+"linha": 17
+},
+{
+"text": "das",
+"start": 81.78,
+"end": 82.1,
+"nota": 60,
+"ouvida": true,
+"linha": 17
+},
+{
+"text": "cores",
+"start": 82.1,
+"end": 82.64,
+"nota": 60,
+"ouvida": true,
+"linha": 17
+},
+{
+"text": "Cada",
+"start": 82.64,
+"end": 83.12,
+"nota": 60,
+"ouvida": true,
+"linha": 18
+},
+{
+"text": "vagão",
+"start": 83.12,
+"end": 83.76,
+"nota": 60,
+"ouvida": true,
+"linha": 18
+},
+{
+"text": "tem",
+"start": 83.76,
+"end": 84.12,
+"nota": 60,
+"ouvida": true,
+"linha": 18
+},
+{
+"text": "uma",
+"start": 84.12,
+"end": 84.68,
+"nota": 60,
+"ouvida": true,
+"linha": 18
+},
+{
+"text": "cor",
+"start": 84.68,
+"end": 85.1,
+"nota": 60,
+"ouvida": true,
+"linha": 18
+},
+{
+"text": "Vermelho",
+"start": 85.1,
+"end": 85.9,
+"nota": 60,
+"ouvida": true,
+"linha": 19
+},
+{
+"text": "azul",
+"start": 86.02,
+"end": 86.34,
+"nota": 60,
+"ouvida": true,
+"linha": 19
+},
+{
+"text": "e",
+"start": 86.34,
+"end": 86.9,
+"nota": 60,
+"ouvida": true,
+"linha": 19
+},
+{
+"text": "amarelo",
+"start": 86.9,
+"end": 87.96,
+"nota": 60,
+"ouvida": true,
+"linha": 19
+},
+{
+"text": "O",
+"start": 87.96,
+"end": 88.24,
+"nota": 60,
+"ouvida": true,
+"linha": 20
+},
+{
+"text": "trem",
+"start": 88.24,
+"end": 88.36,
+"nota": 60,
+"ouvida": true,
+"linha": 20
+},
+{
+"text": "das",
+"start": 88.36,
+"end": 88.76,
+"nota": 60,
+"ouvida": true,
+"linha": 20
+},
+{
+"text": "cores",
+"start": 88.76,
+"end": 89.16,
+"nota": 60,
+"ouvida": true,
+"linha": 20
+},
+{
+"text": "que",
+"start": 89.16,
+"end": 89.7,
+"nota": 60,
+"ouvida": true,
+"linha": 20
+},
+{
+"text": "amor",
+"start": 89.7,
+"end": 90.36,
+"nota": 60,
+"ouvida": true,
+"linha": 20
+},
+{
+"text": "Para",
+"start": 90.36,
+"end": 90.72,
+"nota": 60,
+"ouvida": true,
+"linha": 21
+},
+{
+"text": "na",
+"start": 90.72,
+"end": 90.94,
+"nota": 60,
+"ouvida": true,
+"linha": 21
+},
+{
+"text": "estação",
+"start": 90.94,
+"end": 91.68,
+"nota": 60,
+"ouvida": true,
+"linha": 21
+},
+{
+"text": "todo",
+"start": 91.68,
+"end": 91.96,
+"nota": 60,
+"ouvida": true,
+"linha": 21
+},
+{
+"text": "mundo",
+"start": 91.96,
+"end": 92.5,
+"nota": 60,
+"ouvida": true,
+"linha": 21
+},
+{
+"text": "sobe",
+"start": 92.5,
+"end": 93.32,
+"nota": 60,
+"ouvida": true,
+"linha": 21
+},
+{
+"text": "Piuí",
+"start": 97.62,
+"end": 98.7,
+"nota": 60,
+"ouvida": true,
+"linha": 22
+},
+{
+"text": "Piuí",
+"start": 98.7,
+"end": 99.24,
+"nota": 60,
+"ouvida": true,
+"linha": 22
+},
+{
+"text": "Piuí",
+"start": 100.34,
+"end": 101.06,
+"nota": 60,
+"ouvida": true,
+"linha": 23
+},
+{
+"text": "piuí",
+"start": 101.4,
+"end": 102.06,
+"nota": 60,
+"ouvida": true,
+"linha": 23
+},
+{
+"text": "o",
+"start": 102.48,
+"end": 102.58,
+"nota": 60,
+"ouvida": true,
+"linha": 23
+},
+{
+"text": "trem",
+"start": 102.54,
+"end": 102.86,
+"nota": 60,
+"ouvida": true,
+"linha": 23
+},
+{
+"text": "das",
+"start": 102.86,
+"end": 103.22,
+"nota": 60,
+"ouvida": true,
+"linha": 23
+},
+{
+"text": "cores",
+"start": 103.22,
+"end": 103.76,
+"nota": 60,
+"ouvida": true,
+"linha": 23
+},
+{
+"text": "Cada",
+"start": 104.98,
+"end": 105.52,
+"nota": 60,
+"ouvida": true,
+"linha": 24
+},
+{
+"text": "vagão",
+"start": 105.52,
+"end": 106.24,
+"nota": 60,
+"ouvida": true,
+"linha": 24
+},
+{
+"text": "tem",
+"start": 106.24,
+"end": 107.3,
+"nota": 60,
+"ouvida": true,
+"linha": 24
+},
+{
+"text": "uma",
+"start": 107.3,
+"end": 108.4,
+"nota": 60,
+"ouvida": true,
+"linha": 24
+},
+{
+"text": "cor",
+"start": 108.4,
+"end": 109.18,
+"nota": 60,
+"ouvida": true,
+"linha": 24
+},
+{
+"text": "Vermelho",
+"start": 110.66,
+"end": 111.7,
+"nota": 60,
+"ouvida": true,
+"linha": 25
+},
+{
+"text": "azul",
+"start": 112.06,
+"end": 112.32,
+"nota": 60,
+"ouvida": true,
+"linha": 25
+},
+{
+"text": "e",
+"start": 115.2,
+"end": 115.6,
+"nota": 60,
+"ouvida": true,
+"linha": 25
+},
+{
+"text": "amarelo",
+"start": 115.6,
+"end": 116.18,
+"nota": 60,
+"ouvida": true,
+"linha": 25
+},
+{
+"text": "O",
+"start": 116.78,
+"end": 118.02,
+"nota": 60,
+"ouvida": true,
+"linha": 26
+},
+{
+"text": "trem",
+"start": 118.02,
+"end": 118.36,
+"nota": 60,
+"ouvida": true,
+"linha": 26
+},
+{
+"text": "das",
+"start": 118.36,
+"end": 118.66,
+"nota": 60,
+"ouvida": true,
+"linha": 26
+},
+{
+"text": "cores",
+"start": 118.66,
+"end": 119.52,
+"nota": 60,
+"ouvida": true,
+"linha": 26
+},
+{
+"text": "que",
+"start": 119.52,
+"end": 121.1,
+"nota": 60,
+"ouvida": true,
+"linha": 26
+},
+{
+"text": "amor",
+"start": 121.1,
+"end": 121.62,
+"nota": 60,
+"ouvida": true,
+"linha": 26
+},
+{
+"text": "Tchau",
+"start": 123.28,
+"end": 124.32,
+"nota": 60,
+"ouvida": true,
+"linha": 27
+},
+{
+"text": "trem",
+"start": 124.84,
+"end": 125.3,
+"nota": 60,
+"ouvida": true,
+"linha": 27
+},
+{
+"text": "das",
+"start": 125.3,
+"end": 125.58,
+"nota": 60,
+"ouvida": true,
+"linha": 27
+},
+{
+"text": "cores",
+"start": 125.58,
+"end": 126.3,
+"nota": 60,
+"ouvida": true,
+"linha": 27
+},
+{
+"text": "Piuí",
+"start": 128.38,
+"end": 129.38,
+"nota": 60,
+"ouvida": true,
+"linha": 27
+}
+],
+"periodo": 0.6600000000000001,
+"fase": 0.48,
+"duracao": 150.0
+}

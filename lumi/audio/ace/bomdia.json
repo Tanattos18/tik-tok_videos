@@ -1,0 +1,1231 @@
+{
+"palavras": [
+{
+"text": "Bom",
+"start": 6.82,
+"end": 7.08,
+"nota": 60,
+"ouvida": true,
+"linha": 0
+},
+{
+"text": "dia",
+"start": 7.08,
+"end": 7.32,
+"nota": 60,
+"ouvida": true,
+"linha": 0
+},
+{
+"text": "bloquinho",
+"start": 7.54,
+"end": 8.16,
+"nota": 60,
+"ouvida": true,
+"linha": 0
+},
+{
+"text": "Acorda",
+"start": 9.02,
+"end": 10.28,
+"nota": 60,
+"ouvida": true,
+"linha": 0
+},
+{
+"text": "Bom",
+"start": 12.28,
+"end": 12.64,
+"nota": 60,
+"ouvida": true,
+"linha": 1
+},
+{
+"text": "dia",
+"start": 12.64,
+"end": 12.88,
+"nota": 60,
+"ouvida": true,
+"linha": 1
+},
+{
+"text": "bom",
+"start": 13.02,
+"end": 13.18,
+"nota": 60,
+"ouvida": true,
+"linha": 1
+},
+{
+"text": "dia",
+"start": 13.18,
+"end": 13.5,
+"nota": 60,
+"ouvida": true,
+"linha": 1
+},
+{
+"text": "o",
+"start": 13.76,
+"end": 13.88,
+"nota": 60,
+"ouvida": true,
+"linha": 1
+},
+{
+"text": "sol",
+"start": 13.88,
+"end": 14.08,
+"nota": 60,
+"ouvida": true,
+"linha": 1
+},
+{
+"text": "chegou",
+"start": 14.08,
+"end": 14.44,
+"nota": 60,
+"ouvida": true,
+"linha": 1
+},
+{
+"text": "Espreguiça",
+"start": 15.16,
+"end": 15.52,
+"nota": 60,
+"ouvida": true,
+"linha": 2
+},
+{
+"text": "o",
+"start": 15.52,
+"end": 15.844,
+"nota": 60,
+"ouvida": false,
+"linha": 2
+},
+{
+"text": "dia",
+"start": 15.88,
+"end": 16.16,
+"nota": 60,
+"ouvida": true,
+"linha": 2
+},
+{
+"text": "começou",
+"start": 16.16,
+"end": 17.04,
+"nota": 60,
+"ouvida": true,
+"linha": 2
+},
+{
+"text": "Escova",
+"start": 17.04,
+"end": 18.14,
+"nota": 60,
+"ouvida": true,
+"linha": 3
+},
+{
+"text": "o",
+"start": 19.36,
+"end": 19.6,
+"nota": 60,
+"ouvida": true,
+"linha": 3
+},
+{
+"text": "dente",
+"start": 23.32,
+"end": 23.86,
+"nota": 60,
+"ouvida": true,
+"linha": 3
+},
+{
+"text": "lava",
+"start": 24.36,
+"end": 24.64,
+"nota": 60,
+"ouvida": true,
+"linha": 3
+},
+{
+"text": "o",
+"start": 24.64,
+"end": 25.02,
+"nota": 60,
+"ouvida": true,
+"linha": 3
+},
+{
+"text": "rosto",
+"start": 25.02,
+"end": 25.3,
+"nota": 60,
+"ouvida": true,
+"linha": 3
+},
+{
+"text": "Bom",
+"start": 25.3,
+"end": 26.14,
+"nota": 60,
+"ouvida": true,
+"linha": 4
+},
+{
+"text": "dia",
+"start": 26.14,
+"end": 26.46,
+"nota": 60,
+"ouvida": true,
+"linha": 4
+},
+{
+"text": "bloquinho",
+"start": 26.74,
+"end": 27.1,
+"nota": 60,
+"ouvida": true,
+"linha": 4
+},
+{
+"text": "com",
+"start": 27.3,
+"end": 27.48,
+"nota": 60,
+"ouvida": true,
+"linha": 4
+},
+{
+"text": "gosto",
+"start": 27.48,
+"end": 27.92,
+"nota": 60,
+"ouvida": true,
+"linha": 4
+},
+{
+"text": "Abre",
+"start": 30.56,
+"end": 31.26,
+"nota": 60,
+"ouvida": true,
+"linha": 5
+},
+{
+"text": "o",
+"start": 31.26,
+"end": 31.46,
+"nota": 60,
+"ouvida": true,
+"linha": 5
+},
+{
+"text": "olho",
+"start": 31.46,
+"end": 31.76,
+"nota": 60,
+"ouvida": true,
+"linha": 5
+},
+{
+"text": "abre",
+"start": 34.76,
+"end": 34.92,
+"nota": 60,
+"ouvida": true,
+"linha": 5
+},
+{
+"text": "a",
+"start": 34.92,
+"end": 35.16,
+"nota": 60,
+"ouvida": true,
+"linha": 5
+},
+{
+"text": "janela",
+"start": 35.16,
+"end": 35.76,
+"nota": 60,
+"ouvida": true,
+"linha": 5
+},
+{
+"text": "O",
+"start": 35.76,
+"end": 36.06,
+"nota": 60,
+"ouvida": true,
+"linha": 6
+},
+{
+"text": "sol",
+"start": 36.06,
+"end": 36.26,
+"nota": 60,
+"ouvida": true,
+"linha": 6
+},
+{
+"text": "amarelo",
+"start": 36.26,
+"end": 37.04,
+"nota": 60,
+"ouvida": true,
+"linha": 6
+},
+{
+"text": "que",
+"start": 37.06,
+"end": 37.24,
+"nota": 60,
+"ouvida": true,
+"linha": 6
+},
+{
+"text": "coisa",
+"start": 37.24,
+"end": 37.78,
+"nota": 60,
+"ouvida": true,
+"linha": 6
+},
+{
+"text": "bela",
+"start": 37.78,
+"end": 38.42,
+"nota": 60,
+"ouvida": true,
+"linha": 6
+},
+{
+"text": "Estica",
+"start": 38.42,
+"end": 39.28,
+"nota": 60,
+"ouvida": true,
+"linha": 7
+},
+{
+"text": "o",
+"start": 39.28,
+"end": 39.4,
+"nota": 60,
+"ouvida": true,
+"linha": 7
+},
+{
+"text": "braço",
+"start": 39.4,
+"end": 39.84,
+"nota": 60,
+"ouvida": true,
+"linha": 7
+},
+{
+"text": "lá",
+"start": 39.84,
+"end": 40.22,
+"nota": 60,
+"ouvida": true,
+"linha": 7
+},
+{
+"text": "pra",
+"start": 40.22,
+"end": 40.4,
+"nota": 60,
+"ouvida": true,
+"linha": 7
+},
+{
+"text": "cima",
+"start": 40.4,
+"end": 40.98,
+"nota": 60,
+"ouvida": true,
+"linha": 7
+},
+{
+"text": "E",
+"start": 40.98,
+"end": 41.62,
+"nota": 60,
+"ouvida": true,
+"linha": 8
+},
+{
+"text": "dá",
+"start": 41.62,
+"end": 41.88,
+"nota": 60,
+"ouvida": true,
+"linha": 8
+},
+{
+"text": "um",
+"start": 41.88,
+"end": 42.02,
+"nota": 60,
+"ouvida": true,
+"linha": 8
+},
+{
+"text": "pulinho",
+"start": 42.02,
+"end": 42.64,
+"nota": 60,
+"ouvida": true,
+"linha": 8
+},
+{
+"text": "menina",
+"start": 42.98,
+"end": 43.5,
+"nota": 60,
+"ouvida": true,
+"linha": 8
+},
+{
+"text": "Bom",
+"start": 43.5,
+"end": 43.76,
+"nota": 60,
+"ouvida": true,
+"linha": 9
+},
+{
+"text": "dia",
+"start": 43.76,
+"end": 43.92,
+"nota": 60,
+"ouvida": true,
+"linha": 9
+},
+{
+"text": "bom",
+"start": 44.08,
+"end": 44.26,
+"nota": 60,
+"ouvida": true,
+"linha": 9
+},
+{
+"text": "dia",
+"start": 44.26,
+"end": 44.64,
+"nota": 60,
+"ouvida": true,
+"linha": 9
+},
+{
+"text": "o",
+"start": 45.02,
+"end": 45.2,
+"nota": 60,
+"ouvida": true,
+"linha": 9
+},
+{
+"text": "sol",
+"start": 45.2,
+"end": 45.44,
+"nota": 60,
+"ouvida": true,
+"linha": 9
+},
+{
+"text": "chegou",
+"start": 45.44,
+"end": 45.86,
+"nota": 60,
+"ouvida": true,
+"linha": 9
+},
+{
+"text": "Espreguiça",
+"start": 45.86,
+"end": 46.56,
+"nota": 60,
+"ouvida": true,
+"linha": 10
+},
+{
+"text": "o",
+"start": 46.56,
+"end": 47.19,
+"nota": 60,
+"ouvida": false,
+"linha": 10
+},
+{
+"text": "dia",
+"start": 47.26,
+"end": 47.74,
+"nota": 60,
+"ouvida": true,
+"linha": 10
+},
+{
+"text": "começou",
+"start": 47.74,
+"end": 48.09,
+"nota": 60,
+"ouvida": true,
+"linha": 10
+},
+{
+"text": "Escova",
+"start": 48.66,
+"end": 49.36,
+"nota": 60,
+"ouvida": true,
+"linha": 11
+},
+{
+"text": "o",
+"start": 50.7,
+"end": 51.0,
+"nota": 60,
+"ouvida": true,
+"linha": 11
+},
+{
+"text": "dente",
+"start": 52.02,
+"end": 52.56,
+"nota": 60,
+"ouvida": true,
+"linha": 11
+},
+{
+"text": "lava",
+"start": 53.0,
+"end": 53.32,
+"nota": 60,
+"ouvida": true,
+"linha": 11
+},
+{
+"text": "o",
+"start": 53.32,
+"end": 53.68,
+"nota": 60,
+"ouvida": true,
+"linha": 11
+},
+{
+"text": "rosto",
+"start": 53.68,
+"end": 54.02,
+"nota": 60,
+"ouvida": true,
+"linha": 11
+},
+{
+"text": "Bom",
+"start": 64.18,
+"end": 64.78,
+"nota": 60,
+"ouvida": true,
+"linha": 12
+},
+{
+"text": "dia",
+"start": 64.78,
+"end": 64.88,
+"nota": 60,
+"ouvida": true,
+"linha": 12
+},
+{
+"text": "bloquinho",
+"start": 64.78,
+"end": 64.88,
+"nota": 60,
+"ouvida": true,
+"linha": 12
+},
+{
+"text": "com",
+"start": 64.78,
+"end": 64.88,
+"nota": 60,
+"ouvida": true,
+"linha": 12
+},
+{
+"text": "gosto",
+"start": 64.78,
+"end": 64.88,
+"nota": 60,
+"ouvida": true,
+"linha": 12
+},
+{
+"text": "Escova",
+"start": 64.78,
+"end": 65.0,
+"nota": 60,
+"ouvida": true,
+"linha": 13
+},
+{
+"text": "escova",
+"start": 65.0,
+"end": 65.52,
+"nota": 60,
+"ouvida": true,
+"linha": 13
+},
+{
+"text": "pra",
+"start": 65.52,
+"end": 65.7,
+"nota": 60,
+"ouvida": true,
+"linha": 13
+},
+{
+"text": "cima",
+"start": 65.7,
+"end": 66.1,
+"nota": 60,
+"ouvida": true,
+"linha": 13
+},
+{
+"text": "e",
+"start": 66.1,
+"end": 66.36,
+"nota": 60,
+"ouvida": true,
+"linha": 13
+},
+{
+"text": "pra",
+"start": 66.36,
+"end": 66.54,
+"nota": 60,
+"ouvida": true,
+"linha": 13
+},
+{
+"text": "baixo",
+"start": 66.54,
+"end": 67.06,
+"nota": 60,
+"ouvida": true,
+"linha": 13
+},
+{
+"text": "Sorriso",
+"start": 67.06,
+"end": 68.02,
+"nota": 60,
+"ouvida": true,
+"linha": 14
+},
+{
+"text": "branco",
+"start": 68.02,
+"end": 68.58,
+"nota": 60,
+"ouvida": true,
+"linha": 14
+},
+{
+"text": "eu",
+"start": 68.76,
+"end": 69.24,
+"nota": 60,
+"ouvida": true,
+"linha": 14
+},
+{
+"text": "acho",
+"start": 69.24,
+"end": 69.68,
+"nota": 60,
+"ouvida": true,
+"linha": 14
+},
+{
+"text": "Café",
+"start": 69.68,
+"end": 70.24,
+"nota": 60,
+"ouvida": true,
+"linha": 15
+},
+{
+"text": "com",
+"start": 70.24,
+"end": 70.52,
+"nota": 60,
+"ouvida": true,
+"linha": 15
+},
+{
+"text": "leite",
+"start": 70.52,
+"end": 70.98,
+"nota": 60,
+"ouvida": true,
+"linha": 15
+},
+{
+"text": "e",
+"start": 70.98,
+"end": 71.42,
+"nota": 60,
+"ouvida": true,
+"linha": 15
+},
+{
+"text": "pão",
+"start": 71.42,
+"end": 71.58,
+"nota": 60,
+"ouvida": true,
+"linha": 15
+},
+{
+"text": "quentinho",
+"start": 71.58,
+"end": 72.44,
+"nota": 60,
+"ouvida": true,
+"linha": 15
+},
+{
+"text": "Bom",
+"start": 74.82,
+"end": 75.44,
+"nota": 60,
+"ouvida": true,
+"linha": 16
+},
+{
+"text": "dia",
+"start": 75.44,
+"end": 75.94,
+"nota": 60,
+"ouvida": true,
+"linha": 16
+},
+{
+"text": "pro",
+"start": 76.22,
+"end": 76.32,
+"nota": 60,
+"ouvida": true,
+"linha": 16
+},
+{
+"text": "dia",
+"start": 76.26,
+"end": 76.58,
+"nota": 60,
+"ouvida": true,
+"linha": 16
+},
+{
+"text": "todinho",
+"start": 76.58,
+"end": 77.62,
+"nota": 60,
+"ouvida": true,
+"linha": 16
+},
+{
+"text": "Bom",
+"start": 79.54,
+"end": 80.26,
+"nota": 60,
+"ouvida": true,
+"linha": 17
+},
+{
+"text": "dia",
+"start": 80.26,
+"end": 80.52,
+"nota": 60,
+"ouvida": true,
+"linha": 17
+},
+{
+"text": "bom",
+"start": 80.7,
+"end": 80.84,
+"nota": 60,
+"ouvida": true,
+"linha": 17
+},
+{
+"text": "dia",
+"start": 80.84,
+"end": 81.16,
+"nota": 60,
+"ouvida": true,
+"linha": 17
+},
+{
+"text": "o",
+"start": 81.38,
+"end": 81.5,
+"nota": 60,
+"ouvida": true,
+"linha": 17
+},
+{
+"text": "sol",
+"start": 81.5,
+"end": 81.72,
+"nota": 60,
+"ouvida": true,
+"linha": 17
+},
+{
+"text": "chegou",
+"start": 81.72,
+"end": 82.44,
+"nota": 60,
+"ouvida": true,
+"linha": 17
+},
+{
+"text": "Espreguiça",
+"start": 82.44,
+"end": 83.13,
+"nota": 60,
+"ouvida": true,
+"linha": 18
+},
+{
+"text": "o",
+"start": 83.13,
+"end": 83.751,
+"nota": 60,
+"ouvida": false,
+"linha": 18
+},
+{
+"text": "dia",
+"start": 83.82,
+"end": 84.06,
+"nota": 60,
+"ouvida": true,
+"linha": 18
+},
+{
+"text": "começou",
+"start": 84.06,
+"end": 84.78,
+"nota": 60,
+"ouvida": true,
+"linha": 18
+},
+{
+"text": "Escova",
+"start": 84.78,
+"end": 85.48,
+"nota": 60,
+"ouvida": true,
+"linha": 19
+},
+{
+"text": "o",
+"start": 85.48,
+"end": 86.11,
+"nota": 60,
+"ouvida": false,
+"linha": 19
+},
+{
+"text": "dente",
+"start": 86.18,
+"end": 86.5,
+"nota": 60,
+"ouvida": true,
+"linha": 19
+},
+{
+"text": "lava",
+"start": 86.92,
+"end": 87.34,
+"nota": 60,
+"ouvida": true,
+"linha": 19
+},
+{
+"text": "o",
+"start": 87.34,
+"end": 87.7,
+"nota": 60,
+"ouvida": true,
+"linha": 19
+},
+{
+"text": "rosto",
+"start": 87.7,
+"end": 87.92,
+"nota": 60,
+"ouvida": true,
+"linha": 19
+},
+{
+"text": "Bom",
+"start": 89.64,
+"end": 90.06,
+"nota": 60,
+"ouvida": true,
+"linha": 20
+},
+{
+"text": "dia",
+"start": 90.06,
+"end": 90.62,
+"nota": 60,
+"ouvida": true,
+"linha": 20
+},
+{
+"text": "bloquinho",
+"start": 91.0,
+"end": 91.9,
+"nota": 60,
+"ouvida": true,
+"linha": 20
+},
+{
+"text": "com",
+"start": 92.54,
+"end": 92.68,
+"nota": 60,
+"ouvida": true,
+"linha": 20
+},
+{
+"text": "gosto",
+"start": 92.68,
+"end": 93.18,
+"nota": 60,
+"ouvida": true,
+"linha": 20
+},
+{
+"text": "Arruma",
+"start": 94.98,
+"end": 95.82,
+"nota": 60,
+"ouvida": true,
+"linha": 21
+},
+{
+"text": "a",
+"start": 95.82,
+"end": 96.16,
+"nota": 60,
+"ouvida": true,
+"linha": 21
+},
+{
+"text": "cama",
+"start": 96.16,
+"end": 96.52,
+"nota": 60,
+"ouvida": true,
+"linha": 21
+},
+{
+"text": "calça",
+"start": 97.1,
+"end": 97.5,
+"nota": 60,
+"ouvida": true,
+"linha": 21
+},
+{
+"text": "o",
+"start": 97.5,
+"end": 97.7,
+"nota": 60,
+"ouvida": true,
+"linha": 21
+},
+{
+"text": "sapato",
+"start": 97.7,
+"end": 98.12,
+"nota": 60,
+"ouvida": true,
+"linha": 21
+},
+{
+"text": "Pronto",
+"start": 98.262,
+"end": 98.464,
+"nota": 60,
+"ouvida": false,
+"linha": 22
+},
+{
+"text": "pro",
+"start": 98.487,
+"end": 98.689,
+"nota": 60,
+"ouvida": false,
+"linha": 22
+},
+{
+"text": "dia",
+"start": 98.711,
+"end": 98.914,
+"nota": 60,
+"ouvida": false,
+"linha": 22
+},
+{
+"text": "que",
+"start": 98.936,
+"end": 99.138,
+"nota": 60,
+"ouvida": false,
+"linha": 22
+},
+{
+"text": "barato",
+"start": 99.161,
+"end": 99.7,
+"nota": 60,
+"ouvida": false,
+"linha": 22
+},
+{
+"text": "Bom",
+"start": 99.76,
+"end": 100.6,
+"nota": 60,
+"ouvida": true,
+"linha": 23
+},
+{
+"text": "dia",
+"start": 100.6,
+"end": 101.14,
+"nota": 60,
+"ouvida": true,
+"linha": 23
+},
+{
+"text": "bom",
+"start": 101.38,
+"end": 101.56,
+"nota": 60,
+"ouvida": true,
+"linha": 23
+},
+{
+"text": "dia",
+"start": 101.56,
+"end": 102.02,
+"nota": 60,
+"ouvida": true,
+"linha": 23
+},
+{
+"text": "o",
+"start": 102.46,
+"end": 102.62,
+"nota": 60,
+"ouvida": true,
+"linha": 23
+},
+{
+"text": "sol",
+"start": 102.62,
+"end": 102.84,
+"nota": 60,
+"ouvida": true,
+"linha": 23
+},
+{
+"text": "chegou",
+"start": 102.84,
+"end": 103.48,
+"nota": 60,
+"ouvida": true,
+"linha": 23
+},
+{
+"text": "Espreguiça",
+"start": 104.791,
+"end": 105.691,
+"nota": 60,
+"ouvida": false,
+"linha": 24
+},
+{
+"text": "o",
+"start": 105.816,
+"end": 106.716,
+"nota": 60,
+"ouvida": false,
+"linha": 24
+},
+{
+"text": "dia",
+"start": 106.84,
+"end": 107.24,
+"nota": 60,
+"ouvida": true,
+"linha": 24
+},
+{
+"text": "começou",
+"start": 108.1,
+"end": 108.82,
+"nota": 60,
+"ouvida": true,
+"linha": 24
+},
+{
+"text": "Escova",
+"start": 110.48,
+"end": 111.01,
+"nota": 60,
+"ouvida": true,
+"linha": 25
+},
+{
+"text": "o",
+"start": 111.01,
+"end": 111.487,
+"nota": 60,
+"ouvida": false,
+"linha": 25
+},
+{
+"text": "dente",
+"start": 111.54,
+"end": 111.9,
+"nota": 60,
+"ouvida": true,
+"linha": 25
+},
+{
+"text": "lava",
+"start": 112.96,
+"end": 113.28,
+"nota": 60,
+"ouvida": true,
+"linha": 25
+},
+{
+"text": "o",
+"start": 113.28,
+"end": 113.76,
+"nota": 60,
+"ouvida": true,
+"linha": 25
+},
+{
+"text": "rosto",
+"start": 113.76,
+"end": 114.0,
+"nota": 60,
+"ouvida": true,
+"linha": 25
+},
+{
+"text": "Bom",
+"start": 115.5,
+"end": 116.16,
+"nota": 60,
+"ouvida": true,
+"linha": 26
+},
+{
+"text": "dia",
+"start": 116.16,
+"end": 116.6,
+"nota": 60,
+"ouvida": true,
+"linha": 26
+},
+{
+"text": "bloquinho",
+"start": 116.88,
+"end": 117.9,
+"nota": 60,
+"ouvida": true,
+"linha": 26
+},
+{
+"text": "com",
+"start": 118.18,
+"end": 118.76,
+"nota": 60,
+"ouvida": true,
+"linha": 26
+},
+{
+"text": "gosto",
+"start": 118.76,
+"end": 119.18,
+"nota": 60,
+"ouvida": true,
+"linha": 26
+},
+{
+"text": "Bom",
+"start": 121.36,
+"end": 122.68,
+"nota": 60,
+"ouvida": true,
+"linha": 27
+},
+{
+"text": "dia",
+"start": 122.68,
+"end": 123.16,
+"nota": 60,
+"ouvida": true,
+"linha": 27
+},
+{
+"text": "turma",
+"start": 123.46,
+"end": 124.2,
+"nota": 60,
+"ouvida": true,
+"linha": 27
+},
+{
+"text": "Vamos",
+"start": 125.06,
+"end": 125.82,
+"nota": 60,
+"ouvida": true,
+"linha": 27
+},
+{
+"text": "brincar",
+"start": 125.82,
+"end": 126.8,
+"nota": 60,
+"ouvida": true,
+"linha": 27
+}
+],
+"periodo": 0.6600000000000001,
+"fase": 0.14,
+"duracao": 150.0
+}

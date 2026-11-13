@@ -1,0 +1,18 @@
+Até cinquenta vezes por segundo: é quantas vezes este bico borrifa combustível dentro do motor
+Ele é o bico injetor, e quem manda nele é a central, um pequeno computador
+O combustível sai do tanque empurrado por uma bomba elétrica
+Ele chega numa galeria, a flauta, e fica esperando com pressão na porta de cada bico
+Dentro do bico tem uma bobina e uma agulha, presa por uma mola
+A central manda um pulso elétrico, a bobina vira ímã e puxa a agulha
+A agulha sobe só um fio, perto de um décimo de milímetro
+Os furinhos da ponta quebram o jato numa névoa de gotas minúsculas
+A névoa vai bem na frente da válvula de admissão e entra no cilindro junto com o ar
+O segredo é o tempo: quanto mais o bico fica aberto, mais combustível entra
+Em marcha lenta, uns três milésimos de segundo; pisando fundo, bem mais
+Para decidir esse tempo, a central lê sensores: o ar que entra, a rotação, a temperatura e o pedal
+A meta é a mistura certa: com gasolina pura, quase quinze partes de ar para uma de combustível
+Depois da queima, a sonda lambda, no escapamento, confere se sobrou oxigênio
+Sobrou muito? A mistura está pobre, e a central deixa o bico aberto um pouco mais
+Faltou? Está rica, e ela fecha o bico mais cedo
+É essa sonda que ajuda o carro flex a perceber se você pôs etanol ou gasolina
+E a conta é refeita o tempo todo, para este bico borrifar na medida certa até cinquenta vezes por segundo

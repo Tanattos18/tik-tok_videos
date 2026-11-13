@@ -1,0 +1,5 @@
+Gancho: número grande (5 500 W) no 1º segundo; loop no final com o "só quando passa" do ângulo.
+Cenas: 1) banheiro com chuveiro e água caindo; 2) corte do tubo com a resistência e o fluxo; 3) chave seletora e as duas resistências; 4) resistência ligada sem água, vermelha e queimada; volta ao banheiro.
+Etiquetas: resistência blindada / tubo protetor / chave seletora / inverno / verão / disjuntor próprio.
+Números na tela: 5500 watts (inverno) → 2750 watts (verão).
+Fatos conferidos (padrão ABNT dos chuveiros vendidos no Brasil): potência comum de inverno 5500 W (2 750 W no verão, metade); fio dedicado grosso e disjuntor próprio; resistência blindada de níquel-cromo dentro de tubo metálico (água não toca o fio); queimar em segundos sem água correndo.

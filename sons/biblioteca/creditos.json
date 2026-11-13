@@ -385,5 +385,59 @@
   "pagina": "https://freesound.org/people/Disarmenemyships/sounds/563845",
   "fonte": "freesound",
   "duracao_s": 2.41
+ },
+ "ondas-42a94c71.mp3": {
+  "id": "42a94c71-dbc6-4b82-97ed-9356b0956a0a",
+  "titulo": "Ocean Noise - Surf",
+  "autor": "amholma",
+  "licenca": "cc0 1.0",
+  "pagina": "https://freesound.org/people/amholma/sounds/372181",
+  "fonte": "freesound",
+  "duracao_s": 34.99
+ },
+ "fogueira-dfdd1294.mp3": {
+  "id": "dfdd1294-fca2-42d0-902d-c048ef774283",
+  "titulo": "Bonfire",
+  "autor": "forfie",
+  "licenca": "cc0 1.0",
+  "pagina": "https://freesound.org/people/forfie/sounds/364992",
+  "fonte": "freesound",
+  "duracao_s": 35.81
+ },
+ "gaivotas-cdb7c546.mp3": {
+  "id": "cdb7c546-3a9a-4c54-9af8-b569e0d46d44",
+  "titulo": "seagull 2.wav",
+  "autor": "Snapper4298",
+  "licenca": "cc0 1.0",
+  "pagina": "https://freesound.org/people/Snapper4298/sounds/166707",
+  "fonte": "freesound",
+  "duracao_s": 6.2
+ },
+ "passos-areia-10cdea87.mp3": {
+  "id": "10cdea87-8840-421b-b709-4595c57fd991",
+  "titulo": "woodstairwalking.wav",
+  "autor": "j1987",
+  "licenca": "cc0 1.0",
+  "pagina": "https://freesound.org/people/j1987/sounds/106135",
+  "fonte": "freesound",
+  "duracao_s": 9.2
+ },
+ "radio-chiado-9882c390.mp3": {
+  "id": "9882c390-e68f-4f43-b9fc-31c39b1ea292",
+  "titulo": "FM Radio Static",
+  "autor": "caculo",
+  "licenca": "cc0 1.0",
+  "pagina": "https://freesound.org/people/caculo/sounds/347039",
+  "fonte": "freesound",
+  "duracao_s": 6.75
+ },
+ "splash-bce7f4bc.mp3": {
+  "id": "bce7f4bc-2142-4f1c-85dd-beab79afe326",
+  "titulo": "Water splash 5.wav",
+  "autor": "deleted_user_2104797",
+  "licenca": "cc0 1.0",
+  "pagina": "https://freesound.org/people/deleted_user_2104797/sounds/164596",
+  "fonte": "freesound",
+  "duracao_s": 2.32
  }
 }
