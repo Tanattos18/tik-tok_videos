@@ -1,6 +1,6 @@
 #!/bin/bash
 # Uso: bash folha.sh NOME segundo1 segundo2 ...  -> scratchpad/lumi/NOME.png (folha de contato)
-S="C:/Users/jsantana/AppData/Local/Temp/claude/48c504ff37bcabcd/5677c89b-4a23-47ad-887c-4d8181a91888/scratchpad/lumi"
+S="$LOCALAPPDATA/Temp/lumi"  # 13/11/2026: o scratchpad antigo (jsantana) não existe nesta máquina
 n=$1; shift; rm -rf "$S/$n"; mkdir -p "$S/$n"
 [ -d "$S/bundle" ] && [ -z "$REBUILD" ] || npx remotion bundle src/index.ts --out-dir="$S/bundle" --public-dir=public --log=error >/dev/null 2>&1
 i=0

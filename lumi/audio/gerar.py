@@ -56,7 +56,18 @@ async def tts(texto, voz, vel):
     chave, pcm_f = CACHE / f"{nome}.json", CACHE / f"{nome}.pcm"
     if chave.exists() and pcm_f.exists():
         return np.frombuffer(pcm_f.read_bytes(), np.int16).astype(float) / 32767, json.loads(chave.read_text(encoding="utf-8"))
-    mp3, pal = await sintetizar(texto, EDGE[voz], vel)
+    # 13/11/2026: o Edge às vezes não devolve áudio (rate limit do serviço grátis).
+    # Tenta de novo antes de desistir — o que já saiu fica no cache, então um retomada
+    # continua de onde parou (mesma regra do PROCESSO: até 3 tentativas).
+    for tentativa in range(4):
+        try:
+            mp3, pal = await sintetizar(texto, EDGE[voz], vel)
+            break
+        except Exception as erro:  # NoAudioReceived e congêneres de rede/serviço
+            if tentativa == 3:
+                raise
+            print(f"voz falhou ({erro.__class__.__name__}), tentativa {tentativa + 1}/4 em {5 + 5 * tentativa}s: {texto[:50]}")
+            await asyncio.sleep(5 + 5 * tentativa)
     b = mp3_para_pcm(mp3)
     pcm_f.write_bytes(b)
     chave.write_text(json.dumps(pal, ensure_ascii=False), encoding="utf-8")
