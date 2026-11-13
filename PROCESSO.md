@@ -47,7 +47,7 @@ Para vídeo novo, use as peças de `base/` (legendas, câmera, 3D e `sons.py`): 
 Em segundo plano (uns 8 min na CPU). Se a CPU zerar sem gerar arquivo, encerre e refaça.
 
 ```bash
-npx remotion render videos/SLUG/src/index.ts ID renders/SLUG-bruto.mp4 --public-dir=videos/SLUG/public --codec=h264 --crf=21 --gl=angle --concurrency=8
+npx remotion render videos/SLUG/src/index.ts ID renders/SLUG-bruto.mp4 --public-dir=videos/SLUG/public --codec=h264 --crf=21 --gl=angle --concurrency=4
 ffmpeg -i renders/SLUG-bruto.mp4 -c:v copy -af loudnorm=I=-14:TP=-1.5:LRA=11 -ar 48000 -c:a aac -b:a 192k -movflags +faststart renders/SLUG.mp4
 ```
 

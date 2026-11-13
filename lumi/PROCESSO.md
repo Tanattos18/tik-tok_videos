@@ -97,6 +97,7 @@ O serviço de voz às vezes falha à toa: repita até 3 vezes antes de investiga
   Procure: personagem cortado ou de costas, objeto na frente, sol por cima das coisas, legenda tapada, cena escura.
 - Render: `npx remotion render BUNDLE Id ../../renders/lumi-epNN-slug.mp4 --codec=h264 --crf=20 --gl=angle --audio-bitrate=192k`
   com `--concurrency=8` no visual antigo e `--concurrency=4` no visual 3D (com 8 o Chrome fica sem memória).
+  Neste notebook use no máximo `--concurrency=4`: são 4 núcleos e o Remotion recusa valor acima disso.
   O visual 3D com concorrência 4 levou 61 min para 5 min de vídeo (contra uns 17 min do antigo): rode em segundo plano.
   Só a versão grande. Confira duração (mais de 5 min) e volume (cerca de -15 LUFS).
 
