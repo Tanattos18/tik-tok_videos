@@ -1,0 +1,2 @@
+faster-whisper==1.2.1
+av<17  # av 17+ quebra o faster-whisper 1.2.1

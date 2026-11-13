@@ -1,0 +1,701 @@
+{
+ "empresas": [
+  {
+   "id": "pessoal",
+   "nome": "Projeto pessoal",
+   "tipo": "propria",
+   "cor": "#64748b"
+  },
+  {
+   "id": "akylla-studio",
+   "nome": "Akylla Studio",
+   "tipo": "propria",
+   "cor": "#6d4aff"
+  },
+  {
+   "id": "akylla-shop",
+   "nome": "Akylla Shop",
+   "tipo": "propria",
+   "cor": "#ff8a00"
+  },
+  {
+   "id": "ad-olinda",
+   "nome": "AD Olinda",
+   "tipo": "cliente",
+   "cor": "#004aad"
+  },
+  {
+   "id": "refrigeracao",
+   "nome": "Refrigeração (nome a definir)",
+   "tipo": "cliente",
+   "cor": "#0ea5c6"
+  },
+  {
+   "id": "vitor-santos",
+   "nome": "Vitor Santos Contador",
+   "tipo": "cliente",
+   "cor": "#16875f"
+  },
+  {
+   "id": "caixeta",
+   "nome": "Supermercado Caixeta",
+   "tipo": "cliente",
+   "cor": "#d9483b"
+  },
+  {
+   "id": "lorrany",
+   "nome": "Doçuras da Lorrany",
+   "tipo": "cliente",
+   "cor": "#c2478f"
+  },
+  {
+   "id": "curalog",
+   "nome": "CuraLog",
+   "tipo": "cliente",
+   "cor": "#3b82b6"
+  }
+ ],
+ "videos": [
+  {
+   "id": "lumi-ep11",
+   "empresa": "pessoal",
+   "titulo": "Tudo Bem Ficar Triste! | Lumi Bloquinhos | EP 11",
+   "etapa": "publicado",
+   "ferramenta": "Remotion (3D com Three.js)",
+   "voz": "Antônio",
+   "roteiro": "canal/lumi/audio/ep11/historia.py",
+   "notas": "Programado no YouTube (Lumi Bloquinhos) para sexta 13/11/2026 às 10:00: https://youtu.be/1w_-rx6ePeU. 7min07, sem Shorts. Configuração completa.",
+   "atualizado": "2026-11-12",
+   "arquivos": [
+    "lumi-ep11-tudo-bem-ficar-triste.mp4",
+    "lumi-ep11-tudo-bem-ficar-triste.txt",
+    "canal-lumi-bloquinhos/capa-ep11.jpg"
+   ]
+  },
+  {
+   "id": "injecao-eletronica",
+   "empresa": "pessoal",
+   "titulo": "Como funciona a injeção eletrônica",
+   "etapa": "roteiro",
+   "ferramenta": "Remotion (3D com Three.js)",
+   "voz": "Antônio",
+   "roteiro": "canal/videos/injecao-eletronica/roteiro.txt",
+   "notas": "Em produção pelo canal Akylla (tema 19). Não publicar.",
+   "atualizado": "2026-11-12",
+   "arquivos": []
+  },
+  {
+   "id": "abs-freio",
+   "empresa": "pessoal",
+   "titulo": "15 vezes por segundo: o freio ABS por dentro",
+   "etapa": "publicado",
+   "ferramenta": "Remotion (3D com Three.js)",
+   "voz": "Antônio",
+   "roteiro": "canal/videos/abs-freio/roteiro.txt",
+   "notas": "Programado para 13/11/2026 9h no YouTube (https://youtube.com/shorts/wjyQ78Jhg5E), TikTok (@akylla.studio) e Reels da Página do Facebook.",
+   "atualizado": "2026-11-12",
+   "arquivos": [
+    {
+     "rotulo": "Short 9:16",
+     "caminho": "canal/renders/abs-freio.mp4"
+    },
+    {
+     "rotulo": "Texto de postagem",
+     "caminho": "canal/renders/abs-freio.txt"
+    }
+   ]
+  },
+  {
+   "id": "panela-pressao",
+   "empresa": "pessoal",
+   "titulo": "120 °C sem ferver: o que acontece dentro da panela de pressão?",
+   "etapa": "publicado",
+   "ferramenta": "Remotion (3D com Three.js)",
+   "voz": "Antônio",
+   "roteiro": "canal/videos/panela-pressao/roteiro.txt",
+   "notas": "Programado para 12/11/2026 21h no YouTube (https://youtube.com/shorts/I2Qa2znQod4), TikTok (@akylla.studio) e Reels da Página do Facebook.",
+   "atualizado": "2026-11-12",
+   "arquivos": [
+    {
+     "rotulo": "Short 9:16",
+     "caminho": "canal/renders/panela-pressao.mp4"
+    }
+   ]
+  },
+  {
+   "id": "airbag",
+   "empresa": "pessoal",
+   "titulo": "30 milésimos: o airbag por dentro, em câmera lenta extrema",
+   "etapa": "publicado",
+   "ferramenta": "Remotion (3D com Three.js)",
+   "voz": "Antônio",
+   "roteiro": "canal/videos/airbag/roteiro.txt",
+   "notas": "Programado para 12/11/2026 18h no YouTube (https://youtube.com/shorts/25Mx53nxOvs), TikTok (@akylla.studio) e Reels da Página do Facebook.",
+   "atualizado": "2026-11-12",
+   "arquivos": [
+    {
+     "rotulo": "Short 9:16",
+     "caminho": "akylla-studio/airbag.mp4"
+    }
+   ]
+  },
+  {
+   "id": "historia-mentira",
+   "empresa": "pessoal",
+   "titulo": "Demo história: E se cada mentira te deixasse mais baixo?",
+   "etapa": "revisao",
+   "ferramenta": "Remotion",
+   "voz": "Antônio",
+   "roteiro": "remotion/historia-mentira/narracao.txt",
+   "notas": "Demo de 60 s no formato de histórias com bonecos 2D (referência: tutorial @ia.sobral). História e personagens originais.",
+   "atualizado": "2026-11-11",
+   "arquivos": [
+    {
+     "rotulo": "Demo 16:9",
+     "caminho": "historia-mentira-demo.mp4"
+    }
+   ]
+  },
+  {
+   "id": "lumi-ep10",
+   "empresa": "pessoal",
+   "titulo": "Cadê a Mamãe do Pintinho? | Lumi Bloquinhos | EP 10",
+   "etapa": "publicado",
+   "ferramenta": "Remotion (3D com Three.js)",
+   "voz": "Antônio",
+   "roteiro": "canal/lumi/audio/ep10/historia.py",
+   "notas": "Programado no YouTube (Lumi Bloquinhos) para quinta 12/11/2026 às 18:00: https://youtu.be/Bs6-_eWefdU. Versão corrigida (músicas sem dança muda), 6min50. Sem Shorts. Configuração completa (crianças, IA sim, PT-BR vídeo e título, conceitos desligados, remix só áudio, 14 tags, capa).",
+   "atualizado": "2026-11-12",
+   "arquivos": []
+  },
+  {
+   "id": "turbo",
+   "empresa": "pessoal",
+   "titulo": "200 mil voltas por minuto com fumaça: o turbo por dentro",
+   "etapa": "publicado",
+   "ferramenta": "Remotion (3D com Three.js)",
+   "voz": "Antônio",
+   "roteiro": "canal/videos/turbo/roteiro.txt",
+   "notas": "Programado para 12/11/2026 13h no YouTube (https://youtube.com/shorts/WX_bqnSO2CQ), TikTok (@akylla.studio) e Reels da Página do Facebook.",
+   "atualizado": "2026-11-11",
+   "arquivos": [
+    {
+     "rotulo": "Short 9:16",
+     "caminho": "akylla-studio/turbo.mp4"
+    }
+   ]
+  },
+  {
+   "id": "chuveiro-eletrico",
+   "empresa": "pessoal",
+   "titulo": "5.500 watts: o que tem dentro do chuveiro elétrico?",
+   "etapa": "publicado",
+   "ferramenta": "Remotion (3D com Three.js)",
+   "voz": "Antônio",
+   "roteiro": "canal/renders/chuveiro-eletrico.mp4",
+   "notas": "Programado para 12/11/2026 9h no YouTube (https://youtube.com/shorts/FpUo7SNR7p8), TikTok (@akylla.studio) e Reels da Página do Facebook.",
+   "atualizado": "2026-11-11",
+   "arquivos": []
+  },
+  {
+   "id": "embreagem",
+   "empresa": "pessoal",
+   "titulo": "Por que o carro morre? A embreagem por dentro",
+   "etapa": "publicado",
+   "ferramenta": "Remotion (3D com Three.js)",
+   "voz": "Antônio",
+   "roteiro": "akylla-studio/embreagem.mp4",
+   "notas": "1min26, 9:16 (feito pelo Fazer video Akylla.bat). Agendado para 10/11/2026 13h no YouTube (https://youtube.com/shorts/oUFy-titQGQ), TikTok (@akylla.studio) e Reel na Página do Facebook Akylla Studio.",
+   "atualizado": "2026-11-10",
+   "arquivos": [
+    {
+     "rotulo": "Short 9:16",
+     "caminho": "akylla-studio/embreagem.mp4"
+    }
+   ]
+  },
+  {
+   "id": "lumi-ep09",
+   "empresa": "pessoal",
+   "titulo": "As Formas da Lumi | Lumi Bloquinhos | EP 09",
+   "etapa": "publicado",
+   "ferramenta": "Remotion (3D com Three.js)",
+   "voz": "Antônio",
+   "roteiro": "canal/lumi/audio/ep9/historia.py",
+   "notas": "Agendado no YouTube (Lumi Bloquinhos) para terça 10/11/2026: episódio 14:30 https://youtu.be/JMnTvby7HkM; Shorts: refrão 15h https://youtube.com/shorts/oDHWkS4pMAI, inglês 17h https://youtube.com/shorts/4qrEX5l3TfA, tentativas 19h https://youtube.com/shorts/bjwMkP89djQ, triângulo 21h https://youtube.com/shorts/kdbrUz4T7ks. Configuração completa (crianças, IA sim, PT-BR, conceitos desligados, remix só áudio).",
+   "atualizado": "2026-11-09",
+   "arquivos": []
+  },
+  {
+   "id": "boeing-747",
+   "empresa": "pessoal",
+   "titulo": "Boeing 747 (formato antigo)",
+   "etapa": "ideia",
+   "ferramenta": "Remotion (3D com Three.js)",
+   "voz": "Antônio",
+   "roteiro": "canal/videos/boeing-747/roteiro.txt",
+   "notas": "Render interrompido em 09/11: formato antigo, não será postado (regra do usuário). Refazer com a estratégia visual nova se quiser.",
+   "atualizado": "2026-11-09",
+   "arquivos": []
+  },
+  {
+   "id": "lumi-ep08",
+   "empresa": "pessoal",
+   "titulo": "Arruma, Arruma! | Lumi Bloquinhos | EP 08",
+   "etapa": "publicado",
+   "ferramenta": "Remotion (3D com Three.js)",
+   "voz": "Antônio",
+   "roteiro": "canal/lumi/audio/ep8/historia.py",
+   "notas": "Agendado no YouTube (Lumi Bloquinhos) em 09/11/2026: episódio 14:30 https://youtu.be/_K1jRYzmLvI; Shorts: refrão 15h https://youtube.com/shorts/0sbOugVbPmM, inglês 17h https://youtube.com/shorts/vYxs_hmyXgg, torre 19h https://youtube.com/shorts/L9z3lE2KSQc, cores 21h https://youtube.com/shorts/4_m9TDh1VFo. Configurado: para crianças, IA sim, idioma PT-BR, conceitos automáticos desligados, remix só áudio (o Short do inglês não oferecia remix).",
+   "atualizado": "2026-11-09",
+   "arquivos": []
+  },
+  {
+   "id": "canal-do-panama",
+   "empresa": "pessoal",
+   "titulo": "Canal do Panamá por dentro",
+   "etapa": "publicado",
+   "ferramenta": "Remotion (3D com Three.js)",
+   "voz": "Antônio",
+   "roteiro": "canal/videos/canal-do-panama/roteiro.txt",
+   "notas": "1min09. Agendado 10/11/2026 9h no YouTube (https://youtube.com/shorts/j-7GrGtMk7s) e no TikTok (@akylla.studio).",
+   "atualizado": "2026-11-09",
+   "arquivos": []
+  },
+  {
+   "id": "lumi-clipe-pulo",
+   "empresa": "pessoal",
+   "titulo": "Dança do Pulo | Lumi Bloquinhos | Música Infantil Animada",
+   "etapa": "revisao",
+   "ferramenta": "Remotion (3D com Three.js)",
+   "voz": "Antônio",
+   "roteiro": "canal/lumi/audio/ace/pulo.txt",
+   "notas": "DESCARTADO pela estratégia 2 (09/11/2026): o usuário não quer vídeo só de música. Não publicar. A música pode ser reaproveitada dentro de um episódio.",
+   "atualizado": "2026-11-09",
+   "arquivos": []
+  },
+  {
+   "id": "burj-khalifa",
+   "empresa": "pessoal",
+   "titulo": "Burj Khalifa por dentro",
+   "etapa": "publicado",
+   "ferramenta": "Remotion (3D com Three.js)",
+   "voz": "Antônio",
+   "roteiro": "canal/videos/burj-khalifa/roteiro.txt",
+   "notas": "1min17. Agendado 09/11/2026 18h no YouTube (https://youtube.com/shorts/rQ516wb4ChA) e no TikTok (@akylla.studio).",
+   "atualizado": "2026-11-09",
+   "arquivos": []
+  },
+  {
+   "id": "foguete",
+   "empresa": "pessoal",
+   "titulo": "Foguete por dentro",
+   "etapa": "publicado",
+   "ferramenta": "Remotion (3D com Three.js)",
+   "voz": "Antônio",
+   "roteiro": "canal/videos/foguete/roteiro.txt",
+   "notas": "1min21. Agendado 09/11/2026 13h no YouTube (https://youtube.com/shorts/P_TwLigNWCc) e no TikTok (@akylla.studio).",
+   "atualizado": "2026-11-09",
+   "arquivos": []
+  },
+  {
+   "id": "lumi-clipe-banho",
+   "empresa": "pessoal",
+   "titulo": "Hora do Banho com o Bubu 🛁 | Música Infantil de Rotina",
+   "etapa": "revisao",
+   "ferramenta": "Remotion (3D, motor de clipes src/clipe)",
+   "voz": "Canto gerado com ACE-Step",
+   "roteiro": "canal/lumi/audio/ace/banho.txt",
+   "notas": "DESCARTADO pela estratégia 2 (09/11/2026): o usuário não quer vídeo só de música. Não publicar. A música pode ser reaproveitada dentro de um episódio.",
+   "atualizado": "2026-11-09",
+   "arquivos": []
+  },
+  {
+   "id": "lumi-clipe-vaquinha",
+   "empresa": "pessoal",
+   "titulo": "A Vaquinha Quadrada | Lumi Bloquinhos | Música da Fazendinha",
+   "etapa": "revisao",
+   "ferramenta": "Remotion (3D, motor de clipes src/clipe)",
+   "voz": "Canto gerado com ACE-Step",
+   "roteiro": "canal/lumi/audio/ace/vaquinha.txt",
+   "notas": "DESCARTADO pela estratégia 2 (09/11/2026): o usuário não quer vídeo só de música. Não publicar. A música pode ser reaproveitada dentro de um episódio.",
+   "atualizado": "2026-11-09",
+   "arquivos": []
+  },
+  {
+   "id": "lumi-clipe-bloquinho",
+   "empresa": "pessoal",
+   "titulo": "Funk do Bloquinho 🧱 Lumi | Música Infantil para Dançar",
+   "etapa": "revisao",
+   "ferramenta": "Remotion (3D, motor de clipes src/clipe)",
+   "voz": "Canto gerado com ACE-Step",
+   "roteiro": "canal/lumi/audio/ace/bloquinho.txt",
+   "notas": "DESCARTADO pela estratégia 2 (09/11/2026): o usuário não quer vídeo só de música. Não publicar. A música pode ser reaproveitada dentro de um episódio.",
+   "atualizado": "2026-11-09",
+   "arquivos": []
+  },
+  {
+   "id": "lumi-ep07",
+   "empresa": "pessoal",
+   "titulo": "Planta, Rega, Cresce! A Horta da Turma (Lumi Bloquinhos, ep. 7)",
+   "etapa": "aprovado",
+   "ferramenta": "Remotion (3D com Three.js, visual 3D novo)",
+   "voz": "Francisca, Thalita e Antônio; canto gerado com ACE-Step",
+   "roteiro": "canal/lumi/audio/ep7/historia.py",
+   "notas": "5min08, 16:9, primeiro episódio com o visual 3D. Agendado no YouTube para 09/11/2026 às 06:00: https://youtu.be/eQqVaUXkjds",
+   "atualizado": "2026-11-07",
+   "arquivos": []
+  },
+  {
+   "id": "lumi-ep05",
+   "empresa": "pessoal",
+   "titulo": "Estátua! A Dança da Estátua (Lumi Bloquinhos, ep. 5)",
+   "etapa": "aprovado",
+   "ferramenta": "Remotion (3D com Three.js, mundo de blocos)",
+   "voz": "Francisca, Thalita e Antônio; canto gerado com ACE-Step",
+   "roteiro": "canal/lumi/audio/ep5/historia.py",
+   "notas": "5min10, 16:9. Agendado no YouTube para 08/11/2026 às 14:00, a pedido do usuário: https://youtu.be/7jv14c2NoNg",
+   "atualizado": "2026-11-07",
+   "arquivos": []
+  },
+  {
+   "id": "lumi-ep06",
+   "empresa": "pessoal",
+   "titulo": "Boa Noite, Turminha: A Noite do Acampamento (Lumi Bloquinhos, ep. 6)",
+   "etapa": "aprovado",
+   "ferramenta": "Remotion (3D com Three.js, mundo de blocos)",
+   "voz": "Francisca, Thalita e Antônio; canto gerado com ACE-Step",
+   "roteiro": "canal/lumi/audio/ep6/historia.py",
+   "notas": "5min11, 16:9. Agendado no YouTube para 08/11/2026 às 18:00, a pedido do usuário: https://youtu.be/MSl9P-JrFqY",
+   "atualizado": "2026-11-07",
+   "arquivos": []
+  },
+  {
+   "id": "lumi-ep04",
+   "empresa": "pessoal",
+   "titulo": "Toc, Toc, Quem É? Lumi, Eloá e Miguel | Os Vizinhos Novos (Lumi Bloquinhos, ep. 4)",
+   "etapa": "aprovado",
+   "ferramenta": "Remotion (3D com Three.js, mundo de blocos)",
+   "voz": "Francisca, Thalita e Antônio; canto gerado com ACE-Step",
+   "roteiro": "canal/lumi/audio/ep4/historia.py",
+   "notas": "5min01, 16:9. Agendado no YouTube para 08/11/2026 às 10:00, a pedido do usuário: https://youtu.be/WyRxkMVLaN8",
+   "atualizado": "2026-11-07",
+   "arquivos": []
+  },
+  {
+   "id": "recap-demo-kai",
+   "empresa": "pessoal",
+   "titulo": "Demo recap: Kai, o discípulo selado",
+   "etapa": "revisao",
+   "ferramenta": "Remotion",
+   "voz": "Antônio",
+   "roteiro": "remotion/recap-demo-kai/narracao.txt",
+   "notas": "Demo de 62 s no estilo manhwa recap, com história, personagens e desenhos originais (nada da obra de referência). Efeitos sonoros sintetizados.",
+   "atualizado": "2026-11-07",
+   "arquivos": [
+    {
+     "rotulo": "Demo 16:9",
+     "caminho": "recap-demo-kai.mp4"
+    }
+   ]
+  },
+  {
+   "id": "lumi-ep03",
+   "empresa": "pessoal",
+   "titulo": "Lumi e a Tuca: A Torre Mais Alta (canal Lumi Bloquinhos, ep. 3)",
+   "etapa": "aprovado",
+   "ferramenta": "Remotion (3D com Three.js, mundo de blocos)",
+   "voz": "Francisca, Thalita e Antônio; canto gerado com ACE-Step",
+   "roteiro": "canal/lumi/audio/ep3/historia.py",
+   "notas": "Agendado pelo usuário no YouTube para 08/11/2026. https://youtu.be/fnIQN_anHzE. Detalhes do YouTube preenchidos em 07/11/2026. Antes de monetizar, verificar uso comercial da voz Edge.",
+   "atualizado": "2026-11-07",
+   "arquivos": []
+  },
+  {
+   "id": "lumi-e-bubu-ep2",
+   "empresa": "pessoal",
+   "titulo": "Lumi e o Bubu: o arco-íris quebrado (canal Lumi Bloquinhos, ep. 2)",
+   "etapa": "publicado",
+   "ferramenta": "Remotion (3D com Three.js, mundo de blocos)",
+   "voz": "Francisca, Thalita e Antônio; canto gerado com ACE-Step",
+   "roteiro": "canal/lumi/audio/ep2/historia.py",
+   "notas": "Publicado pelo usuário no canal Lumi Bloquinhos em 07/11/2026. https://youtu.be/hfdgiQw4RG0. Detalhes do YouTube preenchidos em 07/11/2026. Antes de monetizar, verificar uso comercial da voz Edge.",
+   "atualizado": "2026-11-07",
+   "arquivos": []
+  },
+  {
+   "id": "lumi-e-a-estrelinha",
+   "empresa": "pessoal",
+   "titulo": "Lumi e a Estrelinha (canal Lumi Bloquinhos, ep. 1)",
+   "etapa": "publicado",
+   "ferramenta": "Remotion (3D com Three.js, mundo de blocos e bloom)",
+   "voz": "Francisca e Thalita; canto gerado com ACE-Step",
+   "roteiro": "canal/lumi/audio/historia.py",
+   "notas": "Publicado pelo usuário no canal Lumi Bloquinhos em 07/11/2026. https://youtu.be/eVd0SUkrpzc. Detalhes do YouTube preenchidos em 07/11/2026. Antes de monetizar, verificar uso comercial da voz Edge.",
+   "atualizado": "2026-11-07",
+   "arquivos": []
+  },
+  {
+   "id": "disco-rigido",
+   "empresa": "pessoal",
+   "titulo": "HD por dentro",
+   "etapa": "publicado",
+   "ferramenta": "Remotion (3D com Three.js)",
+   "voz": "Antônio",
+   "roteiro": "canal/videos/disco-rigido/roteiro.txt",
+   "notas": "2min05. Agendado para 08/11/2026 às 9h no YouTube (https://youtube.com/shorts/BZ5lvZIy9bg) e no TikTok (@akylla.studio). Sons sintetizados; volume medido, não ouvido. MP4 na Lixeira depois do agendamento.",
+   "atualizado": "2026-11-06",
+   "arquivos": []
+  },
+  {
+   "id": "usina-hidreletrica",
+   "empresa": "pessoal",
+   "titulo": "Hidrelétrica por dentro",
+   "etapa": "publicado",
+   "ferramenta": "Remotion (3D com Three.js)",
+   "voz": "Antônio",
+   "roteiro": "canal/videos/usina-hidreletrica/roteiro.txt",
+   "notas": "2min04. Agendado para 08/11/2026 às 13h no YouTube (https://youtube.com/shorts/H98MfowpFmE) e no TikTok (@akylla.studio). Sons sintetizados; volume medido, não ouvido. MP4 na Lixeira depois do agendamento.",
+   "atualizado": "2026-11-06",
+   "arquivos": []
+  },
+  {
+   "id": "fechadura",
+   "empresa": "pessoal",
+   "titulo": "Fechadura por dentro",
+   "etapa": "publicado",
+   "ferramenta": "Remotion (3D com Three.js)",
+   "voz": "Antônio",
+   "roteiro": "canal/videos/fechadura/roteiro.txt",
+   "notas": "1min54. Agendado para 08/11/2026 às 18h no YouTube (https://youtube.com/shorts/40F9vXAdld8) e no TikTok (@akylla.studio). Sons sintetizados; volume medido, não ouvido. MP4 na Lixeira depois do agendamento.",
+   "atualizado": "2026-11-06",
+   "arquivos": []
+  },
+  {
+   "id": "ar-condicionado",
+   "empresa": "pessoal",
+   "titulo": "Ar-condicionado por dentro",
+   "etapa": "publicado",
+   "ferramenta": "Remotion (3D com Three.js)",
+   "voz": "Antônio",
+   "roteiro": "canal/videos/ar-condicionado/roteiro.txt",
+   "notas": "1min58. Agendado para 08/11/2026 às 21h no YouTube (https://youtube.com/shorts/MLwhAiSQ5DA) e no TikTok (@akylla.studio). Sons sintetizados; volume medido, não ouvido. MP4 na Lixeira depois do agendamento.",
+   "atualizado": "2026-11-06",
+   "arquivos": []
+  },
+  {
+   "id": "coracao",
+   "empresa": "pessoal",
+   "titulo": "Coração por dentro",
+   "etapa": "publicado",
+   "ferramenta": "Remotion (3D com Three.js)",
+   "voz": "Antônio",
+   "roteiro": "canal/videos/coracao/roteiro.txt",
+   "notas": "Agendado para 07/11/2026 às 13h no YouTube (https://youtube.com/shorts/xnn-Uh9gT4Q) e no TikTok (@akylla.studio). Sons sintetizados; volume medido, não ouvido. MP4 na Lixeira depois do agendamento.",
+   "atualizado": "2026-11-06",
+   "arquivos": []
+  },
+  {
+   "id": "submarino",
+   "empresa": "pessoal",
+   "titulo": "Submarino por dentro",
+   "etapa": "publicado",
+   "ferramenta": "Remotion (3D com Three.js)",
+   "voz": "Antônio",
+   "roteiro": "canal/videos/submarino/roteiro.txt",
+   "notas": "Agendado para 07/11/2026 às 18h no YouTube (https://youtube.com/shorts/8zh4pchN0GI) e no TikTok (@akylla.studio). Sons sintetizados; volume medido, não ouvido. MP4 na Lixeira depois do agendamento.",
+   "atualizado": "2026-11-06",
+   "arquivos": []
+  },
+  {
+   "id": "cambio-automatico",
+   "empresa": "pessoal",
+   "titulo": "Câmbio automático por dentro",
+   "etapa": "publicado",
+   "ferramenta": "Remotion (3D com Three.js)",
+   "voz": "Antônio",
+   "roteiro": "canal/videos/cambio-automatico/roteiro.txt",
+   "notas": "Agendado para 07/11/2026 às 21h no YouTube (https://youtube.com/shorts/KXRhF9bRv3c) e no TikTok (@akylla.studio). Sons sintetizados; volume medido, não ouvido. MP4 na Lixeira depois do agendamento.",
+   "atualizado": "2026-11-06",
+   "arquivos": []
+  },
+  {
+   "id": "geladeira",
+   "empresa": "pessoal",
+   "titulo": "Geladeira por dentro",
+   "etapa": "publicado",
+   "ferramenta": "Remotion (3D com Three.js)",
+   "voz": "Antônio",
+   "roteiro": "canal/videos/geladeira/roteiro.txt",
+   "notas": "2min06. Agendado para 07/11/2026 às 9h no YouTube (https://youtube.com/shorts/UGMc_o02x5s) e no TikTok (@akylla.studio). Sons sintetizados; volume medido, não ouvido. MP4 na Lixeira depois do agendamento.",
+   "atualizado": "2026-11-06",
+   "arquivos": []
+  },
+  {
+   "id": "turbina-aviao",
+   "empresa": "pessoal",
+   "titulo": "Turbina de avião por dentro",
+   "etapa": "publicado",
+   "ferramenta": "Remotion (3D com Three.js)",
+   "voz": "Antônio",
+   "roteiro": "canal/videos/turbina-aviao/roteiro.txt",
+   "notas": "2min26. Publicado em 06/11/2026 às 19h no YouTube (https://youtube.com/shorts/fL-0pBHmHwg) e no TikTok (@akylla.studio). Sons sintetizados localmente; volume medido, não ouvido. MP4 na Lixeira depois do agendamento.",
+   "atualizado": "2026-11-06",
+   "arquivos": []
+  },
+  {
+   "id": "motor-por-dentro",
+   "empresa": "pessoal",
+   "titulo": "Motor por dentro: viagem pelos quatro tempos",
+   "etapa": "publicado",
+   "ferramenta": "Remotion (3D com Three.js)",
+   "voz": "Antônio",
+   "roteiro": "remotion/motor-por-dentro/roteiro.txt",
+   "notas": "2min42. Publicado no YouTube (canal Akylla Studio) em 06/11/2026: https://youtube.com/shorts/fERgZBi4-dY. TikTok: publicado em 06/11/2026, público (conferido no TikTok Studio): https://www.tiktok.com/@akylla.studio. Sons sintetizados localmente; volume medido, não ouvido. MP4 enviados para a Lixeira em 06/11/2026; o código está em canal/modelo.",
+   "atualizado": "2026-11-06",
+   "arquivos": []
+  },
+  {
+   "id": "convite-para-conhecer-nosso-produtos",
+   "empresa": "akylla-studio",
+   "titulo": "Convite para conhecer nosso produtos",
+   "etapa": "ideia",
+   "notas": "Publico, prazos, ofertas, demanda, inovação, criação, facilidade no atendimento para sua empresa.",
+   "atualizado": "2026-11-05",
+   "arquivos": []
+  },
+  {
+   "id": "culto-familia",
+   "empresa": "ad-olinda",
+   "titulo": "Culto da Família: domingo 08/11, 18h30",
+   "etapa": "revisao",
+   "ferramenta": "Remotion",
+   "voz": "Francisca + Antônio",
+   "roteiro": "remotion/ad-olinda-familia/roteiro.txt",
+   "notas": "Fotos: Unsplash. Trilha: Denis-Pavlov-Music (Pixabay).",
+   "atualizado": "2026-11-04",
+   "arquivos": []
+  },
+  {
+   "id": "culto-quarta",
+   "empresa": "ad-olinda",
+   "titulo": "Convite: culto de quarta com o Pr. Giorge",
+   "etapa": "revisao",
+   "ferramenta": "HyperFrames + LivePortrait",
+   "voz": "Voz real do Pr. Giorge (v3)",
+   "roteiro": "projetos/culto-quarta-live/roteiro.txt",
+   "notas": "Quatro tentativas de personagem e voz. A v3 é a de movimento natural; a versão Remotion foi o comparativo.",
+   "atualizado": "2026-11-04",
+   "arquivos": []
+  },
+  {
+   "id": "shop-inauguracao",
+   "empresa": "akylla-shop",
+   "titulo": "Promoção de inauguração: 10% na loja inteira",
+   "etapa": "revisao",
+   "ferramenta": "Remotion + Concat",
+   "voz": "Francisca",
+   "roteiro": "remotion/akylla-shop-inauguracao/roteiro.txt",
+   "notas": "61 s. Dados conferidos em akyllashop.com em 05/11/2026: 10% OFF em todos os 42 produtos, até 10/11. Só vale até essa data; antes de postar, conferir preços e estoque. Projeto Concat: edicao/reels-inauguracao.",
+   "atualizado": "2026-11-05",
+   "arquivos": [
+    {
+     "rotulo": "Reels",
+     "caminho": "akylla-shop/promocao-inauguracao.mp4"
+    }
+   ]
+  },
+  {
+   "id": "shop-w31",
+   "empresa": "akylla-shop",
+   "titulo": "Reels: Smartwatch W31 Pro Max",
+   "etapa": "revisao",
+   "ferramenta": "Remotion + Concat",
+   "voz": "Francisca",
+   "roteiro": "remotion/akylla-shop-w31/roteiro.txt",
+   "notas": "Dados conferidos em akyllashop.com em 05/11/2026: R$ 263,80 por R$ 237,40 no PIX, promoção até 10/11. Só vale até essa data; antes de postar, conferir preço e estoque. Projeto Concat: edicao/reels-w31-pro-max.",
+   "atualizado": "2026-11-05",
+   "arquivos": [
+    {
+     "rotulo": "Reels",
+     "caminho": "akylla-shop/reels-w31-pro-max.mp4"
+    }
+   ]
+  },
+  {
+   "id": "shop-powerbank",
+   "empresa": "akylla-shop",
+   "titulo": "Reels: Power Bank Kapbom 10.000 mAh",
+   "etapa": "revisao",
+   "ferramenta": "Remotion",
+   "voz": "Francisca",
+   "roteiro": "remotion/akylla-shop-reels/roteiro.txt",
+   "notas": "Antes de postar: confirmar estoque e validade da promoção (até 10/11). Legenda do post em renders/akylla-shop/post-powerbank-kapbom.md.",
+   "atualizado": "2026-11-04",
+   "arquivos": [
+    {
+     "rotulo": "Reels",
+     "caminho": "akylla-shop/reels-powerbank-kapbom.mp4"
+    }
+   ]
+  },
+  {
+   "id": "studio-campanha",
+   "empresa": "akylla-studio",
+   "titulo": "Campanha: sites, lojas e sistemas",
+   "etapa": "revisao",
+   "ferramenta": "Remotion",
+   "voz": "Antônio",
+   "roteiro": "remotion/akylla-campanha/roteiro.txt",
+   "notas": "Você pediu cores mais claras e legenda mais baixa. Esses ajustes ainda não foram feitos nesta campanha.",
+   "atualizado": "2026-11-04",
+   "arquivos": []
+  },
+  {
+   "id": "studio-demo",
+   "empresa": "akylla-studio",
+   "titulo": "Demo do estúdio",
+   "etapa": "revisao",
+   "ferramenta": "HyperFrames",
+   "voz": "Piper (faber)",
+   "roteiro": "projetos/demo/roteiro.txt",
+   "notas": "Vídeo interno de teste das ferramentas.",
+   "atualizado": "2026-11-04",
+   "arquivos": [
+    {
+     "rotulo": "Demo",
+     "caminho": "demo-estudio.mp4"
+    }
+   ]
+  },
+  {
+   "id": "refrigeracao-manutencao",
+   "empresa": "refrigeracao",
+   "titulo": "3 benefícios da manutenção do ar-condicionado",
+   "etapa": "revisao",
+   "ferramenta": "Remotion",
+   "voz": "Antônio",
+   "roteiro": "remotion/akylla-refrigeracao/roteiro.txt",
+   "notas": "Demonstração assinada pela Akylla Studio. Para a versão do cliente faltam logo, cores e WhatsApp dele.",
+   "atualizado": "2026-11-04",
+   "arquivos": []
+  },
+  {
+   "id": "construcao-hidreletrica",
+   "empresa": "pessoal",
+   "titulo": "Como se constrói uma hidrelétrica (modelo 3D)",
+   "etapa": "publicado",
+   "ferramenta": "Remotion (3D com Three.js)",
+   "voz": "Antônio",
+   "roteiro": "canal/videos/construcao-hidreletrica/roteiro.txt",
+   "notas": "Versão 2. Publicado em 09/11/2026, a pedido do usuário, no YouTube (https://youtube.com/shorts/PN80468Zg0A) e no TikTok (https://www.tiktok.com/@akylla.studio/video/7706134005183188231).",
+   "atualizado": "2026-11-09",
+   "arquivos": [
+    {
+     "rotulo": "Vídeo",
+     "caminho": "canal/renders/construcao-hidreletrica.mp4"
+    }
+   ]
+  }
+ ]
+}
