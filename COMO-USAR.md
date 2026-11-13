@@ -51,3 +51,8 @@ texto do Facebook, cada configuração das redes e um checklist. Os modelos est�
 ```
 
 Logs em `logs\`. Login do Claude Code: rode `claude`, `/login`, "Claude account with subscription" (uma vez só).
+
+## Em outro computador
+
+Os dois .bat também estão no git em `canal\atalhos\`. Copie-os para a pasta do estúdio (ao lado da pasta `canal`) ou rode direto de `canal\atalhos` (eles acham o `fazer-video.ps1` nos dois lugares).
+Atenção: o git do canal tem o sistema (pedidos, políticas, fila, código dos vídeos), mas não as ferramentas pesadas da máquina: Node, ffmpeg, Python com as vozes (`voz\`), legendas (`legendas\`), o ACE-Step da Lumi (`%LOCALAPPDATA%\estudio-video\acestep`) e o Claude Code (`npm install -g @anthropic-ai/claude-code` + `/login`). Num computador novo, elas precisam ser instaladas antes.
