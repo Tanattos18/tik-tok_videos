@@ -1,0 +1,19 @@
+{
+  "_leia": "Configuração da produção automática (fazer-video.ps1). Mude aqui e faça commit: o .bat lê do git antes de cada vídeo.",
+  "modelo": "sonnet",
+  "_modelo": "sonnet gasta bem menos do limite do plano que opus. Se a qualidade cair, troque para \"opus\".",
+  "tentativas_se_limite": 10,
+  "espera_minutos_se_limite": 30,
+  "akylla": {
+    "horarios": [9, 13, 18, 21],
+    "pasta_videos": "canal/renders"
+  },
+  "lumi": {
+    "horarios": [6, 10, 14, 18],
+    "horario_padrao": 14,
+    "pasta_videos": "renders",
+    "shorts": false,
+    "ep_base": 8,
+    "data_ep_base": "2026-11-09"
+  }
+}

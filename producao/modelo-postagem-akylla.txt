@@ -1,0 +1,67 @@
+################################################################################
+  AKYLLA STUDIO  |  <TÍTULO CURTO DO TEMA>
+  Postar em: <dia da semana> <dd/mm/aaaa> às <HH>h (Brasília), mesmo horário nas 3 redes
+################################################################################
+
+== 1. ARQUIVOS =================================================================
+Vídeo ........: canal\renders\<slug>.mp4
+Duração ......: <m>min<ss>  |  Formato: 9:16, 1080x1920, 30 fps  |  Tamanho: <NN> MB
+Volume .......: <-14,0> LUFS (medido)
+Capa sugerida : 1º quadro do vídeo (título já aparece em t=0)
+
+== 2. TEMA =====================================================================
+Tema .........: <título do tema na fila>
+Categoria ....: <carro | casa | teste>   |  Nº na fila: <n>
+Gancho (1º s) : <frase ou número que abre o vídeo>
+Resumo .......: <3 a 5 linhas: o que o vídeo mostra, na ordem das cenas>
+Fatos usados .: <lista curta dos números e fatos citados, com a fonte ou "conhecimento geral de engenharia">
+
+== 3. YOUTUBE (Shorts) =========================================================
+TÍTULO (até 100 caracteres):
+<título>
+
+DESCRIÇÃO:
+<pergunta do gancho>
+Entre <no/na tema> e veja o que acontece lá dentro: <2 a 4 peças ou etapas mostradas>.
+
+Sons: <créditos CC0 dos efeitos (autores)> + sons sintetizados. Animação 3D própria.
+
+#comofunciona #pordentro #animacao3d #<tema> #shorts
+
+TAGS (separadas por vírgula, até 500 caracteres):
+<8 a 15 tags>
+
+CONFIGURAÇÃO:
+- Público: NÃO é conteúdo para crianças
+- Conteúdo alterado ou sintético: NÃO (animação 3D, não realista)
+- Categoria: Ciência e tecnologia  |  Idioma do vídeo e do título: Português (Brasil)
+- Visibilidade: Programar para <dd/mm/aaaa> às <HH>:00 (GMT-3) e conferir a hora salva
+- Comentário fixado (opcional): <pergunta curta que puxa resposta do público>
+
+== 4. TIKTOK ===================================================================
+LEGENDA (até 150 caracteres antes das hashtags):
+<pergunta do gancho> <1 emoji> Entre e veja o que acontece lá dentro.
+#comofunciona #pordentro #animacao3d #<tema> #<categoria>
+
+CONFIGURAÇÃO:
+- Quem pode ver: Todos  |  Rótulo de conteúdo de IA: desligado
+- Quando publicar: Programar <dd/mm/aaaa> às <HH>:00 (Horário local GMT-3)
+- Capa: o quadro do título (início do vídeo)
+
+== 5. FACEBOOK (Reels da Página Akylla Studio) =================================
+DESCRIÇÃO:
+<título>. <descrição do YouTube sem a linha de sons> #comofunciona #pordentro #animacao3d #<tema>
+
+CONFIGURAÇÃO:
+- Postar como a Página Akylla Studio (Meta Business Suite > Criar reel)
+- Miniatura: a sugestão com o título  |  Remix: "Apenas o uso do áudio original"
+- Programar: <dd/mm/aaaa> às <HH>:00 (America/Sao_Paulo)
+
+== 6. CHECKLIST DE POSTAGEM ====================================================
+[ ] YouTube programado e hora conferida      Link: ______________________
+[ ] TikTok programado (perfil @akylla.studio)
+[ ] Facebook programado como a Página
+[ ] Depois de postar: avisar o Claude para marcar "agendado" na fila
+
+== 7. NARRAÇÃO COMPLETA (para conferência) =====================================
+<texto completo da narração, uma frase por linha>

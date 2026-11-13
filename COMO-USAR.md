@@ -1,72 +1,53 @@
-# Como fazer um vídeo com um único comando
+# Como produzir os vídeos (você posta)
 
-O script `fazer-video.ps1` atualiza o git, lê as políticas e a fila, decide qual vídeo fazer e chama o
-Claude Code (no terminal, numa sessão nova) para produzir o vídeo seguindo as políticas. Você não precisa
-conversar nem repetir instruções.
+Na pasta do estúdio (`Vide_Macker`), dê dois cliques em:
 
-## Uma vez só (preparação)
+- **`Fazer video Akylla.bat`**: vídeos do Akylla Studio (9:16), o próximo tema da fila.
+- **`Fazer video Lumi.bat`**: episódios da Lumi Bloquinhos (16:9, sem Shorts), o próximo dia do rodízio.
 
-1. O Claude Code de terminal já está instalado (comando `claude`, versão 2.1.321, instalado em 09/11/2026).
-2. Abra o PowerShell, rode `claude`, digite `/login`, escolha **"Claude account with subscription"** (não a "Anthropic Console account", que cobra crédito à parte) e entre com a mesma conta do Claude (plano Pro). Feito em 09/11/2026.
-   Depois feche com `/exit`. Esse login fica salvo.
+Ele pergunta **quantos vídeos** fazer e produz **um por vez**. Nada é publicado.
 
-## Todo dia
+## Onde ficam os vídeos
 
-**Jeito mais fácil:** na pasta do estúdio (`Vide_Macker`), dê dois cliques em **`Fazer video Lumi.bat`** ou
-**`Fazer video Akylla.bat`**. A janela mostra o andamento e fica aberta no fim.
+| Canal | Pasta | Arquivos |
+| --- | --- | --- |
+| Akylla | `canal\renders\` | `TEMA.mp4` + `TEMA.txt` |
+| Lumi | `renders\` | `lumi-epNN-nome.mp4` + `.txt` (capa em `renders\canal-lumi-bloquinhos\capa-epNN.jpg`) |
 
-Importante: é um comando do **PowerShell**, não do Claude. Não digite o comando dentro do `claude` (lá ele não
-acha a pasta). Pelo PowerShell, na pasta do estúdio (`Vide_Macker`):
+O `.txt` tem tudo para postar: data e hora sugeridas, título, descrição, tags, legenda do TikTok,
+texto do Facebook, cada configuração das redes e um checklist. Os modelos estão em `canal\producao\`.
+
+## O que ele faz sozinho
+
+1. `git pull` antes de cada vídeo (o que estiver no git vale na hora).
+2. **Retoma** o que ficou pela metade (tema "produzindo" sem MP4, ou episódio começado sem MP4).
+3. Escolhe o **próximo horário livre**: Akylla 9h, 13h, 18h e 21h depois do último já marcado; Lumi pelo dia do episódio.
+4. Chama o Claude Code numa sessão nova e curta, com as regras de economia.
+5. Se o **limite do plano** acabar, espera 30 min e continua. Pode fechar a janela e abrir depois: ele retoma.
+
+## O que fica no git (para mudar o comportamento)
+
+| Arquivo | Para quê |
+| --- | --- |
+| `canal\producao\config.json` | modelo (`sonnet` ou `opus`), horários, tentativas |
+| `canal\producao\regras-comuns.md` | regras de economia de limite |
+| `canal\producao\pedido-akylla.md`, `pedido-lumi.md` | o pedido mandado ao Claude |
+| `canal\producao\modelo-postagem-*.txt` | o formato do `.txt` de postagem |
+| `canal\POLITICAS.md`, `canal\lumi\POLITICAS.md` | as regras de cada canal |
+
+## Gastar menos limite
+
+- O modelo padrão é **Sonnet**, que gasta bem menos do plano que o Opus. Se a qualidade cair, troque em `config.json`.
+- Cada vídeo é uma sessão nova e curta: não use uma conversa longa no app para produzir.
+- Postar pelo navegador gastava muito (cada tela é uma imagem): agora você posta pelo `.txt`.
+
+## Opções pelo PowerShell
 
 ```powershell
-.\canal\fazer-video.ps1 lumi       # próximo episódio da Lumi (com os 4 Shorts e a capa)
-.\canal\fazer-video.ps1 akylla     # próximo vídeo do Akylla Studio (próximo tema da fila)
+.\canal\fazer-video.ps1 akylla -Quantidade 4      # 4 vídeos seguidos
+.\canal\fazer-video.ps1 akylla -Slug airbag       # um tema específico
+.\canal\fazer-video.ps1 lumi -Ep 13               # um episódio específico
+.\canal\fazer-video.ps1 lumi -SoDecidir           # só mostra o que faria, sem gastar limite
 ```
 
-Opções:
-
-```powershell
-.\canal\fazer-video.ps1 lumi -SoDecidir           # só mostra o que seria feito, sem gastar limite
-.\canal\fazer-video.ps1 lumi -Data 2026-11-14     # episódio para um dia específico
-```
-
-Se o PowerShell bloquear o script, rode uma vez: `Set-ExecutionPolicy -Scope CurrentUser RemoteSigned`.
-
-## Vários vídeos em sequência (fila)
-
-`Fila de producao.bat` (ou `.\canal\fila-producao.ps1`) produz, um por vez e sem publicar, o lote combinado em
-11/11/2026: Lumi EP 10 a 17 (só o episódio longo, sem Shorts) e Akylla 4 por dia (9h, 13h, 18h, 21h) de 12/11 a 18/11.
-Cada vídeo ganha um `.txt` ao lado do MP4 com tema, horário, título e descrição para postar
-(Lumi em `renders\`, Akylla em `canal\renders\`). Pode fechar e abrir de novo: ele pula o que já tem `.txt`.
-Se o limite de uso acabar, ele espera 30 min e tenta de novo. `-SoListar` mostra o que falta.
-
-## Como ele decide
-
-- **Lumi:** um episódio por dia. O EP 08 saiu em 09/11/2026, então o EP N é do dia 09/11 + (N − 8). O tema segue
-  o rodízio das políticas: seg rotina, ter aprender brincando, qua bichos e natureza, qui sentimentos e amizade,
-  sex festa e dança, sáb aventura, dom coletânea.
-- **Akylla:** o próximo tema da fila (`node scripts/fila.mjs proximo`), já ordenada pelo nicho (carro, casa, teste).
-  Para trocar a ordem (por exemplo, o vencedor da enquete), peça ao Claude ou edite `temas/temas.json`.
-
-## O que acontece
-
-1. `git pull` do repositório do canal.
-2. Leitura das políticas (`POLITICAS.md` do Akylla ou `lumi/POLITICAS.md`).
-3. O Claude Code produz: roteiro, voz, música (Lumi), cena 3D, conferência dos quadros, render e volume.
-4. Registra no painel (etapa **revisao**, com título e descrição) e faz commit e push.
-5. Tudo o que ele fez fica num log em `logs\` (data, hora e canal).
-
-Leva de 30 minutos a 2 horas; o computador precisa ficar ligado.
-
-## Depois
-
-- Confira o vídeo em `renders\` e no painel (`Abrir painel.bat`).
-- **Publicar:** o script não publica (no terminal ele não tem o Chrome com a extensão). Peça no app do Claude
-  ("posta o EP 10 da Lumi") ou poste você mesmo com o título e a descrição do painel.
-
-## Limites
-
-- O script usa o mesmo plano do Claude. Como cada vídeo começa numa sessão nova e curta, gasta bem menos do que
-  fazer tudo numa conversa longa.
-- Se o limite acabar no meio, ele para e avisa no log. Rode de novo depois que o limite renovar.
-- Ideias novas continuam indo para as políticas (peça no app: "registre nas políticas: ...").
+Logs em `logs\`. Login do Claude Code: rode `claude`, `/login`, "Claude account with subscription" (uma vez só).

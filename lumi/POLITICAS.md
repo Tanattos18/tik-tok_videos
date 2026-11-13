@@ -51,6 +51,7 @@ Detalhes técnicos: `lumi/PROCESSO.md`. Estratégia: `lumi/ESTRATEGIA-2.md` (apr
 - Só a versão grande do MP4.
 - Antes de publicar, configurar tudo no YouTube Studio: título, descrição com capítulos, capa, conteúdo para crianças, uso de IA sim, idioma Português (Brasil), categoria Filme e animação, conceitos automáticos desligados, remix só do áudio; episódio no horário e os 4 Shorts espalhados no mesmo dia; esperar a verificação do YouTube (programar 30 min à frente em vez de publicar na hora) (09/11/2026)
 - No YouTube Studio, a hora do agendamento às vezes não pega na primeira tentativa: conferir o valor do campo de hora antes de clicar em Programar e, no fim, abrir cada vídeo e conferir a hora salva (09/11/2026)
+- Desde 13/11/2026 o usuário posta sozinho: a produção (Fazer video Lumi.bat) só cria o episódio longo (sem Shorts), a capa e o .txt completo (modelo em producao/modelo-postagem-lumi.txt) em renders/ (13/11/2026)
 
 ## 8. Ideias e ajustes do usuário (histórico)
 - 09/11/2026: estratégia 2 aprovada (episódio diário + 4 Shorts, turma em foco, músicas mais animadas).
@@ -61,3 +62,4 @@ Detalhes técnicos: `lumi/PROCESSO.md`. Estratégia: `lumi/ESTRATEGIA-2.md` (apr
 - 09/11/2026: Antes de publicar, configurar tudo no YouTube Studio: título, descrição com capítulos, capa, conteúdo para crianças, uso de IA sim, idioma Português (Brasil), categoria Filme e animação, conceitos automáticos desligados, remix só do áudio; episódio no horário e os 4 Shorts espalhados no mesmo dia; esperar a verificação do YouTube (programar 30 min à frente em vez de publicar na hora) → seção 7
 - 09/11/2026: No YouTube Studio, a hora do agendamento às vezes não pega na primeira tentativa: conferir o valor do campo de hora antes de clicar em Programar e, no fim, abrir cada vídeo e conferir a hora salva → seção 7
 - 12/11/2026: A música termina junto com o canto: o fim de cada música é cortado no começo do silêncio (o ACE-Step deixa 7 a 10 s mudos no fim); a turma nunca fica dançando sem som. O corte é automático em audio/gerar.py (crítica de 12/11/2026) → seção 3
+- 13/11/2026: Desde 13/11/2026 o usuário posta sozinho: a produção (Fazer video Lumi.bat) só cria o episódio longo (sem Shorts), a capa e o .txt completo (modelo em producao/modelo-postagem-lumi.txt) em renders/ → seção 7

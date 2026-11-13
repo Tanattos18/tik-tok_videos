@@ -1,0 +1,62 @@
+################################################################################
+  LUMI BLOQUINHOS  |  EP <NN>: <título curto>
+  Postar em: <dia da semana> <dd/mm/aaaa> às <HH>:00 (horários do canal: 06h, 10h, 14h ou 18h)
+################################################################################
+
+== 1. ARQUIVOS =================================================================
+Vídeo ........: renders\lumi-ep<NN>-<slug>.mp4
+Duração ......: <m> min <ss> s  |  Formato: 16:9, 1920x1080  |  Tamanho: <NNN> MB
+Volume .......: <-14,0> LUFS (medido)
+Capa .........: renders\canal-lumi-bloquinhos\capa-ep<NN>.jpg  (frase da capa: "<frase>")
+Shorts .......: nenhum (só o episódio longo)
+
+== 2. EPISÓDIO =================================================================
+Pilar do dia .: <dia da semana>: <rotina | aprender brincando | bichos e natureza | sentimentos e amizade | festa e dança | aventura>
+Tema .........: <tema em uma linha>
+Resumo .......: <4 a 6 linhas: problema, o que cada um da turma tenta, como resolvem juntos>
+Aprendizado ..: <o que a criança aprende: cor, número, forma, bicho, rotina ou sentimento>
+Música .......: "<nome da música>" (<BPM> BPM, letra original, voz gerada por IA no ACE-Step)
+Lumi ensina ..: <palavra> = <tradução>; <palavra> = <tradução>; ...
+
+== 3. YOUTUBE ==================================================================
+TÍTULO (até 100 caracteres):
+<Título> | Lumi Bloquinhos | EP <NN>
+
+DESCRIÇÃO:
+<2 a 3 frases chamativas da história, com 1 ou 2 emojis>
+
+<1 frase sobre a música e o aprendizado>
+
+Lumi ensina (palavras em inglês do episódio):
+<Palavra> = <tradução>
+<Palavra> = <tradução>
+
+00:00 <capítulo>
+<mm:ss> <capítulo>
+(... todos os capítulos, com os tempos do vídeo final)
+
+Lumi Bloquinhos: historinhas e músicas da turma da Lumi, da Eloá e do Miguel num mundo de blocos, para crianças de 3 a 6 anos.
+Músicas originais geradas com IA (ACE-Step). <créditos dos efeitos sonoros CC0, se houver>
+
+TAGS (14 tags, até 500 caracteres; apague antes as tags padrão do canal, senão passa do limite):
+<tag 1>, <tag 2>, ...
+
+CONFIGURAÇÃO (Detalhes > Mostrar mais):
+- Miniatura: enviar a capa (capa-ep<NN>.jpg)
+- Público: SIM, é conteúdo para crianças  |  Sem promoção paga
+- Conteúdo alterado ou sintético: SIM (músicas geradas por IA)
+- Definição automática de conceitos: DESLIGADA
+- Idioma do vídeo: Português (Brasil)
+- Licença padrão  |  Remix: "Permitir remixagem somente do áudio"
+- Categoria: Filme e animação
+- Visibilidade: Programar <dd/mm/aaaa> às <HH>:00 (GMT-3); conferir a hora antes de clicar em Programar
+- Depois de programar: abrir a página de edição do vídeo e pôr "Idioma do título e da descrição" = Português (Brasil), Salvar
+- Comentários ficam desativados (normal em conteúdo para crianças)
+
+== 4. CHECKLIST DE POSTAGEM ====================================================
+[ ] Canal ativo no Chrome é o Lumi Bloquinhos
+[ ] Vídeo, título, descrição, capa e tags
+[ ] Para crianças / IA sim / conceitos desligados / remix só áudio / Filme e animação
+[ ] Programado e hora conferida              Link: ______________________
+[ ] Idioma do título ajustado na página de edição
+[ ] Depois de postar: avisar o Claude para mudar o painel para "publicado"
