@@ -1,9 +1,0 @@
-{
-  "version": "0.0.1",
-  "configurations": [
-    { "name": "hd", "runtimeExecutable": "cmd", "runtimeArgs": ["/c", "cd canal && npx remotion studio videos/disco-rigido/src/index.ts --public-dir=videos/disco-rigido/public --port=3101 --no-open"], "port": 3101 },
-    { "name": "hidreletrica", "runtimeExecutable": "cmd", "runtimeArgs": ["/c", "cd canal && npx remotion studio videos/usina-hidreletrica/src/index.ts --public-dir=videos/usina-hidreletrica/public --port=3102 --no-open"], "port": 3102 },
-    { "name": "fechadura", "runtimeExecutable": "cmd", "runtimeArgs": ["/c", "cd canal && npx remotion studio videos/fechadura/src/index.ts --public-dir=videos/fechadura/public --port=3103 --no-open"], "port": 3103 },
-    { "name": "ar-condicionado", "runtimeExecutable": "cmd", "runtimeArgs": ["/c", "cd canal && npx remotion studio videos/ar-condicionado/src/index.ts --public-dir=videos/ar-condicionado/public --port=3104 --no-open"], "port": 3104 }
-  ]
-}

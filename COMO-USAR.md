@@ -54,14 +54,6 @@ Logs em `logs\`. Login do Claude Code: rode `claude`, `/login`, "Claude account 
 
 ## Em outro computador
 
-O git do canal também guarda o estúdio (pasta `canal\estudio\`): scripts de voz e legendas, painel, skills do Claude,
-CLAUDE.md, os `.bat` e as listas de dependências.
-
-1. Instale (grátis): Git, Node, Python 3.14 e ffmpeg (ex.: `winget install Git.Git OpenJS.NodeJS Python.Python.3.14 Gyan.FFmpeg`).
-2. Crie a pasta do estúdio e clone o canal dentro dela, com o nome `canal`:
-   `git clone https://github.com/Tanattos18/tik-tok_videos canal`
-3. Rode `.\canal\estudio-sync.ps1 -Instalar`: ele monta o estúdio, cria os ambientes Python, faz o `npm install`
-   e instala o Claude Code. No fim ele lista o que falta à mão: login do Claude (`claude` e `/login`), o ACE-Step
-   (músicas da Lumi) e, se for usar, as vozes do Piper.
-
-Quando mudar algo do estúdio nesta máquina (vozes, painel, skills), rode `.\canal\estudio-sync.ps1 -Salvar` e faça commit.
+O estúdio inteiro (voz, legendas, painel, skills, projetos, os `.bat` e o `instalar.ps1`) está no repositório
+`Tanattos18/estudio-video`. Clone ele e rode `.\instalar.ps1 -Musica`: o instalador clona este repositório do canal
+em `canal\` e instala o resto. Passo a passo no README do estúdio.
