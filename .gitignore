@@ -23,3 +23,6 @@ renders/*
 lumi/audio/ace/toc-130bpm.mp3
 lumi/audio/cache/
 logs/
+
+# estúdio guardado no git (estudio-sync.ps1): as skills do Claude vão junto
+!estudio/.claude/
