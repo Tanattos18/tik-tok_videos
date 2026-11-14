@@ -4,7 +4,7 @@ Por padrão só CC0 (domínio público: uso comercial liberado, sem crédito obr
 Cada som baixado vai para sons/biblioteca/ e é registrado em sons/biblioteca/creditos.json
 (título, autor, licença, página de origem). Os MP3 não entram no Git; `restaurar` baixa de novo.
 
-Uso (a partir de canal/):
+Uso (a partir de canais/):
   python scripts/sons_openverse.py buscar "whoosh" [--n 10] [--min 0.2] [--max 6] [--licenca cc0]
   python scripts/sons_openverse.py baixar ID [ID ...] [--nome explosao]
   python scripts/sons_openverse.py pegar "explosion" [--n 1] [--min 0.5] [--max 5] [--nome explosao]

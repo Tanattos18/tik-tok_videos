@@ -2,20 +2,21 @@
 
 Sistemas que transformam uma ideia em vídeo 3D pronto e agendado, sem custo: tudo roda localmente
 (Remotion + Three.js, voz do Edge, canto no ACE-Step, legendas com faster-whisper).
-Repositório privado. Roda dentro do estúdio, na pasta `canal/`, e usa as venvs de `../voz/.venv` e `../legendas/.venv`.
+Repositório privado. Roda dentro do estúdio (repositório `estudio-video`), na pasta `canais/`, e usa as venvs de `../programas/voz/.venv` e `../programas/legendas/.venv`.
+Vídeos prontos e `.txt` de postagem ficam fora deste repositório, em `../videos-prontos/akylla` e `../videos-prontos/lumi`.
 
 Este repositório tem dois canais:
 
 | Canal | Formato | Pasta | Passo a passo |
 | --- | --- | --- | --- |
-| **Como funciona por dentro** (YouTube Shorts e TikTok) | 9:16, 1 a 2 min, máquinas e construções por dentro | raiz (`videos/`, `modelo/`, `temas/`) | `PROCESSO.md` |
+| **Como funciona por dentro** (YouTube Shorts e TikTok) | 9:16, 1 a 2 min, máquinas e construções por dentro | `akylla/` (`videos/`, `modelo/`, `temas/`) | `akylla/PROCESSO.md` |
 | **Lumi Bloquinhos** (YouTube, infantil) | 16:9, 5 a 7 min, historinhas com música num mundo de blocos | `lumi/` | `lumi/PROCESSO.md` |
 
 ## Como funciona por dentro
 
 | Pasta | O que tem |
 | --- | --- |
-| `PROCESSO.md` | Passo a passo completo de um vídeo |
+| `akylla/PROCESSO.md` | Passo a passo completo de um vídeo |
 | `temas/temas.json` | Fila de temas; repõe mais 100 ao chegar perto do fim |
 | `scripts/fila.mjs` | Próximo tema, horário livre, registro e checagem de repetição |
 | `scripts/escolher_arquivo.ps1` | Preenche a janela "Abrir" do Windows no envio do TikTok |
@@ -28,7 +29,7 @@ Este repositório tem dois canais:
 | `scripts/limpar_video.ps1` | Manda MP4 e áudios de vídeo já agendado para a Lixeira |
 | `modelo/` | Vídeo do motor, referência técnica e visual para copiar |
 | `videos/<slug>/` | Código e roteiro de cada vídeo |
-| `voz/` | Narração com a voz natural do Edge (usada pelos dois canais) |
+| `programas/voz/` | Narração com a voz natural do Edge (usada pelos dois canais) |
 | `marca/` | Foto, banner e textos dos perfis |
 
 ## Lumi Bloquinhos
@@ -69,7 +70,7 @@ npm install
 cd lumi && npm install
 ```
 
-Precisa de Node, FFmpeg e Python com os pacotes de `voz/requirements.txt`. O canto usa o ACE-Step
+Precisa de Node, FFmpeg e Python com os pacotes de `programas/voz/requirements.txt`. O canto usa o ACE-Step
 (acestep.cpp) compilado em `%LOCALAPPDATA%\estudio-video\acestep`.
 
 Vídeos, áudios mixados e renders não entram no Git: refazem-se pelo código e pelo roteiro. A exceção são as

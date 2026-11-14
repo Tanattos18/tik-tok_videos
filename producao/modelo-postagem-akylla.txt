@@ -4,7 +4,7 @@
 ################################################################################
 
 == 1. ARQUIVOS =================================================================
-Vídeo ........: canal\renders\<slug>.mp4
+Vídeo ........: videos-prontos\akylla\<slug>.mp4
 Duração ......: <m>min<ss>  |  Formato: 9:16, 1080x1920, 30 fps  |  Tamanho: <NN> MB
 Volume .......: <-14,0> LUFS (medido)
 Capa sugerida : 1º quadro do vídeo (título já aparece em t=0)

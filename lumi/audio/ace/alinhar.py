@@ -1,6 +1,6 @@
 """Descobre quando cada palavra da letra é cantada e o pulso da música gerada.
 Saída: audio/ace/NOME.json (palavras, período e fase da batida).
-Uso: legendas/.venv/Scripts/python remotion/lumi-historinhas/audio/ace/alinhar.py [nome ...]"""
+Uso: programas/legendas/.venv/Scripts/python projetos-avulsos/remotion/lumi-historinhas/audio/ace/alinhar.py [nome ...]"""
 import difflib
 import importlib.util
 import json

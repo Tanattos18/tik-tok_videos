@@ -10,7 +10,7 @@ import fs from "node:fs";
 const args = process.argv.slice(2);
 const lumi = args[0] === "--lumi";
 if (lumi) args.shift();
-const ARQ = new URL(lumi ? "../lumi/POLITICAS.md" : "../POLITICAS.md", import.meta.url);
+const ARQ = new URL(lumi ? "../lumi/POLITICAS.md" : "../akylla/POLITICAS.md", import.meta.url);
 const texto = fs.readFileSync(ARQ, "utf8");
 const [cmd, secao, ...resto] = args;
 const hoje = new Date().toLocaleDateString("pt-BR", { timeZone: "America/Sao_Paulo" });

@@ -1,4 +1,4 @@
-// Fila de temas do canal. Uso (a partir da pasta canal/):
+// Fila de temas do canal. Uso (a partir da pasta canais/):
 //   node scripts/fila.mjs status                 resumo da fila
 //   node scripts/fila.mjs proximo                próximo tema, parecidos já feitos e aviso de reposição
 //   node scripts/fila.mjs horario                próximo horário livre de postagem
@@ -9,7 +9,7 @@ import { readFileSync, writeFileSync, renameSync } from "node:fs";
 import { dirname, join } from "node:path";
 import { fileURLToPath } from "node:url";
 
-const ARQUIVO = join(dirname(fileURLToPath(import.meta.url)), "..", "temas", "temas.json");
+const ARQUIVO = join(dirname(fileURLToPath(import.meta.url)), "..", "akylla", "temas", "temas.json");
 const FALTANDO_PARA_REPOR = 2; // com 100 temas, o aviso aparece ao chegar no tema 98
 const HORAS_PADRAO = [7, 19];
 // Teste do fim de semana de 07-08/11/2026: 4 vídeos por dia. Ver temas/horarios.md.

@@ -20,4 +20,4 @@ const montar = (r: THREE.Group) => {
     r.add(fio);
   });
 };
-export const CapaEp12 = () => <Capa fundo="#ff5fa2" montar={montar} cam={[0.2, 2.2, 6.2]} alvo={[0.1, 2.0, 0]} fov={44} linhas={["AVENTURA!"]} cores={["#ffd84a"]} lado="esq" />;
+export const CapaEp12 = () => <Capa fundo="#ff5fa2" montar={montar} cam={[0.2, 2.2, 6.2]} alvo={[0.1, 2.0, 0]} fov={44} linhas={["SURPRESA!"]} cores={["#ffd84a"]} lado="esq" />;

@@ -1,6 +1,6 @@
 """Gera vozes, músicas e mixagem de "Lumi e a Estrelinha", sem amostras: tudo sintetizado aqui, e voz do Edge.
 Saída: public/audio.wav e src/linha.json; com "ep2", public/ep2.wav e src/ep2/linha.json.
-Uso: voz/.venv/Scripts/python remotion/lumi-historinhas/audio/gerar.py [ep2]"""
+Uso: programas/voz/.venv/Scripts/python projetos-avulsos/remotion/lumi-historinhas/audio/gerar.py [ep2]"""
 import asyncio
 import json
 import os
@@ -14,7 +14,7 @@ import numpy as np
 
 AQUI = Path(__file__).parent
 RAIZ = AQUI.parents[2]
-sys.path.insert(0, str(RAIZ / "voz"))
+sys.path.insert(0, str(RAIZ / "programas" / "voz"))
 EP = sys.argv[1] if len(sys.argv) > 1 else ""
 sys.path.insert(0, str(AQUI / EP if EP else AQUI))
 from falar_natural import VOZES as EDGE  # noqa: E402
@@ -301,7 +301,7 @@ BIBLIOTECA = AQUI.parents[1] / "sons" / "biblioteca"
 
 
 def amostra(nome, dur=None):
-    """Som real CC0 da Openverse (canal/sons/biblioteca, créditos em creditos.json), mono, normalizado."""
+    """Som real CC0 da Openverse (canais/sons/biblioteca, créditos em creditos.json), mono, normalizado."""
     arq = next(BIBLIOTECA.glob(f"{nome}*.mp3"))
     with tempfile.TemporaryDirectory() as d:
         w = Path(d) / "a.wav"

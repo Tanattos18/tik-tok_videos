@@ -4,10 +4,10 @@
 ################################################################################
 
 == 1. ARQUIVOS =================================================================
-Vídeo ........: renders\lumi-ep<NN>-<slug>.mp4
+Vídeo ........: videos-prontos\lumi\lumi-ep<NN>-<slug>.mp4
 Duração ......: <m> min <ss> s  |  Formato: 16:9, 1920x1080  |  Tamanho: <NNN> MB
 Volume .......: <-14,0> LUFS (medido)
-Capa .........: renders\canal-lumi-bloquinhos\capa-ep<NN>.jpg  (frase da capa: "<frase>")
+Capa .........: videos-prontos\lumi\capa-ep<NN>.jpg  (frase da capa: "<frase>")
 Shorts .......: nenhum (só o episódio longo)
 
 == 2. EPISÓDIO =================================================================

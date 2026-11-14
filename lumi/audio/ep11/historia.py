@@ -101,7 +101,7 @@ ROTEIRO = [
     ]),
 ]
 
-# (tipo, cena, índice da fala, atraso, ganho). Amostras reais CC0 (Openverse) em canal/sons/biblioteca.
+# (tipo, cena, índice da fala, atraso, ganho). Amostras reais CC0 (Openverse) em canais/sons/biblioteca.
 EFEITOS = [
     ("bloco", "descoberta", 2, 2.2, 0.6),
     ("pega", "descoberta", 2, 2.6, 0.5),

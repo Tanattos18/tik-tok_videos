@@ -1,8 +1,8 @@
 # Lumi Bloquinhos: como fazer um episódio
 
 Canal infantil no YouTube (`UCNsf7THopI-HizZFYgaw4aQ`, conta no Chrome do usuário). Historinhas de 5 a 7 minutos,
-16:9, mundo de blocos original, com músicas para cantar e dançar. O projeto fica em `canal/lumi/` (repositório
-`Tanattos18/tik-tok_videos`). Comandos a partir da raiz do estúdio, salvo aviso; `LUMI=canal/lumi`.
+16:9, mundo de blocos original, com músicas para cantar e dançar. O projeto fica em `canais/lumi/` (repositório
+`Tanattos18/tik-tok_videos`). Comandos a partir da raiz do estúdio, salvo aviso; `LUMI=canais/lumi`.
 
 Estudo do nicho (concorrentes, capas, títulos, 20 ideias): `ESTUDO-NICHO.md`.
 
@@ -70,13 +70,13 @@ ROTEIRO = [("musica", "nome"), ("cena1", [("N", "fala"), ...]), ..., ("musica", 
 3. Referências que o usuário mandar servem só para medir números (velocidade, tom, equilíbrio de frequências);
    nunca copiar letra, melodia ou voz, nem usar a gravação como referência de timbre.
 4. Normalize (`loudnorm=I=-14`), registre a letra em `audio/ace/alinhar.py` (`LETRAS`) e rode
-   `legendas/.venv/Scripts/python $LUMI/audio/ace/alinhar.py NOME`. Confira quantas palavras foram ouvidas e o
+   `programas/legendas/.venv/Scripts/python $LUMI/audio/ace/alinhar.py NOME`. Confira quantas palavras foram ouvidas e o
    pulso (perto de 0,65 s a 92 BPM). Se o pulso sair errado, recalcule pela batida do bumbo.
 5. Quando o usuário pedir para ouvir, mande antes de seguir.
 
 ## 4. Vozes e mixagem
 
-`voz/.venv/Scripts/python $LUMI/audio/gerar.py epN` gera `public/epN.wav` e `src/epN/linha.json`.
+`programas/voz/.venv/Scripts/python $LUMI/audio/gerar.py epN` gera `public/epN.wav` e `src/epN/linha.json`.
 O total precisa passar de 300 s; se faltar, acrescente falas no fim das cenas (nunca silêncio).
 O serviço de voz às vezes falha à toa: repita até 3 vezes antes de investigar.
 
@@ -95,7 +95,7 @@ O serviço de voz às vezes falha à toa: repita até 3 vezes antes de investiga
 - Registre a composição em `src/Root.tsx`.
 - Conferência: `COMP=Id REBUILD=1 bash folha.sh NOME seg1 seg2 ...` (na pasta do projeto) e olhe a folha.
   Procure: personagem cortado ou de costas, objeto na frente, sol por cima das coisas, legenda tapada, cena escura.
-- Render: `npx remotion render BUNDLE Id ../../renders/lumi-epNN-slug.mp4 --codec=h264 --crf=20 --gl=angle --audio-bitrate=192k`
+- Render: `npx remotion render BUNDLE Id ../../videos-prontos/lumi/lumi-epNN-slug.mp4 --codec=h264 --crf=20 --gl=angle --audio-bitrate=192k`
   com `--concurrency=8` no visual antigo e `--concurrency=4` no visual 3D (com 8 o Chrome fica sem memória).
   Neste notebook (4 núcleos, 8 GB de RAM) use no máximo `--concurrency=4`: o Remotion recusa valor acima dos núcleos
 e, se o Chrome estourar memória, caia para `2` (testado no injecao-eletronica: com 4 estourou no frame 1098).
@@ -106,14 +106,14 @@ e, se o Chrome estourar memória, caia para `2` (testado no injecao-eletronica: 
 
 Composição `CapaEpN` em `src/marca/`: personagens grandes, ação do episódio, cores fortes, logo LUMI no canto e
 frase de curiosidade curta em Baloo (ex.: "A torre vai cair!", "Olha o que nasceu!"). Nenhum personagem atrás de
-objeto. Confira também em 240 px de largura. Salve em `renders/canal-lumi-bloquinhos/capa-epNN.jpg`.
+objeto. Confira também em 240 px de largura. Salve em `videos-prontos/lumi/capa-epNN.jpg`.
 
 ## 7. Envio e agendamento no YouTube Studio (Chrome do usuário)
 
 1. Abra `https://studio.youtube.com/channel/UCNsf7THopI-HizZFYgaw4aQ/videos/upload` e confira o canal ativo
    (`ytcfg.get('CHANNEL_ID')`).
 2. Arquivo: o Studio não abre a janela "Abrir" por clique automatizado. Em segundo plano,
-   `node canal/scripts/servir_arquivo.mjs renders/ARQUIVO.mp4 60`, leia a URL e, na página de envio:
+   `node canais/scripts/servir_arquivo.mjs videos-prontos/lumi/ARQUIVO.mp4 60`, leia a URL e, na página de envio:
    `fetch(URL)` → `blob` → `File` → `DataTransfer` → `input[type=file]` → evento `change`. A capa vai pelo
    mesmo caminho no `#file-loader`. Encerre o servidor depois.
    - Durante o envio a página trava por 1 a 2 minutos: espere "Envio concluído" antes de preencher.
@@ -127,7 +127,7 @@ objeto. Confira também em 240 px de largura. Salve em `renders/canal-lumi-bloqu
    - Comentários e notificações desativados é o normal para conteúdo infantil.
 4. Visibilidade: **Programar** no próximo horário livre entre os 4 fixos do dia: **06:00, 10:00, 14:00 e 18:00**
    (fuso GMT-03:00, horário local). Só clique em programar depois de conferir todos os campos. Guarde o link.
-5. Atualize `painel/dados.json` (etapa `aprovado` quando agendado, com o link).
+5. Atualize `programas/painel/dados.json` (etapa `aprovado` quando agendado, com o link).
 6. Playlist "Historinhas da Lumi": ainda não existe; só criar com autorização do usuário.
 
 ## 8. Armadilhas já vistas
@@ -153,7 +153,7 @@ Motor em `src/clipe/`: `motor.ts` (mundo, turma, gestos pela letra, câmera com 
 1. Letra original em `audio/ace/NOME.txt` com `[intro]`, `[chorus]`, `[verse]`, `[bridge]`, `[outro]`; refrão antes
    de 15 s e repetido 4 vezes. `python -I $LUMI/audio/ace/musica.py NOME 150 $LUMI/audio/ace/NOME.txt` (~17 min).
 2. `ffmpeg -i audio/ace/NOME.mp3 -af loudnorm=I=-14:TP=-1.5:LRA=11 -ar 48000 public/clipe-NOME.mp3`.
-3. `legendas/.venv/Scripts/python canal/lumi/audio/ace/alinhar.py NOME` (lê o .txt e grava o verso de cada palavra).
+3. `programas/legendas/.venv/Scripts/python canais/lumi/audio/ace/alinhar.py NOME` (lê o .txt e grava o verso de cada palavra).
    Confira verso a verso: o ACE-Step às vezes toca um refrão ou a ponte só instrumental. Versos não cantados:
    apague do JSON (`vaquinha`, linhas 17-20) ou marque `"oculta": true` se a cena ainda usa o tempo (`banho`, 21-22).
 4. Cenografia: os objetos nascem na palavra cantada (`T.marcas`, `T.em(linha, palavra)`); `foco` é para onde a
