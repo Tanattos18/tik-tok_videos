@@ -1,1 +1,26 @@
-[{"arquivo":"curiosidade-1.mp3","nome":"Curiosidade 1","clima":"curiosidade/descoberta, pads suaves e piano leve, sem bateria","bpm":100,"duracao_s":64,"gerada":"ACE-Step 1.5 (local), semente 21, 14/11/2026","script":"gerar_curiosidade1.py","usada_em":["carros-peso-aviao"]}]
+[
+ {
+  "arquivo": "curiosidade-1.mp3",
+  "nome": "Curiosidade 1",
+  "clima": "curiosidade/descoberta, pads suaves e piano leve, sem bateria",
+  "bpm": 100,
+  "duracao_s": 64,
+  "gerada": "ACE-Step 1.5 (local), semente 21, 14/11/2026",
+  "script": "gerar_curiosidade1.py",
+  "usada_em": [
+   "carros-peso-aviao"
+  ]
+ },
+ {
+  "arquivo": "espaco-1.mp3",
+  "nome": "Espaço 1",
+  "clima": "cósmico/descoberta, pads arejados e piano de vidro, sem bateria",
+  "bpm": 90,
+  "duracao_s": 64,
+  "gerada": "ACE-Step 1.5 (local), semente 34, 14/11/2026",
+  "script": "gerar_espaco1.py",
+  "usada_em": [
+   "carro-ate-a-lua"
+  ]
+ }
+]

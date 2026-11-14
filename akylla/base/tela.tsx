@@ -16,7 +16,7 @@ const SOMBRA = "0 4px 22px rgba(0,0,0,.85), 0 0 4px rgba(0,0,0,.8)";
 const textoDegrade = { background: DEGRADE, WebkitBackgroundClip: "text", backgroundClip: "text", color: "transparent", filter: "drop-shadow(0 4px 18px rgba(0,0,0,.8))" } as const;
 
 // Projeta um ponto do mundo 3D na tela (mesma câmera da cena: posição, alvo, fov, up)
-const camTmp = new THREE.PerspectiveCamera(40, 1080 / 1920, 0.1, 1000);
+const camTmp = new THREE.PerspectiveCamera(40, 1080 / 1920, 0.1, 1e7);
 export const projetar = (c: { p: THREE.Vector3; l: THREE.Vector3; fov: number; up: THREE.Vector3 }, ponto: [number, number, number], w = 1080, h = 1920) => {
   camTmp.position.copy(c.p);
   camTmp.up.copy(c.up);

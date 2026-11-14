@@ -1,0 +1,830 @@
+[
+ {
+  "id": "w0",
+  "text": "Quanto",
+  "start": 0.2,
+  "end": 0.57
+ },
+ {
+  "id": "w1",
+  "text": "tempo",
+  "start": 0.582,
+  "end": 0.871
+ },
+ {
+  "id": "w2",
+  "text": "um",
+  "start": 0.883,
+  "end": 0.975
+ },
+ {
+  "id": "w3",
+  "text": "carro",
+  "start": 0.987,
+  "end": 1.265
+ },
+ {
+  "id": "w4",
+  "text": "levaria",
+  "start": 1.276,
+  "end": 1.786
+ },
+ {
+  "id": "w5",
+  "text": "para",
+  "start": 1.797,
+  "end": 1.959
+ },
+ {
+  "id": "w6",
+  "text": "chegar",
+  "start": 1.971,
+  "end": 2.306
+ },
+ {
+  "id": "w7",
+  "text": "à",
+  "start": 2.318,
+  "end": 2.353
+ },
+ {
+  "id": "w8",
+  "text": "Lua",
+  "start": 2.364,
+  "end": 2.712
+ },
+ {
+  "id": "w9",
+  "text": "Isso",
+  "start": 3.242,
+  "end": 3.554
+ },
+ {
+  "id": "w10",
+  "text": "mesmo",
+  "start": 3.566,
+  "end": 3.913
+ },
+ {
+  "id": "w11",
+  "text": "numa",
+  "start": 4.179,
+  "end": 4.353
+ },
+ {
+  "id": "w12",
+  "text": "estrada",
+  "start": 4.364,
+  "end": 4.746
+ },
+ {
+  "id": "w13",
+  "text": "reta",
+  "start": 4.758,
+  "end": 5.117
+ },
+ {
+  "id": "w14",
+  "text": "a",
+  "start": 5.29,
+  "end": 5.336
+ },
+ {
+  "id": "w15",
+  "text": "cem",
+  "start": 5.348,
+  "end": 5.614
+ },
+ {
+  "id": "w16",
+  "text": "por",
+  "start": 5.626,
+  "end": 5.776
+ },
+ {
+  "id": "w17",
+  "text": "hora",
+  "start": 5.788,
+  "end": 6.043
+ },
+ {
+  "id": "w18",
+  "text": "A",
+  "start": 6.572,
+  "end": 6.665
+ },
+ {
+  "id": "w19",
+  "text": "Lua",
+  "start": 6.677,
+  "end": 7.001
+ },
+ {
+  "id": "w20",
+  "text": "fica",
+  "start": 7.012,
+  "end": 7.267
+ },
+ {
+  "id": "w21",
+  "text": "a",
+  "start": 7.279,
+  "end": 7.313
+ },
+ {
+  "id": "w22",
+  "text": "trezentos",
+  "start": 7.325,
+  "end": 7.799
+ },
+ {
+  "id": "w23",
+  "text": "e",
+  "start": 7.811,
+  "end": 7.892
+ },
+ {
+  "id": "w24",
+  "text": "oitenta",
+  "start": 7.904,
+  "end": 8.17
+ },
+ {
+  "id": "w25",
+  "text": "e",
+  "start": 8.181,
+  "end": 8.216
+ },
+ {
+  "id": "w26",
+  "text": "quatro",
+  "start": 8.228,
+  "end": 8.54
+ },
+ {
+  "id": "w27",
+  "text": "mil",
+  "start": 8.552,
+  "end": 8.714
+ },
+ {
+  "id": "w28",
+  "text": "quilômetros",
+  "start": 8.725,
+  "end": 9.316
+ },
+ {
+  "id": "w29",
+  "text": "em",
+  "start": 9.512,
+  "end": 9.617
+ },
+ {
+  "id": "w30",
+  "text": "média",
+  "start": 9.628,
+  "end": 9.998
+ },
+ {
+  "id": "w31",
+  "text": "Um",
+  "start": 10.528,
+  "end": 10.714
+ },
+ {
+  "id": "w32",
+  "text": "carro",
+  "start": 10.725,
+  "end": 11.072
+ },
+ {
+  "id": "w33",
+  "text": "a",
+  "start": 11.084,
+  "end": 11.119
+ },
+ {
+  "id": "w34",
+  "text": "cem",
+  "start": 11.13,
+  "end": 11.35
+ },
+ {
+  "id": "w35",
+  "text": "por",
+  "start": 11.362,
+  "end": 11.524
+ },
+ {
+  "id": "w36",
+  "text": "hora",
+  "start": 11.535,
+  "end": 11.744
+ },
+ {
+  "id": "w37",
+  "text": "anda",
+  "start": 11.755,
+  "end": 12.021
+ },
+ {
+  "id": "w38",
+  "text": "duas",
+  "start": 12.033,
+  "end": 12.403
+ },
+ {
+  "id": "w39",
+  "text": "mil",
+  "start": 12.415,
+  "end": 12.542
+ },
+ {
+  "id": "w40",
+  "text": "e",
+  "start": 12.554,
+  "end": 12.589
+ },
+ {
+  "id": "w41",
+  "text": "quatrocentos",
+  "start": 12.6,
+  "end": 13.26
+ },
+ {
+  "id": "w42",
+  "text": "quilômetros",
+  "start": 13.271,
+  "end": 13.839
+ },
+ {
+  "id": "w43",
+  "text": "por",
+  "start": 13.85,
+  "end": 14.012
+ },
+ {
+  "id": "w44",
+  "text": "dia",
+  "start": 14.024,
+  "end": 14.336
+ },
+ {
+  "id": "w45",
+  "text": "Sem",
+  "start": 14.866,
+  "end": 15.167
+ },
+ {
+  "id": "w46",
+  "text": "parar",
+  "start": 15.179,
+  "end": 15.526
+ },
+ {
+  "id": "w47",
+  "text": "nem",
+  "start": 15.711,
+  "end": 15.977
+ },
+ {
+  "id": "w48",
+  "text": "para",
+  "start": 15.989,
+  "end": 16.174
+ },
+ {
+  "id": "w49",
+  "text": "dormir",
+  "start": 16.186,
+  "end": 16.556
+ },
+ {
+  "id": "w50",
+  "text": "Uma",
+  "start": 17.086,
+  "end": 17.318
+ },
+ {
+  "id": "w51",
+  "text": "volta",
+  "start": 17.329,
+  "end": 17.595
+ },
+ {
+  "id": "w52",
+  "text": "inteira",
+  "start": 17.607,
+  "end": 17.954
+ },
+ {
+  "id": "w53",
+  "text": "na",
+  "start": 17.966,
+  "end": 18.093
+ },
+ {
+  "id": "w54",
+  "text": "Terra",
+  "start": 18.105,
+  "end": 18.382
+ },
+ {
+  "id": "w55",
+  "text": "já",
+  "start": 18.394,
+  "end": 18.544
+ },
+ {
+  "id": "w56",
+  "text": "leva",
+  "start": 18.556,
+  "end": 18.834
+ },
+ {
+  "id": "w57",
+  "text": "mais",
+  "start": 18.845,
+  "end": 19.112
+ },
+ {
+  "id": "w58",
+  "text": "de",
+  "start": 19.123,
+  "end": 19.216
+ },
+ {
+  "id": "w59",
+  "text": "dezesseis",
+  "start": 19.227,
+  "end": 19.667
+ },
+ {
+  "id": "w60",
+  "text": "dias",
+  "start": 19.679,
+  "end": 20.13
+ },
+ {
+  "id": "w61",
+  "text": "Passa",
+  "start": 20.66,
+  "end": 20.938
+ },
+ {
+  "id": "w62",
+  "text": "um",
+  "start": 20.95,
+  "end": 21.019
+ },
+ {
+  "id": "w63",
+  "text": "mês",
+  "start": 21.031,
+  "end": 21.343
+ },
+ {
+  "id": "w64",
+  "text": "e",
+  "start": 21.632,
+  "end": 21.702
+ },
+ {
+  "id": "w65",
+  "text": "o",
+  "start": 21.713,
+  "end": 21.771
+ },
+ {
+  "id": "w66",
+  "text": "carro",
+  "start": 21.783,
+  "end": 22.061
+ },
+ {
+  "id": "w67",
+  "text": "ainda",
+  "start": 22.072,
+  "end": 22.292
+ },
+ {
+  "id": "w68",
+  "text": "nem",
+  "start": 22.304,
+  "end": 22.524
+ },
+ {
+  "id": "w69",
+  "text": "saiu",
+  "start": 22.535,
+  "end": 22.848
+ },
+ {
+  "id": "w70",
+  "text": "de",
+  "start": 22.859,
+  "end": 22.952
+ },
+ {
+  "id": "w71",
+  "text": "perto",
+  "start": 22.963,
+  "end": 23.334
+ },
+ {
+  "id": "w72",
+  "text": "Dois",
+  "start": 23.864,
+  "end": 24.142
+ },
+ {
+  "id": "w73",
+  "text": "meses",
+  "start": 24.153,
+  "end": 24.57
+ },
+ {
+  "id": "w74",
+  "text": "e",
+  "start": 24.824,
+  "end": 24.882
+ },
+ {
+  "id": "w75",
+  "text": "a",
+  "start": 24.894,
+  "end": 24.952
+ },
+ {
+  "id": "w76",
+  "text": "Lua",
+  "start": 24.963,
+  "end": 25.195
+ },
+ {
+  "id": "w77",
+  "text": "segue",
+  "start": 25.206,
+  "end": 25.507
+ },
+ {
+  "id": "w78",
+  "text": "pequena",
+  "start": 25.519,
+  "end": 25.982
+ },
+ {
+  "id": "w79",
+  "text": "Cem",
+  "start": 26.512,
+  "end": 26.836
+ },
+ {
+  "id": "w80",
+  "text": "dias",
+  "start": 26.848,
+  "end": 27.253
+ },
+ {
+  "id": "w81",
+  "text": "e",
+  "start": 27.484,
+  "end": 27.554
+ },
+ {
+  "id": "w82",
+  "text": "ainda",
+  "start": 27.565,
+  "end": 27.854
+ },
+ {
+  "id": "w83",
+  "text": "falta",
+  "start": 27.866,
+  "end": 28.167
+ },
+ {
+  "id": "w84",
+  "text": "um",
+  "start": 28.179,
+  "end": 28.236
+ },
+ {
+  "id": "w85",
+  "text": "bocado",
+  "start": 28.248,
+  "end": 28.699
+ },
+ {
+  "id": "w86",
+  "text": "Cento",
+  "start": 29.229,
+  "end": 29.611
+ },
+ {
+  "id": "w87",
+  "text": "e",
+  "start": 29.623,
+  "end": 29.658
+ },
+ {
+  "id": "w88",
+  "text": "vinte",
+  "start": 29.669,
+  "end": 29.935
+ },
+ {
+  "id": "w89",
+  "text": "dias",
+  "start": 29.947,
+  "end": 30.352
+ },
+ {
+  "id": "w90",
+  "text": "quase",
+  "start": 30.549,
+  "end": 30.873
+ },
+ {
+  "id": "w91",
+  "text": "lá",
+  "start": 30.884,
+  "end": 31.127
+ },
+ {
+  "id": "w92",
+  "text": "Cento",
+  "start": 31.657,
+  "end": 32.051
+ },
+ {
+  "id": "w93",
+  "text": "e",
+  "start": 32.063,
+  "end": 32.097
+ },
+ {
+  "id": "w94",
+  "text": "sessenta",
+  "start": 32.109,
+  "end": 32.514
+ },
+ {
+  "id": "w95",
+  "text": "dias",
+  "start": 32.526,
+  "end": 32.931
+ },
+ {
+  "id": "w96",
+  "text": "e",
+  "start": 33.151,
+  "end": 33.208
+ },
+ {
+  "id": "w97",
+  "text": "a",
+  "start": 33.22,
+  "end": 33.255
+ },
+ {
+  "id": "w98",
+  "text": "estrada",
+  "start": 33.266,
+  "end": 33.695
+ },
+ {
+  "id": "w99",
+  "text": "termina",
+  "start": 33.706,
+  "end": 34.076
+ },
+ {
+  "id": "w100",
+  "text": "na",
+  "start": 34.088,
+  "end": 34.192
+ },
+ {
+  "id": "w101",
+  "text": "Lua",
+  "start": 34.204,
+  "end": 34.551
+ },
+ {
+  "id": "w102",
+  "text": "Mais",
+  "start": 35.081,
+  "end": 35.37
+ },
+ {
+  "id": "w103",
+  "text": "de",
+  "start": 35.382,
+  "end": 35.474
+ },
+ {
+  "id": "w104",
+  "text": "cinco",
+  "start": 35.486,
+  "end": 35.868
+ },
+ {
+  "id": "w105",
+  "text": "meses",
+  "start": 35.88,
+  "end": 36.204
+ },
+ {
+  "id": "w106",
+  "text": "de",
+  "start": 36.215,
+  "end": 36.308
+ },
+ {
+  "id": "w107",
+  "text": "viagem",
+  "start": 36.319,
+  "end": 36.759
+ },
+ {
+  "id": "w108",
+  "text": "sem",
+  "start": 36.771,
+  "end": 36.968
+ },
+ {
+  "id": "w109",
+  "text": "parar",
+  "start": 36.979,
+  "end": 37.28
+ },
+ {
+  "id": "w110",
+  "text": "Quase",
+  "start": 37.81,
+  "end": 38.157
+ },
+ {
+  "id": "w111",
+  "text": "dez",
+  "start": 38.169,
+  "end": 38.412
+ },
+ {
+  "id": "w112",
+  "text": "voltas",
+  "start": 38.423,
+  "end": 38.724
+ },
+ {
+  "id": "w113",
+  "text": "ao",
+  "start": 38.736,
+  "end": 38.863
+ },
+ {
+  "id": "w114",
+  "text": "redor",
+  "start": 38.875,
+  "end": 39.187
+ },
+ {
+  "id": "w115",
+  "text": "da",
+  "start": 39.199,
+  "end": 39.326
+ },
+ {
+  "id": "w116",
+  "text": "Terra",
+  "start": 39.338,
+  "end": 39.697
+ },
+ {
+  "id": "w117",
+  "text": "em",
+  "start": 39.836,
+  "end": 39.951
+ },
+ {
+  "id": "w118",
+  "text": "linha",
+  "start": 39.963,
+  "end": 40.206
+ },
+ {
+  "id": "w119",
+  "text": "reta",
+  "start": 40.217,
+  "end": 40.588
+ },
+ {
+  "id": "w120",
+  "text": "Isso",
+  "start": 41.118,
+  "end": 41.407
+ },
+ {
+  "id": "w121",
+  "text": "só",
+  "start": 41.419,
+  "end": 41.592
+ },
+ {
+  "id": "w122",
+  "text": "na",
+  "start": 41.604,
+  "end": 41.708
+ },
+ {
+  "id": "w123",
+  "text": "imaginação",
+  "start": 41.72,
+  "end": 42.368
+ },
+ {
+  "id": "w124",
+  "text": "claro",
+  "start": 42.541,
+  "end": 42.877
+ },
+ {
+  "id": "w125",
+  "text": "não",
+  "start": 43.155,
+  "end": 43.375
+ },
+ {
+  "id": "w126",
+  "text": "existe",
+  "start": 43.386,
+  "end": 43.734
+ },
+ {
+  "id": "w127",
+  "text": "estrada",
+  "start": 43.745,
+  "end": 44.104
+ },
+ {
+  "id": "w128",
+  "text": "no",
+  "start": 44.116,
+  "end": 44.185
+ },
+ {
+  "id": "w129",
+  "text": "espaço",
+  "start": 44.197,
+  "end": 44.66
+ },
+ {
+  "id": "w130",
+  "text": "E",
+  "start": 45.19,
+  "end": 45.305
+ },
+ {
+  "id": "w131",
+  "text": "se",
+  "start": 45.317,
+  "end": 45.421
+ },
+ {
+  "id": "w132",
+  "text": "a",
+  "start": 45.433,
+  "end": 45.456
+ },
+ {
+  "id": "w133",
+  "text": "estrada",
+  "start": 45.467,
+  "end": 45.907
+ },
+ {
+  "id": "w134",
+  "text": "fosse",
+  "start": 45.919,
+  "end": 46.22
+ },
+ {
+  "id": "w135",
+  "text": "até",
+  "start": 46.231,
+  "end": 46.463
+ },
+ {
+  "id": "w136",
+  "text": "o",
+  "start": 46.474,
+  "end": 46.532
+ },
+ {
+  "id": "w137",
+  "text": "Sol",
+  "start": 46.544,
+  "end": 46.879
+ }
+]
