@@ -201,7 +201,7 @@ try {
       $log = "logs\{0}-{1}.txt" -f (Get-Date -Format 'yyyy-MM-dd-HHmm'), $Canal
       Passo ("Produzindo (tentativa {0}). Leva de 30 min a 2 h. Log: {1}" -f $t, $log)
       $inicio = Get-Date
-      & claude -p $pedido --model $cfg.modelo --allowedTools 'Bash,PowerShell,Read,Write,Edit,Glob,Grep,Skill' --output-format text 2>&1 |
+      & claude -p $pedido --model $cfg.modelo --allowedTools 'Bash,PowerShell,Read,Write,Edit,Glob,Grep,Skill,WebSearch,WebFetch' --output-format text 2>&1 |
         ForEach-Object { $_; Add-Content -Path $log -Value $_ -Encoding UTF8 }
       $min = [int]((Get-Date) - $inicio).TotalMinutes
       if (& $d.pronto) { break }

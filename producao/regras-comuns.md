@@ -11,6 +11,7 @@ REGRAS DE ECONOMIA E DE TRABALHO (valem para toda a sessão, acima de qualquer s
 - Se der erro repetido no mesmo passo (3 vezes), pare e explique no resumo em vez de insistir.
   Se faltar algum programa, escreva no resumo a linha "FALTA PROGRAMA: <qual>" e pare (o .bat mostra isso ao usuário).
 - Sempre em português (Brasil), inclusive o resumo.
+- Pesquisa na internet: use WebSearch e WebFetch (liberados). Se um site bloquear, procure outra fonte confiável.
 
 MAPA DAS PASTAS (a sessão começa na raiz do estúdio):
 - canais/akylla ....... projeto Remotion do Akylla (videos/SLUG, base, modelo, temas/temas.json, POLITICAS.md, PROCESSO.md). Rode npx aqui.
