@@ -1,0 +1,141 @@
+import { useMemo } from "react";
+import * as THREE from "three";
+import { AbsoluteFill, Composition, useCurrentFrame, useVideoConfig } from "remotion";
+import { ThreeCanvas } from "@remotion/three";
+import { useFrame, useThree } from "@react-three/fiber";
+import { RoomEnvironment } from "three/examples/jsm/environments/RoomEnvironment.js";
+import { fazerCamera, cortesDe, type Cena, type K } from "../../../base/camera";
+import { janela, liso, quando } from "../../../base/mat";
+import { cada, pontos, texPonto } from "../../../base/tres";
+import { aplicarVisual3d, compositor3d, focar } from "../../../base/visual3d";
+import { Audios, Escuro } from "../../../base/ui";
+import { Assinatura, Capa, Etiqueta, Numero, LegendaCurta, blocosCurtos, fundoEstudio, type Et, type Palavra } from "../../../base/tela";
+import transcript from "../public/transcript.json";
+
+// Freio a disco por dentro. Um só mundo, em fila: pedal -> servofreio -> cilindro mestre -> tubo -> disco e pinça (raio-X).
+// Todo movimento deriva do tempo: aperto do pedal (apertoPe), pressão no fluido (pres), giro do disco (ang), calor (calor).
+const DURACAO = 89.5;
+const palavras = transcript as Palavra[];
+const blocos = blocosCurtos(palavras);
+const LINHAS = [0.2, 6.922, 11.619, 16.339, 20.329, 24.297, 28.45, 31.85, 36.489, 42.204, 47.792, 51.076, 56.097, 61.523, 68.126, 72.603, 77.531, 82.818];
+const L = (i: number) => LINHAS[i];
+const P = (w: string, linha: number) => quando(palavras, w, L(linha) - 0.05);
+const T = {
+  pedal0: P("pedal", 0),
+  aperta0: P("aperta", 0),
+  oleo0: P("óleo", 0),
+  alavanca: P("alavanca", 1),
+  servo: P("servofreio", 2),
+  vacuo: P("vácuo", 2),
+  mestre: P("mestre", 3),
+  fluido4: P("fluido", 4),
+  pressao5: P("pressão", 5),
+  tubos: P("tubos", 6),
+  pinca: P("pinça", 7),
+  largos: P("largos", 7),
+  area: P("área", 8),
+  pastilhas: P("pastilhas", 9),
+  disco9: P("disco", 9),
+  atrito: P("atrito", 10),
+  desacelera: P("desacelera", 10),
+  calor: P("calor", 11),
+  centenas: P("centenas", 11),
+  ventilados: P("ventilados", 12),
+  canais: P("canais", 12),
+  soltou: P("pedal", 13),
+  vedacao: P("vedação", 13),
+  gasta: P("gasta", 14),
+  agua: P("água", 15),
+  bolha: P("bolha", 16),
+  mole: P("mole", 16),
+  magica: P("mágica", 17),
+};
+
+const cl = (x: number) => Math.min(1, Math.max(0, x));
+const frac = (x: number) => x - Math.floor(x);
+const rnd = (i: number, s = 1) => frac(Math.sin(i * 12.9898 + s * 78.233) * 43758.5453);
+const V = (x: number, y: number, z: number) => new THREE.Vector3(x, y, z);
+
+// ---------- Estado do sistema ----------
+const apertoPe = (t: number) =>
+  Math.max(
+    janela(t, T.pedal0 - 0.15, T.pedal0 + 0.6, L(1) - 0.7, L(1) - 0.15),
+    janela(t, L(1) + 1.2, L(1) + 2.0, L(2) - 0.9, L(2) - 0.3),
+    janela(t, L(2) + 1.6, L(2) + 2.4, L(3) - 0.9, L(3) - 0.3),
+    janela(t, L(3) + 1.5, L(3) + 2.3, L(4) - 0.8, L(4) - 0.3),
+    janela(t, L(4) + 1.6, L(4) + 2.4, L(12) - 1.2, L(12) - 0.5),
+    janela(t, L(13) - 1.2, L(13) - 0.5, T.soltou - 0.1, T.soltou + 0.5),
+    janela(t, L(14) + 0.2, L(14) + 1.0, L(14) + 2.6, L(14) + 3.3),
+    janela(t, T.bolha - 1.6, T.bolha - 0.8, L(17) - 0.4, L(17) + 0.2),
+    janela(t, L(17) + 1.2, L(17) + 2.2, DURACAO - 0.6, DURACAO),
+  );
+const bolhaF = (t: number) => liso(t, T.bolha - 0.3, T.bolha + 0.6) * (1 - liso(t, L(17) - 0.5, L(17) - 0.1));
+const pedalCurso = (t: number) => apertoPe(t) * (1 + 0.55 * bolhaF(t));
+const pres = (t: number) => cl(apertoPe(t) * (1 - 0.68 * bolhaF(t)));
+const desgaste = (t: number) => liso(t, L(14) + 0.5, L(14) + 3.5);
+const agua = (t: number) => liso(t, T.agua, T.agua + 3.5);
+const omega = (t: number) => 2.4 - 1.9 * liso(t, T.atrito, T.desacelera + 2.4) * (1 - liso(t, L(12) - 0.5, L(12) + 1.0));
+const calor = (t: number) => liso(t, T.atrito + 0.5, T.centenas + 2.0) * (1 - 0.92 * liso(t, T.canais - 0.5, T.canais + 4.2));
+const DT = 1 / 60;
+const NT = Math.ceil(DURACAO / DT) + 2;
+const angTab = (() => {
+  const a = new Float32Array(NT);
+  for (let i = 1; i < NT; i++) a[i] = a[i - 1] + omega(i * DT) * DT;
+  return a;
+})();
+const ang = (t: number) => {
+  const x = Math.max(0, Math.min(NT - 1.001, t / DT));
+  const i = Math.floor(x);
+  return angTab[i] + (angTab[i + 1] - angTab[i]) * (x - i);
+};
+const xrCasca = (t: number) =>
+  Math.max(janela(t, T.oleo0 - 0.4, T.oleo0 + 0.2, L(1) - 0.2, L(1) + 0.1), janela(t, L(7) - 0.1, L(7) + 0.4, L(10) - 0.2, L(10) + 0.2), janela(t, L(13) - 0.1, L(13) + 0.3, L(15) - 0.2, L(15)));
+const xrDisco = (t: number) => janela(t, T.ventilados - 0.2, T.canais - 0.3, L(13) - 0.5, L(13) - 0.1);
+
+// ---------- Geometria do sistema ----------
+const GAP = 0.4; // folga entre pastilha e disco em repouso
+const PIV = V(-34, 17, 0); // pivô do pedal (em cima)
+const BRACO = 16;
+const ATTACH = 10; // onde a haste prende (distância abaixo do pivô)
+const YE = 7; // altura do eixo servo/mestre
+const RP = 1.27; // raio do pistão do mestre
+const RPINCA = 2.2; // raio do pistão da pinça (área 3x)
+const CD = V(66, 7, 0); // centro do disco
+const RD = 9;
+const tuboCv = new THREE.CatmullRomCurve3([V(4.4, YE, 0), V(10, YE, 0), V(16, 3.5, 3), V(30, 1.5, 5), V(46, 1.5, 5), V(56, 4, 3.5), V(60.4, 13, 5.6), V(61.4, 14.5, 5.6)], false, "catmullrom", 0.4);
+
+// ---------- Câmera ----------
+const k = (t: number, a: [number, number, number], d: number, az: number, el: number, fov = 38): K => {
+  const A = (az * Math.PI) / 180;
+  const E = (el * Math.PI) / 180;
+  return [t, a[0] + d * Math.cos(E) * Math.sin(A), a[1] + d * Math.sin(E), a[2] + d * Math.cos(E) * Math.cos(A), a[0], a[1], a[2], fov];
+};
+const PEDAL: [number, number, number] = [-31, 8, 0];
+const SERVO: [number, number, number] = [-15, 7, 0];
+const MESTRE: [number, number, number] = [-2, 7.5, 0];
+const PINCA: [number, number, number] = [66, 13.5, 0];
+const DISCO: [number, number, number] = [66, 7.5, 0];
+const CENAS: Cena[] = [
+  { cena: 1, ks: [k(0, PEDAL, 52, 30, 8), k(T.pedal0 + 0.6, PEDAL, 44, 36, 8), k(3.5, PEDAL, 40, 42, 8)] },
+  { cena: 2, ks: [k(3.5, PINCA, 50, 32, 14), k(T.oleo0, PINCA, 38, 38, 16), k(L(1), PINCA, 34, 44, 16)] },
+  { cena: 3, ks: [k(L(1), PEDAL, 40, 70, 4), k(T.alavanca, PEDAL, 36, 78, 4), k(L(2), [-31, 9, 0], 33, 84, 4)] },
+  { cena: 4, ks: [k(L(2), [-22, 7, 0], 46, -34, 14), k(T.servo, SERVO, 38, -30, 14), k(T.vacuo, [-14, 9, 0], 34, -18, 20), k(L(3), [-14, 8, 0], 36, -10, 18)] },
+  { cena: 5, ks: [k(L(3), MESTRE, 34, -22, 14), k(T.mestre, MESTRE, 27, -14, 12), k(L(4), MESTRE, 24, -6, 10)] },
+  { cena: 6, ks: [k(L(4), [-3, 7.5, 0], 22, 14, 6), k(T.fluido4, [-3, 8, 0], 18, 22, 6), k(L(5), [-2, 7.2, 0], 18, 28, 6)] },
+  { cena: 7, ks: [k(L(5), [3, 7, 0], 26, 60, 8), k(T.pressao5, [6, 6, 0], 30, 54, 8), k(L(6), [14, 5, 1], 34, 48, 8)] },
+  { cena: 8, ks: [k(L(6), [14, 4, 2], 36, 18, 18), k(T.tubos, [28, 3, 4], 36, 14, 16), k(L(7) - 0.3, [48, 4, 4], 38, 8, 14)] },
+  { cena: 9, ks: [k(L(7), PINCA, 34, 38, 16), k(T.pinca, PINCA, 28, 48, 16), k(T.largos, [66, 12, 3], 22, 56, 14), k(L(8), [66, 12, 3], 20, 64, 12)] },
+  { cena: 10, ks: [k(L(8), [-5, 7.5, 0], 22, 16, 8), k(T.area - 0.4, [-4, 7.5, 0], 19, 22, 8)] },
+  { cena: 11, ks: [k(T.area - 0.3, [66, 12, 3.5], 20, 64, 10), k(L(9), [66, 12, 3.5], 17, 74, 8)] },
+  { cena: 12, ks: [k(L(9), [66, 13, 0], 24, 44, 12), k(T.pastilhas, [66, 13.5, 0], 20, 58, 10), k(T.disco9, [66, 12.5, 0], 24, 70, 8), k(L(10), [66, 12, 0], 30, 80, 8)] },
+  { cena: 13, ks: [k(L(10), [66, 12, 0], 34, 88, 10), k(T.atrito, [66, 12.5, 0], 30, 80, 12), k(T.desacelera, DISCO, 34, 60, 14), k(L(11), DISCO, 36, 48, 14)] },
+  { cena: 14, ks: [k(L(11), DISCO, 36, 22, 12), k(T.calor, DISCO, 33, 16, 10), k(T.centenas, DISCO, 31, 8, 8), k(L(12), DISCO, 30, 2, 6)] },
+  { cena: 15, ks: [k(L(12), DISCO, 32, -26, 14), k(T.ventilados, DISCO, 30, -30, 16), k(T.canais, DISCO, 26, -18, 24), k(L(13), DISCO, 26, 12, 22)] },
+  { cena: 16, ks: [k(L(13), [66, 13, 3.5], 22, 58, 12), k(T.soltou, [66, 13, 3.5], 20, 66, 12), k(T.vedacao, [66, 12, 3.8], 15, 74, 8), k(L(14), [66, 12, 3.8], 15, 78, 8)] },
+  { cena: 17, ks: [k(L(14), [66, 13.5, 0], 22, 80, 4), k(T.gasta, [66, 13.5, 0], 17, 86, 2), k(L(15), [66, 13.5, 0], 17, 92, 2)] },
+  { cena: 18, ks: [k(L(15), [-4, 8, 0], 24, 18, 22), k(T.agua, [-3, 9, 0], 20, 10, 24), k(L(16), [-3, 9, 0], 20, -2, 22)] },
+  { cena: 19, ks: [k(L(16), [20, 4, 3], 36, 20, 14), k(T.bolha, [30, 2.5, 5], 22, 26, 10), k(T.mole, [-30, 8, 0], 44, 36, 8), k(L(17), [-30, 8, 0], 42, 40, 8)] },
+  { cena: 20, ks: [k(L(17), PEDAL, 40, 40, 8), k(T.magica, PEDAL, 46, 34, 8), k(DURACAO, PEDAL, 52, 30, 8)] },
+];
+const estado = fazerCamera(CENAS);
+
