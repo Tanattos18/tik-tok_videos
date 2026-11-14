@@ -8,7 +8,8 @@
   "gerada": "ACE-Step 1.5 (local), semente 21, 14/11/2026",
   "script": "gerar_curiosidade1.py",
   "usada_em": [
-   "carros-peso-aviao"
+   "carros-peso-aviao",
+   "pneu-caminhao-mineracao"
   ]
  },
  {
