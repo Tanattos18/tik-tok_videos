@@ -10,6 +10,7 @@ Este repositório tem dois canais:
 | Canal | Formato | Pasta | Passo a passo |
 | --- | --- | --- | --- |
 | **Como funciona por dentro** (YouTube Shorts e TikTok) | 9:16, 1 a 2 min, máquinas e construções por dentro | `akylla/` (`videos/`, `modelo/`, `temas/`) | `akylla/PROCESSO.md` |
+| **Tamanho de Tudo** (teste no Akylla) | 9:16, 45 a 75 s, comparação de escala | `tamanho/` | `tamanho/PROCESSO.md` |
 | **Lumi Bloquinhos** (YouTube, infantil) | 16:9, 5 a 7 min, historinhas com música num mundo de blocos | `lumi/` | `lumi/PROCESSO.md` |
 
 ## Como funciona por dentro

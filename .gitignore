@@ -26,3 +26,6 @@ logs/
 
 # estúdio guardado no git (estudio-sync.ps1): as skills do Claude vão junto
 !estudio/.claude/  (removido: o estúdio tem repositório próprio)
+
+# Tamanho de Tudo: as trilhas de fundo da biblioteca entram no Git (reaproveitadas entre vídeos)
+!tamanho/trilhas/*.mp3

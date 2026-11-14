@@ -5,17 +5,21 @@
 //   node scripts/fila.mjs marcar SLUG STATUS [--agendado ISO] [--youtube URL] [--tiktok URL] [--gancho TXT] [--cena TXT]
 //   node scripts/fila.mjs adicionar ARQUIVO.json acrescenta temas; recusa repetidos
 //   node scripts/fila.mjs checar                 confere a fila inteira
+//   --tamanho em qualquer comando: fila do canal Tamanho de Tudo. Status "descartado": tema trocado por número sem graça ou incerto
 import { readFileSync, writeFileSync, renameSync } from "node:fs";
 import { dirname, join } from "node:path";
 import { fileURLToPath } from "node:url";
 
-const ARQUIVO = join(dirname(fileURLToPath(import.meta.url)), "..", "akylla", "temas", "temas.json");
+// --tamanho (em qualquer posição): a mesma fila, mas do canal Tamanho de Tudo (tamanho/temas/temas.json)
+const TAMANHO = process.argv.includes("--tamanho");
+if (TAMANHO) process.argv.splice(process.argv.indexOf("--tamanho"), 1);
+const ARQUIVO = join(dirname(fileURLToPath(import.meta.url)), "..", TAMANHO ? "tamanho" : "akylla", "temas", "temas.json");
 const FALTANDO_PARA_REPOR = 2; // com 100 temas, o aviso aparece ao chegar no tema 98
 const HORAS_PADRAO = [7, 19];
 // Teste do fim de semana de 07-08/11/2026: 4 vídeos por dia. Ver temas/horarios.md.
 const HORAS_POR_DIA = { "2026-11-07": [9, 13, 18, 21], "2026-11-08": [9, 13, 18, 21] };
 const chaveDia = (d) => `${d.getFullYear()}-${String(d.getMonth() + 1).padStart(2, "0")}-${String(d.getDate()).padStart(2, "0")}`;
-const STATUS = ["pendente", "produzindo", "agendado", "publicado"];
+const STATUS = ["pendente", "produzindo", "agendado", "publicado", "descartado"];
 const SIMILAR = 0.6;
 const VAZIAS = new Set("como funciona funcionava por dentro de da do das dos um uma o a os as e em no na nos nas que para com sem seu sua voce ele ela foi sao ser fabricado fabricada construiram construido construida feito feita acontece".split(" "));
 

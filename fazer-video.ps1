@@ -8,6 +8,7 @@
     .\canais\fazer-video.ps1 lumi -Ep 12             um episódio escolhido
     .\canais\fazer-video.ps1 lumi -SoDecidir         só mostra o que seria feito, sem gastar limite
     .\canais\fazer-video.ps1 lumi -SoVerificar       só confere se os programas estão instalados
+    .\canais\fazer-video.ps1 tamanho                1 vídeo do Tamanho de Tudo (teste no Akylla; limite em config.json)
 
   Tudo o que define o trabalho fica no git (canais\producao): config.json, regras-comuns.md, pedido-*.md e os
   modelos do .txt de postagem. Antes de cada vídeo ele faz git pull nos dois repositórios.
@@ -18,7 +19,7 @@
   - Não deixa rodar duas produções do mesmo canal ao mesmo tempo.
 #>
 param(
-  [Parameter(Mandatory = $true, Position = 0)][ValidateSet('lumi', 'akylla')][string]$Canal,
+  [Parameter(Mandatory = $true, Position = 0)][ValidateSet('lumi', 'akylla', 'tamanho')][string]$Canal,
   [int]$Quantidade = 1,
   [string]$Slug = '',
   [int]$Ep = 0,
@@ -48,9 +49,11 @@ function Verificar {
   $falta = @()
   foreach ($c in 'git', 'node', 'npx', 'ffmpeg', 'ffprobe', 'claude') { if (-not (Tem $c)) { $falta += "programa '$c' (rode .\instalar.ps1)" } }
   foreach ($v in 'programas\voz\.venv', 'programas\legendas\.venv') { if (-not (Test-Path "$v\Scripts\python.exe")) { $falta += "Python de $v (rode .\instalar.ps1)" } }
+  # Tamanho de Tudo usa os mesmos pacotes do Akylla (atalho/junção: um React só, e as peças 3D vêm de akylla\base)
+  if ($Canal -eq 'tamanho' -and (Test-Path 'canais\akylla\node_modules') -and -not (Test-Path 'canais\tamanho\node_modules')) { cmd /c mklink /J "canais\tamanho\node_modules" "canais\akylla\node_modules" | Out-Null }
   if (-not (Test-Path "canais\$Canal\node_modules")) { $falta += "pacotes do Node em canais\$Canal (rode .\instalar.ps1)" }
   if (-not (Test-Path 'canais\producao\config.json')) { $falta += 'canais\producao\config.json' }
-  if ($Canal -eq 'lumi') {
+  if ($Canal -in 'lumi', 'tamanho') {   # Lumi canta e o Tamanho tem trilha de fundo: os dois usam o ACE-Step
     if (-not (Test-Path "$ace\build\ace-synth.exe")) { $falta += "ACE-Step em $ace\build (rode .\instalar.ps1 -Musica)" }
     foreach ($m in 'acestep-v15-turbo-Q8_0.gguf', 'Qwen3-Embedding-0.6B-Q8_0.gguf', 'vae-BF16.gguf') { if (-not (Test-Path "$ace\models\$m")) { $falta += "modelo de música $m (rode .\instalar.ps1 -Musica)" } }
     # O ACE-Step não abre caminho com acento: os modelos ganham um atalho (junção) numa pasta só com letras simples
@@ -62,15 +65,18 @@ function Verificar {
 }
 
 # ---------- 2. Escolha do próximo vídeo ----------
-# Próximo horário livre do Akylla: depois do último já marcado (nos .txt e na fila) e no futuro
+# Próximo horário livre do Akylla: depois do último já marcado (nos .txt e nas filas) e no futuro.
+# O Tamanho de Tudo posta no Akylla durante o teste, então os dois dividem os mesmos horários.
 function ProximoSlotAkylla($cfg) {
   $ultimo = (Get-Date).AddHours(1)
-  foreach ($f in Get-ChildItem $pastaVideos -Filter *.txt -ErrorAction SilentlyContinue) {
+  foreach ($f in Get-ChildItem videos-prontos\akylla, videos-prontos\tamanho -Filter *.txt -ErrorAction SilentlyContinue) {
     $m = [regex]::Match((Get-Content $f.FullName -Raw -Encoding UTF8), '(\d{2}/\d{2}/\d{4}) às (\d{2})h')
     if ($m.Success) { $d = [datetime]::ParseExact($m.Groups[1].Value, 'dd/MM/yyyy', $null).AddHours([int]$m.Groups[2].Value); if ($d -gt $ultimo) { $ultimo = $d } }
   }
-  $lista = Get-Content canais\akylla\temas\temas.json -Raw -Encoding UTF8 | ConvertFrom-Json
-  foreach ($t in $lista) { if ($t.agendado) { $d = [datetime]$t.agendado; if ($d -gt $ultimo) { $ultimo = $d } } }
+  foreach ($fila in 'canais\akylla\temas\temas.json', 'canais\tamanho\temas\temas.json') {
+    if (-not (Test-Path $fila)) { continue }
+    foreach ($t in (Get-Content $fila -Raw -Encoding UTF8 | ConvertFrom-Json)) { if ($t.agendado) { $d = [datetime]$t.agendado; if ($d -gt $ultimo) { $ultimo = $d } } }
+  }
   for ($dia = $ultimo.Date; ; $dia = $dia.AddDays(1)) {
     foreach ($h in $cfg.akylla.horarios) { $s = $dia.AddHours($h); if ($s -gt $ultimo) { return $s } }
   }
@@ -121,7 +127,34 @@ function DecidirLumi($cfg) {
   return @{ nome = "Lumi EP $n (pilar: $pilar), para $quando" + $(if ($continuar) { ' (retomando)' } else { '' }); pedido = $pedido
     pronto = { [bool](Get-ChildItem $pastaVideos -Filter "lumi-ep$nn-*.mp4" -ErrorAction SilentlyContinue) -and [bool](Get-ChildItem $pastaVideos -Filter "lumi-ep$nn-*.txt" -ErrorAction SilentlyContinue) }.GetNewClosure() }
 }
-function Decidir($cfg) { if ($Canal -eq 'lumi') { DecidirLumi $cfg } else { DecidirAkylla $cfg } }
+function DecidirTamanho($cfg) {
+  $json = Get-Content canais\tamanho\temas\temas.json -Raw -Encoding UTF8 | ConvertFrom-Json
+  $lista = @($json | ForEach-Object { $_ })   # o PowerShell 5.1 entrega o JSON inteiro como um objeto só
+  $feitos = @($lista | Where-Object { $_.status -in 'agendado', 'publicado' -or (Test-Path "$pastaVideos\$($_.slug).mp4") })
+  $continuar = ''
+  if ($Slug) { $tema = $lista | Where-Object { $_.slug -eq $Slug } | Select-Object -First 1; if (-not $tema) { throw "Tema não encontrado na fila do Tamanho de Tudo: $Slug" } }
+  else {
+    $tema = $lista | Where-Object { $_.status -eq 'produzindo' -and -not (Test-Path "$pastaVideos\$($_.slug).mp4") } | Select-Object -First 1
+    if (-not $tema) {
+      $limite = [int]$cfg.tamanho.limite_teste
+      if ($limite -gt 0 -and $feitos.Count -ge $limite) {
+        throw "Fase de teste: os $limite vídeos do Tamanho de Tudo já foram feitos. Poste, meça (canais\tamanho\README.md) e, para fazer mais, aumente 'limite_teste' em canais\producao\config.json."
+      }
+      $tema = $lista | Where-Object { $_.status -eq 'pendente' } | Sort-Object n | Select-Object -First 1
+    }
+  }
+  if (-not $tema) { throw 'A fila do Tamanho de Tudo acabou: acrescente temas com node scripts/fila.mjs --tamanho adicionar.' }
+  $s = $tema.slug
+  if (Test-Path "canais\tamanho\videos\$s") { $continuar = "ATENÇÃO: canais/tamanho/videos/$s já existe (produção interrompida): continue de onde parou, sem refazer o que já está bom." }
+  $nTeste = if ($tema.teste) { "$($feitos.Count + 1)" } else { 'fora do teste' }
+  $slot = ProximoSlotAkylla $cfg
+  $pedido = (Ler 'canais\producao\pedido-tamanho.md').Replace('{{SLUG}}', $s).Replace('{{TITULO}}', $tema.titulo).Replace('{{TIPO}}', $tema.tipo).Replace('{{ANGULO}}', $tema.angulo).Replace('{{CONTINUAR}}', $continuar).Replace('{{QUANDO}}', (Quando $slot)).Replace('{{TESTE}}', $nTeste).Replace('{{ACE_MODELOS}}', $aceModelos).Replace('{{ACE}}', $ace)
+  return @{ nome = "Tamanho de Tudo: $s - $($tema.titulo) ($($tema.tipo)), para $(Quando $slot) no Akylla" + $(if ($continuar) { ' (retomando)' } else { '' }); pedido = $pedido
+    pronto = { (Test-Path "$pastaVideos\$s.mp4") -and (Test-Path "$pastaVideos\$s.txt") }.GetNewClosure()
+    descartado = { ((Get-Content canais\tamanho\temas\temas.json -Raw -Encoding UTF8 | ConvertFrom-Json) | Where-Object { $_.slug -eq $s }).status -eq 'descartado' }.GetNewClosure() }
+}
+
+function Decidir($cfg) { switch ($Canal) { 'lumi' { DecidirLumi $cfg } 'tamanho' { DecidirTamanho $cfg } default { DecidirAkylla $cfg } } }
 
 # ---------- 3. Produção ----------
 New-Item -ItemType Directory -Force logs, $pastaVideos | Out-Null
@@ -140,6 +173,7 @@ if (Test-Path $trava) {
 if (-not $SoDecidir) { Set-Content $trava $PID }
 
 $feitos = @()
+$descartes = 0
 try {
   for ($i = 1; $i -le $Quantidade; $i++) {
     Passo "Vídeo $i de $($Quantidade): atualizando o git"
@@ -153,7 +187,7 @@ try {
       }
     }
     $cfg = Ler 'canais\producao\config.json' | ConvertFrom-Json
-    $d = Decidir $cfg
+    try { $d = Decidir $cfg } catch { Erro $_.Exception.Message; exit 4 }
     Passo "Escolhido: $($d.nome)  |  modelo: $($cfg.modelo)"
     if ($SoDecidir) { Write-Host "`n$((Ler 'canais\producao\regras-comuns.md'))`n$($d.pedido)"; return }
     if (& $d.pronto) { Passo "Esse vídeo já está pronto em $pastaVideos. Pulando."; continue }
@@ -167,6 +201,7 @@ try {
         ForEach-Object { $_; Add-Content -Path $log -Value $_ -Encoding UTF8 }
       $min = [int]((Get-Date) - $inicio).TotalMinutes
       if (& $d.pronto) { break }
+      if ($d.descartado -and (& $d.descartado)) { break }
       $texto = Get-Content $log -Raw -Encoding UTF8 -ErrorAction SilentlyContinue
       if ($texto -match 'hit your .*limit|usage limit|limite de uso|rate limit') {
         Passo "Limite do plano atingido. Espero $($cfg.espera_minutos_se_limite) min e continuo de onde parou (pode fechar a janela e abrir de novo depois)."
@@ -178,6 +213,12 @@ try {
       Write-Host "   Últimas linhas do log ($log):" -ForegroundColor Yellow
       Get-Content $log -Encoding UTF8 -Tail 15 | ForEach-Object { Write-Host "   $_" }
       exit 1
+    }
+    # Tamanho de Tudo: número sem graça ou incerto = tema descartado (regra das políticas); o próximo da fila entra no lugar
+    if ($d.descartado -and (& $d.descartado)) {
+      Passo "O tema foi descartado (número sem graça ou incerto; o motivo está no log $log). Na próxima rodada entra o próximo da fila."
+      $i--; if (++$descartes -ge 3) { Erro 'Três temas descartados seguidos: parei. Veja os logs.'; exit 1 }
+      continue
     }
     if (-not (& $d.pronto)) { Erro "Não terminou depois de $($cfg.tentativas_se_limite) esperas de limite: $($d.nome). Rode de novo mais tarde."; exit 1 }
     $feitos += $d.nome

@@ -1,0 +1,80 @@
+################################################################################
+  TAMANHO DE TUDO (teste no AKYLLA STUDIO)  |  <TÍTULO CURTO DO TEMA>
+  Postar em: <dia da semana> <dd/mm/aaaa> às <HH>h (Brasília), mesmo horário nas 3 redes
+  Canal: Akylla Studio (YouTube, TikTok @akylla.studio e Página do Facebook)
+################################################################################
+
+== 1. ARQUIVOS =================================================================
+Vídeo ........: videos-prontos\tamanho\<slug>.mp4
+Duração ......: <m>min<ss>  |  Formato: 9:16, 1080x1920, 30 fps  |  Tamanho: <NN> MB
+Volume .......: <-14,0> LUFS (medido)
+Capa sugerida : 1º quadro do vídeo (a pergunta já aparece em t=0)
+
+== 2. TEMA E TESTE =============================================================
+Tema .........: <título do tema na fila>
+Tipo .........: <tamanho | pilha | distância | velocidade | dinheiro | tempo | volume/peso | mergulho | e se>
+Nº na fila ...: <n>  |  Vídeo de teste nº <1, 2 ou 3, ou "fora do teste">
+Gancho (1º s) : <a pergunta exagerada>
+Degraus ......: <as 3 ou 4 comparações, na ordem>
+Revelação ....: <o número ou a imagem final>
+Loop .........: <a frase final que volta ao começo ou puxa o próximo tema>
+
+== 3. NÚMEROS E FONTES (conferidos em duas fontes cada) ========================
+<dado 1>: <valor> | fonte 1: <nome + link> | fonte 2: <nome + link>
+<dado 2>: <valor> | fonte 1: <...> | fonte 2: <...>
+Contas .......: <cada cálculo, passo a passo, com o arredondamento usado no vídeo>
+Ressalvas ....: <"estimativas variam", "só na imaginação" ou "nenhuma">
+
+== 4. YOUTUBE (Shorts, canal Akylla Studio) ====================================
+TÍTULO (até ~60 caracteres, a pergunta exagerada, sem mentir):
+<título>
+
+DESCRIÇÃO:
+<a pergunta do gancho>
+<uma frase de curiosidade, sem entregar a resposta>
+
+Sons: <créditos CC0 dos efeitos (autores)> + sons sintetizados. Animação própria.
+Fontes: <fontes dos números, separadas por ponto e vírgula>
+
+#escala #comparacao #curiosidades #animacao3d #<tema> #shorts
+
+TAGS (separadas por vírgula, até 500 caracteres):
+<8 a 15 tags>
+
+CONFIGURAÇÃO:
+- Público: NÃO é conteúdo para crianças
+- Conteúdo alterado ou sintético: NÃO (animação, não realista)
+- Categoria: Ciência e tecnologia  |  Idioma do vídeo e do título: Português (Brasil)
+- Visibilidade: Programar para <dd/mm/aaaa> às <HH>:00 (GMT-3) e conferir a hora salva
+- Comentário fixado: <pergunta que puxe o próximo tema, ex.: "qual coisa gigante você quer ver comparada?">
+
+== 5. TIKTOK ===================================================================
+LEGENDA (até 150 caracteres antes das hashtags):
+<a pergunta do gancho> <1 emoji>
+#escala #comparacao #curiosidades #<tema>
+
+CONFIGURAÇÃO:
+- Quem pode ver: Todos  |  Rótulo de conteúdo de IA: desligado
+- Quando publicar: Programar <dd/mm/aaaa> às <HH>:00 (Horário local GMT-3)
+- Capa: o quadro da pergunta (início do vídeo)
+
+== 6. FACEBOOK (Reels da Página Akylla Studio) =================================
+DESCRIÇÃO:
+<título>. <a pergunta do gancho e a frase de curiosidade> Fontes: <fontes curtas> #escala #comparacao #curiosidades
+
+CONFIGURAÇÃO:
+- Postar como a Página Akylla Studio (Meta Business Suite > Criar reel)
+- Miniatura: a sugestão com a pergunta  |  Remix: "Apenas o uso do áudio original"
+- Programar: <dd/mm/aaaa> às <HH>:00 (America/Sao_Paulo)
+
+== 7. CHECKLIST E MEDIÇÃO DO TESTE =============================================
+[ ] YouTube programado e hora conferida      Link: ______________________
+[ ] TikTok programado (perfil @akylla.studio)
+[ ] Facebook programado como a Página
+[ ] Depois de postar: avisar o Claude para marcar "agendado" na fila (--tamanho)
+[ ] Depois de 48 h: views ______  % continuou assistindo ______
+[ ] Depois de 7 dias: retenção média ______  repetição (>100%?) ______  inscritos ______  comentários ______
+    Comparar com a média dos vídeos normais do Akylla (canais\tamanho\README.md, seção 3)
+
+== 8. NARRAÇÃO COMPLETA (para conferência) =====================================
+<texto completo da narração, uma frase por linha>

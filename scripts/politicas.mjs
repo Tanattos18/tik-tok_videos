@@ -7,10 +7,11 @@
 import fs from "node:fs";
 
 // --lumi: políticas do canal Lumi Bloquinhos (lumi/POLITICAS.md)
+// --tamanho: políticas do canal Tamanho de Tudo (tamanho/POLITICAS.md)
 const args = process.argv.slice(2);
-const lumi = args[0] === "--lumi";
-if (lumi) args.shift();
-const ARQ = new URL(lumi ? "../lumi/POLITICAS.md" : "../akylla/POLITICAS.md", import.meta.url);
+const canal = args[0] === "--lumi" ? "lumi" : args[0] === "--tamanho" ? "tamanho" : "akylla";
+if (canal !== "akylla") args.shift();
+const ARQ = new URL(`../${canal}/POLITICAS.md`, import.meta.url);
 const texto = fs.readFileSync(ARQ, "utf8");
 const [cmd, secao, ...resto] = args;
 const hoje = new Date().toLocaleDateString("pt-BR", { timeZone: "America/Sao_Paulo" });
