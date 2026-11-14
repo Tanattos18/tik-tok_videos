@@ -99,7 +99,7 @@ for ($i = 1; $i -le $Quantidade; $i++) {
     $log = "logs\{0}-{1}.txt" -f (Get-Date -Format 'yyyy-MM-dd-HHmm'), $Canal
     Passo ("Produzindo (tentativa {0}). Leva de 30 min a 2 h. Log: {1}" -f $t, $log)
     $inicio = Get-Date
-    & claude -p $pedido --model $cfg.modelo --allowedTools 'Bash,PowerShell,Read,Write,Edit,Glob,Grep,Skill' --output-format text 2>&1 | Tee-Object -FilePath $log
+    & claude -p $pedido --model $cfg.modelo --allowedTools 'Bash,PowerShell,Read,Write,Edit,Glob,Grep,Skill,mcp__plugin_context-mode_context-mode' --output-format text 2>&1 | Tee-Object -FilePath $log
     $min = [int]((Get-Date) - $inicio).TotalMinutes
     if (& $d.pronto) { break }
     if ((Get-Content $log -Raw -ErrorAction SilentlyContinue) -match 'hit your .*limit|limite de uso') {
