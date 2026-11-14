@@ -1,0 +1,20 @@
+Numa curva, a roda de fora faz um caminho bem maior que a de dentro
+Se as duas girassem igual, uma delas teria que arrastar no asfalto
+Numa curva fechada, essa diferença pode passar de um terço
+Quem resolve isso é o diferencial, um conjunto de engrenagens no eixo que puxa o carro
+O motor manda a força por um eixo comprido até um pinhão
+O pinhão gira uma engrenagem grande, a coroa, e ainda reduz a rotação
+A coroa carrega uma gaiola, e dentro dela ficam os satélites
+Os satélites engrenam em duas engrenagens laterais, cada uma presa a uma roda
+Na reta, os satélites só vão de carona: não giram em torno do próprio eixo
+As duas rodas giram juntas, na mesma velocidade
+Na curva, a roda de dentro oferece mais resistência e fica para trás
+Aí os satélites começam a girar em torno do próprio eixo
+O que uma roda perde, a outra ganha: a de dentro mais devagar, a de fora mais depressa
+A média das duas continua igual à da gaiola
+Por isso o carro faz a curva sem arrastar pneu e sem forçar o eixo
+Mas tem um preço: se uma roda estiver no gelo ou na lama, ela recebe quase toda a força e patina
+Por isso existem diferenciais autoblocantes, que limitam essa diferença
+Então, na próxima curva, lembre: as duas rodas do eixo giram em velocidades diferentes
+No fundo, quatro engrenagens pequenas fazem tudo isso: dois satélites e dois planetários
+Numa curva, a roda de fora faz um caminho bem maior que a de dentro
