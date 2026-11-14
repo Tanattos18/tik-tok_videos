@@ -72,7 +72,7 @@ cd lumi && npm install
 ```
 
 Precisa de Node, FFmpeg e Python com os pacotes de `programas/voz/requirements.txt`. O canto usa o ACE-Step
-(acestep.cpp) compilado em `%LOCALAPPDATA%\estudio-video\acestep`.
+(acestep.cpp) compilado em `C:\estudio-video\acestep`.
 
 Vídeos, áudios mixados e renders não entram no Git: refazem-se pelo código e pelo roteiro. A exceção são as
 músicas aprovadas do Lumi (`lumi/audio/ace/*.mp3`) e as amostras de voz dos personagens, que são referência fixa.

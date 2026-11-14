@@ -1,4 +1,4 @@
-"""Gera as músicas com o ACE-Step (acestep.cpp, compilado em %LOCALAPPDATA%\\estudio-video\\acestep).
+"""Gera as músicas com o ACE-Step (acestep.cpp, compilado em C:\\estudio-video\\acestep).
 Mesma descrição de voz e mesma semente em todas, para a Lumi soar igual.
 Uso: python audio/ace/musicas.py [nome ...]. Cada música leva uns 5 min na CPU."""
 import json
@@ -19,9 +19,9 @@ MUSICAS = {
     "cores": (48.0, "[verse]\nVermelho é a maçã\nAmarelo é o sol\nVerde é a folhinha\nAzul é o mar\n\n[chorus]\nRoxo é a uva\nCinco cores vão cantar\nJunta todas num abraço\nE o céu vai brilhar"),
 }
 
-BASE = Path(os.environ["LOCALAPPDATA"]) / "estudio-video" / "acestep"
+BASE = Path(os.environ.get("ESTUDIO_FERRAMENTAS", r"C:\estudio-video")) / "acestep"
 nomes = sys.argv[1:] or list(MUSICAS)
-with tempfile.TemporaryDirectory(dir=os.environ["LOCALAPPDATA"]) as d:
+with tempfile.TemporaryDirectory(dir=r"C:\estudio-video") as d:
     for nome in nomes:
         dur, letra = MUSICAS[nome]
         pedido = Path(d) / f"{nome}.json"

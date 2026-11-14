@@ -34,8 +34,8 @@ Set-Location $raiz
 Get-ChildItem env: | Where-Object { $_.Name -match '^(ANTHROPIC|CLAUDE)' } | ForEach-Object { Remove-Item ("env:" + $_.Name) -ErrorAction SilentlyContinue }
 
 $pastaVideos = Join-Path $raiz "videos-prontos\$Canal"
-$ace = Join-Path $env:LOCALAPPDATA 'estudio-video\acestep'
-$aceModelos = Join-Path $env:ProgramData 'estudio-video-ace-models'
+$ace = 'C:\estudio-video\acestep'   # fora do AppData: o app do Claude virtualiza o AppData
+$aceModelos = "$ace\models"          # caminho sem acento: o ACE-Step abre direto
 function Passo($t) { Write-Host "`n== $t" -ForegroundColor Cyan }
 function Erro($t) { Write-Host "`n!! $t" -ForegroundColor Red }
 $semana = @{ Monday = 'segunda-feira'; Tuesday = 'terça-feira'; Wednesday = 'quarta-feira'; Thursday = 'quinta-feira'; Friday = 'sexta-feira'; Saturday = 'sábado'; Sunday = 'domingo' }

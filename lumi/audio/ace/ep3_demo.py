@@ -43,8 +43,8 @@ E agora pula, pula, pula, e ploc!"""
 saida = Path(sys.argv[1])
 saida.mkdir(parents=True, exist_ok=True)
 (saida / "letra.txt").write_text("Bloco na Cabeça (letra original)\n\n" + LETRA + "\n", encoding="utf-8")
-BASE = Path(os.environ["LOCALAPPDATA"]) / "estudio-video" / "acestep"
-with tempfile.TemporaryDirectory(dir=os.environ["LOCALAPPDATA"]) as d:
+BASE = Path(os.environ.get("ESTUDIO_FERRAMENTAS", r"C:\estudio-video")) / "acestep"
+with tempfile.TemporaryDirectory(dir=r"C:\estudio-video") as d:
     for nome, semente in (("a", 7), ("b", 21)):
         pedido = Path(d) / f"{nome}.json"
         pedido.write_text(json.dumps({

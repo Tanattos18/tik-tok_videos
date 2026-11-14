@@ -20,8 +20,8 @@ Zum, zum, zum, lá vai o Búbu!
 Tum, tum, tum, lá vem a Tuca!
 Zum e tum, vamos juntinhos!
 A gente sobe, sobe, sobe!"""
-BASE = Path(os.environ["LOCALAPPDATA"]) / "estudio-video" / "acestep"
-with tempfile.TemporaryDirectory(dir=os.environ["LOCALAPPDATA"]) as d:
+BASE = Path(os.environ.get("ESTUDIO_FERRAMENTAS", r"C:\estudio-video")) / "acestep"
+with tempfile.TemporaryDirectory(dir=r"C:\estudio-video") as d:
     (Path(d) / "tempo.json").write_text(json.dumps({"synth_model": "acestep-v15-turbo-Q8_0.gguf", "caption": CAP, "lyrics": LETRA, "bpm": 130, "duration": 46, "keyscale": "C major", "timesignature": "4", "vocal_language": "pt", "seed": 7, "inference_steps": 8, "guidance_scale": 1.0, "shift": 3.0, "output_format": "mp3", "mp3_bitrate": 192}, ensure_ascii=False), encoding="utf-8")
     subprocess.run([str(BASE / "build" / "ace-synth.exe"), "--models", str(BASE / "models"), "--request", "tempo.json", "--device", "CPU"], cwd=d, check=True, stdout=subprocess.DEVNULL, stderr=subprocess.DEVNULL)
     shutil.copy(Path(d) / "tempo0.mp3", AQUI / "tempo.mp3")

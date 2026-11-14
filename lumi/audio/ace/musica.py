@@ -16,7 +16,7 @@ EQ = "equalizer=f=55:t=q:w=1:g=-4,equalizer=f=180:t=q:w=1:g=-1.5,equalizer=f=260
 nome, dur, arq = sys.argv[1], float(sys.argv[2]), Path(sys.argv[3])
 estilo = sys.argv[4] if len(sys.argv) > 4 else CAP
 bpm = int(sys.argv[5]) if len(sys.argv) > 5 else 92
-BASE = Path(os.environ["LOCALAPPDATA"]) / "estudio-video" / "acestep"
+BASE = Path(os.environ.get("ESTUDIO_FERRAMENTAS", r"C:\estudio-video")) / "acestep"
 
 
 def models_ascii():
@@ -24,6 +24,8 @@ def models_ascii():
     "Joás" o ace-synth aborta com "No such file or directory" em modelos que existem.
     Usa junção (mklink /J) para os modelos em pasta 100% ASCII, criada na primeira vez."""
     real = str(BASE / "models")
+    if real.isascii():   # 14/11/2026: as ferramentas foram para C:\estudio-video (sem acento e fora do AppData)
+        return real
     for pai in (Path(os.environ.get("PROGRAMDATA", r"C:\ProgramData")), Path(r"C:\Temp\opencode")):
         try:
             destino = pai / "estudio-video-ace-models"
