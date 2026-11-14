@@ -87,7 +87,10 @@ function Decidir($cfg) { if ($Canal -eq 'lumi') { DecidirLumi $cfg } else { Deci
 New-Item -ItemType Directory -Force logs | Out-Null
 for ($i = 1; $i -le $Quantidade; $i++) {
   Passo "Vídeo $i de $($Quantidade): atualizando o git do canal"
+  # No PowerShell 5, com 'Stop', qualquer texto do git no stderr (ex.: "From https://...") derruba o script.
+  $ErrorActionPreference = 'Continue'
   git -C canal pull --ff-only 2>&1 | Out-Host
+  $ErrorActionPreference = 'Stop'
   $cfg = Ler 'canal\producao\config.json' | ConvertFrom-Json
   $d = Decidir $cfg
   Passo "Escolhido: $($d.nome)  |  modelo: $($cfg.modelo)"
@@ -99,7 +102,9 @@ for ($i = 1; $i -le $Quantidade; $i++) {
     $log = "logs\{0}-{1}.txt" -f (Get-Date -Format 'yyyy-MM-dd-HHmm'), $Canal
     Passo ("Produzindo (tentativa {0}). Leva de 30 min a 2 h. Log: {1}" -f $t, $log)
     $inicio = Get-Date
+    $ErrorActionPreference = 'Continue'
     & claude -p $pedido --model $cfg.modelo --allowedTools 'Bash,PowerShell,Read,Write,Edit,Glob,Grep,Skill,mcp__plugin_context-mode_context-mode' --output-format text 2>&1 | Tee-Object -FilePath $log
+    $ErrorActionPreference = 'Stop'
     $min = [int]((Get-Date) - $inicio).TotalMinutes
     if (& $d.pronto) { break }
     if ((Get-Content $log -Raw -ErrorAction SilentlyContinue) -match 'hit your .*limit|limite de uso') {
