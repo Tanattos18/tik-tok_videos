@@ -1,0 +1,18 @@
+Este câmbio tem infinitas marchas, e nenhuma delas é uma engrenagem
+Em vez de engrenagens, ele usa duas polias e uma correia de aço
+Cada polia é feita de dois cones frente a frente, formando um V
+A correia se encaixa nesse V, e fica mais perto do centro ou mais perto da borda
+Quando os cones se afastam, a correia afunda e a polia fica menor
+Quando os cones se aproximam, a correia sobe e a polia fica maior
+Uma polia abre enquanto a outra fecha, e a correia continua esticada
+O motor gira a polia de entrada, e a polia de saída leva a força até as rodas
+Na partida, a polia do motor é pequena e a das rodas é grande: a rotação cai e a força aumenta, como numa marcha curta
+Conforme o carro ganha velocidade, as polias vão trocando de tamanho, bem devagar e sem saltos
+No fim, a polia do motor fica grande e a das rodas pequena, como numa marcha longa
+Quem empurra os cones é o óleo sob pressão, comandado por uma central eletrônica
+E a correia nem é uma correia comum: são centenas de pecinhas de aço, enfileiradas em anéis de aço
+Nos modelos mais comuns, ela trabalha empurrando, e não puxando
+Assim, o motor pode ficar na rotação mais econômica enquanto o carro acelera
+Mas tem um limite: a correia só aguenta uma força até certo ponto, por isso é mais comum em carros pequenos e médios
+Então, quando sentir o carro acelerar sem trancos, lembre: duas polias estão mudando de tamanho
+Este câmbio tem infinitas marchas, e nenhuma delas é uma engrenagem
