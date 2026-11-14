@@ -1,0 +1,842 @@
+[
+ {
+  "id": "w0",
+  "text": "Quantos",
+  "start": 0.2,
+  "end": 0.617
+ },
+ {
+  "id": "w1",
+  "text": "carros",
+  "start": 0.628,
+  "end": 0.964
+ },
+ {
+  "id": "w2",
+  "text": "populares",
+  "start": 0.975,
+  "end": 1.566
+ },
+ {
+  "id": "w3",
+  "text": "pesam",
+  "start": 1.577,
+  "end": 1.925
+ },
+ {
+  "id": "w4",
+  "text": "o",
+  "start": 1.936,
+  "end": 1.959
+ },
+ {
+  "id": "w5",
+  "text": "mesmo",
+  "start": 1.971,
+  "end": 2.341
+ },
+ {
+  "id": "w6",
+  "text": "que",
+  "start": 2.353,
+  "end": 2.469
+ },
+ {
+  "id": "w7",
+  "text": "um",
+  "start": 2.48,
+  "end": 2.607
+ },
+ {
+  "id": "w8",
+  "text": "avião",
+  "start": 2.619,
+  "end": 2.943
+ },
+ {
+  "id": "w9",
+  "text": "gigante",
+  "start": 2.955,
+  "end": 3.441
+ },
+ {
+  "id": "w10",
+  "text": "Isso",
+  "start": 3.971,
+  "end": 4.272
+ },
+ {
+  "id": "w11",
+  "text": "mesmo",
+  "start": 4.283,
+  "end": 4.63
+ },
+ {
+  "id": "w12",
+  "text": "um",
+  "start": 4.92,
+  "end": 5.093
+ },
+ {
+  "id": "w13",
+  "text": "Boeing",
+  "start": 5.105,
+  "end": 5.452
+ },
+ {
+  "id": "w14",
+  "text": "747 de",
+  "start": 5.464,
+  "end": 6.887
+ },
+ {
+  "id": "w15",
+  "text": "um",
+  "start": 6.899,
+  "end": 6.992
+ },
+ {
+  "id": "w16",
+  "text": "lado",
+  "start": 7.003,
+  "end": 7.316
+ },
+ {
+  "id": "w17",
+  "text": "carros",
+  "start": 7.524,
+  "end": 7.86
+ },
+ {
+  "id": "w18",
+  "text": "de",
+  "start": 7.871,
+  "end": 7.941
+ },
+ {
+  "id": "w19",
+  "text": "verdade",
+  "start": 7.952,
+  "end": 8.404
+ },
+ {
+  "id": "w20",
+  "text": "do",
+  "start": 8.415,
+  "end": 8.519
+ },
+ {
+  "id": "w21",
+  "text": "outro",
+  "start": 8.531,
+  "end": 8.878
+ },
+ {
+  "id": "w22",
+  "text": "Um",
+  "start": 9.408,
+  "end": 9.582
+ },
+ {
+  "id": "w23",
+  "text": "carro",
+  "start": 9.593,
+  "end": 9.906
+ },
+ {
+  "id": "w24",
+  "text": "popular",
+  "start": 9.917,
+  "end": 10.392
+ },
+ {
+  "id": "w25",
+  "text": "pesa",
+  "start": 10.404,
+  "end": 10.704
+ },
+ {
+  "id": "w26",
+  "text": "cerca",
+  "start": 10.716,
+  "end": 11.029
+ },
+ {
+  "id": "w27",
+  "text": "de",
+  "start": 11.04,
+  "end": 11.121
+ },
+ {
+  "id": "w28",
+  "text": "novecentos",
+  "start": 11.133,
+  "end": 11.769
+ },
+ {
+  "id": "w29",
+  "text": "quilos",
+  "start": 11.781,
+  "end": 12.232
+ },
+ {
+  "id": "w30",
+  "text": "Menos",
+  "start": 12.762,
+  "end": 13.156
+ },
+ {
+  "id": "w31",
+  "text": "de",
+  "start": 13.167,
+  "end": 13.248
+ },
+ {
+  "id": "w32",
+  "text": "uma",
+  "start": 13.26,
+  "end": 13.422
+ },
+ {
+  "id": "w33",
+  "text": "tonelada",
+  "start": 13.434,
+  "end": 14.024
+ },
+ {
+  "id": "w34",
+  "text": "Este",
+  "start": 14.554,
+  "end": 14.832
+ },
+ {
+  "id": "w35",
+  "text": "é",
+  "start": 14.843,
+  "end": 14.878
+ },
+ {
+  "id": "w36",
+  "text": "o",
+  "start": 14.89,
+  "end": 14.924
+ },
+ {
+  "id": "w37",
+  "text": "primeiro",
+  "start": 14.936,
+  "end": 15.306
+ },
+ {
+  "id": "w38",
+  "text": "no",
+  "start": 15.561,
+  "end": 15.7
+ },
+ {
+  "id": "w39",
+  "text": "prato",
+  "start": 15.711,
+  "end": 16.082
+ },
+ {
+  "id": "w40",
+  "text": "da",
+  "start": 16.093,
+  "end": 16.163
+ },
+ {
+  "id": "w41",
+  "text": "balança",
+  "start": 16.174,
+  "end": 16.707
+ },
+ {
+  "id": "w42",
+  "text": "No",
+  "start": 17.237,
+  "end": 17.399
+ },
+ {
+  "id": "w43",
+  "text": "outro",
+  "start": 17.41,
+  "end": 17.7
+ },
+ {
+  "id": "w44",
+  "text": "prato",
+  "start": 17.711,
+  "end": 18.082
+ },
+ {
+  "id": "w45",
+  "text": "o",
+  "start": 18.336,
+  "end": 18.406
+ },
+ {
+  "id": "w46",
+  "text": "avião",
+  "start": 18.417,
+  "end": 18.811
+ },
+ {
+  "id": "w47",
+  "text": "no",
+  "start": 19.089,
+  "end": 19.204
+ },
+ {
+  "id": "w48",
+  "text": "peso",
+  "start": 19.216,
+  "end": 19.517
+ },
+ {
+  "id": "w49",
+  "text": "máximo",
+  "start": 19.528,
+  "end": 19.933
+ },
+ {
+  "id": "w50",
+  "text": "de",
+  "start": 19.945,
+  "end": 20.026
+ },
+ {
+  "id": "w51",
+  "text": "decolagem",
+  "start": 20.038,
+  "end": 20.628
+ },
+ {
+  "id": "w52",
+  "text": "Com",
+  "start": 21.158,
+  "end": 21.32
+ },
+ {
+  "id": "w53",
+  "text": "combustível",
+  "start": 21.331,
+  "end": 21.991
+ },
+ {
+  "id": "w54",
+  "text": "gente",
+  "start": 22.246,
+  "end": 22.524
+ },
+ {
+  "id": "w55",
+  "text": "e",
+  "start": 22.535,
+  "end": 22.547
+ },
+ {
+  "id": "w56",
+  "text": "bagagem",
+  "start": 22.558,
+  "end": 23.056
+ },
+ {
+  "id": "w57",
+  "text": "são",
+  "start": 23.322,
+  "end": 23.507
+ },
+ {
+  "id": "w58",
+  "text": "quase",
+  "start": 23.519,
+  "end": 23.843
+ },
+ {
+  "id": "w59",
+  "text": "quatrocentas",
+  "start": 23.855,
+  "end": 24.491
+ },
+ {
+  "id": "w60",
+  "text": "e",
+  "start": 24.503,
+  "end": 24.595
+ },
+ {
+  "id": "w61",
+  "text": "cinquenta",
+  "start": 24.607,
+  "end": 25.047
+ },
+ {
+  "id": "w62",
+  "text": "toneladas",
+  "start": 25.058,
+  "end": 25.753
+ },
+ {
+  "id": "w63",
+  "text": "Então",
+  "start": 26.283,
+  "end": 26.676
+ },
+ {
+  "id": "w64",
+  "text": "vem",
+  "start": 26.688,
+  "end": 26.885
+ },
+ {
+  "id": "w65",
+  "text": "o",
+  "start": 26.896,
+  "end": 26.931
+ },
+ {
+  "id": "w66",
+  "text": "segundo",
+  "start": 26.943,
+  "end": 27.394
+ },
+ {
+  "id": "w67",
+  "text": "carro",
+  "start": 27.406,
+  "end": 27.776
+ },
+ {
+  "id": "w68",
+  "text": "o",
+  "start": 27.961,
+  "end": 28.03
+ },
+ {
+  "id": "w69",
+  "text": "terceiro",
+  "start": 28.042,
+  "end": 28.574
+ },
+ {
+  "id": "w70",
+  "text": "o",
+  "start": 28.818,
+  "end": 28.899
+ },
+ {
+  "id": "w71",
+  "text": "quarto",
+  "start": 28.91,
+  "end": 29.338
+ },
+ {
+  "id": "w72",
+  "text": "Dez",
+  "start": 29.868,
+  "end": 30.169
+ },
+ {
+  "id": "w73",
+  "text": "carros",
+  "start": 30.181,
+  "end": 30.632
+ },
+ {
+  "id": "w74",
+  "text": "e",
+  "start": 30.887,
+  "end": 30.956
+ },
+ {
+  "id": "w75",
+  "text": "o",
+  "start": 30.968,
+  "end": 31.026
+ },
+ {
+  "id": "w76",
+  "text": "avião",
+  "start": 31.037,
+  "end": 31.442
+ },
+ {
+  "id": "w77",
+  "text": "nem",
+  "start": 31.454,
+  "end": 31.686
+ },
+ {
+  "id": "w78",
+  "text": "se",
+  "start": 31.697,
+  "end": 31.824
+ },
+ {
+  "id": "w79",
+  "text": "mexe",
+  "start": 31.836,
+  "end": 32.241
+ },
+ {
+  "id": "w80",
+  "text": "Cem",
+  "start": 32.771,
+  "end": 33.06
+ },
+ {
+  "id": "w81",
+  "text": "carros",
+  "start": 33.072,
+  "end": 33.535
+ },
+ {
+  "id": "w82",
+  "text": "e",
+  "start": 33.709,
+  "end": 33.778
+ },
+ {
+  "id": "w83",
+  "text": "nada",
+  "start": 33.79,
+  "end": 34.16
+ },
+ {
+  "id": "w84",
+  "text": "Duzentos",
+  "start": 34.69,
+  "end": 35.269
+ },
+ {
+  "id": "w85",
+  "text": "carros",
+  "start": 35.28,
+  "end": 35.697
+ },
+ {
+  "id": "w86",
+  "text": "e",
+  "start": 35.94,
+  "end": 35.998
+ },
+ {
+  "id": "w87",
+  "text": "a",
+  "start": 36.009,
+  "end": 36.067
+ },
+ {
+  "id": "w88",
+  "text": "balança",
+  "start": 36.079,
+  "end": 36.565
+ },
+ {
+  "id": "w89",
+  "text": "só",
+  "start": 36.577,
+  "end": 36.762
+ },
+ {
+  "id": "w90",
+  "text": "estremece",
+  "start": 36.773,
+  "end": 37.445
+ },
+ {
+  "id": "w91",
+  "text": "Trezentos",
+  "start": 37.975,
+  "end": 38.553
+ },
+ {
+  "id": "w92",
+  "text": "carros",
+  "start": 38.565,
+  "end": 39.005
+ },
+ {
+  "id": "w93",
+  "text": "e",
+  "start": 39.213,
+  "end": 39.294
+ },
+ {
+  "id": "w94",
+  "text": "ainda",
+  "start": 39.306,
+  "end": 39.641
+ },
+ {
+  "id": "w95",
+  "text": "falta",
+  "start": 39.653,
+  "end": 40.035
+ },
+ {
+  "id": "w96",
+  "text": "Quatrocentos",
+  "start": 40.565,
+  "end": 41.294
+ },
+ {
+  "id": "w97",
+  "text": "carros",
+  "start": 41.306,
+  "end": 41.734
+ },
+ {
+  "id": "w98",
+  "text": "quase",
+  "start": 41.919,
+  "end": 42.243
+ },
+ {
+  "id": "w99",
+  "text": "lá",
+  "start": 42.255,
+  "end": 42.509
+ },
+ {
+  "id": "w100",
+  "text": "Quatrocentos",
+  "start": 43.039,
+  "end": 43.711
+ },
+ {
+  "id": "w101",
+  "text": "e",
+  "start": 43.722,
+  "end": 43.815
+ },
+ {
+  "id": "w102",
+  "text": "noventa",
+  "start": 43.826,
+  "end": 44.116
+ },
+ {
+  "id": "w103",
+  "text": "e",
+  "start": 44.127,
+  "end": 44.162
+ },
+ {
+  "id": "w104",
+  "text": "sete",
+  "start": 44.174,
+  "end": 44.59
+ },
+ {
+  "id": "w105",
+  "text": "e",
+  "start": 44.903,
+  "end": 44.972
+ },
+ {
+  "id": "w106",
+  "text": "a",
+  "start": 44.984,
+  "end": 45.042
+ },
+ {
+  "id": "w107",
+  "text": "balança",
+  "start": 45.053,
+  "end": 45.539
+ },
+ {
+  "id": "w108",
+  "text": "finalmente",
+  "start": 45.551,
+  "end": 46.037
+ },
+ {
+  "id": "w109",
+  "text": "equilibra",
+  "start": 46.049,
+  "end": 46.546
+ },
+ {
+  "id": "w110",
+  "text": "Cerca",
+  "start": 47.076,
+  "end": 47.505
+ },
+ {
+  "id": "w111",
+  "text": "de",
+  "start": 47.516,
+  "end": 47.609
+ },
+ {
+  "id": "w112",
+  "text": "quinhentos",
+  "start": 47.62,
+  "end": 48.199
+ },
+ {
+  "id": "w113",
+  "text": "carros",
+  "start": 48.211,
+  "end": 48.558
+ },
+ {
+  "id": "w114",
+  "text": "populares",
+  "start": 48.569,
+  "end": 49.136
+ },
+ {
+  "id": "w115",
+  "text": "pesam",
+  "start": 49.148,
+  "end": 49.484
+ },
+ {
+  "id": "w116",
+  "text": "o",
+  "start": 49.495,
+  "end": 49.518
+ },
+ {
+  "id": "w117",
+  "text": "mesmo",
+  "start": 49.53,
+  "end": 49.877
+ },
+ {
+  "id": "w118",
+  "text": "que",
+  "start": 49.889,
+  "end": 50.005
+ },
+ {
+  "id": "w119",
+  "text": "um",
+  "start": 50.016,
+  "end": 50.155
+ },
+ {
+  "id": "w120",
+  "text": "único",
+  "start": 50.167,
+  "end": 50.398
+ },
+ {
+  "id": "w121",
+  "text": "avião",
+  "start": 50.41,
+  "end": 50.792
+ },
+ {
+  "id": "w122",
+  "text": "Isso",
+  "start": 51.322,
+  "end": 51.622
+ },
+ {
+  "id": "w123",
+  "text": "só",
+  "start": 51.634,
+  "end": 51.808
+ },
+ {
+  "id": "w124",
+  "text": "na",
+  "start": 51.819,
+  "end": 51.912
+ },
+ {
+  "id": "w125",
+  "text": "imaginação",
+  "start": 51.923,
+  "end": 52.572
+ },
+ {
+  "id": "w126",
+  "text": "claro",
+  "start": 52.757,
+  "end": 53.092
+ },
+ {
+  "id": "w127",
+  "text": "nenhuma",
+  "start": 53.301,
+  "end": 53.671
+ },
+ {
+  "id": "w128",
+  "text": "balança",
+  "start": 53.683,
+  "end": 54.146
+ },
+ {
+  "id": "w129",
+  "text": "de",
+  "start": 54.157,
+  "end": 54.238
+ },
+ {
+  "id": "w130",
+  "text": "verdade",
+  "start": 54.25,
+  "end": 54.666
+ },
+ {
+  "id": "w131",
+  "text": "aguenta",
+  "start": 54.678,
+  "end": 55.118
+ },
+ {
+  "id": "w132",
+  "text": "E",
+  "start": 55.648,
+  "end": 55.764
+ },
+ {
+  "id": "w133",
+  "text": "se",
+  "start": 55.775,
+  "end": 55.879
+ },
+ {
+  "id": "w134",
+  "text": "a",
+  "start": 55.891,
+  "end": 55.937
+ },
+ {
+  "id": "w135",
+  "text": "gente",
+  "start": 55.949,
+  "end": 56.203
+ },
+ {
+  "id": "w136",
+  "text": "pesasse",
+  "start": 56.215,
+  "end": 56.713
+ },
+ {
+  "id": "w137",
+  "text": "um",
+  "start": 56.724,
+  "end": 56.771
+ },
+ {
+  "id": "w138",
+  "text": "navio",
+  "start": 56.782,
+  "end": 57.095
+ },
+ {
+  "id": "w139",
+  "text": "inteiro",
+  "start": 57.106,
+  "end": 57.546
+ }
+]

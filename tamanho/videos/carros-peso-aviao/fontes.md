@@ -1,14 +1,14 @@
-# Fontes — carros-peso-aviao (INCOMPLETO: falta a 2ª fonte de cada número)
-
-Sessão de 14/11/2026: a ferramenta WebSearch não foi liberada; só deu para ler a API da Wikipédia (curl). Boeing.com devolveu 404.
+# Fontes — carros-peso-aviao (conferido em 14/11/2026)
 
 | Dado | Valor | Fonte 1 | Fonte 2 |
 | --- | --- | --- | --- |
-| 747-8 peso máximo de decolagem | 442.253 kg (projeto) / 447.696 kg (ficha) — as duas aparecem na mesma página | en.wikipedia.org/wiki/Boeing_747-8 | PENDENTE (Boeing, manual de aeroporto 747-8) |
-| 747-8 peso vazio | 220.128 kg | en.wikipedia.org/wiki/Boeing_747-8 | PENDENTE |
-| 747-400 MTOW | ~397 t | en.wikipedia.org/wiki/Boeing_747-400 | PENDENTE |
-| Renault Kwid (BR) | ~818 kg versão indiana + 88 kg = ~906 kg | en.wikipedia.org/wiki/Renault_Kwid | PENDENTE (fabricante) |
-| VW Up | ~997 kg | en.wikipedia.org/wiki/Volkswagen_Up | PENDENTE |
+| 747-8 Intercontinental, peso máximo de decolagem | 447.700 kg (987.000 lb) | Boeing, ficha de planejamento de aeroportos: boeing.com/resources/boeingdotcom/company/about_bca/startup/pdf/historical/747-8I_-_passenger.pdf | FlightGlobal "Boeing increases 747-8 family weights" (448 t, antes 442 t); Wikipedia (442.253 / 447.696 kg) |
+| 747-8 peso vazio operacional | 220 a 224 t (220.128 kg Aerocorner/Wikipedia; 223.850 kg Boeing) | Boeing (PDF acima) | aerocorner.com/aircraft/boeing-747-8 |
+| Renault Kwid (a combustão, 2024), ordem de marcha | 820 a 825 kg | garagem360.com.br (825 kg) | fichacompleta.com.br (820 kg) |
+| Fiat Mobi | 907 kg (2017) a 961 kg (2025) | autopapo.com.br / motor1 (907 kg) | garagem360.com.br (961 kg, 2025) |
+| VW up! | ~910 a 990 kg conforme versão | autopapo.com.br (910 kg) | fichacompleta.com.br (989 kg) |
 
-Conta provisória: 442.000 kg ÷ 1.000 kg ≈ 440 carros (vazio: ≈ 220). Arredondar "cerca de 440 carros populares".
-Para retomar: confirmar cada valor em fonte independente (Boeing/ficha do fabricante do carro) e seguir o PROCESSO.md.
+Conta: carro popular ≈ 900 kg (Kwid ~0,82 t; up! e Mobi ~0,9 a 0,96 t).
+447.700 kg ÷ 900 kg ≈ 497 → "cerca de 500 carros populares". Avião vazio (~222 t): ≈ 250 carros.
+No vídeo: "no peso máximo de decolagem, com combustível, gente e carga" e "só na imaginação" para a balança.
+Número verdadeiro tem graça (500 carros num prato): tema mantido.
