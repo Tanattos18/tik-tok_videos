@@ -1,0 +1,17 @@
+Bilhões de interruptores numa peça do tamanho de uma unha, e tudo começa na areia
+A areia tem silício ligado ao oxigênio, e um forno com carvão separa os dois, até sobrar silício quase puro
+Esse silício é derretido, e um pequeno cristal é mergulhado e erguido bem devagar
+Sai um lingote, uma barra de cristal único
+Uma serra de fio fatia o lingote em discos finos, os wafers, e cada um é polido até virar espelho
+Agora vem a sala limpa, onde o ar é filtrado, porque uma poeira pode estragar um chip
+O disco ganha uma camada de vidro, o óxido, e depois uma resina sensível à luz
+Uma luz ultravioleta passa por uma máscara, que é o desenho do circuito, e uma lente encolhe esse desenho
+Onde a luz bate, a resina muda, e o revelador lava essa parte
+Então um gás corrói o que ficou à mostra, e o desenho é gravado no silício
+Depois, íons são disparados contra o disco para mudar a eletricidade do silício, e assim nascem os transistores
+A resina sai, e o disco volta para o começo com outra máscara
+Essa receita se repete dezenas de vezes, camada sobre camada
+As últimas camadas são fios de cobre, que ligam os transistores uns aos outros
+Um único disco leva centenas de chips, e cada um é testado ainda no disco
+Uma serra corta o disco, e os chips bons ganham uma embalagem com pinos
+É assim que a areia da praia vira um chip com bilhões de interruptores

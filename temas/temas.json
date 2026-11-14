@@ -21,7 +21,7 @@
 {"slug":"injecao-eletronica","titulo":"Como funciona a injeção eletrônica","categoria":"carro","angulo":"O bico que borrifa combustível na medida certa, comandado pela central.","status":"agendado","n":19,"agendado":"2026-11-15T09:00","gancho":"Até cinquenta vezes por segundo: bico injetor","cena":"bico injetor, flauta, cilindro, sonda lambda"},
 {"n":20,"slug":"descarga-esgoto","titulo":"Para onde vai a água depois da descarga","categoria":"cotidiano","angulo":"O sifão e a viagem até a estação de tratamento de esgoto.","status":"produzindo","relacionado_a":["tratamento-agua"]},
 {"slug":"diferencial","titulo":"Por que as rodas giram diferente na curva","categoria":"carro","angulo":"O diferencial: as engrenagens que deixam uma roda girar mais que a outra.","status":"produzindo","n":21,"agendado":"2026-11-14T21:00"},
-{"n":22,"slug":"microchip","titulo":"Como um chip de computador é fabricado","categoria":"fabricacao","angulo":"Da areia ao silício, camada por camada, na sala limpa.","status":"pendente"},
+{"n":22,"slug":"microchip","titulo":"Como um chip de computador é fabricado","categoria":"fabricacao","angulo":"Da areia ao silício, camada por camada, na sala limpa.","status":"produzindo"},
 {"slug":"freio-disco","titulo":"Como o carro para: o freio a disco por dentro","categoria":"carro","angulo":"Do pedal à pinça: o óleo multiplica a força do pé.","status":"pendente","n":23},
 {"n":24,"slug":"micro-ondas","titulo":"Como funciona um micro-ondas por dentro","categoria":"cotidiano","angulo":"O magnetron agitando as moléculas de água do alimento.","status":"pendente"},
 {"slug":"cambio-cvt","titulo":"Câmbio CVT: o câmbio sem marchas","categoria":"carro","angulo":"Duas polias que mudam de tamanho e uma correia de aço.","status":"pendente","n":25},
