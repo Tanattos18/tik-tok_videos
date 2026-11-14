@@ -193,7 +193,11 @@ try {
     if (& $d.pronto) { Passo "Esse vídeo já está pronto em $pastaVideos. Pulando."; continue }
 
     for ($t = 1; $t -le [int]$cfg.tentativas_se_limite; $t++) {
-      $pedido = (Ler 'canais\producao\regras-comuns.md') + "`n" + $d.pedido
+      # O pedido vai por arquivo: o PowerShell 5.1 corta argumentos longos com aspas ao chamar outro programa
+      # (14/11/2026 o Claude recebeu só as regras, sem o pedido do vídeo).
+      $arqPedido = "logs\pedido-$Canal.md"
+      [IO.File]::WriteAllText((Join-Path $raiz $arqPedido), (Ler 'canais\producao\regras-comuns.md') + "`n" + $d.pedido, (New-Object Text.UTF8Encoding $false))
+      $pedido = "Leia o arquivo $($arqPedido.Replace('\', '/')) inteiro (é o seu pedido de trabalho desta sessão) e siga exatamente o que ele manda."
       $log = "logs\{0}-{1}.txt" -f (Get-Date -Format 'yyyy-MM-dd-HHmm'), $Canal
       Passo ("Produzindo (tentativa {0}). Leva de 30 min a 2 h. Log: {1}" -f $t, $log)
       $inicio = Get-Date
