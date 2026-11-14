@@ -186,7 +186,7 @@ export const construirMundo = () => {
   expl.push({ t: pf("juntos", 2, "peguei"), p: [DEGRAUS[2][0] - 0.2, yH + 4.0, DEGRAUS[2][1]], n: 50, v: 4, vida: 1, cor: PALETA, g: 3, s: 0.16 });
   CONTAGEM.forEach(([a], k) => { const p = noBolo(k); expl.push({ t: a, p: [p[0], p[1], p[2] + 0.2], n: 30, v: 4, vida: 0.8, cor: [CORES_BALAO[k], 0xffffff], g: 3, s: 0.14 }); });
   ["rosa", "amarelo", "azul"].forEach((w, k) => expl.push({ t: pf("juntos", 10, w), p: [BOLO.x, yH + [0.4, 1.0, 1.55][k], BOLO.z + 0.8], n: 40, v: 4, vida: 0.9, cor: [ANDAR[k], 0xffffff], g: 3, s: 0.15 }));
-  expl.push({ t: pf("juntos", 10, "velinhas"), p: [BOLO.x, yH + 2.3, BOLO.z + 0.2], n: 40, v: 3, vida: 0.9, cor: [0xffd23f, 0xffffff], g: 2, s: 0.12 });
+  expl.push({ t: pf("juntos", 10, "lanterninhas"), p: [BOLO.x, yH + 2.3, BOLO.z + 0.2], n: 40, v: 3, vida: 0.9, cor: [0xffd23f, 0xffffff], g: 2, s: 0.12 });
   [ju(18), ju(19), ju(20)].forEach((a) => expl.push({ t: a + 0.1, p: [BOLO.x, yH + 2.6, BOLO.z + 0.4], n: 120, v: 9, vida: 1.4, cor: PALETA, g: 4, s: 0.22 }));
   expl.push({ t: pf("juntos", 27, "fuuu") + 0.2, p: [BOLO.x, yH + 2.4, BOLO.z + 0.2], n: 50, v: 3, vida: 1.2, cor: [0xffffff, 0xdddddd], g: -1, s: 0.14 });
 

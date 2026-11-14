@@ -15,7 +15,7 @@ export const C = (id: string) => por[id];
 export const F = (id: string, i: number) => por[id].falas![i].de;
 export const FA = (id: string, i: number) => por[id].falas![i].ate;
 export const BATIDA = 60 / 120;
-export const MA = "musica_festa", MF = "musica_final";
+export const MA = "musica_aventura", MF = "musica_final";
 export const musicaEm = (t: number) => CENAS.find((c) => c.musica && t >= c.de && t < c.ate);
 const sem = (s: string) => s.toLowerCase().normalize("NFD").replace(/[̀-ͯ]/g, "").replace(/[^a-z]/g, "");
 export const pf = (id: string, i: number, texto: string, n = 0) => por[id].falas![i].palavras.filter((p) => sem(p.text).startsWith(texto))[n]?.start ?? F(id, i);
@@ -108,7 +108,7 @@ export const pintura = (andar: number, t: number) => {
   const a = pf("juntos", 10, w);
   return liso(t, a - 0.2, a + 0.4);
 };
-export const velas = (t: number) => (fora(t) ? 1 : liso(t, pf("juntos", 10, "velinhas") - 0.2, pf("juntos", 10, "velinhas") + 0.3));
+export const velas = (t: number) => (fora(t) ? 1 : liso(t, pf("juntos", 10, "lanterninhas") - 0.2, pf("juntos", 10, "lanterninhas") + 0.3));
 export const chamas = (t: number) => (fora(t) ? 1 : velas(t) * (1 - liso(t, pf("juntos", 27, "fuuu") + 0.1, pf("juntos", 27, "fuuu") + 0.5)));
 export const sopro = (t: number) => (fora(t) ? 0 : janela(t, pf("juntos", 27, "fuuu") - 0.1, pf("juntos", 27, "fuuu"), pf("juntos", 27, "fuuu") + 0.6, pf("juntos", 27, "fuuu") + 0.9));
 
@@ -155,7 +155,7 @@ export const tucaFeliz = (t: number) => (fora(t) ? 1 : Math.max(liso(t, ju(18), 
 
 // ---------- Música: gestos puxados pela letra ----------
 const marcas = (...textos: string[]) => CENAS.flatMap((c) => (c.palavras ?? []).filter((p) => textos.includes(sem(p.text))).map((p) => p.start));
-const PULA = marcas("uo", "uhu", "eee", "viva"), PALMA = marcas("palma", "clap", "party", "festa"), MAOS = marcas("cima", "mao"), GIRA = marcas("gira", "roda"), PE = marcas("dancar", "mexer", "chegou");
+const PULA = marcas("uo", "uhu", "eee", "viva"), PALMA = marcas("palma", "clap", "adventure"), MAOS = marcas("cima", "mao"), GIRA = marcas("gira", "roda"), PE = marcas("dancar", "mexer", "chegou");
 const ativo = (lista: number[], t: number, dd = 0.5) => lista.reduce((a, s) => Math.max(a, janela(t, s - 0.1, s, s + dd, s + dd + 0.2)), 0);
 export const gestos = (t: number) => ({ maos: Math.max(ativo(PULA, t, 0.45), ativo(MAOS, t, 0.5)), palmas: ativo(PALMA, t, 0.5), pe: ativo(PE, t, 0.45) });
 // Giro no "gira, gira, roda, roda": uma volta inteira a cada par de palavras

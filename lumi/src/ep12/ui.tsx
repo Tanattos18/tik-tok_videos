@@ -45,7 +45,7 @@ const Titulo = ({ t }: { t: number }) => {
       <div style={{ display: "flex", gap: 36, filter: "drop-shadow(0 0 5px #15103f) drop-shadow(0 0 5px #15103f) drop-shadow(0 8px 0 #15103f)" }}>
         {"LUMI".split("").map((c, i) => <Letra key={i} c={c} tam={36} cor={CORES[i]} sai={sai} atraso={1} t={t} />)}
       </div>
-      <div style={{ marginTop: 26, fontFamily: BALOO, fontWeight: 800, fontSize: 76, color: "#fff", WebkitTextStroke: "3px #1b1650", paintOrder: "stroke fill", textShadow: "0 6px 0 #1b1650", opacity: 1 - liso(t, sai, sai + 0.5) }}>A Festa Surpresa da Tuca!</div>
+      <div style={{ marginTop: 26, fontFamily: BALOO, fontWeight: 800, fontSize: 76, color: "#fff", WebkitTextStroke: "3px #1b1650", paintOrder: "stroke fill", textShadow: "0 6px 0 #1b1650", opacity: 1 - liso(t, sai, sai + 0.5) }}>A Grande Aventura da Tuca!</div>
     </AbsoluteFill>
   );
 };
@@ -134,7 +134,7 @@ const Fim = ({ t }: { t: number }) => {
 
 
 // Quadro "Lumi ensina": a palavra em inglês grande e colorida, com a tradução embaixo
-const INGLES: [string, string, string][] = [["Balloon", "balão!", "juntos"], ["Cake", "bolo!", "juntos"], ["Party", "festa!", "juntos"]];
+const INGLES: [string, string, string][] = [["Balloon", "balão!", "juntos"], ["Tower", "torre!", "juntos"], ["Adventure", "aventura!", "juntos"]];
 const momentos = INGLES.map(([en, pt, cena]) => {
   const f = (C(cena).falas ?? []).find((x) => x.quem === "L" && x.palavras.some((p) => p.text.toLowerCase().replace(/[^a-z]/g, "") === en.toLowerCase()));
   const w = f?.palavras.find((p) => p.text.toLowerCase().replace(/[^a-z]/g, "") === en.toLowerCase());
