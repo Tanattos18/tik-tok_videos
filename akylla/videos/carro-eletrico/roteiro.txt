@@ -1,0 +1,16 @@
+Quase meia tonelada de bateria fica deitada embaixo do assoalho desse carro
+É ela que faz o carro andar sem gastar uma gota de combustível
+Vamos abrir o carro elétrico
+A bateria é um pacote de centenas ou milhares de células, que juntas chegam a uns quatrocentos volts
+Deitada no assoalho, ela deixa o peso lá embaixo, e o carro fica mais firme nas curvas
+Só que a bateria entrega corrente contínua, e o motor mais comum usa corrente alternada
+Quem faz a troca é o inversor, uma caixa de eletrônica que liga e desliga a energia milhares de vezes por segundo
+Ele monta três ondas de eletricidade, e a frequência delas manda na velocidade do motor
+No motor, essas ondas criam um campo magnético que gira em volta do rotor e arrasta ele junto
+Por isso a força chega na hora: o motor entrega quase tudo desde o primeiro giro
+Um par de engrenagens leva esse giro para as rodas, e na maioria dos carros não existe troca de marcha
+E quando você tira o pé do acelerador, o inversor inverte o jogo
+O motor vira gerador: as rodas giram o rotor, que produz eletricidade e manda de volta para a bateria
+Isso freia o carro e guarda parte da energia que viraria só calor nas pastilhas
+Por isso o freio de verdade trabalha pouco no dia a dia
+Um carro que devolve energia a cada freada, para aquela quase meia tonelada deitada no assoalho

@@ -1,0 +1,1478 @@
+[
+ {
+  "id": "w0",
+  "text": "Quase",
+  "start": 0.2,
+  "end": 0.536
+ },
+ {
+  "id": "w1",
+  "text": "meia",
+  "start": 0.547,
+  "end": 0.756
+ },
+ {
+  "id": "w2",
+  "text": "tonelada",
+  "start": 0.767,
+  "end": 1.276
+ },
+ {
+  "id": "w3",
+  "text": "de",
+  "start": 1.288,
+  "end": 1.357
+ },
+ {
+  "id": "w4",
+  "text": "bateria",
+  "start": 1.369,
+  "end": 1.751
+ },
+ {
+  "id": "w5",
+  "text": "fica",
+  "start": 1.762,
+  "end": 1.994
+ },
+ {
+  "id": "w6",
+  "text": "deitada",
+  "start": 2.006,
+  "end": 2.376
+ },
+ {
+  "id": "w7",
+  "text": "embaixo",
+  "start": 2.387,
+  "end": 2.816
+ },
+ {
+  "id": "w8",
+  "text": "do",
+  "start": 2.827,
+  "end": 2.932
+ },
+ {
+  "id": "w9",
+  "text": "assoalho",
+  "start": 2.943,
+  "end": 3.418
+ },
+ {
+  "id": "w10",
+  "text": "desse",
+  "start": 3.429,
+  "end": 3.707
+ },
+ {
+  "id": "w11",
+  "text": "carro",
+  "start": 3.719,
+  "end": 4.077
+ },
+ {
+  "id": "w12",
+  "text": "É",
+  "start": 4.607,
+  "end": 4.711
+ },
+ {
+  "id": "w13",
+  "text": "ela",
+  "start": 4.723,
+  "end": 4.931
+ },
+ {
+  "id": "w14",
+  "text": "que",
+  "start": 4.943,
+  "end": 5.047
+ },
+ {
+  "id": "w15",
+  "text": "faz",
+  "start": 5.059,
+  "end": 5.221
+ },
+ {
+  "id": "w16",
+  "text": "o",
+  "start": 5.232,
+  "end": 5.371
+ },
+ {
+  "id": "w17",
+  "text": "carro",
+  "start": 5.383,
+  "end": 5.649
+ },
+ {
+  "id": "w18",
+  "text": "andar",
+  "start": 5.661,
+  "end": 5.938
+ },
+ {
+  "id": "w19",
+  "text": "sem",
+  "start": 5.95,
+  "end": 6.124
+ },
+ {
+  "id": "w20",
+  "text": "gastar",
+  "start": 6.135,
+  "end": 6.459
+ },
+ {
+  "id": "w21",
+  "text": "uma",
+  "start": 6.471,
+  "end": 6.621
+ },
+ {
+  "id": "w22",
+  "text": "gota",
+  "start": 6.633,
+  "end": 6.934
+ },
+ {
+  "id": "w23",
+  "text": "de",
+  "start": 6.945,
+  "end": 7.026
+ },
+ {
+  "id": "w24",
+  "text": "combustível",
+  "start": 7.038,
+  "end": 7.721
+ },
+ {
+  "id": "w25",
+  "text": "Vamos",
+  "start": 8.251,
+  "end": 8.529
+ },
+ {
+  "id": "w26",
+  "text": "abrir",
+  "start": 8.54,
+  "end": 8.899
+ },
+ {
+  "id": "w27",
+  "text": "o",
+  "start": 8.91,
+  "end": 8.968
+ },
+ {
+  "id": "w28",
+  "text": "carro",
+  "start": 8.98,
+  "end": 9.258
+ },
+ {
+  "id": "w29",
+  "text": "elétrico",
+  "start": 9.269,
+  "end": 9.79
+ },
+ {
+  "id": "w30",
+  "text": "A",
+  "start": 10.32,
+  "end": 10.413
+ },
+ {
+  "id": "w31",
+  "text": "bateria",
+  "start": 10.424,
+  "end": 10.841
+ },
+ {
+  "id": "w32",
+  "text": "é",
+  "start": 10.853,
+  "end": 10.864
+ },
+ {
+  "id": "w33",
+  "text": "um",
+  "start": 10.876,
+  "end": 10.968
+ },
+ {
+  "id": "w34",
+  "text": "pacote",
+  "start": 10.98,
+  "end": 11.42
+ },
+ {
+  "id": "w35",
+  "text": "de",
+  "start": 11.431,
+  "end": 11.512
+ },
+ {
+  "id": "w36",
+  "text": "centenas",
+  "start": 11.524,
+  "end": 11.975
+ },
+ {
+  "id": "w37",
+  "text": "ou",
+  "start": 11.987,
+  "end": 12.137
+ },
+ {
+  "id": "w38",
+  "text": "milhares",
+  "start": 12.149,
+  "end": 12.542
+ },
+ {
+  "id": "w39",
+  "text": "de",
+  "start": 12.554,
+  "end": 12.646
+ },
+ {
+  "id": "w40",
+  "text": "células",
+  "start": 12.658,
+  "end": 13.202
+ },
+ {
+  "id": "w41",
+  "text": "que",
+  "start": 13.422,
+  "end": 13.549
+ },
+ {
+  "id": "w42",
+  "text": "juntas",
+  "start": 13.561,
+  "end": 13.966
+ },
+ {
+  "id": "w43",
+  "text": "chegam",
+  "start": 13.978,
+  "end": 14.255
+ },
+ {
+  "id": "w44",
+  "text": "a",
+  "start": 14.267,
+  "end": 14.302
+ },
+ {
+  "id": "w45",
+  "text": "uns",
+  "start": 14.313,
+  "end": 14.475
+ },
+ {
+  "id": "w46",
+  "text": "quatrocentos",
+  "start": 14.487,
+  "end": 15.193
+ },
+ {
+  "id": "w47",
+  "text": "volts",
+  "start": 15.204,
+  "end": 15.667
+ },
+ {
+  "id": "w48",
+  "text": "Deitada",
+  "start": 16.197,
+  "end": 16.672
+ },
+ {
+  "id": "w49",
+  "text": "no",
+  "start": 16.683,
+  "end": 16.764
+ },
+ {
+  "id": "w50",
+  "text": "assoalho",
+  "start": 16.776,
+  "end": 17.285
+ },
+ {
+  "id": "w51",
+  "text": "ela",
+  "start": 17.517,
+  "end": 17.714
+ },
+ {
+  "id": "w52",
+  "text": "deixa",
+  "start": 17.725,
+  "end": 17.98
+ },
+ {
+  "id": "w53",
+  "text": "o",
+  "start": 17.991,
+  "end": 18.026
+ },
+ {
+  "id": "w54",
+  "text": "peso",
+  "start": 18.038,
+  "end": 18.327
+ },
+ {
+  "id": "w55",
+  "text": "lá",
+  "start": 18.339,
+  "end": 18.431
+ },
+ {
+  "id": "w56",
+  "text": "embaixo",
+  "start": 18.443,
+  "end": 18.952
+ },
+ {
+  "id": "w57",
+  "text": "e",
+  "start": 19.288,
+  "end": 19.369
+ },
+ {
+  "id": "w58",
+  "text": "o",
+  "start": 19.38,
+  "end": 19.45
+ },
+ {
+  "id": "w59",
+  "text": "carro",
+  "start": 19.461,
+  "end": 19.751
+ },
+ {
+  "id": "w60",
+  "text": "fica",
+  "start": 19.762,
+  "end": 20.017
+ },
+ {
+  "id": "w61",
+  "text": "mais",
+  "start": 20.028,
+  "end": 20.248
+ },
+ {
+  "id": "w62",
+  "text": "firme",
+  "start": 20.26,
+  "end": 20.514
+ },
+ {
+  "id": "w63",
+  "text": "nas",
+  "start": 20.526,
+  "end": 20.7
+ },
+ {
+  "id": "w64",
+  "text": "curvas",
+  "start": 20.711,
+  "end": 21.244
+ },
+ {
+  "id": "w65",
+  "text": "Só",
+  "start": 21.774,
+  "end": 22.063
+ },
+ {
+  "id": "w66",
+  "text": "que",
+  "start": 22.075,
+  "end": 22.144
+ },
+ {
+  "id": "w67",
+  "text": "a",
+  "start": 22.156,
+  "end": 22.179
+ },
+ {
+  "id": "w68",
+  "text": "bateria",
+  "start": 22.19,
+  "end": 22.514
+ },
+ {
+  "id": "w69",
+  "text": "entrega",
+  "start": 22.526,
+  "end": 22.896
+ },
+ {
+  "id": "w70",
+  "text": "corrente",
+  "start": 22.908,
+  "end": 23.29
+ },
+ {
+  "id": "w71",
+  "text": "contínua",
+  "start": 23.301,
+  "end": 23.869
+ },
+ {
+  "id": "w72",
+  "text": "e",
+  "start": 24.181,
+  "end": 24.262
+ },
+ {
+  "id": "w73",
+  "text": "o",
+  "start": 24.274,
+  "end": 24.297
+ },
+ {
+  "id": "w74",
+  "text": "motor",
+  "start": 24.308,
+  "end": 24.702
+ },
+ {
+  "id": "w75",
+  "text": "mais",
+  "start": 24.713,
+  "end": 24.945
+ },
+ {
+  "id": "w76",
+  "text": "comum",
+  "start": 24.956,
+  "end": 25.304
+ },
+ {
+  "id": "w77",
+  "text": "usa",
+  "start": 25.315,
+  "end": 25.512
+ },
+ {
+  "id": "w78",
+  "text": "corrente",
+  "start": 25.524,
+  "end": 25.906
+ },
+ {
+  "id": "w79",
+  "text": "alternada",
+  "start": 25.917,
+  "end": 26.45
+ },
+ {
+  "id": "w80",
+  "text": "Quem",
+  "start": 26.98,
+  "end": 27.211
+ },
+ {
+  "id": "w81",
+  "text": "faz",
+  "start": 27.223,
+  "end": 27.396
+ },
+ {
+  "id": "w82",
+  "text": "a",
+  "start": 27.408,
+  "end": 27.547
+ },
+ {
+  "id": "w83",
+  "text": "troca",
+  "start": 27.558,
+  "end": 27.894
+ },
+ {
+  "id": "w84",
+  "text": "é",
+  "start": 27.906,
+  "end": 27.929
+ },
+ {
+  "id": "w85",
+  "text": "o",
+  "start": 27.94,
+  "end": 27.987
+ },
+ {
+  "id": "w86",
+  "text": "inversor",
+  "start": 27.998,
+  "end": 28.507
+ },
+ {
+  "id": "w87",
+  "text": "uma",
+  "start": 28.843,
+  "end": 29.028
+ },
+ {
+  "id": "w88",
+  "text": "caixa",
+  "start": 29.04,
+  "end": 29.352
+ },
+ {
+  "id": "w89",
+  "text": "de",
+  "start": 29.364,
+  "end": 29.433
+ },
+ {
+  "id": "w90",
+  "text": "eletrônica",
+  "start": 29.445,
+  "end": 29.954
+ },
+ {
+  "id": "w91",
+  "text": "que",
+  "start": 29.966,
+  "end": 30.07
+ },
+ {
+  "id": "w92",
+  "text": "liga",
+  "start": 30.081,
+  "end": 30.324
+ },
+ {
+  "id": "w93",
+  "text": "e",
+  "start": 30.336,
+  "end": 30.371
+ },
+ {
+  "id": "w94",
+  "text": "desliga",
+  "start": 30.382,
+  "end": 30.787
+ },
+ {
+  "id": "w95",
+  "text": "a",
+  "start": 30.799,
+  "end": 30.834
+ },
+ {
+  "id": "w96",
+  "text": "energia",
+  "start": 30.845,
+  "end": 31.274
+ },
+ {
+  "id": "w97",
+  "text": "milhares",
+  "start": 31.285,
+  "end": 31.713
+ },
+ {
+  "id": "w98",
+  "text": "de",
+  "start": 31.725,
+  "end": 31.818
+ },
+ {
+  "id": "w99",
+  "text": "vezes",
+  "start": 31.829,
+  "end": 32.188
+ },
+ {
+  "id": "w100",
+  "text": "por",
+  "start": 32.2,
+  "end": 32.327
+ },
+ {
+  "id": "w101",
+  "text": "segundo",
+  "start": 32.338,
+  "end": 32.79
+ },
+ {
+  "id": "w102",
+  "text": "Ele",
+  "start": 33.32,
+  "end": 33.493
+ },
+ {
+  "id": "w103",
+  "text": "monta",
+  "start": 33.505,
+  "end": 33.875
+ },
+ {
+  "id": "w104",
+  "text": "três",
+  "start": 33.887,
+  "end": 34.13
+ },
+ {
+  "id": "w105",
+  "text": "ondas",
+  "start": 34.142,
+  "end": 34.535
+ },
+ {
+  "id": "w106",
+  "text": "de",
+  "start": 34.547,
+  "end": 34.593
+ },
+ {
+  "id": "w107",
+  "text": "eletricidade",
+  "start": 34.604,
+  "end": 35.322
+ },
+ {
+  "id": "w108",
+  "text": "e",
+  "start": 35.635,
+  "end": 35.704
+ },
+ {
+  "id": "w109",
+  "text": "a",
+  "start": 35.716,
+  "end": 35.785
+ },
+ {
+  "id": "w110",
+  "text": "frequência",
+  "start": 35.797,
+  "end": 36.283
+ },
+ {
+  "id": "w111",
+  "text": "delas",
+  "start": 36.294,
+  "end": 36.618
+ },
+ {
+  "id": "w112",
+  "text": "manda",
+  "start": 36.63,
+  "end": 36.942
+ },
+ {
+  "id": "w113",
+  "text": "na",
+  "start": 36.954,
+  "end": 37.047
+ },
+ {
+  "id": "w114",
+  "text": "velocidade",
+  "start": 37.058,
+  "end": 37.672
+ },
+ {
+  "id": "w115",
+  "text": "do",
+  "start": 37.683,
+  "end": 37.776
+ },
+ {
+  "id": "w116",
+  "text": "motor",
+  "start": 37.787,
+  "end": 38.169
+ },
+ {
+  "id": "w117",
+  "text": "No",
+  "start": 38.699,
+  "end": 38.827
+ },
+ {
+  "id": "w118",
+  "text": "motor",
+  "start": 38.838,
+  "end": 39.29
+ },
+ {
+  "id": "w119",
+  "text": "essas",
+  "start": 39.556,
+  "end": 39.787
+ },
+ {
+  "id": "w120",
+  "text": "ondas",
+  "start": 39.799,
+  "end": 40.192
+ },
+ {
+  "id": "w121",
+  "text": "criam",
+  "start": 40.204,
+  "end": 40.459
+ },
+ {
+  "id": "w122",
+  "text": "um",
+  "start": 40.47,
+  "end": 40.551
+ },
+ {
+  "id": "w123",
+  "text": "campo",
+  "start": 40.563,
+  "end": 40.852
+ },
+ {
+  "id": "w124",
+  "text": "magnético",
+  "start": 40.864,
+  "end": 41.419
+ },
+ {
+  "id": "w125",
+  "text": "que",
+  "start": 41.431,
+  "end": 41.523
+ },
+ {
+  "id": "w126",
+  "text": "gira",
+  "start": 41.535,
+  "end": 41.709
+ },
+ {
+  "id": "w127",
+  "text": "em",
+  "start": 41.72,
+  "end": 41.79
+ },
+ {
+  "id": "w128",
+  "text": "volta",
+  "start": 41.801,
+  "end": 42.102
+ },
+ {
+  "id": "w129",
+  "text": "do",
+  "start": 42.114,
+  "end": 42.195
+ },
+ {
+  "id": "w130",
+  "text": "rotor",
+  "start": 42.206,
+  "end": 42.6
+ },
+ {
+  "id": "w131",
+  "text": "e",
+  "start": 42.611,
+  "end": 42.692
+ },
+ {
+  "id": "w132",
+  "text": "arrasta",
+  "start": 42.704,
+  "end": 43.121
+ },
+ {
+  "id": "w133",
+  "text": "ele",
+  "start": 43.132,
+  "end": 43.283
+ },
+ {
+  "id": "w134",
+  "text": "junto",
+  "start": 43.294,
+  "end": 43.688
+ },
+ {
+  "id": "w135",
+  "text": "Por",
+  "start": 44.218,
+  "end": 44.391
+ },
+ {
+  "id": "w136",
+  "text": "isso",
+  "start": 44.403,
+  "end": 44.634
+ },
+ {
+  "id": "w137",
+  "text": "a",
+  "start": 44.646,
+  "end": 44.704
+ },
+ {
+  "id": "w138",
+  "text": "força",
+  "start": 44.715,
+  "end": 45.028
+ },
+ {
+  "id": "w139",
+  "text": "chega",
+  "start": 45.039,
+  "end": 45.282
+ },
+ {
+  "id": "w140",
+  "text": "na",
+  "start": 45.294,
+  "end": 45.41
+ },
+ {
+  "id": "w141",
+  "text": "hora",
+  "start": 45.421,
+  "end": 45.63
+ },
+ {
+  "id": "w142",
+  "text": "o",
+  "start": 45.989,
+  "end": 46.046
+ },
+ {
+  "id": "w143",
+  "text": "motor",
+  "start": 46.058,
+  "end": 46.428
+ },
+ {
+  "id": "w144",
+  "text": "entrega",
+  "start": 46.44,
+  "end": 46.822
+ },
+ {
+  "id": "w145",
+  "text": "quase",
+  "start": 46.833,
+  "end": 47.227
+ },
+ {
+  "id": "w146",
+  "text": "tudo",
+  "start": 47.239,
+  "end": 47.539
+ },
+ {
+  "id": "w147",
+  "text": "desde",
+  "start": 47.551,
+  "end": 47.864
+ },
+ {
+  "id": "w148",
+  "text": "o",
+  "start": 47.875,
+  "end": 47.898
+ },
+ {
+  "id": "w149",
+  "text": "primeiro",
+  "start": 47.91,
+  "end": 48.222
+ },
+ {
+  "id": "w150",
+  "text": "giro",
+  "start": 48.234,
+  "end": 48.558
+ },
+ {
+  "id": "w151",
+  "text": "Um",
+  "start": 49.088,
+  "end": 49.285
+ },
+ {
+  "id": "w152",
+  "text": "par",
+  "start": 49.296,
+  "end": 49.551
+ },
+ {
+  "id": "w153",
+  "text": "de",
+  "start": 49.563,
+  "end": 49.644
+ },
+ {
+  "id": "w154",
+  "text": "engrenagens",
+  "start": 49.655,
+  "end": 50.269
+ },
+ {
+  "id": "w155",
+  "text": "leva",
+  "start": 50.28,
+  "end": 50.523
+ },
+ {
+  "id": "w156",
+  "text": "esse",
+  "start": 50.535,
+  "end": 50.697
+ },
+ {
+  "id": "w157",
+  "text": "giro",
+  "start": 50.708,
+  "end": 50.963
+ },
+ {
+  "id": "w158",
+  "text": "para",
+  "start": 50.975,
+  "end": 51.113
+ },
+ {
+  "id": "w159",
+  "text": "as",
+  "start": 51.125,
+  "end": 51.206
+ },
+ {
+  "id": "w160",
+  "text": "rodas",
+  "start": 51.218,
+  "end": 51.634
+ },
+ {
+  "id": "w161",
+  "text": "e",
+  "start": 51.924,
+  "end": 51.993
+ },
+ {
+  "id": "w162",
+  "text": "na",
+  "start": 52.005,
+  "end": 52.086
+ },
+ {
+  "id": "w163",
+  "text": "maioria",
+  "start": 52.097,
+  "end": 52.456
+ },
+ {
+  "id": "w164",
+  "text": "dos",
+  "start": 52.468,
+  "end": 52.653
+ },
+ {
+  "id": "w165",
+  "text": "carros",
+  "start": 52.664,
+  "end": 53.046
+ },
+ {
+  "id": "w166",
+  "text": "não",
+  "start": 53.058,
+  "end": 53.232
+ },
+ {
+  "id": "w167",
+  "text": "existe",
+  "start": 53.243,
+  "end": 53.66
+ },
+ {
+  "id": "w168",
+  "text": "troca",
+  "start": 53.671,
+  "end": 53.984
+ },
+ {
+  "id": "w169",
+  "text": "de",
+  "start": 53.995,
+  "end": 54.088
+ },
+ {
+  "id": "w170",
+  "text": "marcha",
+  "start": 54.1,
+  "end": 54.493
+ },
+ {
+  "id": "w171",
+  "text": "E",
+  "start": 55.023,
+  "end": 55.127
+ },
+ {
+  "id": "w172",
+  "text": "quando",
+  "start": 55.139,
+  "end": 55.44
+ },
+ {
+  "id": "w173",
+  "text": "você",
+  "start": 55.451,
+  "end": 55.683
+ },
+ {
+  "id": "w174",
+  "text": "tira",
+  "start": 55.694,
+  "end": 55.903
+ },
+ {
+  "id": "w175",
+  "text": "o",
+  "start": 55.914,
+  "end": 55.949
+ },
+ {
+  "id": "w176",
+  "text": "pé",
+  "start": 55.961,
+  "end": 56.134
+ },
+ {
+  "id": "w177",
+  "text": "do",
+  "start": 56.146,
+  "end": 56.25
+ },
+ {
+  "id": "w178",
+  "text": "acelerador",
+  "start": 56.262,
+  "end": 56.863
+ },
+ {
+  "id": "w179",
+  "text": "o",
+  "start": 57.13,
+  "end": 57.188
+ },
+ {
+  "id": "w180",
+  "text": "inversor",
+  "start": 57.199,
+  "end": 57.697
+ },
+ {
+  "id": "w181",
+  "text": "inverte",
+  "start": 57.708,
+  "end": 58.16
+ },
+ {
+  "id": "w182",
+  "text": "o",
+  "start": 58.171,
+  "end": 58.206
+ },
+ {
+  "id": "w183",
+  "text": "jogo",
+  "start": 58.218,
+  "end": 58.576
+ },
+ {
+  "id": "w184",
+  "text": "O",
+  "start": 59.106,
+  "end": 59.187
+ },
+ {
+  "id": "w185",
+  "text": "motor",
+  "start": 59.199,
+  "end": 59.604
+ },
+ {
+  "id": "w186",
+  "text": "vira",
+  "start": 59.616,
+  "end": 59.824
+ },
+ {
+  "id": "w187",
+  "text": "gerador",
+  "start": 59.836,
+  "end": 60.287
+ },
+ {
+  "id": "w188",
+  "text": "as",
+  "start": 60.599,
+  "end": 60.738
+ },
+ {
+  "id": "w189",
+  "text": "rodas",
+  "start": 60.75,
+  "end": 61.086
+ },
+ {
+  "id": "w190",
+  "text": "giram",
+  "start": 61.097,
+  "end": 61.363
+ },
+ {
+  "id": "w191",
+  "text": "o",
+  "start": 61.375,
+  "end": 61.398
+ },
+ {
+  "id": "w192",
+  "text": "rotor",
+  "start": 61.41,
+  "end": 61.803
+ },
+ {
+  "id": "w193",
+  "text": "que",
+  "start": 62.046,
+  "end": 62.185
+ },
+ {
+  "id": "w194",
+  "text": "produz",
+  "start": 62.197,
+  "end": 62.544
+ },
+ {
+  "id": "w195",
+  "text": "eletricidade",
+  "start": 62.555,
+  "end": 63.285
+ },
+ {
+  "id": "w196",
+  "text": "e",
+  "start": 63.296,
+  "end": 63.342
+ },
+ {
+  "id": "w197",
+  "text": "manda",
+  "start": 63.354,
+  "end": 63.678
+ },
+ {
+  "id": "w198",
+  "text": "de",
+  "start": 63.69,
+  "end": 63.782
+ },
+ {
+  "id": "w199",
+  "text": "volta",
+  "start": 63.794,
+  "end": 64.153
+ },
+ {
+  "id": "w200",
+  "text": "para",
+  "start": 64.164,
+  "end": 64.303
+ },
+ {
+  "id": "w201",
+  "text": "a",
+  "start": 64.315,
+  "end": 64.326
+ },
+ {
+  "id": "w202",
+  "text": "bateria",
+  "start": 64.338,
+  "end": 64.882
+ },
+ {
+  "id": "w203",
+  "text": "Isso",
+  "start": 65.412,
+  "end": 65.701
+ },
+ {
+  "id": "w204",
+  "text": "freia",
+  "start": 65.713,
+  "end": 65.979
+ },
+ {
+  "id": "w205",
+  "text": "o",
+  "start": 65.991,
+  "end": 66.025
+ },
+ {
+  "id": "w206",
+  "text": "carro",
+  "start": 66.037,
+  "end": 66.384
+ },
+ {
+  "id": "w207",
+  "text": "e",
+  "start": 66.396,
+  "end": 66.419
+ },
+ {
+  "id": "w208",
+  "text": "guarda",
+  "start": 66.43,
+  "end": 66.755
+ },
+ {
+  "id": "w209",
+  "text": "parte",
+  "start": 66.766,
+  "end": 67.09
+ },
+ {
+  "id": "w210",
+  "text": "da",
+  "start": 67.102,
+  "end": 67.16
+ },
+ {
+  "id": "w211",
+  "text": "energia",
+  "start": 67.171,
+  "end": 67.692
+ },
+ {
+  "id": "w212",
+  "text": "que",
+  "start": 67.704,
+  "end": 67.796
+ },
+ {
+  "id": "w213",
+  "text": "viraria",
+  "start": 67.808,
+  "end": 68.19
+ },
+ {
+  "id": "w214",
+  "text": "só",
+  "start": 68.201,
+  "end": 68.421
+ },
+ {
+  "id": "w215",
+  "text": "calor",
+  "start": 68.433,
+  "end": 68.78
+ },
+ {
+  "id": "w216",
+  "text": "nas",
+  "start": 68.791,
+  "end": 68.965
+ },
+ {
+  "id": "w217",
+  "text": "pastilhas",
+  "start": 68.977,
+  "end": 69.636
+ },
+ {
+  "id": "w218",
+  "text": "Por",
+  "start": 70.166,
+  "end": 70.363
+ },
+ {
+  "id": "w219",
+  "text": "isso",
+  "start": 70.375,
+  "end": 70.618
+ },
+ {
+  "id": "w220",
+  "text": "o",
+  "start": 70.629,
+  "end": 70.653
+ },
+ {
+  "id": "w221",
+  "text": "freio",
+  "start": 70.664,
+  "end": 70.919
+ },
+ {
+  "id": "w222",
+  "text": "de",
+  "start": 70.93,
+  "end": 71.0
+ },
+ {
+  "id": "w223",
+  "text": "verdade",
+  "start": 71.011,
+  "end": 71.463
+ },
+ {
+  "id": "w224",
+  "text": "trabalha",
+  "start": 71.474,
+  "end": 71.879
+ },
+ {
+  "id": "w225",
+  "text": "pouco",
+  "start": 71.891,
+  "end": 72.227
+ },
+ {
+  "id": "w226",
+  "text": "no",
+  "start": 72.238,
+  "end": 72.354
+ },
+ {
+  "id": "w227",
+  "text": "dia",
+  "start": 72.366,
+  "end": 72.562
+ },
+ {
+  "id": "w228",
+  "text": "a",
+  "start": 72.574,
+  "end": 72.609
+ },
+ {
+  "id": "w229",
+  "text": "dia",
+  "start": 72.62,
+  "end": 72.944
+ },
+ {
+  "id": "w230",
+  "text": "Um",
+  "start": 73.474,
+  "end": 73.671
+ },
+ {
+  "id": "w231",
+  "text": "carro",
+  "start": 73.683,
+  "end": 74.007
+ },
+ {
+  "id": "w232",
+  "text": "que",
+  "start": 74.018,
+  "end": 74.099
+ },
+ {
+  "id": "w233",
+  "text": "devolve",
+  "start": 74.111,
+  "end": 74.458
+ },
+ {
+  "id": "w234",
+  "text": "energia",
+  "start": 74.47,
+  "end": 74.886
+ },
+ {
+  "id": "w235",
+  "text": "a",
+  "start": 74.898,
+  "end": 74.933
+ },
+ {
+  "id": "w236",
+  "text": "cada",
+  "start": 74.944,
+  "end": 75.164
+ },
+ {
+  "id": "w237",
+  "text": "freada",
+  "start": 75.176,
+  "end": 75.604
+ },
+ {
+  "id": "w238",
+  "text": "para",
+  "start": 75.824,
+  "end": 75.974
+ },
+ {
+  "id": "w239",
+  "text": "aquela",
+  "start": 75.986,
+  "end": 76.264
+ },
+ {
+  "id": "w240",
+  "text": "quase",
+  "start": 76.275,
+  "end": 76.611
+ },
+ {
+  "id": "w241",
+  "text": "meia",
+  "start": 76.622,
+  "end": 76.819
+ },
+ {
+  "id": "w242",
+  "text": "tonelada",
+  "start": 76.831,
+  "end": 77.305
+ },
+ {
+  "id": "w243",
+  "text": "deitada",
+  "start": 77.317,
+  "end": 77.722
+ },
+ {
+  "id": "w244",
+  "text": "no",
+  "start": 77.733,
+  "end": 77.803
+ },
+ {
+  "id": "w245",
+  "text": "assoalho",
+  "start": 77.815,
+  "end": 78.301
+ }
+]
