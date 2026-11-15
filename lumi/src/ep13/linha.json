@@ -1,0 +1,5183 @@
+{
+"duracao": 485.18666666666667,
+"cenas": [
+{
+"id": "musica_aventura",
+"de": 0.0,
+"ate": 85.0,
+"musica": "aventura",
+"abre": 0.0,
+"periodo": 0.5,
+"fase": 0.28,
+"palavras": [
+{
+"text": "Ei",
+"start": 0.0,
+"end": 0.44,
+"nota": 60,
+"novaLinha": true
+},
+{
+"text": "turminha",
+"start": 3.16,
+"end": 3.46,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "Hoje",
+"start": 3.76,
+"end": 4.56,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "tem",
+"start": 4.56,
+"end": 4.98,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "aventura",
+"start": 7.005,
+"end": 7.305,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "É",
+"start": 7.605,
+"end": 8.158,
+"nota": 60,
+"novaLinha": true
+},
+{
+"text": "aventura",
+"start": 8.22,
+"end": 8.62,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "é",
+"start": 8.62,
+"end": 8.98,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "aventura",
+"start": 9.02,
+"end": 9.58,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "Bate",
+"start": 9.58,
+"end": 10.02,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "palma",
+"start": 10.02,
+"end": 10.6,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "Clap",
+"start": 10.6,
+"end": 10.9,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "clap",
+"start": 11.22,
+"end": 11.64,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "Mão",
+"start": 12.24,
+"end": 12.38,
+"nota": 60,
+"novaLinha": true
+},
+{
+"text": "pra",
+"start": 12.38,
+"end": 12.6,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "cima",
+"start": 12.6,
+"end": 13.08,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "Mão",
+"start": 13.38,
+"end": 13.88,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "pra",
+"start": 13.88,
+"end": 14.08,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "cima",
+"start": 14.08,
+"end": 14.458,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "Uô",
+"start": 14.458,
+"end": 14.798,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "uô",
+"start": 14.835,
+"end": 15.735,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "Gira",
+"start": 16.22,
+"end": 16.62,
+"nota": 60,
+"novaLinha": true
+},
+{
+"text": "gira",
+"start": 16.78,
+"end": 17.12,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "roda",
+"start": 17.3,
+"end": 17.6,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "roda",
+"start": 17.76,
+"end": 18.14,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "Uhu",
+"start": 18.28,
+"end": 18.9,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "Adventure",
+"start": 19.777,
+"end": 20.282,
+"nota": 60,
+"novaLinha": true
+},
+{
+"text": "adventure",
+"start": 20.339,
+"end": 20.844,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "Todo",
+"start": 20.9,
+"end": 21.2,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "mundo",
+"start": 21.2,
+"end": 21.78,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "dançou",
+"start": 23.997,
+"end": 24.297,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "Tem",
+"start": 24.597,
+"end": 25.389,
+"nota": 60,
+"novaLinha": true
+},
+{
+"text": "torre",
+"start": 25.478,
+"end": 26.27,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "tem",
+"start": 26.358,
+"end": 27.15,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "bandeira",
+"start": 27.238,
+"end": 28.031,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "tem",
+"start": 28.119,
+"end": 28.911,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "montanha",
+"start": 31.04,
+"end": 31.34,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "Quem",
+"start": 31.64,
+"end": 32.193,
+"nota": 60,
+"novaLinha": true
+},
+{
+"text": "vai",
+"start": 32.193,
+"end": 32.691,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "junto",
+"start": 32.747,
+"end": 33.245,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "chega",
+"start": 33.3,
+"end": 33.613,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "longe",
+"start": 33.613,
+"end": 33.894,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "na",
+"start": 33.925,
+"end": 34.207,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "estrada",
+"start": 34.238,
+"end": 35.138,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "Quem",
+"start": 35.28,
+"end": 35.86,
+"nota": 60,
+"novaLinha": true
+},
+{
+"text": "chegou",
+"start": 35.86,
+"end": 36.46,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "Chegou",
+"start": 36.82,
+"end": 37.28,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "você",
+"start": 37.28,
+"end": 37.94,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "Vem",
+"start": 38.7,
+"end": 39.46,
+"nota": 60,
+"novaLinha": true
+},
+{
+"text": "dançar",
+"start": 39.46,
+"end": 39.88,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "vem",
+"start": 40.46,
+"end": 40.62,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "se",
+"start": 40.62,
+"end": 40.92,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "mexer",
+"start": 40.92,
+"end": 41.5,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "É",
+"start": 41.682,
+"end": 41.842,
+"nota": 60,
+"novaLinha": true
+},
+{
+"text": "aventura",
+"start": 41.86,
+"end": 42.33,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "é",
+"start": 42.33,
+"end": 42.753,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "aventura",
+"start": 42.8,
+"end": 43.6,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "Bate",
+"start": 43.78,
+"end": 44.04,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "palma",
+"start": 44.04,
+"end": 44.68,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "Clap",
+"start": 44.76,
+"end": 44.86,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "clap",
+"start": 45.24,
+"end": 45.62,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "Mão",
+"start": 45.82,
+"end": 45.86,
+"nota": 60,
+"novaLinha": true
+},
+{
+"text": "pra",
+"start": 45.86,
+"end": 46.1,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "cima",
+"start": 46.1,
+"end": 46.54,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "Mão",
+"start": 46.78,
+"end": 46.92,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "pra",
+"start": 46.92,
+"end": 47.1,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "cima",
+"start": 47.1,
+"end": 47.58,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "Uô",
+"start": 47.622,
+"end": 48.092,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "uô",
+"start": 49.46,
+"end": 49.76,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "Gira",
+"start": 50.06,
+"end": 50.62,
+"nota": 60,
+"novaLinha": true
+},
+{
+"text": "gira",
+"start": 50.76,
+"end": 51.12,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "roda",
+"start": 51.32,
+"end": 51.62,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "roda",
+"start": 51.72,
+"end": 52.14,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "Uhu",
+"start": 53.954,
+"end": 54.254,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "Adventure",
+"start": 54.554,
+"end": 55.295,
+"nota": 60,
+"novaLinha": true
+},
+{
+"text": "adventure",
+"start": 55.377,
+"end": 56.118,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "Todo",
+"start": 56.2,
+"end": 56.48,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "mundo",
+"start": 56.48,
+"end": 56.92,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "dançou",
+"start": 74.8,
+"end": 75.1,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "Viva",
+"start": 75.4,
+"end": 76.1,
+"nota": 60,
+"novaLinha": true
+},
+{
+"text": "a",
+"start": 76.1,
+"end": 76.73,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "aventura",
+"start": 76.8,
+"end": 76.8,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "da",
+"start": 76.8,
+"end": 76.8,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "turma",
+"start": 76.8,
+"end": 76.9,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "Êêê",
+"start": 77.511,
+"end": 78.411,
+"nota": 60,
+"novaLinha": false
+}
+]
+},
+{
+"id": "descoberta",
+"de": 85.3,
+"ate": 142.1738321995465,
+"falas": [
+{
+"quem": "N",
+"texto": "Naquela manhã, o quintal da turma estava cheio de sol, e lá longe aparecia uma montanha de todas as cores.",
+"de": 86.0,
+"ate": 92.956,
+"palavras": [
+{
+"text": "Naquela",
+"start": 86.05,
+"end": 86.467
+},
+{
+"text": "manhã",
+"start": 86.48,
+"end": 86.844
+},
+{
+"text": "o",
+"start": 87.157,
+"end": 87.209
+},
+{
+"text": "quintal",
+"start": 87.222,
+"end": 87.612
+},
+{
+"text": "da",
+"start": 87.626,
+"end": 87.769
+},
+{
+"text": "turma",
+"start": 87.795,
+"end": 88.159
+},
+{
+"text": "estava",
+"start": 88.172,
+"end": 88.537
+},
+{
+"text": "cheio",
+"start": 88.55,
+"end": 88.915
+},
+{
+"text": "de",
+"start": 88.928,
+"end": 89.032
+},
+{
+"text": "sol",
+"start": 89.045,
+"end": 89.422
+},
+{
+"text": "e",
+"start": 89.67,
+"end": 89.748
+},
+{
+"text": "lá",
+"start": 89.761,
+"end": 89.904
+},
+{
+"text": "longe",
+"start": 89.917,
+"end": 90.321
+},
+{
+"text": "aparecia",
+"start": 90.334,
+"end": 90.881
+},
+{
+"text": "uma",
+"start": 90.894,
+"end": 91.024
+},
+{
+"text": "montanha",
+"start": 91.037,
+"end": 91.545
+},
+{
+"text": "de",
+"start": 91.558,
+"end": 91.701
+},
+{
+"text": "todas",
+"start": 91.74,
+"end": 92.027
+},
+{
+"text": "as",
+"start": 92.04,
+"end": 92.235
+},
+{
+"text": "cores",
+"start": 92.248,
+"end": 92.756
+}
+]
+},
+{
+"quem": "L",
+"texto": "Turma! Turma! Vocês sabem que dia é hoje?",
+"de": 93.506,
+"ate": 96.906,
+"palavras": [
+{
+"text": "Turma",
+"start": 93.556,
+"end": 94.018
+},
+{
+"text": "Turma",
+"start": 94.381,
+"end": 94.868
+},
+{
+"text": "Vocês",
+"start": 95.218,
+"end": 95.531
+},
+{
+"text": "sabem",
+"start": 95.531,
+"end": 95.868
+},
+{
+"text": "que",
+"start": 95.868,
+"end": 95.981
+},
+{
+"text": "dia",
+"start": 95.981,
+"end": 96.206
+},
+{
+"text": "é",
+"start": 96.206,
+"end": 96.306
+},
+{
+"text": "hoje",
+"start": 96.306,
+"end": 96.706
+}
+]
+},
+{
+"quem": "E",
+"texto": "Hum... É sábado?",
+"de": 97.326,
+"ate": 98.932,
+"palavras": [
+{
+"text": "Hum",
+"start": 97.376,
+"end": 97.748
+},
+{
+"text": "É",
+"start": 98.011,
+"end": 98.107
+},
+{
+"text": "sábado",
+"start": 98.119,
+"end": 98.732
+}
+]
+},
+{
+"quem": "L",
+"texto": "É dia de aventura em família! Hoje a gente vai ver a Montanha Colorida!",
+"de": 99.352,
+"ate": 104.04,
+"palavras": [
+{
+"text": "É",
+"start": 99.402,
+"end": 99.59
+},
+{
+"text": "dia",
+"start": 99.59,
+"end": 99.977
+},
+{
+"text": "de",
+"start": 99.977,
+"end": 100.052
+},
+{
+"text": "aventura",
+"start": 100.052,
+"end": 100.615
+},
+{
+"text": "em",
+"start": 100.615,
+"end": 100.677
+},
+{
+"text": "família",
+"start": 100.677,
+"end": 101.215
+},
+{
+"text": "Hoje",
+"start": 101.552,
+"end": 101.915
+},
+{
+"text": "a",
+"start": 101.915,
+"end": 101.965
+},
+{
+"text": "gente",
+"start": 101.965,
+"end": 102.24
+},
+{
+"text": "vai",
+"start": 102.24,
+"end": 102.402
+},
+{
+"text": "ver",
+"start": 102.402,
+"end": 102.552
+},
+{
+"text": "a",
+"start": 102.552,
+"end": 102.59
+},
+{
+"text": "Montanha",
+"start": 102.59,
+"end": 103.19
+},
+{
+"text": "Colorida",
+"start": 103.19,
+"end": 103.84
+}
+]
+},
+{
+"quem": "M",
+"texto": "Mas ela é tão longe. Como a gente enxerga lá de perto?",
+"de": 104.46,
+"ate": 108.765,
+"palavras": [
+{
+"text": "Mas",
+"start": 104.51,
+"end": 104.73
+},
+{
+"text": "ela",
+"start": 104.742,
+"end": 105.098
+},
+{
+"text": "é",
+"start": 105.11,
+"end": 105.147
+},
+{
+"text": "tão",
+"start": 105.159,
+"end": 105.429
+},
+{
+"text": "longe",
+"start": 105.441,
+"end": 105.882
+},
+{
+"text": "Como",
+"start": 106.727,
+"end": 107.033
+},
+{
+"text": "a",
+"start": 107.045,
+"end": 107.107
+},
+{
+"text": "gente",
+"start": 107.119,
+"end": 107.413
+},
+{
+"text": "enxerga",
+"start": 107.425,
+"end": 107.83
+},
+{
+"text": "lá",
+"start": 107.842,
+"end": 108.013
+},
+{
+"text": "de",
+"start": 108.026,
+"end": 108.161
+},
+{
+"text": "perto",
+"start": 108.173,
+"end": 108.565
+}
+]
+},
+{
+"quem": "E",
+"texto": "Uma torre! Se a gente subir bem alto, vai ver a montanha inteirinha!",
+"de": 109.185,
+"ate": 113.375,
+"palavras": [
+{
+"text": "Uma",
+"start": 109.235,
+"end": 109.451
+},
+{
+"text": "torre",
+"start": 109.463,
+"end": 109.824
+},
+{
+"text": "Se",
+"start": 110.074,
+"end": 110.255
+},
+{
+"text": "a",
+"start": 110.267,
+"end": 110.339
+},
+{
+"text": "gente",
+"start": 110.351,
+"end": 110.639
+},
+{
+"text": "subir",
+"start": 110.651,
+"end": 110.964
+},
+{
+"text": "bem",
+"start": 110.976,
+"end": 111.228
+},
+{
+"text": "alto",
+"start": 111.24,
+"end": 111.601
+},
+{
+"text": "vai",
+"start": 111.781,
+"end": 111.925
+},
+{
+"text": "ver",
+"start": 111.937,
+"end": 112.094
+},
+{
+"text": "a",
+"start": 112.106,
+"end": 112.154
+},
+{
+"text": "montanha",
+"start": 112.166,
+"end": 112.562
+},
+{
+"text": "inteirinha",
+"start": 112.574,
+"end": 113.175
+}
+]
+},
+{
+"quem": "L",
+"texto": "Vamos descobrir como se faz uma torre de explorador!",
+"de": 113.795,
+"ate": 116.933,
+"palavras": [
+{
+"text": "Vamos",
+"start": 113.845,
+"end": 114.22
+},
+{
+"text": "descobrir",
+"start": 114.22,
+"end": 114.733
+},
+{
+"text": "como",
+"start": 114.733,
+"end": 114.958
+},
+{
+"text": "se",
+"start": 114.958,
+"end": 115.07
+},
+{
+"text": "faz",
+"start": 115.07,
+"end": 115.283
+},
+{
+"text": "uma",
+"start": 115.283,
+"end": 115.52
+},
+{
+"text": "torre",
+"start": 115.52,
+"end": 115.92
+},
+{
+"text": "de",
+"start": 115.92,
+"end": 116.008
+},
+{
+"text": "explorador",
+"start": 116.008,
+"end": 116.733
+}
+]
+},
+{
+"quem": "N",
+"texto": "Mas, lá longe na trilha, quem vinha vindo devagarinho, passinho por passinho?",
+"de": 117.353,
+"ate": 121.782,
+"palavras": [
+{
+"text": "Mas",
+"start": 117.403,
+"end": 117.663
+},
+{
+"text": "lá",
+"start": 117.689,
+"end": 117.845
+},
+{
+"text": "longe",
+"start": 117.859,
+"end": 118.21
+},
+{
+"text": "na",
+"start": 118.223,
+"end": 118.353
+},
+{
+"text": "trilha",
+"start": 118.366,
+"end": 118.796
+},
+{
+"text": "quem",
+"start": 118.835,
+"end": 119.069
+},
+{
+"text": "vinha",
+"start": 119.082,
+"end": 119.33
+},
+{
+"text": "vindo",
+"start": 119.343,
+"end": 119.616
+},
+{
+"text": "devagarinho",
+"start": 119.629,
+"end": 120.319
+},
+{
+"text": "passinho",
+"start": 120.372,
+"end": 120.814
+},
+{
+"text": "por",
+"start": 120.827,
+"end": 120.971
+},
+{
+"text": "passinho",
+"start": 120.984,
+"end": 121.582
+}
+]
+},
+{
+"quem": "E",
+"texto": "É a Tuca! Ela quer ir na aventura com a gente!",
+"de": 122.332,
+"ate": 125.285,
+"palavras": [
+{
+"text": "É",
+"start": 122.382,
+"end": 122.491
+},
+{
+"text": "a",
+"start": 122.503,
+"end": 122.587
+},
+{
+"text": "Tuca",
+"start": 122.611,
+"end": 123.032
+},
+{
+"text": "Ela",
+"start": 123.282,
+"end": 123.486
+},
+{
+"text": "quer",
+"start": 123.498,
+"end": 123.667
+},
+{
+"text": "ir",
+"start": 123.679,
+"end": 123.823
+},
+{
+"text": "na",
+"start": 123.835,
+"end": 123.955
+},
+{
+"text": "aventura",
+"start": 123.967,
+"end": 124.4
+},
+{
+"text": "com",
+"start": 124.412,
+"end": 124.544
+},
+{
+"text": "a",
+"start": 124.556,
+"end": 124.604
+},
+{
+"text": "gente",
+"start": 124.616,
+"end": 125.085
+}
+]
+},
+{
+"quem": "M",
+"texto": "Ainda bem que a Tuca anda bem devagar. A gente tem um tempinho.",
+"de": 125.705,
+"ate": 130.255,
+"palavras": [
+{
+"text": "Ainda",
+"start": 125.755,
+"end": 126.098
+},
+{
+"text": "bem",
+"start": 126.11,
+"end": 126.355
+},
+{
+"text": "que",
+"start": 126.368,
+"end": 126.453
+},
+{
+"text": "a",
+"start": 126.466,
+"end": 126.564
+},
+{
+"text": "Tuca",
+"start": 126.576,
+"end": 126.919
+},
+{
+"text": "anda",
+"start": 126.931,
+"end": 127.176
+},
+{
+"text": "bem",
+"start": 127.189,
+"end": 127.409
+},
+{
+"text": "devagar",
+"start": 127.422,
+"end": 127.863
+},
+{
+"text": "A",
+"start": 128.707,
+"end": 128.818
+},
+{
+"text": "gente",
+"start": 128.83,
+"end": 129.222
+},
+{
+"text": "tem",
+"start": 129.234,
+"end": 129.381
+},
+{
+"text": "um",
+"start": 129.394,
+"end": 129.504
+},
+{
+"text": "tempinho",
+"start": 129.516,
+"end": 130.055
+}
+]
+},
+{
+"quem": "L",
+"texto": "Então cada um faz uma parte, rapidinho! Eu cuido das bandeirinhas!",
+"de": 130.675,
+"ate": 135.775,
+"palavras": [
+{
+"text": "Então",
+"start": 130.725,
+"end": 131.188
+},
+{
+"text": "cada",
+"start": 131.188,
+"end": 131.575
+},
+{
+"text": "um",
+"start": 131.575,
+"end": 131.738
+},
+{
+"text": "faz",
+"start": 131.738,
+"end": 131.95
+},
+{
+"text": "uma",
+"start": 131.95,
+"end": 132.15
+},
+{
+"text": "parte",
+"start": 132.15,
+"end": 132.563
+},
+{
+"text": "rapidinho",
+"start": 132.8,
+"end": 133.538
+},
+{
+"text": "Eu",
+"start": 133.888,
+"end": 134.088
+},
+{
+"text": "cuido",
+"start": 134.088,
+"end": 134.488
+},
+{
+"text": "das",
+"start": 134.488,
+"end": 134.675
+},
+{
+"text": "bandeirinhas",
+"start": 134.675,
+"end": 135.575
+}
+]
+},
+{
+"quem": "E",
+"texto": "E eu faço a torre! Do meu jeito!",
+"de": 136.195,
+"ate": 138.511,
+"palavras": [
+{
+"text": "E",
+"start": 136.245,
+"end": 136.33
+},
+{
+"text": "eu",
+"start": 136.342,
+"end": 136.438
+},
+{
+"text": "faço",
+"start": 136.45,
+"end": 136.738
+},
+{
+"text": "a",
+"start": 136.75,
+"end": 136.81
+},
+{
+"text": "torre",
+"start": 136.822,
+"end": 137.207
+},
+{
+"text": "Do",
+"start": 137.457,
+"end": 137.614
+},
+{
+"text": "meu",
+"start": 137.626,
+"end": 137.818
+},
+{
+"text": "jeito",
+"start": 137.83,
+"end": 138.311
+}
+]
+},
+{
+"quem": "M",
+"texto": "E eu... eu ajudo no que precisar.",
+"de": 138.931,
+"ate": 141.154,
+"palavras": [
+{
+"text": "E",
+"start": 138.981,
+"end": 139.116
+},
+{
+"text": "eu",
+"start": 139.128,
+"end": 139.385
+},
+{
+"text": "eu",
+"start": 139.581,
+"end": 139.741
+},
+{
+"text": "ajudo",
+"start": 139.753,
+"end": 140.17
+},
+{
+"text": "no",
+"start": 140.182,
+"end": 140.268
+},
+{
+"text": "que",
+"start": 140.28,
+"end": 140.402
+},
+{
+"text": "precisar",
+"start": 140.415,
+"end": 140.954
+}
+]
+}
+]
+},
+{
+"id": "tentativas",
+"de": 142.1738321995465,
+"ate": 254.2009297052154,
+"falas": [
+{
+"quem": "N",
+"texto": "A Lumi pegou cinco bandeirinhas coloridas e foi correndo, bem depressa.",
+"de": 142.874,
+"ate": 147.095,
+"palavras": [
+{
+"text": "A",
+"start": 142.924,
+"end": 143.015
+},
+{
+"text": "Lumi",
+"start": 143.028,
+"end": 143.288
+},
+{
+"text": "pegou",
+"start": 143.301,
+"end": 143.653
+},
+{
+"text": "cinco",
+"start": 143.666,
+"end": 144.044
+},
+{
+"text": "bandeirinhas",
+"start": 144.057,
+"end": 144.604
+},
+{
+"text": "coloridas",
+"start": 144.617,
+"end": 145.189
+},
+{
+"text": "e",
+"start": 145.202,
+"end": 145.32
+},
+{
+"text": "foi",
+"start": 145.333,
+"end": 145.502
+},
+{
+"text": "correndo",
+"start": 145.515,
+"end": 146.01
+},
+{
+"text": "bem",
+"start": 146.036,
+"end": 146.257
+},
+{
+"text": "depressa",
+"start": 146.27,
+"end": 146.895
+}
+]
+},
+{
+"quem": "L",
+"texto": "Vupt! Vupt! Vupt! Olha quantas bandeirinhas! Pronto, já peguei todas!",
+"de": 147.645,
+"ate": 153.845,
+"palavras": [
+{
+"text": "Vupt",
+"start": 147.695,
+"end": 148.145
+},
+{
+"text": "Vupt",
+"start": 148.483,
+"end": 148.933
+},
+{
+"text": "Vupt",
+"start": 149.27,
+"end": 149.683
+},
+{
+"text": "Olha",
+"start": 150.045,
+"end": 150.308
+},
+{
+"text": "quantas",
+"start": 150.308,
+"end": 150.808
+},
+{
+"text": "bandeirinhas",
+"start": 150.808,
+"end": 151.608
+},
+{
+"text": "Pronto",
+"start": 151.945,
+"end": 152.333
+},
+{
+"text": "já",
+"start": 152.62,
+"end": 152.758
+},
+{
+"text": "peguei",
+"start": 152.758,
+"end": 153.12
+},
+{
+"text": "todas",
+"start": 153.12,
+"end": 153.645
+}
+]
+},
+{
+"quem": "N",
+"texto": "Mas, com tanta pressa, a Lumi esqueceu de prender as bandeirinhas no mastro.",
+"de": 154.265,
+"ate": 158.721,
+"palavras": [
+{
+"text": "Mas",
+"start": 154.315,
+"end": 154.589
+},
+{
+"text": "com",
+"start": 154.615,
+"end": 154.836
+},
+{
+"text": "tanta",
+"start": 154.862,
+"end": 155.175
+},
+{
+"text": "pressa",
+"start": 155.188,
+"end": 155.695
+},
+{
+"text": "a",
+"start": 155.826,
+"end": 155.878
+},
+{
+"text": "Lumi",
+"start": 155.891,
+"end": 156.125
+},
+{
+"text": "esqueceu",
+"start": 156.138,
+"end": 156.62
+},
+{
+"text": "de",
+"start": 156.633,
+"end": 156.724
+},
+{
+"text": "prender",
+"start": 156.737,
+"end": 157.089
+},
+{
+"text": "as",
+"start": 157.102,
+"end": 157.232
+},
+{
+"text": "bandeirinhas",
+"start": 157.245,
+"end": 157.922
+},
+{
+"text": "no",
+"start": 157.935,
+"end": 158.039
+},
+{
+"text": "mastro",
+"start": 158.052,
+"end": 158.521
+}
+]
+},
+{
+"quem": "L",
+"texto": "Ih... Ei! Voltem aqui, bandeirinhas!",
+"de": 159.271,
+"ate": 162.533,
+"palavras": [
+{
+"text": "Ih",
+"start": 159.321,
+"end": 159.433
+},
+{
+"text": "Ei",
+"start": 159.796,
+"end": 160.058
+},
+{
+"text": "Voltem",
+"start": 160.396,
+"end": 160.846
+},
+{
+"text": "aqui",
+"start": 160.846,
+"end": 161.233
+},
+{
+"text": "bandeirinhas",
+"start": 161.458,
+"end": 162.333
+}
+]
+},
+{
+"quem": "N",
+"texto": "Veio um vento forte, e as bandeirinhas subiram, subiram... e ficaram presas lá no alto da árvore.",
+"de": 162.953,
+"ate": 168.894,
+"palavras": [
+{
+"text": "Veio",
+"start": 163.003,
+"end": 163.303
+},
+{
+"text": "um",
+"start": 163.316,
+"end": 163.407
+},
+{
+"text": "vento",
+"start": 163.42,
+"end": 163.694
+},
+{
+"text": "forte",
+"start": 163.707,
+"end": 164.24
+},
+{
+"text": "e",
+"start": 164.28,
+"end": 164.358
+},
+{
+"text": "as",
+"start": 164.371,
+"end": 164.488
+},
+{
+"text": "bandeirinhas",
+"start": 164.501,
+"end": 165.126
+},
+{
+"text": "subiram",
+"start": 165.139,
+"end": 165.621
+},
+{
+"text": "subiram",
+"start": 165.66,
+"end": 166.207
+},
+{
+"text": "e",
+"start": 166.493,
+"end": 166.558
+},
+{
+"text": "ficaram",
+"start": 166.571,
+"end": 167.001
+},
+{
+"text": "presas",
+"start": 167.014,
+"end": 167.405
+},
+{
+"text": "lá",
+"start": 167.418,
+"end": 167.587
+},
+{
+"text": "no",
+"start": 167.6,
+"end": 167.782
+},
+{
+"text": "alto",
+"start": 167.795,
+"end": 168.056
+},
+{
+"text": "da",
+"start": 168.069,
+"end": 168.173
+},
+{
+"text": "árvore",
+"start": 168.186,
+"end": 168.694
+}
+]
+},
+{
+"quem": "L",
+"texto": "Ai, não... Fui apressada de novo. E eu não alcanço lá em cima.",
+"de": 170.444,
+"ate": 175.456,
+"palavras": [
+{
+"text": "Ai",
+"start": 170.494,
+"end": 170.844
+},
+{
+"text": "não",
+"start": 171.069,
+"end": 171.506
+},
+{
+"text": "Fui",
+"start": 171.844,
+"end": 172.106
+},
+{
+"text": "apressada",
+"start": 172.106,
+"end": 172.794
+},
+{
+"text": "de",
+"start": 172.794,
+"end": 172.894
+},
+{
+"text": "novo",
+"start": 172.894,
+"end": 173.319
+},
+{
+"text": "E",
+"start": 173.656,
+"end": 173.756
+},
+{
+"text": "eu",
+"start": 173.756,
+"end": 173.856
+},
+{
+"text": "não",
+"start": 173.856,
+"end": 174.044
+},
+{
+"text": "alcanço",
+"start": 174.044,
+"end": 174.606
+},
+{
+"text": "lá",
+"start": 174.606,
+"end": 174.744
+},
+{
+"text": "em",
+"start": 174.744,
+"end": 174.844
+},
+{
+"text": "cima",
+"start": 174.844,
+"end": 175.256
+}
+]
+},
+{
+"quem": "E",
+"texto": "Tive uma ideia! Vou fazer a torre mais alta do mundo! Até o céu!",
+"de": 175.876,
+"ate": 180.115,
+"palavras": [
+{
+"text": "Tive",
+"start": 175.926,
+"end": 176.179
+},
+{
+"text": "uma",
+"start": 176.191,
+"end": 176.335
+},
+{
+"text": "ideia",
+"start": 176.347,
+"end": 176.816
+},
+{
+"text": "Vou",
+"start": 177.066,
+"end": 177.198
+},
+{
+"text": "fazer",
+"start": 177.21,
+"end": 177.547
+},
+{
+"text": "a",
+"start": 177.559,
+"end": 177.631
+},
+{
+"text": "torre",
+"start": 177.643,
+"end": 177.871
+},
+{
+"text": "mais",
+"start": 177.883,
+"end": 178.088
+},
+{
+"text": "alta",
+"start": 178.1,
+"end": 178.388
+},
+{
+"text": "do",
+"start": 178.4,
+"end": 178.508
+},
+{
+"text": "mundo",
+"start": 178.52,
+"end": 178.905
+},
+{
+"text": "Até",
+"start": 179.158,
+"end": 179.47
+},
+{
+"text": "o",
+"start": 179.482,
+"end": 179.542
+},
+{
+"text": "céu",
+"start": 179.554,
+"end": 179.915
+}
+]
+},
+{
+"quem": "N",
+"texto": "A Eloá empilhou bloco em cima de bloco. Mais alto, mais alto, mais alto...",
+"de": 180.535,
+"ate": 185.357,
+"palavras": [
+{
+"text": "A",
+"start": 180.585,
+"end": 180.715
+},
+{
+"text": "Eloá",
+"start": 180.728,
+"end": 181.041
+},
+{
+"text": "empilhou",
+"start": 181.054,
+"end": 181.497
+},
+{
+"text": "bloco",
+"start": 181.51,
+"end": 181.874
+},
+{
+"text": "em",
+"start": 181.887,
+"end": 181.965
+},
+{
+"text": "cima",
+"start": 181.978,
+"end": 182.252
+},
+{
+"text": "de",
+"start": 182.265,
+"end": 182.369
+},
+{
+"text": "bloco",
+"start": 182.382,
+"end": 182.864
+},
+{
+"text": "Mais",
+"start": 183.139,
+"end": 183.335
+},
+{
+"text": "alto",
+"start": 183.348,
+"end": 183.79
+},
+{
+"text": "mais",
+"start": 183.816,
+"end": 184.012
+},
+{
+"text": "alto",
+"start": 184.025,
+"end": 184.454
+},
+{
+"text": "mais",
+"start": 184.48,
+"end": 184.663
+},
+{
+"text": "alto",
+"start": 184.676,
+"end": 185.157
+}
+]
+},
+{
+"quem": "E",
+"texto": "Olha! Já está maior do que eu! Mais um... e mais um...",
+"de": 185.907,
+"ate": 189.605,
+"palavras": [
+{
+"text": "Olha",
+"start": 185.957,
+"end": 186.342
+},
+{
+"text": "Já",
+"start": 186.593,
+"end": 186.737
+},
+{
+"text": "está",
+"start": 186.749,
+"end": 186.977
+},
+{
+"text": "maior",
+"start": 186.989,
+"end": 187.386
+},
+{
+"text": "do",
+"start": 187.398,
+"end": 187.506
+},
+{
+"text": "que",
+"start": 187.518,
+"end": 187.614
+},
+{
+"text": "eu",
+"start": 187.626,
+"end": 187.855
+},
+{
+"text": "Mais",
+"start": 188.107,
+"end": 188.359
+},
+{
+"text": "um",
+"start": 188.371,
+"end": 188.696
+},
+{
+"text": "e",
+"start": 188.792,
+"end": 188.864
+},
+{
+"text": "mais",
+"start": 188.876,
+"end": 189.081
+},
+{
+"text": "um",
+"start": 189.093,
+"end": 189.405
+}
+]
+},
+{
+"quem": "N",
+"texto": "A torre começou a balançar. Pra lá... pra cá...",
+"de": 190.025,
+"ate": 193.506,
+"palavras": [
+{
+"text": "A",
+"start": 190.075,
+"end": 190.218
+},
+{
+"text": "torre",
+"start": 190.231,
+"end": 190.557
+},
+{
+"text": "começou",
+"start": 190.57,
+"end": 191.052
+},
+{
+"text": "a",
+"start": 191.065,
+"end": 191.13
+},
+{
+"text": "balançar",
+"start": 191.143,
+"end": 191.768
+},
+{
+"text": "Pra",
+"start": 192.043,
+"end": 192.2
+},
+{
+"text": "lá",
+"start": 192.213,
+"end": 192.46
+},
+{
+"text": "pra",
+"start": 192.759,
+"end": 192.955
+},
+{
+"text": "cá",
+"start": 192.968,
+"end": 193.306
+}
+]
+},
+{
+"quem": "N",
+"texto": "E caiu tudo! Ploft, ploft, ploft!",
+"de": 194.056,
+"ate": 196.991,
+"palavras": [
+{
+"text": "E",
+"start": 194.106,
+"end": 194.21
+},
+{
+"text": "caiu",
+"start": 194.224,
+"end": 194.575
+},
+{
+"text": "tudo",
+"start": 194.64,
+"end": 195.044
+},
+{
+"text": "Ploft",
+"start": 195.319,
+"end": 195.736
+},
+{
+"text": "ploft",
+"start": 195.814,
+"end": 196.205
+},
+{
+"text": "ploft",
+"start": 196.296,
+"end": 196.791
+}
+]
+},
+{
+"quem": "E",
+"texto": "Ai, não! Minha torre caiu! Eu queria fazer tudo do meu jeito, sozinha.",
+"de": 199.141,
+"ate": 203.764,
+"palavras": [
+{
+"text": "Ai",
+"start": 199.191,
+"end": 199.371
+},
+{
+"text": "não",
+"start": 199.395,
+"end": 199.708
+},
+{
+"text": "Minha",
+"start": 199.958,
+"end": 200.222
+},
+{
+"text": "torre",
+"start": 200.234,
+"end": 200.499
+},
+{
+"text": "caiu",
+"start": 200.511,
+"end": 200.932
+},
+{
+"text": "Eu",
+"start": 201.184,
+"end": 201.268
+},
+{
+"text": "queria",
+"start": 201.28,
+"end": 201.593
+},
+{
+"text": "fazer",
+"start": 201.605,
+"end": 201.917
+},
+{
+"text": "tudo",
+"start": 202.001,
+"end": 202.242
+},
+{
+"text": "do",
+"start": 202.254,
+"end": 202.338
+},
+{
+"text": "meu",
+"start": 202.35,
+"end": 202.506
+},
+{
+"text": "jeito",
+"start": 202.518,
+"end": 202.927
+},
+{
+"text": "sozinha",
+"start": 202.999,
+"end": 203.564
+}
+]
+},
+{
+"quem": "M",
+"texto": "Deixa que eu construo! Uma torre de três andares, bem firme.",
+"de": 204.184,
+"ate": 209.016,
+"palavras": [
+{
+"text": "Deixa",
+"start": 204.234,
+"end": 204.675
+},
+{
+"text": "que",
+"start": 204.687,
+"end": 204.761
+},
+{
+"text": "eu",
+"start": 204.773,
+"end": 204.859
+},
+{
+"text": "construo",
+"start": 204.871,
+"end": 205.484
+},
+{
+"text": "Uma",
+"start": 206.328,
+"end": 206.573
+},
+{
+"text": "torre",
+"start": 206.586,
+"end": 206.904
+},
+{
+"text": "de",
+"start": 206.917,
+"end": 207.051
+},
+{
+"text": "três",
+"start": 207.064,
+"end": 207.272
+},
+{
+"text": "andares",
+"start": 207.284,
+"end": 207.909
+},
+{
+"text": "bem",
+"start": 208.13,
+"end": 208.375
+},
+{
+"text": "firme",
+"start": 208.387,
+"end": 208.816
+}
+]
+},
+{
+"quem": "N",
+"texto": "O Miguel encaixou os blocos com cuidado: o andar de baixo, o do meio e o de cima.",
+"de": 209.436,
+"ate": 214.764,
+"palavras": [
+{
+"text": "O",
+"start": 209.486,
+"end": 209.564
+},
+{
+"text": "Miguel",
+"start": 209.577,
+"end": 209.994
+},
+{
+"text": "encaixou",
+"start": 210.007,
+"end": 210.489
+},
+{
+"text": "os",
+"start": 210.502,
+"end": 210.619
+},
+{
+"text": "blocos",
+"start": 210.632,
+"end": 211.049
+},
+{
+"text": "com",
+"start": 211.062,
+"end": 211.218
+},
+{
+"text": "cuidado",
+"start": 211.231,
+"end": 211.817
+},
+{
+"text": "o",
+"start": 212.077,
+"end": 212.155
+},
+{
+"text": "andar",
+"start": 212.168,
+"end": 212.455
+},
+{
+"text": "de",
+"start": 212.468,
+"end": 212.585
+},
+{
+"text": "baixo",
+"start": 212.598,
+"end": 213.106
+},
+{
+"text": "o",
+"start": 213.171,
+"end": 213.249
+},
+{
+"text": "do",
+"start": 213.262,
+"end": 213.392
+},
+{
+"text": "meio",
+"start": 213.405,
+"end": 213.822
+},
+{
+"text": "e",
+"start": 213.848,
+"end": 213.926
+},
+{
+"text": "o",
+"start": 213.939,
+"end": 213.991
+},
+{
+"text": "de",
+"start": 214.004,
+"end": 214.109
+},
+{
+"text": "cima",
+"start": 214.122,
+"end": 214.564
+}
+]
+},
+{
+"quem": "M",
+"texto": "Pronto. Ficou bem firme.",
+"de": 215.314,
+"ate": 218.002,
+"palavras": [
+{
+"text": "Pronto",
+"start": 215.364,
+"end": 215.842
+},
+{
+"text": "Ficou",
+"start": 216.687,
+"end": 217.116
+},
+{
+"text": "bem",
+"start": 217.128,
+"end": 217.373
+},
+{
+"text": "firme",
+"start": 217.385,
+"end": 217.802
+}
+]
+},
+{
+"quem": "E",
+"texto": "Ficou firme... mas está toda cinzenta! Parece uma pedra!",
+"de": 218.422,
+"ate": 222.204,
+"palavras": [
+{
+"text": "Ficou",
+"start": 218.472,
+"end": 218.785
+},
+{
+"text": "firme",
+"start": 218.797,
+"end": 219.229
+},
+{
+"text": "mas",
+"start": 219.313,
+"end": 219.41
+},
+{
+"text": "está",
+"start": 219.422,
+"end": 219.734
+},
+{
+"text": "toda",
+"start": 219.806,
+"end": 220.035
+},
+{
+"text": "cinzenta",
+"start": 220.047,
+"end": 220.708
+},
+{
+"text": "Parece",
+"start": 220.958,
+"end": 221.355
+},
+{
+"text": "uma",
+"start": 221.367,
+"end": 221.535
+},
+{
+"text": "pedra",
+"start": 221.547,
+"end": 222.004
+}
+]
+},
+{
+"quem": "L",
+"texto": "E não tem nenhuma bandeirinha! E a Tuca está quase chegando!",
+"de": 222.624,
+"ate": 226.649,
+"palavras": [
+{
+"text": "E",
+"start": 222.674,
+"end": 222.761
+},
+{
+"text": "não",
+"start": 222.761,
+"end": 222.949
+},
+{
+"text": "tem",
+"start": 222.949,
+"end": 223.174
+},
+{
+"text": "nenhuma",
+"start": 223.174,
+"end": 223.674
+},
+{
+"text": "bandeirinha",
+"start": 223.674,
+"end": 224.299
+},
+{
+"text": "E",
+"start": 224.636,
+"end": 224.736
+},
+{
+"text": "a",
+"start": 224.736,
+"end": 224.874
+},
+{
+"text": "Tuca",
+"start": 224.874,
+"end": 225.199
+},
+{
+"text": "está",
+"start": 225.199,
+"end": 225.436
+},
+{
+"text": "quase",
+"start": 225.436,
+"end": 225.874
+},
+{
+"text": "chegando",
+"start": 225.874,
+"end": 226.449
+}
+]
+},
+{
+"quem": "E",
+"texto": "Quando a gente chegar lá no alto, alguém tem que gritar bem alto: Conseguimos! Miguel, você grita?",
+"de": 227.069,
+"ate": 232.942,
+"palavras": [
+{
+"text": "Quando",
+"start": 227.119,
+"end": 227.311
+},
+{
+"text": "a",
+"start": 227.323,
+"end": 227.371
+},
+{
+"text": "gente",
+"start": 227.383,
+"end": 227.624
+},
+{
+"text": "chegar",
+"start": 227.636,
+"end": 227.948
+},
+{
+"text": "lá",
+"start": 227.96,
+"end": 228.116
+},
+{
+"text": "no",
+"start": 228.128,
+"end": 228.273
+},
+{
+"text": "alto",
+"start": 228.285,
+"end": 228.633
+},
+{
+"text": "alguém",
+"start": 228.717,
+"end": 229.018
+},
+{
+"text": "tem",
+"start": 229.03,
+"end": 229.15
+},
+{
+"text": "que",
+"start": 229.162,
+"end": 229.246
+},
+{
+"text": "gritar",
+"start": 229.258,
+"end": 229.607
+},
+{
+"text": "bem",
+"start": 229.619,
+"end": 229.859
+},
+{
+"text": "alto",
+"start": 229.871,
+"end": 230.232
+},
+{
+"text": "Conseguimos",
+"start": 230.424,
+"end": 231.181
+},
+{
+"text": "Miguel",
+"start": 231.432,
+"end": 231.888
+},
+{
+"text": "você",
+"start": 231.985,
+"end": 232.261
+},
+{
+"text": "grita",
+"start": 232.273,
+"end": 232.742
+}
+]
+},
+{
+"quem": "M",
+"texto": "Eu? Não... Eu tenho vergonha de gritar.",
+"de": 233.362,
+"ate": 237.532,
+"palavras": [
+{
+"text": "Eu",
+"start": 233.412,
+"end": 233.706
+},
+{
+"text": "Não",
+"start": 234.551,
+"end": 234.955
+},
+{
+"text": "Eu",
+"start": 235.801,
+"end": 235.984
+},
+{
+"text": "tenho",
+"start": 235.997,
+"end": 236.254
+},
+{
+"text": "vergonha",
+"start": 236.266,
+"end": 236.781
+},
+{
+"text": "de",
+"start": 236.793,
+"end": 236.891
+},
+{
+"text": "gritar",
+"start": 236.904,
+"end": 237.332
+}
+]
+},
+{
+"quem": "N",
+"texto": "A turma olhou para a torre cinzenta, para as bandeirinhas presas na árvore... e ficou pensando.",
+"de": 237.952,
+"ate": 243.359,
+"palavras": [
+{
+"text": "A",
+"start": 238.002,
+"end": 238.133
+},
+{
+"text": "turma",
+"start": 238.146,
+"end": 238.497
+},
+{
+"text": "olhou",
+"start": 238.51,
+"end": 238.81
+},
+{
+"text": "para",
+"start": 238.823,
+"end": 238.979
+},
+{
+"text": "a",
+"start": 238.992,
+"end": 239.057
+},
+{
+"text": "torre",
+"start": 239.07,
+"end": 239.344
+},
+{
+"text": "cinzenta",
+"start": 239.357,
+"end": 239.969
+},
+{
+"text": "para",
+"start": 240.008,
+"end": 240.177
+},
+{
+"text": "as",
+"start": 240.19,
+"end": 240.281
+},
+{
+"text": "bandeirinhas",
+"start": 240.294,
+"end": 240.906
+},
+{
+"text": "presas",
+"start": 240.919,
+"end": 241.323
+},
+{
+"text": "na",
+"start": 241.336,
+"end": 241.44
+},
+{
+"text": "árvore",
+"start": 241.453,
+"end": 241.948
+},
+{
+"text": "e",
+"start": 242.143,
+"end": 242.208
+},
+{
+"text": "ficou",
+"start": 242.221,
+"end": 242.521
+},
+{
+"text": "pensando",
+"start": 242.534,
+"end": 243.159
+}
+]
+},
+{
+"quem": "L",
+"texto": "Espera... Cada um tentou fazer sozinho, e nada deu certo.",
+"de": 243.909,
+"ate": 247.896,
+"palavras": [
+{
+"text": "Espera",
+"start": 243.959,
+"end": 244.346
+},
+{
+"text": "Cada",
+"start": 244.696,
+"end": 245.009
+},
+{
+"text": "um",
+"start": 245.009,
+"end": 245.184
+},
+{
+"text": "tentou",
+"start": 245.184,
+"end": 245.459
+},
+{
+"text": "fazer",
+"start": 245.459,
+"end": 245.746
+},
+{
+"text": "sozinho",
+"start": 245.746,
+"end": 246.384
+},
+{
+"text": "e",
+"start": 246.559,
+"end": 246.634
+},
+{
+"text": "nada",
+"start": 246.634,
+"end": 247.084
+},
+{
+"text": "deu",
+"start": 247.084,
+"end": 247.209
+},
+{
+"text": "certo",
+"start": 247.209,
+"end": 247.696
+}
+]
+},
+{
+"quem": "E",
+"texto": "E se a gente fizer tudo junto?",
+"de": 248.316,
+"ate": 250.261,
+"palavras": [
+{
+"text": "E",
+"start": 248.366,
+"end": 248.438
+},
+{
+"text": "se",
+"start": 248.45,
+"end": 248.559
+},
+{
+"text": "a",
+"start": 248.571,
+"end": 248.631
+},
+{
+"text": "gente",
+"start": 248.643,
+"end": 248.895
+},
+{
+"text": "fizer",
+"start": 248.907,
+"end": 249.268
+},
+{
+"text": "tudo",
+"start": 249.34,
+"end": 249.592
+},
+{
+"text": "junto",
+"start": 249.604,
+"end": 250.061
+}
+]
+},
+{
+"quem": "L",
+"texto": "Isso! Juntos a gente consegue!",
+"de": 250.681,
+"ate": 253.181,
+"palavras": [
+{
+"text": "Isso",
+"start": 250.731,
+"end": 251.193
+},
+{
+"text": "Juntos",
+"start": 251.543,
+"end": 252.018
+},
+{
+"text": "a",
+"start": 252.018,
+"end": 252.081
+},
+{
+"text": "gente",
+"start": 252.081,
+"end": 252.393
+},
+{
+"text": "consegue",
+"start": 252.393,
+"end": 252.981
+}
+]
+}
+]
+},
+{
+"id": "juntos",
+"de": 254.2009297052154,
+"ate": 381.57024943310654,
+"falas": [
+{
+"quem": "M",
+"texto": "Eu sou o mais alto. E posso fazer uma escadinha de blocos!",
+"de": 254.901,
+"ate": 259.304,
+"palavras": [
+{
+"text": "Eu",
+"start": 254.951,
+"end": 255.123
+},
+{
+"text": "sou",
+"start": 255.135,
+"end": 255.392
+},
+{
+"text": "o",
+"start": 255.404,
+"end": 255.441
+},
+{
+"text": "mais",
+"start": 255.453,
+"end": 255.674
+},
+{
+"text": "alto",
+"start": 255.686,
+"end": 256.103
+},
+{
+"text": "E",
+"start": 256.948,
+"end": 257.082
+},
+{
+"text": "posso",
+"start": 257.095,
+"end": 257.487
+},
+{
+"text": "fazer",
+"start": 257.499,
+"end": 257.781
+},
+{
+"text": "uma",
+"start": 257.793,
+"end": 257.891
+},
+{
+"text": "escadinha",
+"start": 257.903,
+"end": 258.406
+},
+{
+"text": "de",
+"start": 258.418,
+"end": 258.528
+},
+{
+"text": "blocos",
+"start": 258.541,
+"end": 259.104
+}
+]
+},
+{
+"quem": "N",
+"texto": "O Miguel montou uma escadinha, e a Lumi subiu, degrau por degrau, devagarinho.",
+"de": 259.724,
+"ate": 264.519,
+"palavras": [
+{
+"text": "O",
+"start": 259.774,
+"end": 259.852
+},
+{
+"text": "Miguel",
+"start": 259.866,
+"end": 260.269
+},
+{
+"text": "montou",
+"start": 260.282,
+"end": 260.621
+},
+{
+"text": "uma",
+"start": 260.634,
+"end": 260.764
+},
+{
+"text": "escadinha",
+"start": 260.777,
+"end": 261.415
+},
+{
+"text": "e",
+"start": 261.467,
+"end": 261.558
+},
+{
+"text": "a",
+"start": 261.571,
+"end": 261.623
+},
+{
+"text": "Lumi",
+"start": 261.636,
+"end": 261.897
+},
+{
+"text": "subiu",
+"start": 261.91,
+"end": 262.366
+},
+{
+"text": "degrau",
+"start": 262.405,
+"end": 262.821
+},
+{
+"text": "por",
+"start": 262.834,
+"end": 262.991
+},
+{
+"text": "degrau",
+"start": 263.004,
+"end": 263.511
+},
+{
+"text": "devagarinho",
+"start": 263.55,
+"end": 264.319
+}
+]
+},
+{
+"quem": "L",
+"texto": "Peguei! Peguei os barbantes! Agora eu desço com cuidado.",
+"de": 265.869,
+"ate": 270.331,
+"palavras": [
+{
+"text": "Peguei",
+"start": 265.919,
+"end": 266.331
+},
+{
+"text": "Peguei",
+"start": 266.669,
+"end": 267.119
+},
+{
+"text": "os",
+"start": 267.119,
+"end": 267.231
+},
+{
+"text": "barbantes",
+"start": 267.231,
+"end": 268.119
+},
+{
+"text": "Agora",
+"start": 268.469,
+"end": 268.956
+},
+{
+"text": "eu",
+"start": 268.956,
+"end": 269.044
+},
+{
+"text": "desço",
+"start": 269.044,
+"end": 269.419
+},
+{
+"text": "com",
+"start": 269.419,
+"end": 269.556
+},
+{
+"text": "cuidado",
+"start": 269.556,
+"end": 270.131
+}
+]
+},
+{
+"quem": "E",
+"texto": "Vamos pendurar as bandeirinhas na torre, pra elas não fugirem mais!",
+"de": 270.751,
+"ate": 274.751,
+"palavras": [
+{
+"text": "Vamos",
+"start": 270.801,
+"end": 271.102
+},
+{
+"text": "pendurar",
+"start": 271.114,
+"end": 271.57
+},
+{
+"text": "as",
+"start": 271.582,
+"end": 271.703
+},
+{
+"text": "bandeirinhas",
+"start": 271.715,
+"end": 272.328
+},
+{
+"text": "na",
+"start": 272.34,
+"end": 272.484
+},
+{
+"text": "torre",
+"start": 272.496,
+"end": 272.808
+},
+{
+"text": "pra",
+"start": 272.953,
+"end": 273.157
+},
+{
+"text": "elas",
+"start": 273.169,
+"end": 273.469
+},
+{
+"text": "não",
+"start": 273.481,
+"end": 273.65
+},
+{
+"text": "fugirem",
+"start": 273.662,
+"end": 274.094
+},
+{
+"text": "mais",
+"start": 274.106,
+"end": 274.551
+}
+]
+},
+{
+"quem": "L",
+"texto": "Vamos contar as bandeirinhas? Um, vermelho! Dois, amarelo! Três, verde! Quatro, azul! Cinco, rosa!",
+"de": 275.171,
+"ate": 285.284,
+"palavras": [
+{
+"text": "Vamos",
+"start": 275.221,
+"end": 275.584
+},
+{
+"text": "contar",
+"start": 275.584,
+"end": 276.071
+},
+{
+"text": "as",
+"start": 276.071,
+"end": 276.184
+},
+{
+"text": "bandeirinhas",
+"start": 276.184,
+"end": 276.996
+},
+{
+"text": "Um",
+"start": 277.346,
+"end": 277.659
+},
+{
+"text": "vermelho",
+"start": 277.921,
+"end": 278.559
+},
+{
+"text": "Dois",
+"start": 278.896,
+"end": 279.421
+},
+{
+"text": "amarelo",
+"start": 279.621,
+"end": 280.284
+},
+{
+"text": "Três",
+"start": 280.621,
+"end": 281.034
+},
+{
+"text": "verde",
+"start": 281.221,
+"end": 281.734
+},
+{
+"text": "Quatro",
+"start": 282.096,
+"end": 282.584
+},
+{
+"text": "azul",
+"start": 282.809,
+"end": 283.396
+},
+{
+"text": "Cinco",
+"start": 283.759,
+"end": 284.346
+},
+{
+"text": "rosa",
+"start": 284.621,
+"end": 285.084
+}
+]
+},
+{
+"quem": "E",
+"texto": "Cinco bandeirinhas coloridas!",
+"de": 285.704,
+"ate": 287.672,
+"palavras": [
+{
+"text": "Cinco",
+"start": 285.754,
+"end": 286.174
+},
+{
+"text": "bandeirinhas",
+"start": 286.186,
+"end": 286.763
+},
+{
+"text": "coloridas",
+"start": 286.775,
+"end": 287.472
+}
+]
+},
+{
+"quem": "L",
+"texto": "Flag! Flag quer dizer bandeira!",
+"de": 288.092,
+"ate": 290.805,
+"palavras": [
+{
+"text": "Flag",
+"start": 288.142,
+"end": 288.63
+},
+{
+"text": "Flag",
+"start": 288.98,
+"end": 289.467
+},
+{
+"text": "quer",
+"start": 289.467,
+"end": 289.655
+},
+{
+"text": "dizer",
+"start": 289.655,
+"end": 289.98
+},
+{
+"text": "bandeira",
+"start": 289.98,
+"end": 290.605
+}
+]
+},
+{
+"quem": "E",
+"texto": "Flag!",
+"de": 291.225,
+"ate": 292.04,
+"palavras": [
+{
+"text": "Flag",
+"start": 291.275,
+"end": 291.84
+}
+]
+},
+{
+"quem": "M",
+"texto": "Flag!",
+"de": 292.46,
+"ate": 293.298,
+"palavras": [
+{
+"text": "Flag",
+"start": 292.51,
+"end": 293.098
+}
+]
+},
+{
+"quem": "E",
+"texto": "Agora é a minha parte! Vou pintar a torre com todas as cores!",
+"de": 293.718,
+"ate": 297.512,
+"palavras": [
+{
+"text": "Agora",
+"start": 293.768,
+"end": 294.129
+},
+{
+"text": "é",
+"start": 294.141,
+"end": 294.177
+},
+{
+"text": "a",
+"start": 294.189,
+"end": 294.237
+},
+{
+"text": "minha",
+"start": 294.249,
+"end": 294.453
+},
+{
+"text": "parte",
+"start": 294.465,
+"end": 294.994
+},
+{
+"text": "Vou",
+"start": 295.244,
+"end": 295.413
+},
+{
+"text": "pintar",
+"start": 295.425,
+"end": 295.761
+},
+{
+"text": "a",
+"start": 295.773,
+"end": 295.845
+},
+{
+"text": "torre",
+"start": 295.869,
+"end": 296.146
+},
+{
+"text": "com",
+"start": 296.158,
+"end": 296.374
+},
+{
+"text": "todas",
+"start": 296.398,
+"end": 296.639
+},
+{
+"text": "as",
+"start": 296.651,
+"end": 296.831
+},
+{
+"text": "cores",
+"start": 296.843,
+"end": 297.312
+}
+]
+},
+{
+"quem": "N",
+"texto": "A Eloá pintou o andar de baixo de rosa, o do meio de amarelo e o de cima de azul. Que torre linda!",
+"de": 297.932,
+"ate": 304.174,
+"palavras": [
+{
+"text": "A",
+"start": 297.982,
+"end": 298.099
+},
+{
+"text": "Eloá",
+"start": 298.112,
+"end": 298.359
+},
+{
+"text": "pintou",
+"start": 298.372,
+"end": 298.789
+},
+{
+"text": "o",
+"start": 298.802,
+"end": 298.854
+},
+{
+"text": "andar",
+"start": 298.867,
+"end": 299.167
+},
+{
+"text": "de",
+"start": 299.18,
+"end": 299.297
+},
+{
+"text": "baixo",
+"start": 299.31,
+"end": 299.714
+},
+{
+"text": "de",
+"start": 299.727,
+"end": 299.831
+},
+{
+"text": "rosa",
+"start": 299.844,
+"end": 300.313
+},
+{
+"text": "o",
+"start": 300.573,
+"end": 300.651
+},
+{
+"text": "do",
+"start": 300.664,
+"end": 300.781
+},
+{
+"text": "meio",
+"start": 300.794,
+"end": 301.055
+},
+{
+"text": "de",
+"start": 301.068,
+"end": 301.146
+},
+{
+"text": "amarelo",
+"start": 301.159,
+"end": 301.732
+},
+{
+"text": "e",
+"start": 301.771,
+"end": 301.836
+},
+{
+"text": "o",
+"start": 301.849,
+"end": 301.901
+},
+{
+"text": "de",
+"start": 301.914,
+"end": 302.018
+},
+{
+"text": "cima",
+"start": 302.031,
+"end": 302.331
+},
+{
+"text": "de",
+"start": 302.344,
+"end": 302.422
+},
+{
+"text": "azul",
+"start": 302.435,
+"end": 302.826
+},
+{
+"text": "Que",
+"start": 303.101,
+"end": 303.244
+},
+{
+"text": "torre",
+"start": 303.257,
+"end": 303.505
+},
+{
+"text": "linda",
+"start": 303.518,
+"end": 303.974
+}
+]
+},
+{
+"quem": "M",
+"texto": "Uma torre de três andares, e agora ela está bem alegre!",
+"de": 304.724,
+"ate": 308.601,
+"palavras": [
+{
+"text": "Uma",
+"start": 304.774,
+"end": 305.019
+},
+{
+"text": "torre",
+"start": 305.031,
+"end": 305.35
+},
+{
+"text": "de",
+"start": 305.362,
+"end": 305.509
+},
+{
+"text": "três",
+"start": 305.521,
+"end": 305.742
+},
+{
+"text": "andares",
+"start": 305.754,
+"end": 306.354
+},
+{
+"text": "e",
+"start": 306.661,
+"end": 306.734
+},
+{
+"text": "agora",
+"start": 306.747,
+"end": 307.139
+},
+{
+"text": "ela",
+"start": 307.151,
+"end": 307.31
+},
+{
+"text": "está",
+"start": 307.323,
+"end": 307.543
+},
+{
+"text": "bem",
+"start": 307.555,
+"end": 307.874
+},
+{
+"text": "alegre",
+"start": 307.886,
+"end": 308.401
+}
+]
+},
+{
+"quem": "L",
+"texto": "Tower! Tower quer dizer torre!",
+"de": 309.021,
+"ate": 311.333,
+"palavras": [
+{
+"text": "Tower",
+"start": 309.071,
+"end": 309.546
+},
+{
+"text": "Tower",
+"start": 309.896,
+"end": 310.183
+},
+{
+"text": "quer",
+"start": 310.183,
+"end": 310.396
+},
+{
+"text": "dizer",
+"start": 310.396,
+"end": 310.746
+},
+{
+"text": "torre",
+"start": 310.746,
+"end": 311.133
+}
+]
+},
+{
+"quem": "E",
+"texto": "Tower!",
+"de": 311.753,
+"ate": 312.4,
+"palavras": [
+{
+"text": "Tower",
+"start": 311.803,
+"end": 312.2
+}
+]
+},
+{
+"quem": "M",
+"texto": "Tower!",
+"de": 312.82,
+"ate": 313.536,
+"palavras": [
+{
+"text": "Tower",
+"start": 312.87,
+"end": 313.336
+}
+]
+},
+{
+"quem": "N",
+"texto": "Bem nessa hora, passinho por passinho, a Tuca chegou ao pé da torre.",
+"de": 313.956,
+"ate": 318.034,
+"palavras": [
+{
+"text": "Bem",
+"start": 314.006,
+"end": 314.214
+},
+{
+"text": "nessa",
+"start": 314.227,
+"end": 314.553
+},
+{
+"text": "hora",
+"start": 314.566,
+"end": 314.865
+},
+{
+"text": "passinho",
+"start": 314.891,
+"end": 315.321
+},
+{
+"text": "por",
+"start": 315.334,
+"end": 315.477
+},
+{
+"text": "passinho",
+"start": 315.49,
+"end": 316.05
+},
+{
+"text": "a",
+"start": 316.18,
+"end": 316.271
+},
+{
+"text": "Tuca",
+"start": 316.323,
+"end": 316.597
+},
+{
+"text": "chegou",
+"start": 316.61,
+"end": 316.962
+},
+{
+"text": "ao",
+"start": 316.975,
+"end": 317.079
+},
+{
+"text": "pé",
+"start": 317.092,
+"end": 317.261
+},
+{
+"text": "da",
+"start": 317.274,
+"end": 317.417
+},
+{
+"text": "torre",
+"start": 317.43,
+"end": 317.834
+}
+]
+},
+{
+"quem": "L",
+"texto": "Psiu! Ela chegou! Todo mundo junto!",
+"de": 320.184,
+"ate": 323.509,
+"palavras": [
+{
+"text": "Psiu",
+"start": 320.234,
+"end": 320.721
+},
+{
+"text": "Ela",
+"start": 321.096,
+"end": 321.334
+},
+{
+"text": "chegou",
+"start": 321.334,
+"end": 321.884
+},
+{
+"text": "Todo",
+"start": 322.234,
+"end": 322.484
+},
+{
+"text": "mundo",
+"start": 322.484,
+"end": 322.909
+},
+{
+"text": "junto",
+"start": 322.909,
+"end": 323.309
+}
+]
+},
+{
+"quem": "E",
+"texto": "Miguel, a gente grita com você. Um, dois, três...",
+"de": 323.929,
+"ate": 327.939,
+"palavras": [
+{
+"text": "Miguel",
+"start": 323.979,
+"end": 324.448
+},
+{
+"text": "a",
+"start": 324.652,
+"end": 324.712
+},
+{
+"text": "gente",
+"start": 324.724,
+"end": 325.001
+},
+{
+"text": "grita",
+"start": 325.013,
+"end": 325.325
+},
+{
+"text": "com",
+"start": 325.337,
+"end": 325.481
+},
+{
+"text": "você",
+"start": 325.493,
+"end": 325.914
+},
+{
+"text": "Um",
+"start": 326.165,
+"end": 326.513
+},
+{
+"text": "dois",
+"start": 326.717,
+"end": 327.114
+},
+{
+"text": "três",
+"start": 327.294,
+"end": 327.739
+}
+]
+},
+{
+"quem": "E",
+"texto": "Conseguimos!",
+"de": 328.359,
+"ate": 329.426,
+"palavras": [
+{
+"text": "Conseguimos",
+"start": 328.409,
+"end": 329.226
+}
+]
+},
+{
+"quem": "L",
+"texto": "Conseguimos!",
+"de": 329.846,
+"ate": 331.084,
+"palavras": [
+{
+"text": "Conseguimos",
+"start": 329.896,
+"end": 330.884
+}
+]
+},
+{
+"quem": "M",
+"texto": "Conseguimos, Tuca! Bem-vinda à aventura!",
+"de": 331.504,
+"ate": 335.442,
+"palavras": [
+{
+"text": "Conseguimos",
+"start": 331.554,
+"end": 332.35
+},
+{
+"text": "Tuca",
+"start": 332.608,
+"end": 333.037
+},
+{
+"text": "Bem-vinda",
+"start": 333.881,
+"end": 334.531
+},
+{
+"text": "à",
+"start": 334.543,
+"end": 334.592
+},
+{
+"text": "aventura",
+"start": 334.604,
+"end": 335.242
+}
+]
+},
+{
+"quem": "N",
+"texto": "A Tuca abriu um sorrisão. Era a primeira torre de explorador que ela via na vida!",
+"de": 337.462,
+"ate": 342.414,
+"palavras": [
+{
+"text": "A",
+"start": 337.512,
+"end": 337.668
+},
+{
+"text": "Tuca",
+"start": 337.694,
+"end": 337.98
+},
+{
+"text": "abriu",
+"start": 337.993,
+"end": 338.267
+},
+{
+"text": "um",
+"start": 338.28,
+"end": 338.358
+},
+{
+"text": "sorrisão",
+"start": 338.371,
+"end": 339.009
+},
+{
+"text": "Era",
+"start": 339.284,
+"end": 339.48
+},
+{
+"text": "a",
+"start": 339.493,
+"end": 339.532
+},
+{
+"text": "primeira",
+"start": 339.545,
+"end": 339.962
+},
+{
+"text": "torre",
+"start": 339.988,
+"end": 340.326
+},
+{
+"text": "de",
+"start": 340.339,
+"end": 340.417
+},
+{
+"text": "explorador",
+"start": 340.43,
+"end": 341.146
+},
+{
+"text": "que",
+"start": 341.159,
+"end": 341.264
+},
+{
+"text": "ela",
+"start": 341.277,
+"end": 341.472
+},
+{
+"text": "via",
+"start": 341.485,
+"end": 341.68
+},
+{
+"text": "na",
+"start": 341.693,
+"end": 341.837
+},
+{
+"text": "vida",
+"start": 341.85,
+"end": 342.214
+}
+]
+},
+{
+"quem": "M",
+"texto": "Eu gritei! Eu gritei bem alto! Junto com vocês, eu não tive vergonha!",
+"de": 342.964,
+"ate": 349.439,
+"palavras": [
+{
+"text": "Eu",
+"start": 343.014,
+"end": 343.198
+},
+{
+"text": "gritei",
+"start": 343.21,
+"end": 343.713
+},
+{
+"text": "Eu",
+"start": 344.557,
+"end": 344.729
+},
+{
+"text": "gritei",
+"start": 344.741,
+"end": 345.158
+},
+{
+"text": "bem",
+"start": 345.17,
+"end": 345.489
+},
+{
+"text": "alto",
+"start": 345.501,
+"end": 345.881
+},
+{
+"text": "Junto",
+"start": 346.726,
+"end": 347.119
+},
+{
+"text": "com",
+"start": 347.131,
+"end": 347.253
+},
+{
+"text": "vocês",
+"start": 347.266,
+"end": 347.805
+},
+{
+"text": "eu",
+"start": 347.976,
+"end": 348.099
+},
+{
+"text": "não",
+"start": 348.111,
+"end": 348.307
+},
+{
+"text": "tive",
+"start": 348.32,
+"end": 348.601
+},
+{
+"text": "vergonha",
+"start": 348.614,
+"end": 349.239
+}
+]
+},
+{
+"quem": "L",
+"texto": "Adventure! Adventure quer dizer aventura!",
+"de": 350.659,
+"ate": 353.959,
+"palavras": [
+{
+"text": "Adventure",
+"start": 350.709,
+"end": 351.396
+},
+{
+"text": "Adventure",
+"start": 351.746,
+"end": 352.559
+},
+{
+"text": "quer",
+"start": 352.559,
+"end": 352.784
+},
+{
+"text": "dizer",
+"start": 352.784,
+"end": 353.134
+},
+{
+"text": "aventura",
+"start": 353.134,
+"end": 353.759
+}
+]
+},
+{
+"quem": "E",
+"texto": "Adventure!",
+"de": 354.379,
+"ate": 355.326,
+"palavras": [
+{
+"text": "Adventure",
+"start": 354.429,
+"end": 355.126
+}
+]
+},
+{
+"quem": "M",
+"texto": "Adventure!",
+"de": 355.746,
+"ate": 356.841,
+"palavras": [
+{
+"text": "Adventure",
+"start": 355.796,
+"end": 356.641
+}
+]
+},
+{
+"quem": "E",
+"texto": "Agora sobe com a gente, Tuca, e olha a Montanha Colorida!",
+"de": 357.261,
+"ate": 360.6,
+"palavras": [
+{
+"text": "Agora",
+"start": 357.311,
+"end": 357.672
+},
+{
+"text": "sobe",
+"start": 357.684,
+"end": 358.009
+},
+{
+"text": "com",
+"start": 358.021,
+"end": 358.153
+},
+{
+"text": "a",
+"start": 358.165,
+"end": 358.225
+},
+{
+"text": "gente",
+"start": 358.237,
+"end": 358.61
+},
+{
+"text": "Tuca",
+"start": 358.658,
+"end": 358.994
+},
+{
+"text": "e",
+"start": 359.042,
+"end": 359.15
+},
+{
+"text": "olha",
+"start": 359.162,
+"end": 359.355
+},
+{
+"text": "a",
+"start": 359.367,
+"end": 359.391
+},
+{
+"text": "Montanha",
+"start": 359.403,
+"end": 359.799
+},
+{
+"text": "Colorida",
+"start": 359.811,
+"end": 360.4
+}
+]
+},
+{
+"quem": "N",
+"texto": "A Tuca olhou lá de cima, e a Montanha Colorida brilhava no meio das nuvens.",
+"de": 361.02,
+"ate": 365.867,
+"palavras": [
+{
+"text": "A",
+"start": 361.07,
+"end": 361.201
+},
+{
+"text": "Tuca",
+"start": 361.227,
+"end": 361.526
+},
+{
+"text": "olhou",
+"start": 361.539,
+"end": 361.813
+},
+{
+"text": "lá",
+"start": 361.826,
+"end": 361.982
+},
+{
+"text": "de",
+"start": 361.995,
+"end": 362.125
+},
+{
+"text": "cima",
+"start": 362.138,
+"end": 362.529
+},
+{
+"text": "e",
+"start": 362.737,
+"end": 362.815
+},
+{
+"text": "a",
+"start": 362.828,
+"end": 362.88
+},
+{
+"text": "Montanha",
+"start": 362.893,
+"end": 363.31
+},
+{
+"text": "Colorida",
+"start": 363.323,
+"end": 363.844
+},
+{
+"text": "brilhava",
+"start": 363.857,
+"end": 364.404
+},
+{
+"text": "no",
+"start": 364.417,
+"end": 364.521
+},
+{
+"text": "meio",
+"start": 364.534,
+"end": 364.82
+},
+{
+"text": "das",
+"start": 364.833,
+"end": 365.042
+},
+{
+"text": "nuvens",
+"start": 365.055,
+"end": 365.667
+}
+]
+},
+{
+"quem": "L",
+"texto": "Sozinho, cada um fez só um pedacinho. Juntos, a gente fez uma aventura inteira!",
+"de": 367.417,
+"ate": 373.192,
+"palavras": [
+{
+"text": "Sozinho",
+"start": 367.467,
+"end": 368.142
+},
+{
+"text": "cada",
+"start": 368.304,
+"end": 368.604
+},
+{
+"text": "um",
+"start": 368.604,
+"end": 368.754
+},
+{
+"text": "fez",
+"start": 368.754,
+"end": 369.017
+},
+{
+"text": "só",
+"start": 369.017,
+"end": 369.179
+},
+{
+"text": "um",
+"start": 369.179,
+"end": 369.279
+},
+{
+"text": "pedacinho",
+"start": 369.279,
+"end": 369.917
+},
+{
+"text": "Juntos",
+"start": 370.254,
+"end": 370.854
+},
+{
+"text": "a",
+"start": 371.017,
+"end": 371.079
+},
+{
+"text": "gente",
+"start": 371.079,
+"end": 371.354
+},
+{
+"text": "fez",
+"start": 371.354,
+"end": 371.517
+},
+{
+"text": "uma",
+"start": 371.517,
+"end": 371.742
+},
+{
+"text": "aventura",
+"start": 371.742,
+"end": 372.404
+},
+{
+"text": "inteira",
+"start": 372.404,
+"end": 372.992
+}
+]
+},
+{
+"quem": "N",
+"texto": "Quando cada amigo ajuda do seu jeito, tudo fica mais bonito.",
+"de": 373.612,
+"ate": 377.443,
+"palavras": [
+{
+"text": "Quando",
+"start": 373.662,
+"end": 373.948
+},
+{
+"text": "cada",
+"start": 373.961,
+"end": 374.222
+},
+{
+"text": "amigo",
+"start": 374.235,
+"end": 374.521
+},
+{
+"text": "ajuda",
+"start": 374.534,
+"end": 374.951
+},
+{
+"text": "do",
+"start": 374.964,
+"end": 375.055
+},
+{
+"text": "seu",
+"start": 375.068,
+"end": 375.289
+},
+{
+"text": "jeito",
+"start": 375.302,
+"end": 375.784
+},
+{
+"text": "tudo",
+"start": 375.862,
+"end": 376.123
+},
+{
+"text": "fica",
+"start": 376.136,
+"end": 376.435
+},
+{
+"text": "mais",
+"start": 376.448,
+"end": 376.696
+},
+{
+"text": "bonito",
+"start": 376.709,
+"end": 377.243
+}
+]
+},
+{
+"quem": "E",
+"texto": "Agora, vamos dançar a música da aventura!",
+"de": 377.993,
+"ate": 380.55,
+"palavras": [
+{
+"text": "Agora",
+"start": 378.043,
+"end": 378.475
+},
+{
+"text": "vamos",
+"start": 378.499,
+"end": 378.788
+},
+{
+"text": "dançar",
+"start": 378.8,
+"end": 379.16
+},
+{
+"text": "a",
+"start": 379.172,
+"end": 379.232
+},
+{
+"text": "música",
+"start": 379.244,
+"end": 379.653
+},
+{
+"text": "da",
+"start": 379.665,
+"end": 379.749
+},
+{
+"text": "aventura",
+"start": 379.761,
+"end": 380.35
+}
+]
+}
+]
+},
+{
+"id": "musica_final",
+"de": 381.57024943310654,
+"ate": 466.57024943310654,
+"musica": "final",
+"abre": 0.0,
+"periodo": 0.5,
+"fase": 0.28,
+"palavras": [
+{
+"text": "Ei",
+"start": 381.57,
+"end": 382.01,
+"nota": 60,
+"novaLinha": true
+},
+{
+"text": "turminha",
+"start": 384.73,
+"end": 385.03,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "Hoje",
+"start": 385.33,
+"end": 386.13,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "tem",
+"start": 386.13,
+"end": 386.55,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "aventura",
+"start": 388.575,
+"end": 388.875,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "É",
+"start": 389.175,
+"end": 389.728,
+"nota": 60,
+"novaLinha": true
+},
+{
+"text": "aventura",
+"start": 389.79,
+"end": 390.19,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "é",
+"start": 390.19,
+"end": 390.55,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "aventura",
+"start": 390.59,
+"end": 391.15,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "Bate",
+"start": 391.15,
+"end": 391.59,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "palma",
+"start": 391.59,
+"end": 392.17,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "Clap",
+"start": 392.17,
+"end": 392.47,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "clap",
+"start": 392.79,
+"end": 393.21,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "Mão",
+"start": 393.81,
+"end": 393.95,
+"nota": 60,
+"novaLinha": true
+},
+{
+"text": "pra",
+"start": 393.95,
+"end": 394.17,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "cima",
+"start": 394.17,
+"end": 394.65,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "Mão",
+"start": 394.95,
+"end": 395.45,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "pra",
+"start": 395.45,
+"end": 395.65,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "cima",
+"start": 395.65,
+"end": 396.028,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "Uô",
+"start": 396.028,
+"end": 396.368,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "uô",
+"start": 396.405,
+"end": 397.305,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "Gira",
+"start": 397.79,
+"end": 398.19,
+"nota": 60,
+"novaLinha": true
+},
+{
+"text": "gira",
+"start": 398.35,
+"end": 398.69,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "roda",
+"start": 398.87,
+"end": 399.17,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "roda",
+"start": 399.33,
+"end": 399.71,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "Uhu",
+"start": 399.85,
+"end": 400.47,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "Adventure",
+"start": 401.347,
+"end": 401.852,
+"nota": 60,
+"novaLinha": true
+},
+{
+"text": "adventure",
+"start": 401.909,
+"end": 402.414,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "Todo",
+"start": 402.47,
+"end": 402.77,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "mundo",
+"start": 402.77,
+"end": 403.35,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "dançou",
+"start": 405.567,
+"end": 405.867,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "Tem",
+"start": 406.167,
+"end": 406.959,
+"nota": 60,
+"novaLinha": true
+},
+{
+"text": "torre",
+"start": 407.048,
+"end": 407.84,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "tem",
+"start": 407.928,
+"end": 408.72,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "bandeira",
+"start": 408.808,
+"end": 409.601,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "tem",
+"start": 409.689,
+"end": 410.481,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "montanha",
+"start": 412.61,
+"end": 412.91,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "Quem",
+"start": 413.21,
+"end": 413.763,
+"nota": 60,
+"novaLinha": true
+},
+{
+"text": "vai",
+"start": 413.763,
+"end": 414.261,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "junto",
+"start": 414.317,
+"end": 414.815,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "chega",
+"start": 414.87,
+"end": 415.183,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "longe",
+"start": 415.183,
+"end": 415.464,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "na",
+"start": 415.495,
+"end": 415.777,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "estrada",
+"start": 415.808,
+"end": 416.708,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "Quem",
+"start": 416.85,
+"end": 417.43,
+"nota": 60,
+"novaLinha": true
+},
+{
+"text": "chegou",
+"start": 417.43,
+"end": 418.03,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "Chegou",
+"start": 418.39,
+"end": 418.85,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "você",
+"start": 418.85,
+"end": 419.51,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "Vem",
+"start": 420.27,
+"end": 421.03,
+"nota": 60,
+"novaLinha": true
+},
+{
+"text": "dançar",
+"start": 421.03,
+"end": 421.45,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "vem",
+"start": 422.03,
+"end": 422.19,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "se",
+"start": 422.19,
+"end": 422.49,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "mexer",
+"start": 422.49,
+"end": 423.07,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "É",
+"start": 423.252,
+"end": 423.412,
+"nota": 60,
+"novaLinha": true
+},
+{
+"text": "aventura",
+"start": 423.43,
+"end": 423.9,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "é",
+"start": 423.9,
+"end": 424.323,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "aventura",
+"start": 424.37,
+"end": 425.17,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "Bate",
+"start": 425.35,
+"end": 425.61,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "palma",
+"start": 425.61,
+"end": 426.25,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "Clap",
+"start": 426.33,
+"end": 426.43,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "clap",
+"start": 426.81,
+"end": 427.19,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "Mão",
+"start": 427.39,
+"end": 427.43,
+"nota": 60,
+"novaLinha": true
+},
+{
+"text": "pra",
+"start": 427.43,
+"end": 427.67,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "cima",
+"start": 427.67,
+"end": 428.11,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "Mão",
+"start": 428.35,
+"end": 428.49,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "pra",
+"start": 428.49,
+"end": 428.67,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "cima",
+"start": 428.67,
+"end": 429.15,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "Uô",
+"start": 429.192,
+"end": 429.662,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "uô",
+"start": 431.03,
+"end": 431.33,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "Gira",
+"start": 431.63,
+"end": 432.19,
+"nota": 60,
+"novaLinha": true
+},
+{
+"text": "gira",
+"start": 432.33,
+"end": 432.69,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "roda",
+"start": 432.89,
+"end": 433.19,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "roda",
+"start": 433.29,
+"end": 433.71,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "Uhu",
+"start": 435.524,
+"end": 435.824,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "Adventure",
+"start": 436.124,
+"end": 436.865,
+"nota": 60,
+"novaLinha": true
+},
+{
+"text": "adventure",
+"start": 436.947,
+"end": 437.688,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "Todo",
+"start": 437.77,
+"end": 438.05,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "mundo",
+"start": 438.05,
+"end": 438.49,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "dançou",
+"start": 456.37,
+"end": 456.67,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "Viva",
+"start": 456.97,
+"end": 457.67,
+"nota": 60,
+"novaLinha": true
+},
+{
+"text": "a",
+"start": 457.67,
+"end": 458.3,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "aventura",
+"start": 458.37,
+"end": 458.37,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "da",
+"start": 458.37,
+"end": 458.37,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "turma",
+"start": 458.37,
+"end": 458.47,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "Êêê",
+"start": 459.081,
+"end": 459.981,
+"nota": 60,
+"novaLinha": false
+}
+]
+},
+{
+"id": "tchau",
+"de": 466.87024943310655,
+"ate": 483.18666666666667,
+"falas": [
+{
+"quem": "L",
+"texto": "Até logo, turminha! Gostou da aventura na torre?",
+"de": 467.57,
+"ate": 471.483,
+"palavras": [
+{
+"text": "Até",
+"start": 467.62,
+"end": 467.983
+},
+{
+"text": "logo",
+"start": 467.983,
+"end": 468.47
+},
+{
+"text": "turminha",
+"start": 468.645,
+"end": 469.258
+},
+{
+"text": "Gostou",
+"start": 469.595,
+"end": 470.07
+},
+{
+"text": "da",
+"start": 470.07,
+"end": 470.208
+},
+{
+"text": "aventura",
+"start": 470.208,
+"end": 470.72
+},
+{
+"text": "na",
+"start": 470.72,
+"end": 470.858
+},
+{
+"text": "torre",
+"start": 470.87,
+"end": 471.283
+}
+]
+},
+{
+"quem": "E",
+"texto": "Flag, tower, adventure! Bandeira, torre e aventura!",
+"de": 471.903,
+"ate": 475.721,
+"palavras": [
+{
+"text": "Flag",
+"start": 471.953,
+"end": 472.433
+},
+{
+"text": "tower",
+"start": 472.482,
+"end": 472.842
+},
+{
+"text": "adventure",
+"start": 473.01,
+"end": 473.623
+},
+{
+"text": "Bandeira",
+"start": 473.874,
+"end": 474.475
+},
+{
+"text": "torre",
+"start": 474.499,
+"end": 474.823
+},
+{
+"text": "e",
+"start": 474.835,
+"end": 474.895
+},
+{
+"text": "aventura",
+"start": 474.908,
+"end": 475.521
+}
+]
+},
+{
+"quem": "M",
+"texto": "E na próxima aventura, você grita conseguimos com a gente!",
+"de": 476.141,
+"ate": 479.834,
+"palavras": [
+{
+"text": "E",
+"start": 476.191,
+"end": 476.301
+},
+{
+"text": "na",
+"start": 476.313,
+"end": 476.448
+},
+{
+"text": "próxima",
+"start": 476.46,
+"end": 476.84
+},
+{
+"text": "aventura",
+"start": 476.852,
+"end": 477.367
+},
+{
+"text": "você",
+"start": 477.649,
+"end": 477.955
+},
+{
+"text": "grita",
+"start": 477.968,
+"end": 478.311
+},
+{
+"text": "conseguimos",
+"start": 478.323,
+"end": 478.948
+},
+{
+"text": "com",
+"start": 478.96,
+"end": 479.144
+},
+{
+"text": "a",
+"start": 479.156,
+"end": 479.193
+},
+{
+"text": "gente",
+"start": 479.205,
+"end": 479.634
+}
+]
+},
+{
+"quem": "L",
+"texto": "Até a próxima aventura!",
+"de": 480.254,
+"ate": 482.167,
+"palavras": [
+{
+"text": "Até",
+"start": 480.304,
+"end": 480.704
+},
+{
+"text": "a",
+"start": 480.704,
+"end": 480.767
+},
+{
+"text": "próxima",
+"start": 480.767,
+"end": 481.379
+},
+{
+"text": "aventura",
+"start": 481.379,
+"end": 481.967
+}
+]
+}
+]
+}
+]
+}

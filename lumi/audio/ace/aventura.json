@@ -1,0 +1,687 @@
+{
+"palavras": [
+{
+"text": "Ei",
+"start": 0.0,
+"end": 0.44,
+"nota": 60,
+"ouvida": true,
+"linha": 0
+},
+{
+"text": "turminha",
+"start": 0.8,
+"end": 1.92,
+"nota": 60,
+"ouvida": true,
+"linha": 0
+},
+{
+"text": "Hoje",
+"start": 3.76,
+"end": 4.56,
+"nota": 60,
+"ouvida": true,
+"linha": 0
+},
+{
+"text": "tem",
+"start": 4.56,
+"end": 4.98,
+"nota": 60,
+"ouvida": true,
+"linha": 0
+},
+{
+"text": "aventura",
+"start": 4.98,
+"end": 6.16,
+"nota": 60,
+"ouvida": true,
+"linha": 0
+},
+{
+"text": "É",
+"start": 7.605,
+"end": 8.158,
+"nota": 60,
+"ouvida": false,
+"linha": 1
+},
+{
+"text": "aventura",
+"start": 8.22,
+"end": 8.62,
+"nota": 60,
+"ouvida": true,
+"linha": 1
+},
+{
+"text": "é",
+"start": 8.62,
+"end": 8.98,
+"nota": 60,
+"ouvida": false,
+"linha": 1
+},
+{
+"text": "aventura",
+"start": 9.02,
+"end": 9.58,
+"nota": 60,
+"ouvida": true,
+"linha": 1
+},
+{
+"text": "Bate",
+"start": 9.58,
+"end": 10.02,
+"nota": 60,
+"ouvida": true,
+"linha": 1
+},
+{
+"text": "palma",
+"start": 10.02,
+"end": 10.6,
+"nota": 60,
+"ouvida": true,
+"linha": 1
+},
+{
+"text": "Clap",
+"start": 10.6,
+"end": 10.9,
+"nota": 60,
+"ouvida": true,
+"linha": 1
+},
+{
+"text": "clap",
+"start": 11.22,
+"end": 11.64,
+"nota": 60,
+"ouvida": true,
+"linha": 1
+},
+{
+"text": "Mão",
+"start": 12.24,
+"end": 12.38,
+"nota": 60,
+"ouvida": true,
+"linha": 2
+},
+{
+"text": "pra",
+"start": 12.38,
+"end": 12.6,
+"nota": 60,
+"ouvida": true,
+"linha": 2
+},
+{
+"text": "cima",
+"start": 12.6,
+"end": 13.08,
+"nota": 60,
+"ouvida": true,
+"linha": 2
+},
+{
+"text": "Mão",
+"start": 13.38,
+"end": 13.88,
+"nota": 60,
+"ouvida": true,
+"linha": 2
+},
+{
+"text": "pra",
+"start": 13.88,
+"end": 14.08,
+"nota": 60,
+"ouvida": true,
+"linha": 2
+},
+{
+"text": "cima",
+"start": 14.08,
+"end": 14.458,
+"nota": 60,
+"ouvida": true,
+"linha": 2
+},
+{
+"text": "Uô",
+"start": 14.458,
+"end": 14.798,
+"nota": 60,
+"ouvida": false,
+"linha": 2
+},
+{
+"text": "uô",
+"start": 14.835,
+"end": 15.735,
+"nota": 60,
+"ouvida": false,
+"linha": 2
+},
+{
+"text": "Gira",
+"start": 16.22,
+"end": 16.62,
+"nota": 60,
+"ouvida": true,
+"linha": 3
+},
+{
+"text": "gira",
+"start": 16.78,
+"end": 17.12,
+"nota": 60,
+"ouvida": true,
+"linha": 3
+},
+{
+"text": "roda",
+"start": 17.3,
+"end": 17.6,
+"nota": 60,
+"ouvida": true,
+"linha": 3
+},
+{
+"text": "roda",
+"start": 17.76,
+"end": 18.14,
+"nota": 60,
+"ouvida": true,
+"linha": 3
+},
+{
+"text": "Uhu",
+"start": 18.28,
+"end": 18.9,
+"nota": 60,
+"ouvida": true,
+"linha": 3
+},
+{
+"text": "Adventure",
+"start": 19.777,
+"end": 20.282,
+"nota": 60,
+"ouvida": false,
+"linha": 4
+},
+{
+"text": "adventure",
+"start": 20.339,
+"end": 20.844,
+"nota": 60,
+"ouvida": false,
+"linha": 4
+},
+{
+"text": "Todo",
+"start": 20.9,
+"end": 21.2,
+"nota": 60,
+"ouvida": true,
+"linha": 4
+},
+{
+"text": "mundo",
+"start": 21.2,
+"end": 21.78,
+"nota": 60,
+"ouvida": true,
+"linha": 4
+},
+{
+"text": "dançou",
+"start": 21.78,
+"end": 22.46,
+"nota": 60,
+"ouvida": true,
+"linha": 4
+},
+{
+"text": "Tem",
+"start": 24.597,
+"end": 25.389,
+"nota": 60,
+"ouvida": false,
+"linha": 5
+},
+{
+"text": "torre",
+"start": 25.478,
+"end": 26.27,
+"nota": 60,
+"ouvida": false,
+"linha": 5
+},
+{
+"text": "tem",
+"start": 26.358,
+"end": 27.15,
+"nota": 60,
+"ouvida": false,
+"linha": 5
+},
+{
+"text": "bandeira",
+"start": 27.238,
+"end": 28.031,
+"nota": 60,
+"ouvida": false,
+"linha": 5
+},
+{
+"text": "tem",
+"start": 28.119,
+"end": 28.911,
+"nota": 60,
+"ouvida": false,
+"linha": 5
+},
+{
+"text": "montanha",
+"start": 28.999,
+"end": 29.899,
+"nota": 60,
+"ouvida": false,
+"linha": 5
+},
+{
+"text": "Quem",
+"start": 31.64,
+"end": 32.193,
+"nota": 60,
+"ouvida": true,
+"linha": 6
+},
+{
+"text": "vai",
+"start": 32.193,
+"end": 32.691,
+"nota": 60,
+"ouvida": false,
+"linha": 6
+},
+{
+"text": "junto",
+"start": 32.747,
+"end": 33.245,
+"nota": 60,
+"ouvida": false,
+"linha": 6
+},
+{
+"text": "chega",
+"start": 33.3,
+"end": 33.613,
+"nota": 60,
+"ouvida": true,
+"linha": 6
+},
+{
+"text": "longe",
+"start": 33.613,
+"end": 33.894,
+"nota": 60,
+"ouvida": false,
+"linha": 6
+},
+{
+"text": "na",
+"start": 33.925,
+"end": 34.207,
+"nota": 60,
+"ouvida": false,
+"linha": 6
+},
+{
+"text": "estrada",
+"start": 34.238,
+"end": 35.138,
+"nota": 60,
+"ouvida": false,
+"linha": 6
+},
+{
+"text": "Quem",
+"start": 35.28,
+"end": 35.86,
+"nota": 60,
+"ouvida": true,
+"linha": 7
+},
+{
+"text": "chegou",
+"start": 35.86,
+"end": 36.46,
+"nota": 60,
+"ouvida": true,
+"linha": 7
+},
+{
+"text": "Chegou",
+"start": 36.82,
+"end": 37.28,
+"nota": 60,
+"ouvida": true,
+"linha": 7
+},
+{
+"text": "você",
+"start": 37.28,
+"end": 37.94,
+"nota": 60,
+"ouvida": true,
+"linha": 7
+},
+{
+"text": "Vem",
+"start": 38.7,
+"end": 39.46,
+"nota": 60,
+"ouvida": true,
+"linha": 8
+},
+{
+"text": "dançar",
+"start": 39.46,
+"end": 39.88,
+"nota": 60,
+"ouvida": true,
+"linha": 8
+},
+{
+"text": "vem",
+"start": 40.46,
+"end": 40.62,
+"nota": 60,
+"ouvida": true,
+"linha": 8
+},
+{
+"text": "se",
+"start": 40.62,
+"end": 40.92,
+"nota": 60,
+"ouvida": true,
+"linha": 8
+},
+{
+"text": "mexer",
+"start": 40.92,
+"end": 41.5,
+"nota": 60,
+"ouvida": true,
+"linha": 8
+},
+{
+"text": "É",
+"start": 41.682,
+"end": 41.842,
+"nota": 60,
+"ouvida": false,
+"linha": 9
+},
+{
+"text": "aventura",
+"start": 41.86,
+"end": 42.33,
+"nota": 60,
+"ouvida": true,
+"linha": 9
+},
+{
+"text": "é",
+"start": 42.33,
+"end": 42.753,
+"nota": 60,
+"ouvida": false,
+"linha": 9
+},
+{
+"text": "aventura",
+"start": 42.8,
+"end": 43.6,
+"nota": 60,
+"ouvida": true,
+"linha": 9
+},
+{
+"text": "Bate",
+"start": 43.78,
+"end": 44.04,
+"nota": 60,
+"ouvida": true,
+"linha": 9
+},
+{
+"text": "palma",
+"start": 44.04,
+"end": 44.68,
+"nota": 60,
+"ouvida": true,
+"linha": 9
+},
+{
+"text": "Clap",
+"start": 44.76,
+"end": 44.86,
+"nota": 60,
+"ouvida": true,
+"linha": 9
+},
+{
+"text": "clap",
+"start": 45.24,
+"end": 45.62,
+"nota": 60,
+"ouvida": true,
+"linha": 9
+},
+{
+"text": "Mão",
+"start": 45.82,
+"end": 45.92,
+"nota": 60,
+"ouvida": true,
+"linha": 10
+},
+{
+"text": "pra",
+"start": 45.86,
+"end": 46.1,
+"nota": 60,
+"ouvida": true,
+"linha": 10
+},
+{
+"text": "cima",
+"start": 46.1,
+"end": 46.54,
+"nota": 60,
+"ouvida": true,
+"linha": 10
+},
+{
+"text": "Mão",
+"start": 46.78,
+"end": 46.92,
+"nota": 60,
+"ouvida": true,
+"linha": 10
+},
+{
+"text": "pra",
+"start": 46.92,
+"end": 47.1,
+"nota": 60,
+"ouvida": true,
+"linha": 10
+},
+{
+"text": "cima",
+"start": 47.1,
+"end": 47.58,
+"nota": 60,
+"ouvida": true,
+"linha": 10
+},
+{
+"text": "Uô",
+"start": 47.622,
+"end": 48.092,
+"nota": 60,
+"ouvida": false,
+"linha": 10
+},
+{
+"text": "uô",
+"start": 48.145,
+"end": 49.045,
+"nota": 60,
+"ouvida": false,
+"linha": 10
+},
+{
+"text": "Gira",
+"start": 50.06,
+"end": 50.62,
+"nota": 60,
+"ouvida": true,
+"linha": 11
+},
+{
+"text": "gira",
+"start": 50.76,
+"end": 51.12,
+"nota": 60,
+"ouvida": true,
+"linha": 11
+},
+{
+"text": "roda",
+"start": 51.32,
+"end": 51.62,
+"nota": 60,
+"ouvida": true,
+"linha": 11
+},
+{
+"text": "roda",
+"start": 51.72,
+"end": 52.14,
+"nota": 60,
+"ouvida": true,
+"linha": 11
+},
+{
+"text": "Uhu",
+"start": 52.36,
+"end": 53.02,
+"nota": 60,
+"ouvida": true,
+"linha": 11
+},
+{
+"text": "Adventure",
+"start": 54.554,
+"end": 55.295,
+"nota": 60,
+"ouvida": false,
+"linha": 12
+},
+{
+"text": "adventure",
+"start": 55.377,
+"end": 56.118,
+"nota": 60,
+"ouvida": false,
+"linha": 12
+},
+{
+"text": "Todo",
+"start": 56.2,
+"end": 56.48,
+"nota": 60,
+"ouvida": true,
+"linha": 12
+},
+{
+"text": "mundo",
+"start": 56.48,
+"end": 56.92,
+"nota": 60,
+"ouvida": true,
+"linha": 12
+},
+{
+"text": "dançou",
+"start": 56.92,
+"end": 57.48,
+"nota": 60,
+"ouvida": true,
+"linha": 12
+},
+{
+"text": "Viva",
+"start": 75.4,
+"end": 76.1,
+"nota": 60,
+"ouvida": true,
+"linha": 13
+},
+{
+"text": "a",
+"start": 76.1,
+"end": 76.73,
+"nota": 60,
+"ouvida": false,
+"linha": 13
+},
+{
+"text": "aventura",
+"start": 76.8,
+"end": 76.9,
+"nota": 60,
+"ouvida": true,
+"linha": 13
+},
+{
+"text": "da",
+"start": 76.8,
+"end": 76.9,
+"nota": 60,
+"ouvida": true,
+"linha": 13
+},
+{
+"text": "turma",
+"start": 76.8,
+"end": 76.9,
+"nota": 60,
+"ouvida": true,
+"linha": 13
+},
+{
+"text": "Êêê",
+"start": 77.511,
+"end": 78.411,
+"nota": 60,
+"ouvida": false,
+"linha": 13
+}
+],
+"periodo": 0.5,
+"fase": 0.28,
+"duracao": 85.05600907029478
+}
