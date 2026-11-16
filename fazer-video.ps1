@@ -39,7 +39,6 @@ $aceModelos = "$ace\models"          # caminho sem acento: o ACE-Step abre diret
 function Passo($t) { Write-Host "`n== $t" -ForegroundColor Cyan }
 function Erro($t) { Write-Host "`n!! $t" -ForegroundColor Red }
 $semana = @{ Monday = 'segunda-feira'; Tuesday = 'terça-feira'; Wednesday = 'quarta-feira'; Thursday = 'quinta-feira'; Friday = 'sexta-feira'; Saturday = 'sábado'; Sunday = 'domingo' }
-$rodizio = @{ Monday = 'rotina'; Tuesday = 'aprender brincando'; Wednesday = 'bichos e natureza'; Thursday = 'sentimentos e amizade'; Friday = 'festa e dança'; Saturday = 'aventura'; Sunday = 'aventura em família' }
 function Quando($dt) { '{0} {1} às {2:D2}h (Brasília)' -f $semana[$dt.DayOfWeek.ToString()], $dt.ToString('dd/MM/yyyy'), $dt.Hour }
 function Ler($p) { [IO.File]::ReadAllText((Join-Path $raiz $p), [Text.Encoding]::UTF8) }
 function Tem($c) { [bool](Get-Command $c -ErrorAction SilentlyContinue) }
@@ -87,7 +86,8 @@ function DecidirAkylla($cfg) {
   $continuar = ''
   if ($Slug) { $tema = $lista | Where-Object { $_.slug -eq $Slug } | Select-Object -First 1; if (-not $tema) { throw "Tema não encontrado na fila: $Slug" } }
   else {
-    $tema = $lista | Where-Object { $_.status -eq 'produzindo' -and -not (Test-Path "$pastaVideos\$($_.slug).mp4") } | Select-Object -First 1
+    # 16/11/2026: o que já foi feito vem do GIT (status na fila), não do MP4: o usuário apaga os vídeos depois de postar
+    $tema = $lista | Where-Object { $_.status -eq 'produzindo' } | Select-Object -First 1
     if (-not $tema) { $tema = (node canais\scripts\fila.mjs proximo | ConvertFrom-Json).tema }
   }
   if (-not $tema) { throw 'A fila de temas do Akylla acabou: acrescente temas em canais\akylla\temas\temas.json.' }
@@ -96,54 +96,103 @@ function DecidirAkylla($cfg) {
   $slot = ProximoSlotAkylla $cfg
   $pedido = (Ler 'canais\producao\pedido-akylla.md').Replace('{{SLUG}}', $s).Replace('{{TITULO}}', $tema.titulo).Replace('{{ANGULO}}', $tema.angulo).Replace('{{CONTINUAR}}', $continuar).Replace('{{QUANDO}}', (Quando $slot))
   return @{ nome = "Akylla: $s - $($tema.titulo), para $(Quando $slot)" + $(if ($continuar) { ' (retomando)' } else { '' }); pedido = $pedido
-    pronto = { (Test-Path "$pastaVideos\$s.mp4") -and (Test-Path "$pastaVideos\$s.txt") }.GetNewClosure() }
+    pronto = { (Test-Path "$pastaVideos\$s.mp4") -and (Test-Path "$pastaVideos\$s.txt") }.GetNewClosure()
+    inicio = { cmd /c "cd canais && node scripts\fila.mjs marcar $s produzindo 2>&1" | Out-Null }.GetNewClosure()
+    concluir = { cmd /c "cd canais && node scripts\fila.mjs marcar $s pronto 2>&1" | Out-Null; Write-Host "   tema $s marcado como pronto" }.GetNewClosure()
+    msgGit = "Akylla: $s pronto (marcado na fila)" }
 }
 
 function DecidirLumi($cfg) {
-  $eps = @(Get-ChildItem canais\lumi\src -Directory | Where-Object { $_.Name -match '^ep(\d+)$' } | ForEach-Object { [int]($_.Name.Substring(2)) } | Sort-Object)
-  $n = $Ep
-  # Feito = tem MP4 em videos-prontos\lumi ou já está no painel como revisão/aprovado/publicado (o MP4 some depois de postar)
-  $painel = (Get-Content programas\painel\dados.json -Raw -Encoding UTF8 | ConvertFrom-Json).videos | Where-Object { $_.etapa -in 'revisao', 'aprovado', 'publicado' } | ForEach-Object { $_.id }
-  $feito = { param($x) ($painel -contains ('lumi-ep{0:D2}' -f $x)) -or ($painel -contains "lumi-ep$x") -or [bool](Get-ChildItem $pastaVideos -Filter ('lumi-ep{0:D2}-*.mp4' -f $x) -ErrorAction SilentlyContinue) }
-  if ($n -le 0) { $n = $eps | Where-Object { $_ -ge $cfg.lumi.ep_base -and -not (& $feito $_) } | Select-Object -First 1 }
-  if (-not $n) { $n = [int]($eps | Measure-Object -Maximum).Maximum + 1 }
-  $n = [int]$n
-  $anterior = [int]($eps | Where-Object { $_ -lt $n } | Measure-Object -Maximum).Maximum
+  # Desde 16/11/2026 o canal é a série "Lumi na Bíblia". O que já foi feito vem do GIT (canais\lumi\temas\historias.json),
+  # não do MP4: o usuário apaga os vídeos depois de postar. O EP de cada história está no campo "ep".
+  $json = if ($Ep -gt 0) { cmd /c "node canais\scripts\historias.mjs ep $Ep 2>&1" } else { cmd /c "node canais\scripts\historias.mjs proxima 2>&1" }
+  if ($LASTEXITCODE) { throw "Fila de histórias da Lumi: $json (acrescente histórias em canais\lumi\temas\historias.json)" }
+  $h = $json | ConvertFrom-Json
+  $n = [int]$h.ep
+  $nn = '{0:D2}' -f $n
   $data = ([datetime]$cfg.lumi.data_ep_base).AddDays($n - $cfg.lumi.ep_base).AddHours($cfg.lumi.horario_padrao)
   if ($data -lt (Get-Date).AddHours(1)) { $data = (Get-Date).Date.AddHours($cfg.lumi.horario_padrao); if ($data -lt (Get-Date).AddHours(1)) { $data = $data.AddDays(1) } }
-  $nn = '{0:D2}' -f $n
   $quando = '{0} {1} às {2:D2}:00' -f $semana[$data.DayOfWeek.ToString()], $data.ToString('dd/MM/yyyy'), $data.Hour
-  if ($eps -contains $n) {
-    # Episódio já começado: mantém o tema e o pilar que ele já tem (trocar faria refazer música e cenário)
-    $pilar = 'o que ele já tem'
-    $tema = "Este EP já foi começado: MANTENHA o tema e o pilar que ele já tem (veja canais/lumi/audio/ep$n/historia.py e canais/lumi/src/ep$n). Não troque de tema."
-    $continuar = "ATENÇÃO: continue de onde parou (canais/lumi/src/ep$n e canais/lumi/audio/ep$n), sem refazer o que já está bom."
-  } else {
-    # Desde 16/11/2026 o canal é a série "Lumi na Bíblia": a história vem da fila canais\lumi\temas\historias.json (campo ep)
-    $hist = @((Get-Content canais\lumi\temas\historias.json -Raw -Encoding UTF8 | ConvertFrom-Json) | ForEach-Object { $_ })
-    $h = $hist | Where-Object { [int]$_.ep -eq $n } | Select-Object -First 1
-    if (-not $h) { $h = $hist | Where-Object { $_.status -eq 'pendente' } | Select-Object -First 1 }
-    if (-not $h) { throw 'A fila de histórias da Lumi acabou: acrescente histórias em canais\lumi\temas\historias.json.' }
-    $pilar = "Lumi na Bíblia: $($h.titulo)"
-    $tema = "HISTÓRIA DA BÍBLIA (fila canais/lumi/temas/historias.json, n $($h.n)): ""$($h.titulo)"" ($($h.referencia)); slug $($h.slug).`n" +
-      "Roupa de turista da turma: $($h.roupa). Momento épico: $($h.momento).`nVida real da turma: $($h.vida_real). Versículo da Lumi: $($h.versiculo).`n" +
-      "Leia o texto bíblico ($($h.referencia)) com WebFetch numa Bíblia online e siga-o fielmente (POLITICAS seção 2).`n" +
-      "Copie o modelo aprovado src/ep14 e audio/ep14 (o EP 14 'O Mar se Abriu!') e troque só a história, o cenário, as roupas, o louvor e o versículo.`n" +
-      "No fim, marque status ""feito"" nessa história em historias.json."
-    $continuar = ''
+  $tema = "HISTÓRIA DA BÍBLIA (fila canais/lumi/temas/historias.json, n $($h.n)): ""$($h.titulo)"" ($($h.referencia)); slug $($h.slug).`n" +
+    "Roupa de turista da turma: $($h.roupa). Momento épico: $($h.momento).`nVida real da turma: $($h.vida_real). Versículo da Lumi: $($h.versiculo).`n" +
+    "Leia o texto bíblico ($($h.referencia)) com WebFetch numa Bíblia online e siga-o fielmente (POLITICAS seção 2).`n" +
+    "Copie o modelo aprovado src/ep14 e audio/ep14 (o EP 14 'O Mar se Abriu!') e troque só a história, o cenário, as roupas, o louvor e o versículo.`n" +
+    "Use o slug $($h.slug) no nome dos arquivos: videos-prontos/lumi/lumi-ep$nn-$($h.slug).mp4, .txt e capa-ep$nn.jpg.`n" +
+    "Não mexa no status da fila: o .bat marca a história como feita e envia ao git quando o vídeo ficar pronto."
+  $continuar = ''
+  if (Test-Path "canais\lumi\src\ep$n") {
+    $continuar = "ATENÇÃO: o EP $n já foi começado. Continue de onde parou (canais/lumi/src/ep$n e canais/lumi/audio/ep$n), sem refazer o que já está bom e sem trocar a história."
   }
   $pedido = (Ler 'canais\producao\pedido-lumi.md').Replace('{{EP}}', "$n").Replace('{{NN}}', $nn).Replace('{{TEMA}}', $tema).Replace('{{CONTINUAR}}', $continuar).Replace('{{QUANDO}}', $quando).Replace('{{ACE_MODELOS}}', $aceModelos).Replace('{{ACE}}', $ace)
-  return @{ nome = "Lumi EP $n (pilar: $pilar), para $quando" + $(if ($continuar) { ' (retomando)' } else { '' }); pedido = $pedido
-    pronto = { [bool](Get-ChildItem $pastaVideos -Filter "lumi-ep$nn-*.mp4" -ErrorAction SilentlyContinue) -and [bool](Get-ChildItem $pastaVideos -Filter "lumi-ep$nn-*.txt" -ErrorAction SilentlyContinue) }.GetNewClosure() }
+  $slug = $h.slug
+  return @{ nome = "Lumi EP $n ""$($h.titulo)"" ($($h.referencia)), para $quando" + $(if ($continuar) { ' (retomando)' } else { '' }); pedido = $pedido
+    # Pronto = MP4 e .txt desta rodada existem (só vale durante a produção; depois de postado o MP4 pode sumir)
+    pronto = { [bool](Get-ChildItem $pastaVideos -Filter "lumi-ep$nn-*.mp4" -ErrorAction SilentlyContinue) -and [bool](Get-ChildItem $pastaVideos -Filter "lumi-ep$nn-*.txt" -ErrorAction SilentlyContinue) }.GetNewClosure()
+    inicio = { cmd /c "node canais\scripts\historias.mjs produzindo $n 2>&1" | Out-Null }.GetNewClosure()
+    concluir = {
+      $mp4 = (Get-ChildItem $pastaVideos -Filter "lumi-ep$nn-*.mp4" -ErrorAction SilentlyContinue | Select-Object -First 1).Name
+      cmd /c "node canais\scripts\historias.mjs feito $n $mp4 2>&1" | ForEach-Object { Write-Host "   $_" }
+    }.GetNewClosure()
+    msgGit = "Lumi EP $n ($slug) pronto: história marcada como feita" }
+}
+# Envia ao GitHub o que a produção mudou: fila e código em canais\, painel e textos de postagem na raiz.
+# O MP4 não vai (grande demais); o .txt e a capa vão.
+function EnviarGit($msg) {
+  # Só o que é do canal: nada de arquivo solto de outro trabalho entra no commit
+  $caminhos = @{ 'canais' = $(if ($Canal -eq 'lumi') { 'lumi scripts/historias.mjs' } else { "$Canal scripts/fila.mjs" }); '.' = "programas/painel/dados.json videos-prontos/$Canal" }
+  $assinatura = "`n`nCo-Authored-By: Claude <noreply@anthropic.com>"
+  foreach ($repo in 'canais', '.') {
+    $qual = if ($repo -eq '.') { 'estúdio' } else { 'canais' }
+    cmd /c "git -C `"$repo`" add -A -- $($caminhos[$repo]) 2>&1" | Out-Null
+    $mudou = cmd /c "git -C `"$repo`" diff --cached --name-only 2>&1"
+    if (-not $mudou) { continue }
+    $arq = Join-Path $raiz 'logs\commit-msg.txt'
+    [IO.File]::WriteAllText($arq, $msg + $assinatura, (New-Object Text.UTF8Encoding $false))
+    cmd /c "git -C `"$repo`" commit -q -F `"$arq`" 2>&1" | Out-Null
+    $saida = cmd /c "git -C `"$repo`" push -q 2>&1"
+    if ($LASTEXITCODE) {
+      cmd /c "git -C `"$repo`" pull --rebase -q 2>&1" | Out-Null
+      $saida = cmd /c "git -C `"$repo`" push -q 2>&1"
+    }
+    if ($LASTEXITCODE) { Write-Host "   Aviso: não consegui enviar o git do $qual ao GitHub: $saida" -ForegroundColor Yellow }
+    else { Write-Host "   git do $qual enviado ao GitHub" }
+  }
+}
+# Quando sobram 5 histórias ou menos na fila, o Claude acrescenta mais 25 (rodada curta, só edita a fila)
+function ReporHistorias($cfg) {
+  $pend = [int](cmd /c "node canais\scripts\historias.mjs pendentes 2>&1")
+  if ($pend -gt 5) { return }
+  Passo "Faltam só $pend histórias na fila da Lumi: pedindo mais 25 temas bíblicos ao Claude"
+  $arq = 'logs\pedido-repor-lumi.md'
+  $txt = @"
+Tarefa curta, sem perguntas: acrescente 25 histórias NOVAS da Bíblia no fim de canais/lumi/temas/historias.json (série "Lumi na Bíblia",
+canal infantil evangélico; leia canais/lumi/POLITICAS.md seções 1 e 2). Rode antes: node canais/scripts/historias.mjs lista.
+- Não repita nenhuma história, título ou passagem que já está na lista. Misture Antigo e Novo Testamento.
+- Mesmos campos das que já existem: n e ep continuando a numeração (n e ep do último + 1, + 2...), slug (minúsculas com hífen),
+  titulo, referencia (livro e capítulos certos), roupa (roupa de turista da turma ligada ao cenário), momento (o momento épico que a
+  turma vê), vida_real (o problema da turma em casa ligado à lição), versiculo (curto, com a referência), status "pendente".
+- Fiel ao texto bíblico; nada de violência mostrada; Deus nunca com rosto.
+- Mantenha o formato do arquivo: um objeto JSON por linha. No fim rode node canais/scripts/historias.mjs validar e corrija até dar ok.
+Não faça commit: o .bat envia ao git.
+"@
+  [IO.File]::WriteAllText((Join-Path $raiz $arq), $txt, (New-Object Text.UTF8Encoding $false))
+  $log = "logs\{0}-lumi-repor.txt" -f (Get-Date -Format 'yyyy-MM-dd-HHmm')
+  & claude -p "Leia o arquivo $($arq.Replace('\', '/')) inteiro e faça exatamente o que ele pede." --model $cfg.modelo --allowedTools 'Bash,PowerShell,Read,Write,Edit,Glob,Grep' --output-format text 2>&1 |
+    ForEach-Object { Add-Content -Path $log -Value $_ -Encoding UTF8 }
+  cmd /c "node canais\scripts\historias.mjs validar 2>&1" | ForEach-Object { Write-Host "   $_" }
+  $novo = [int](cmd /c "node canais\scripts\historias.mjs pendentes 2>&1")
+  if ($LASTEXITCODE -or $novo -le $pend) { Write-Host "   Aviso: a fila não cresceu (veja $log). Peça ao Claude: 'acrescente 25 histórias na fila da Lumi'." -ForegroundColor Yellow; return }
+  Write-Host "   fila agora com $novo histórias pendentes"
+  EnviarGit "Lumi: mais $($novo - $pend) histórias bíblicas na fila"
 }
 function DecidirTamanho($cfg) {
   $json = Get-Content canais\tamanho\temas\temas.json -Raw -Encoding UTF8 | ConvertFrom-Json
   $lista = @($json | ForEach-Object { $_ })   # o PowerShell 5.1 entrega o JSON inteiro como um objeto só
-  $feitos = @($lista | Where-Object { $_.status -in 'agendado', 'publicado' -or (Test-Path "$pastaVideos\$($_.slug).mp4") })
+  $feitos = @($lista | Where-Object { $_.status -in 'pronto', 'agendado', 'publicado' })   # pelo git, não pelo MP4
   $continuar = ''
   if ($Slug) { $tema = $lista | Where-Object { $_.slug -eq $Slug } | Select-Object -First 1; if (-not $tema) { throw "Tema não encontrado na fila do Tamanho de Tudo: $Slug" } }
   else {
-    $tema = $lista | Where-Object { $_.status -eq 'produzindo' -and -not (Test-Path "$pastaVideos\$($_.slug).mp4") } | Select-Object -First 1
+    $tema = $lista | Where-Object { $_.status -eq 'produzindo' } | Select-Object -First 1
     if (-not $tema) {
       $limite = [int]$cfg.tamanho.limite_teste
       if ($limite -gt 0 -and $feitos.Count -ge $limite) {
@@ -160,9 +209,37 @@ function DecidirTamanho($cfg) {
   $pedido = (Ler 'canais\producao\pedido-tamanho.md').Replace('{{SLUG}}', $s).Replace('{{TITULO}}', $tema.titulo).Replace('{{TIPO}}', $tema.tipo).Replace('{{ANGULO}}', $tema.angulo).Replace('{{CONTINUAR}}', $continuar).Replace('{{QUANDO}}', (Quando $slot)).Replace('{{TESTE}}', $nTeste).Replace('{{ACE_MODELOS}}', $aceModelos).Replace('{{ACE}}', $ace)
   return @{ nome = "Tamanho de Tudo: $s - $($tema.titulo) ($($tema.tipo)), para $(Quando $slot) no Akylla" + $(if ($continuar) { ' (retomando)' } else { '' }); pedido = $pedido
     pronto = { (Test-Path "$pastaVideos\$s.mp4") -and (Test-Path "$pastaVideos\$s.txt") }.GetNewClosure()
-    descartado = { ((Get-Content canais\tamanho\temas\temas.json -Raw -Encoding UTF8 | ConvertFrom-Json) | Where-Object { $_.slug -eq $s }).status -eq 'descartado' }.GetNewClosure() }
+    descartado = { ((Get-Content canais\tamanho\temas\temas.json -Raw -Encoding UTF8 | ConvertFrom-Json) | Where-Object { $_.slug -eq $s }).status -eq 'descartado' }.GetNewClosure()
+    inicio = { cmd /c "cd canais && node scripts\fila.mjs --tamanho marcar $s produzindo 2>&1" | Out-Null }.GetNewClosure()
+    concluir = { cmd /c "cd canais && node scripts\fila.mjs --tamanho marcar $s pronto 2>&1" | Out-Null; Write-Host "   tema $s marcado como pronto" }.GetNewClosure()
+    msgGit = "Tamanho de Tudo: $s pronto (marcado na fila)" }
 }
 
+# Akylla e Tamanho: quando sobram 5 temas ou menos, o Claude acrescenta mais 25 (rodada curta, só mexe na fila)
+function ReporTemas($cfg) {
+  $op = if ($Canal -eq 'tamanho') { '--tamanho ' } else { '' }
+  $pend = [int](cmd /c "cd canais && node -e ""console.log(JSON.parse(require('fs').readFileSync('$Canal/temas/temas.json','utf8')).filter(t=>t.status==='pendente').length)"" 2>&1")
+  if ($pend -gt 5) { return }
+  Passo "Faltam só $pend temas na fila de $($Canal): pedindo mais 25 ao Claude"
+  $arq = "logs\pedido-repor-$Canal.md"
+  $campos = if ($Canal -eq 'tamanho') { 'slug, titulo, categoria, tipo, angulo (mesmos tipos e categorias que já existem)' } else { 'slug, titulo, categoria, angulo (mesmas categorias que já existem)' }
+  $txt = @"
+Tarefa curta, sem perguntas: crie 25 temas NOVOS para a fila do canal $Canal (canais/$Canal/temas/temas.json).
+Leia antes canais/$Canal/POLITICAS.md (nicho, proporção de categorias e o que evitar) e rode, a partir de canais/: node scripts/fila.mjs $($op)status
+Veja todos os temas que já existem e não repita nenhum (nem parecido). Grave um JSON (lista de objetos com $campos)
+em logs/novos-temas-$Canal.json (na raiz do estúdio) e rode, a partir de canais/: node scripts/fila.mjs $($op)adicionar ../logs/novos-temas-$Canal.json
+Se ele recusar algum por ser repetido, troque esse tema e rode de novo até dar OK. Não faça commit: o .bat envia ao git.
+"@
+  [IO.File]::WriteAllText((Join-Path $raiz $arq), $txt, (New-Object Text.UTF8Encoding $false))
+  $log = "logs\{0}-$Canal-repor.txt" -f (Get-Date -Format 'yyyy-MM-dd-HHmm')
+  & claude -p "Leia o arquivo $($arq.Replace('\', '/')) inteiro e faça exatamente o que ele pede." --model $cfg.modelo --allowedTools 'Bash,PowerShell,Read,Write,Edit,Glob,Grep,WebSearch' --output-format text 2>&1 |
+    ForEach-Object { Add-Content -Path $log -Value $_ -Encoding UTF8 }
+  $novo = [int](cmd /c "cd canais && node -e ""console.log(JSON.parse(require('fs').readFileSync('$Canal/temas/temas.json','utf8')).filter(t=>t.status==='pendente').length)"" 2>&1")
+  if ($novo -le $pend) { Write-Host "   Aviso: a fila não cresceu (veja $log). Peça ao Claude: 'acrescente 25 temas na fila do $Canal'." -ForegroundColor Yellow; return }
+  Write-Host "   fila agora com $novo temas pendentes"
+  EnviarGit "$($Canal): mais $($novo - $pend) temas na fila"
+}
+function ReporFila($cfg) { if ($Canal -eq 'lumi') { ReporHistorias $cfg } else { ReporTemas $cfg } }
 function Decidir($cfg) { switch ($Canal) { 'lumi' { DecidirLumi $cfg } 'tamanho' { DecidirTamanho $cfg } default { DecidirAkylla $cfg } } }
 
 # ---------- 3. Produção ----------
@@ -199,7 +276,12 @@ try {
     try { $d = Decidir $cfg } catch { Erro $_.Exception.Message; exit 4 }
     Passo "Escolhido: $($d.nome)  |  modelo: $($cfg.modelo)"
     if ($SoDecidir) { Write-Host "`n$((Ler 'canais\producao\regras-comuns.md'))`n$($d.pedido)"; return }
-    if (& $d.pronto) { Passo "Esse vídeo já está pronto em $pastaVideos. Pulando."; continue }
+    if (& $d.pronto) {
+      Passo "Esse vídeo já está pronto em $pastaVideos."
+      if ($d.concluir) { & $d.concluir; EnviarGit $d.msgGit; ReporFila $cfg }
+      continue
+    }
+    if ($d.inicio) { & $d.inicio }
 
     for ($t = 1; $t -le [int]$cfg.tentativas_se_limite; $t++) {
       # O pedido vai por arquivo: o PowerShell 5.1 corta argumentos longos com aspas ao chamar outro programa
@@ -236,6 +318,9 @@ try {
     if (-not (& $d.pronto)) { Erro "Não terminou depois de $($cfg.tentativas_se_limite) esperas de limite: $($d.nome). Rode de novo mais tarde."; exit 1 }
     $feitos += $d.nome
     Passo "Pronto: $($d.nome)"
+    # Marca o vídeo como feito/pronto na fila e envia ao GitHub (o MP4 pode ser apagado depois de postado)
+    if ($d.concluir) { Passo 'Atualizando o git (fila, painel e texto de postagem)'; & $d.concluir; EnviarGit $d.msgGit }
+    ReporFila $cfg
   }
 } finally {
   if (-not $SoDecidir) { Remove-Item $trava -ErrorAction SilentlyContinue }

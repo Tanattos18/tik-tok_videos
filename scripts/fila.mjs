@@ -19,7 +19,8 @@ const HORAS_PADRAO = [7, 19];
 // Teste do fim de semana de 07-08/11/2026: 4 vídeos por dia. Ver temas/horarios.md.
 const HORAS_POR_DIA = { "2026-11-07": [9, 13, 18, 21], "2026-11-08": [9, 13, 18, 21] };
 const chaveDia = (d) => `${d.getFullYear()}-${String(d.getMonth() + 1).padStart(2, "0")}-${String(d.getDate()).padStart(2, "0")}`;
-const STATUS = ["pendente", "produzindo", "agendado", "publicado", "descartado"];
+// "pronto" (16/11/2026): vídeo feito, esperando o usuário postar. O git é a fonte da verdade: o MP4 pode ser apagado depois de postado.
+const STATUS = ["pendente", "produzindo", "pronto", "agendado", "publicado", "descartado"];
 const SIMILAR = 0.6;
 const VAZIAS = new Set("como funciona funcionava por dentro de da do das dos um uma o a os as e em no na nos nas que para com sem seu sua voce ele ela foi sao ser fabricado fabricada construiram construido construida feito feita acontece".split(" "));
 
@@ -99,7 +100,7 @@ if (comando === "status") {
   for (const novo of novos) {
     const e = problemas(novo, lista);
     if (e.length) { erros.push(...e); continue; }
-    lista.push({ n: ++n, slug: novo.slug, titulo: novo.titulo, categoria: novo.categoria, angulo: novo.angulo, status: "pendente", ...(novo.relacionado_a ? { relacionado_a: novo.relacionado_a } : {}) });
+    lista.push({ n: ++n, slug: novo.slug, titulo: novo.titulo, categoria: novo.categoria, angulo: novo.angulo, status: "pendente", ...(novo.tipo ? { tipo: novo.tipo } : {}), ...(novo.relacionado_a ? { relacionado_a: novo.relacionado_a } : {}) });
   }
   if (erros.length) { console.error("Nada foi adicionado:\n- " + erros.join("\n- ")); process.exit(1); }
   salvar(lista);
