@@ -110,7 +110,7 @@ export const clarao = (t: number) => Math.max(janela(t, VIAGEM_IDA() - 1.4, VIAG
 
 // ---------- Música: gestos puxados pela letra ----------
 const marcas = (...textos: string[]) => CENAS.flatMap((c) => (c.palavras ?? []).filter((p) => textos.includes(sem(p.text))).map((p) => p.start));
-const PULA = marcas("uo", "eee", "aleluia"), PALMA = marcas("palma", "louvar"), MAOS = marcas("cima", "mao", "caminho"), PE = marcas("pe", "mar");
+const PULA = marcas("uo", "eee", "aleluia"), PALMA = marcas("palma", "louva", "cantar"), MAOS = marcas("cima", "mao", "caminho"), PE = marcas("pe", "mar");
 const ativo = (lista: number[], t: number, dd = 0.5) => lista.reduce((a, s) => Math.max(a, janela(t, s - 0.1, s, s + dd, s + dd + 0.2)), 0);
 export const gestos = (t: number) => ({ maos: Math.max(ativo(PULA, t, 0.45), ativo(MAOS, t, 0.5)), palmas: ativo(PALMA, t, 0.5), pe: ativo(PE, t, 0.45) });
 const hop = (t: number, a: number, h = 0.9, dd = 0.5) => { const s = (t - a) / dd; return s > 0 && s < 1 ? 4 * h * s * (1 - s) : 0; };

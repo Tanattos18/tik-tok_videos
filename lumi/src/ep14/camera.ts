@@ -105,6 +105,28 @@ const avaliar = (p: Plano, t: number) => {
   const d = p.dist ?? 12;
   return { pos: [a[0] + Math.sin(az) * Math.cos(el) * d, a[1] + Math.sin(el) * d, a[2] + Math.cos(az) * Math.cos(el) * d] as V, alvo: a, fov: p.fov ?? 38 };
 };
+// Caixa de cada personagem (pés até o topo do chapéu/boné, com folga para cabelo e braços)
+const ALTURA_Q = { L: 3.4, E: 3.3, M: 3.7 };
+const camTeste = new THREE.PerspectiveCamera(38, 16 / 9, 0.1, 1300);
+const canto = new THREE.Vector3();
+const cortado = (p: THREE.Vector3, alvo: THREE.Vector3, fov: number, t: number) => {
+  camTeste.fov = fov;
+  camTeste.position.copy(p);
+  camTeste.lookAt(alvo);
+  camTeste.updateProjectionMatrix();
+  camTeste.updateMatrixWorld();
+  for (const q of ["L", "E", "M"] as const) {
+    const [x, y, z] = pos(q, t);
+    let dentro = 0, fora = 0;
+    for (const dx of [-0.85, 0.85]) for (const dz of [-0.7, 0.7]) for (const dy of [0, ALTURA_Q[q]]) {
+      canto.set(x + dx, y + dy, z + dz).project(camTeste);
+      const ok = canto.z < 1 && Math.abs(canto.x) <= 0.985 && Math.abs(canto.y) <= 0.985;
+      if (ok) dentro++; else fora++;
+    }
+    if (dentro > 0 && fora > 0) return true;
+  }
+  return false;
+};
 export let distanciaFoco = 10;
 export const posicionarCamera = (cam: THREE.PerspectiveCamera, t: number) => {
   let i = 0;
@@ -134,9 +156,15 @@ export const posicionarCamera = (cam: THREE.PerspectiveCamera, t: number) => {
       if (lin < h) cyy += (h - lin) / (1 - s);
     }
   } else cyy = Math.max(DY + 0.8, cyy);
-  cam.position.set(ps[0], cyy, ps[2]);
+  // Trava de enquadramento (crítica do usuário ao EP 14: personagem cortado no meio). Se alguém da turma fica com
+  // parte dentro e parte fora do quadro, a câmera recua (até 2,2x) até todos ficarem inteiros dentro ou inteiros fora.
+  let p3 = new THREE.Vector3(ps[0], cyy, ps[2]);
+  const a3 = new THREE.Vector3(...alvo);
+  for (let k = 0; k < 24 && cortado(p3, a3, fov, t); k++) p3 = a3.clone().add(p3.clone().sub(a3).multiplyScalar(1.05));
+  cam.position.copy(p3);
+  cyy = p3.y;
   cam.lookAt(alvo[0], alvo[1], alvo[2]);
-  distanciaFoco = Math.hypot(ps[0] - alvo[0], cyy - alvo[1], ps[2] - alvo[2]);
+  distanciaFoco = Math.hypot(p3.x - alvo[0], p3.y - alvo[1], p3.z - alvo[2]);
   cam.far = 1300;
   if (Math.abs(cam.fov - fov) > 0.01) cam.fov = fov;
   cam.updateProjectionMatrix();

@@ -35,7 +35,7 @@ Fluxo de produção:
 
 ## 1. Personagens e tom
 
-- **Lumi**: menina construtora, moletom coral, coques, lanterna. Voz `thalita +0%`, afinação 1.14.
+- **Lumi**: menina construtora, moletom coral, coques, lanterna. Voz `francisca +2%`, afinação 1.10 (desde 16/11/2026; a `thalita` é Multilingual e escorregava para o espanhol).
 - **Eloá**: 7 anos, cabelo cacheado com faixa rosa, vestido amarelo de coração. Voz `francisca +4%`, 1.2.
 - **Miguel**: 9 anos, irmão mais velho da Eloá, tímido, boné azul, camiseta de dinossauro. Voz `antonio +2%`, 1.2.
 - Eloá e Miguel têm o mesmo tom de pele; o Miguel é mais alto.

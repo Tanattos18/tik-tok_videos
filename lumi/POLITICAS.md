@@ -31,6 +31,7 @@ Detalhes técnicos: `lumi/PROCESSO.md` (seção 10, série bíblica). Fila de hi
   palavra", Salmo 119:105). Nada de "portal mágico" nem "máquina do tempo".
 - Quadro fixo **"Versículo da Lumi"** (no lugar do 'Lumi ensina' em inglês): na volta, a Lumi diz um versículo curto com a
   referência, a turma repete junto e ele aparece grande e colorido na tela.
+- Voz da Lumi: francisca +2% com afinação 1.10 (escolha do usuário em 16/11/2026). Não usar a thalita: ela é Multilingual e escorrega para o espanhol com tom de robô (16/11/2026)
 
 ## 4. Música
 - Louvor infantil original a cada episódio, ligado à história, com o versículo ou a lição na letra.
@@ -47,6 +48,7 @@ Detalhes técnicos: `lumi/PROCESSO.md` (seção 10, série bíblica). Fila de hi
 - O **EP 14 "O Mar se Abriu!" é o modelo aprovado**: copie `src/ep14` e `audio/ep14` e troque a história, o cenário e as roupas.
 - Câmera calma: planos longos, turma inteira no quadro, nada cortado (crítica de 09/11/2026).
 - Sem legenda das falas no vídeo (pedido do usuário em 16/11/2026); só a letra do louvor aparece na tela, no karaokê (16/11/2026)
+- Enquadramento: nenhum personagem cortado no meio. Ou a turma inteira aparece de corpo inteiro, ou o personagem do close aparece sozinho, com os outros totalmente fora do quadro. A câmera do modelo (src/ep14/camera.ts) recua sozinha quando alguém fica cortado na borda; na folha de contato, confira um quadro de CADA plano procurando gente cortada (crítica do usuário ao EP 14) (16/11/2026)
 
 ## 6. Capa
 - **A turma inteira (Lumi, Eloá e Miguel) aparece na capa**, de roupa de turista, no cenário do momento épico da história
@@ -75,3 +77,5 @@ Detalhes técnicos: `lumi/PROCESSO.md` (seção 10, série bíblica). Fila de hi
 - 16/11/2026: corte garantido da música 3,5 s depois da última palavra (ainda sobrava 20 a 30 s de dança sem som) → seção 4.
 - 16/11/2026: a turma inteira aparece na capa → seção 6.
 - 16/11/2026: Sem legenda das falas no vídeo (pedido do usuário em 16/11/2026); só a letra do louvor aparece na tela, no karaokê → seção 5
+- 16/11/2026: Enquadramento: nenhum personagem cortado no meio. Ou a turma inteira aparece de corpo inteiro, ou o personagem do close aparece sozinho, com os outros totalmente fora do quadro. A câmera do modelo (src/ep14/camera.ts) recua sozinha quando alguém fica cortado na borda; na folha de contato, confira um quadro de CADA plano procurando gente cortada (crítica do usuário ao EP 14) → seção 5
+- 16/11/2026: Voz da Lumi: francisca +2% com afinação 1.10 (escolha do usuário em 16/11/2026). Não usar a thalita: ela é Multilingual e escorrega para o espanhol com tom de robô → seção 3

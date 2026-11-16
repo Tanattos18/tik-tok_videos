@@ -18,7 +18,7 @@ def letra(texto):
 
 VOZES = {
     "N": ("francisca", "-4%", 1.0),   # narradora
-    "L": ("thalita", "+0%", 1.14),    # Lumi
+    "L": ("francisca", "+2%", 1.10),  # Lumi (16/11/2026: a Thalita Multilingual escorregava para o espanhol; escolha do usuário: opção B)
     "E": ("francisca", "+4%", 1.2),   # Eloá, 7 anos
     "M": ("antonio", "+2%", 1.2),     # Miguel, 9 anos
     "O": ("antonio", "-6%", 0.9),     # Moisés (voz adulta, mais grave)
@@ -125,9 +125,9 @@ PAUSAS = {("mar", 2): 1.5, ("mar", 4): 1.2, ("mar", 15): 1.0, ("casa", 10): 1.2,
 
 BPM = 116
 CAMINHO = letra("""
-Ei, turminha! Vem louvar!
+Ei, turminha! Vem cantar!
 Deus abre o caminho! Abre o mar! Abre o mar!
-Mão pra cima, vem louvar! Uô, uô!
+Mão pra cima, louva a Deus! Uô, uô!
 Não tenha medo, Deus está comigo!
 Bate palma, bate o pé! Aleluia!
 O mar era grande e o povo parou
@@ -135,7 +135,7 @@ Moisés ergueu a mão e o vento soprou
 Uma parede aqui, outra parede ali
 No meio do mar o chão secou!
 Deus abre o caminho! Abre o mar! Abre o mar!
-Mão pra cima, vem louvar! Uô, uô!
+Mão pra cima, louva a Deus! Uô, uô!
 Não tenha medo, Deus está comigo!
 Bate palma, bate o pé! Aleluia!
 Deus é fiel! Aleluia! Êêê!
