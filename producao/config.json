@@ -28,7 +28,7 @@
   },
   "tamanho": {
     "_leia": "Formato Tamanho de Tudo em teste: posta no Akylla Studio, nos mesmos horários (o .bat não repete horário do Akylla).",
-    "limite_teste": 3,
+    "limite_teste": 5,
     "pasta_videos": "videos-prontos/tamanho"
   }
 }
