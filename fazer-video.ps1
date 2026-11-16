@@ -96,7 +96,7 @@ function DecidirAkylla($cfg) {
   $slot = ProximoSlotAkylla $cfg
   $pedido = (Ler 'canais\producao\pedido-akylla.md').Replace('{{SLUG}}', $s).Replace('{{TITULO}}', $tema.titulo).Replace('{{ANGULO}}', $tema.angulo).Replace('{{CONTINUAR}}', $continuar).Replace('{{QUANDO}}', (Quando $slot))
   return @{ nome = "Akylla: $s - $($tema.titulo), para $(Quando $slot)" + $(if ($continuar) { ' (retomando)' } else { '' }); pedido = $pedido
-    pronto = { (Test-Path "$pastaVideos\$s.mp4") -and (Test-Path "$pastaVideos\$s.txt") }.GetNewClosure()
+    pronto = { (Test-Path "$pastaVideos\$s.mp4") -and [bool]((cmd /c "node canais\scripts\conferir-txt.mjs `"$pastaVideos\$s.txt`" 2>&1") -match '^ok') }.GetNewClosure()
     inicio = { cmd /c "cd canais && node scripts\fila.mjs marcar $s produzindo 2>&1" | Out-Null }.GetNewClosure()
     concluir = { cmd /c "cd canais && node scripts\fila.mjs marcar $s pronto 2>&1" | Out-Null; Write-Host "   tema $s marcado como pronto" }.GetNewClosure()
     msgGit = "Akylla: $s pronto (marcado na fila)" }
@@ -127,7 +127,8 @@ function DecidirLumi($cfg) {
   $slug = $h.slug
   return @{ nome = "Lumi EP $n ""$($h.titulo)"" ($($h.referencia)), para $quando" + $(if ($continuar) { ' (retomando)' } else { '' }); pedido = $pedido
     # Pronto = MP4 e .txt desta rodada existem (só vale durante a produção; depois de postado o MP4 pode sumir)
-    pronto = { [bool](Get-ChildItem $pastaVideos -Filter "lumi-ep$nn-*.mp4" -ErrorAction SilentlyContinue) -and [bool](Get-ChildItem $pastaVideos -Filter "lumi-ep$nn-*.txt" -ErrorAction SilentlyContinue) }.GetNewClosure()
+    pronto = { $txt = Get-ChildItem $pastaVideos -Filter "lumi-ep$nn-*.txt" -ErrorAction SilentlyContinue | Select-Object -First 1
+      [bool](Get-ChildItem $pastaVideos -Filter "lumi-ep$nn-*.mp4" -ErrorAction SilentlyContinue) -and $txt -and [bool]((cmd /c "node canais\scripts\conferir-txt.mjs `"$($txt.FullName)`" 2>&1") -match '^ok') }.GetNewClosure()
     inicio = { cmd /c "node canais\scripts\historias.mjs produzindo $n 2>&1" | Out-Null }.GetNewClosure()
     concluir = {
       $mp4 = (Get-ChildItem $pastaVideos -Filter "lumi-ep$nn-*.mp4" -ErrorAction SilentlyContinue | Select-Object -First 1).Name
@@ -208,7 +209,7 @@ function DecidirTamanho($cfg) {
   $slot = ProximoSlotAkylla $cfg
   $pedido = (Ler 'canais\producao\pedido-tamanho.md').Replace('{{SLUG}}', $s).Replace('{{TITULO}}', $tema.titulo).Replace('{{TIPO}}', $tema.tipo).Replace('{{ANGULO}}', $tema.angulo).Replace('{{CONTINUAR}}', $continuar).Replace('{{QUANDO}}', (Quando $slot)).Replace('{{TESTE}}', $nTeste).Replace('{{ACE_MODELOS}}', $aceModelos).Replace('{{ACE}}', $ace)
   return @{ nome = "Tamanho de Tudo: $s - $($tema.titulo) ($($tema.tipo)), para $(Quando $slot) no Akylla" + $(if ($continuar) { ' (retomando)' } else { '' }); pedido = $pedido
-    pronto = { (Test-Path "$pastaVideos\$s.mp4") -and (Test-Path "$pastaVideos\$s.txt") }.GetNewClosure()
+    pronto = { (Test-Path "$pastaVideos\$s.mp4") -and [bool]((cmd /c "node canais\scripts\conferir-txt.mjs `"$pastaVideos\$s.txt`" 2>&1") -match '^ok') }.GetNewClosure()
     descartado = { ((Get-Content canais\tamanho\temas\temas.json -Raw -Encoding UTF8 | ConvertFrom-Json) | Where-Object { $_.slug -eq $s }).status -eq 'descartado' }.GetNewClosure()
     inicio = { cmd /c "cd canais && node scripts\fila.mjs --tamanho marcar $s produzindo 2>&1" | Out-Null }.GetNewClosure()
     concluir = { cmd /c "cd canais && node scripts\fila.mjs --tamanho marcar $s pronto 2>&1" | Out-Null; Write-Host "   tema $s marcado como pronto" }.GetNewClosure()
@@ -305,6 +306,8 @@ try {
       }
       # Qualquer outro motivo: parar (tentar de novo sozinho só gastaria o plano repetindo o mesmo erro)
       Erro "A sessão terminou em $min min sem o vídeo pronto. Parei para não gastar o plano à toa."
+      # MP4 feito mas .txt fora do padrão: diz o motivo (rodando de novo, a sessão retoma e refaz só o que falta)
+      Get-ChildItem $pastaVideos -Filter *.txt | Where-Object { $_.LastWriteTime -gt $inicio } | ForEach-Object { cmd /c "node canais\scripts\conferir-txt.mjs `"$($_.FullName)`" 2>&1" } | Where-Object { $_ -notmatch '^ok' } | ForEach-Object { Write-Host "   $_" -ForegroundColor Yellow }
       Write-Host "   Últimas linhas do log ($log):" -ForegroundColor Yellow
       Get-Content $log -Encoding UTF8 -Tail 15 | ForEach-Object { Write-Host "   $_" }
       exit 1

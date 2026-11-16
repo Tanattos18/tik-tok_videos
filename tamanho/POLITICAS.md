@@ -99,7 +99,7 @@ Se uma regra nova contradiz uma antiga, a nova vale. Passo a passo técnico: `PR
 
 ## 9. Postagem (o usuário posta)
 - Desde 13/11/2026 o usuário posta sozinho: a produção só cria o MP4 e o `.txt` completo. Não publicar nem agendar.
-- Durante o teste: postar no **Akylla Studio** (YouTube, TikTok e Reels do Facebook), nos horários livres do Akylla.
+- Durante o teste: postar no **Akylla Studio** (YouTube e TikTok; o Facebook saiu em 16/11/2026), nos horários livres do Akylla.
 - Título: a pergunta exagerada, até ~60 caracteres, sem clickbait mentiroso. Descrição: a pergunta + uma frase de
   curiosidade + linha "Fontes:" no fim. Hashtags: as do Akylla + `#escala #comparacao #curiosidades`.
 - Comentário fixado: uma pergunta que puxe o próximo tema ("qual coisa gigante você quer ver comparada?").

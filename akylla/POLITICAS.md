@@ -49,8 +49,10 @@ Detalhes técnicos de cada etapa: `PROCESSO.md`. Estudos: `ESTUDO-NICHO.md`, `NI
 - Descrição: pergunta do gancho + "Entre em … e veja o que acontece lá dentro." + `#comofunciona #pordentro #animacao3d #tema`.
 - Registrar na fila (`fila.mjs marcar`), no painel (`programas/painel/registrar.mjs`, na raiz do estúdio) e fazer commit.
 - Posts da comunidade (aba Posts do YouTube): 2 a 3 por semana, alternando enquete ('qual máquina você quer ver por dentro?', com temas do nicho no começo da fila) e prévia com imagem do próximo vídeo; texto curto, uma pergunta só; o tema mais votado sobe na fila. 1ª enquete publicada em 09/11/2026: https://www.youtube.com/post/UgkxRYw9WUtjZIIyMBVY99NCOqtt1dWEecLK (09/11/2026)
-- Facebook: Página 'Akylla Studio' (https://www.facebook.com/profile.php?id=61596215889143, criada em 09/11/2026, categoria Criador de conteúdo digital). Só o Akylla vai para o Facebook, só vídeos 9:16, como Reels, no mesmo horário do YouTube e do TikTok (agendar pelo Meta Business Suite/Planner da Página). Postar como a Página, nunca pelo perfil pessoal. O envio do arquivo precisa do clique do usuário (o Facebook bloqueia o envio automático, igual ao TikTok) (09/11/2026)
+- Facebook: NÃO posta mais (decisão do usuário em 16/11/2026). Só YouTube e TikTok; o .txt de postagem não tem seção do Facebook. A Página 'Akylla Studio' continua existindo, sem vídeos novos.
 - Desde 13/11/2026 o usuário posta sozinho: a produção (Fazer video Akylla.bat) só cria o MP4 e o .txt completo (modelo em producao/modelo-postagem-akylla.txt) em videos-prontos/akylla; o Claude não publica nem agenda (13/11/2026)
+
+- Facebook: não posta mais (16/11/2026). Só YouTube e TikTok. (16/11/2026)
 
 ## 8. Custo zero e limites
 - Nada pago, sem conta ou chave de API. Modelos/texturas/sons só CC0 ou licença livre, com crédito registrado.
@@ -64,3 +66,4 @@ Detalhes técnicos de cada etapa: `PROCESSO.md`. Estudos: `ESTUDO-NICHO.md`, `NI
 - 09/11/2026: Posts da comunidade (aba Posts do YouTube): 2 a 3 por semana, alternando enquete ('qual máquina você quer ver por dentro?', com temas do nicho no começo da fila) e prévia com imagem do próximo vídeo; texto curto, uma pergunta só; o tema mais votado sobe na fila. 1ª enquete publicada em 09/11/2026: https://www.youtube.com/post/UgkxRYw9WUtjZIIyMBVY99NCOqtt1dWEecLK → seção 7
 - 09/11/2026: Facebook: Página 'Akylla Studio' (https://www.facebook.com/profile.php?id=61596215889143, criada em 09/11/2026, categoria Criador de conteúdo digital). Só o Akylla vai para o Facebook, só vídeos 9:16, como Reels, no mesmo horário do YouTube e do TikTok (agendar pelo Meta Business Suite/Planner da Página). Postar como a Página, nunca pelo perfil pessoal. O envio do arquivo precisa do clique do usuário (o Facebook bloqueia o envio automático, igual ao TikTok) → seção 7
 - 13/11/2026: Desde 13/11/2026 o usuário posta sozinho: a produção (Fazer video Akylla.bat) só cria o MP4 e o .txt completo (modelo em producao/modelo-postagem-akylla.txt) em videos-prontos/akylla; o Claude não publica nem agenda → seção 7
+- 16/11/2026: Facebook: não posta mais (16/11/2026). Só YouTube e TikTok. → seção 7

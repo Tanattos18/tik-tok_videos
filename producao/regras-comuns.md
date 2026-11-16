@@ -22,3 +22,7 @@ MAPA DAS PASTAS (a sessão começa na raiz do estúdio):
 - programas/voz/.venv (voz, Piper, Edge) e programas/legendas/.venv (Whisper): os Python do estúdio.
 - programas/painel: painel (registrar.mjs, dados.json).
 - Repositórios git: a raiz (estudio-video) e canais/ (tik-tok_videos). Faça commit e push só do que você mudou.
+  NUNCA use `git add -A` nem `git add .`: outro canal pode estar produzindo ao mesmo tempo (16/11/2026 um commit do Akylla levou
+  arquivos do Tamanho). Adicione só os caminhos do seu vídeo (a pasta dele, o .txt, a capa e o painel).
+- O .txt de postagem é o MODELO INTEIRO preenchido (nunca só a narração). Antes de terminar, rode
+  `node canais/scripts/conferir-txt.mjs videos-prontos/CANAL/ARQUIVO.txt` e corrija até dar ok: o .bat só aceita o vídeo assim.

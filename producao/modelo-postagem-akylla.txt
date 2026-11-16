@@ -1,6 +1,6 @@
 ################################################################################
   AKYLLA STUDIO  |  <TÍTULO CURTO DO TEMA>
-  Postar em: <dia da semana> <dd/mm/aaaa> às <HH>h (Brasília), mesmo horário nas 3 redes
+  Postar em: <dia da semana> <dd/mm/aaaa> às <HH>h (Brasília), mesmo horário no YouTube e no TikTok
 ################################################################################
 
 == 1. ARQUIVOS =================================================================
@@ -48,20 +48,10 @@ CONFIGURAÇÃO:
 - Quando publicar: Programar <dd/mm/aaaa> às <HH>:00 (Horário local GMT-3)
 - Capa: o quadro do título (início do vídeo)
 
-== 5. FACEBOOK (Reels da Página Akylla Studio) =================================
-DESCRIÇÃO:
-<título>. <descrição do YouTube sem a linha de sons> #comofunciona #pordentro #animacao3d #<tema>
-
-CONFIGURAÇÃO:
-- Postar como a Página Akylla Studio (Meta Business Suite > Criar reel)
-- Miniatura: a sugestão com o título  |  Remix: "Apenas o uso do áudio original"
-- Programar: <dd/mm/aaaa> às <HH>:00 (America/Sao_Paulo)
-
-== 6. CHECKLIST DE POSTAGEM ====================================================
+== 5. CHECKLIST DE POSTAGEM ====================================================
 [ ] YouTube programado e hora conferida      Link: ______________________
 [ ] TikTok programado (perfil @akylla.studio)
-[ ] Facebook programado como a Página
 [ ] Depois de postar: avisar o Claude para marcar "agendado" na fila
 
-== 7. NARRAÇÃO COMPLETA (para conferência) =====================================
+== 6. NARRAÇÃO COMPLETA (para conferência) =====================================
 <texto completo da narração, uma frase por linha>

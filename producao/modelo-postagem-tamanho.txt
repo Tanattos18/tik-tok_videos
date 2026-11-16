@@ -1,7 +1,7 @@
 ################################################################################
   TAMANHO DE TUDO (teste no AKYLLA STUDIO)  |  <TÍTULO CURTO DO TEMA>
-  Postar em: <dia da semana> <dd/mm/aaaa> às <HH>h (Brasília), mesmo horário nas 3 redes
-  Canal: Akylla Studio (YouTube, TikTok @akylla.studio e Página do Facebook)
+  Postar em: <dia da semana> <dd/mm/aaaa> às <HH>h (Brasília), mesmo horário no YouTube e no TikTok
+  Canal: Akylla Studio (YouTube e TikTok @akylla.studio). Facebook: não posta mais (16/11/2026)
 ################################################################################
 
 == 1. ARQUIVOS =================================================================
@@ -58,23 +58,13 @@ CONFIGURAÇÃO:
 - Quando publicar: Programar <dd/mm/aaaa> às <HH>:00 (Horário local GMT-3)
 - Capa: o quadro da pergunta (início do vídeo)
 
-== 6. FACEBOOK (Reels da Página Akylla Studio) =================================
-DESCRIÇÃO:
-<título>. <a pergunta do gancho e a frase de curiosidade> Fontes: <fontes curtas> #escala #comparacao #curiosidades
-
-CONFIGURAÇÃO:
-- Postar como a Página Akylla Studio (Meta Business Suite > Criar reel)
-- Miniatura: a sugestão com a pergunta  |  Remix: "Apenas o uso do áudio original"
-- Programar: <dd/mm/aaaa> às <HH>:00 (America/Sao_Paulo)
-
-== 7. CHECKLIST E MEDIÇÃO DO TESTE =============================================
+== 6. CHECKLIST E MEDIÇÃO DO TESTE =============================================
 [ ] YouTube programado e hora conferida      Link: ______________________
 [ ] TikTok programado (perfil @akylla.studio)
-[ ] Facebook programado como a Página
 [ ] Depois de postar: avisar o Claude para marcar "agendado" na fila (--tamanho)
 [ ] Depois de 48 h: views ______  % continuou assistindo ______
 [ ] Depois de 7 dias: retenção média ______  repetição (>100%?) ______  inscritos ______  comentários ______
     Comparar com a média dos vídeos normais do Akylla (canais\tamanho\README.md, seção 3)
 
-== 8. NARRAÇÃO COMPLETA (para conferência) =====================================
+== 7. NARRAÇÃO COMPLETA (para conferência) =====================================
 <texto completo da narração, uma frase por linha>
