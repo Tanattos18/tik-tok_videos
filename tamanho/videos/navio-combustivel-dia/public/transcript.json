@@ -1,0 +1,650 @@
+[
+ {
+  "id": "w0",
+  "text": "Quanto",
+  "start": 0.2,
+  "end": 0.512
+ },
+ {
+  "id": "w1",
+  "text": "combustível",
+  "start": 0.524,
+  "end": 1.149
+ },
+ {
+  "id": "w2",
+  "text": "um",
+  "start": 1.161,
+  "end": 1.23
+ },
+ {
+  "id": "w3",
+  "text": "navio",
+  "start": 1.242,
+  "end": 1.531
+ },
+ {
+  "id": "w4",
+  "text": "gigante",
+  "start": 1.543,
+  "end": 2.063
+ },
+ {
+  "id": "w5",
+  "text": "queima",
+  "start": 2.075,
+  "end": 2.376
+ },
+ {
+  "id": "w6",
+  "text": "num",
+  "start": 2.387,
+  "end": 2.55
+ },
+ {
+  "id": "w7",
+  "text": "dia",
+  "start": 2.561,
+  "end": 2.897
+ },
+ {
+  "id": "w8",
+  "text": "Isso",
+  "start": 3.427,
+  "end": 3.728
+ },
+ {
+  "id": "w9",
+  "text": "mesmo",
+  "start": 3.739,
+  "end": 4.075
+ },
+ {
+  "id": "w10",
+  "text": "só",
+  "start": 4.318,
+  "end": 4.492
+ },
+ {
+  "id": "w11",
+  "text": "um",
+  "start": 4.503,
+  "end": 4.63
+ },
+ {
+  "id": "w12",
+  "text": "dia",
+  "start": 4.642,
+  "end": 4.966
+ },
+ {
+  "id": "w13",
+  "text": "Este",
+  "start": 5.496,
+  "end": 5.785
+ },
+ {
+  "id": "w14",
+  "text": "navio",
+  "start": 5.797,
+  "end": 6.11
+ },
+ {
+  "id": "w15",
+  "text": "carrega",
+  "start": 6.121,
+  "end": 6.561
+ },
+ {
+  "id": "w16",
+  "text": "vinte",
+  "start": 6.573,
+  "end": 6.862
+ },
+ {
+  "id": "w17",
+  "text": "mil",
+  "start": 6.874,
+  "end": 7.036
+ },
+ {
+  "id": "w18",
+  "text": "contêineres",
+  "start": 7.047,
+  "end": 7.718
+ },
+ {
+  "id": "w19",
+  "text": "E",
+  "start": 8.248,
+  "end": 8.341
+ },
+ {
+  "id": "w20",
+  "text": "navega",
+  "start": 8.353,
+  "end": 8.781
+ },
+ {
+  "id": "w21",
+  "text": "dia",
+  "start": 8.792,
+  "end": 8.989
+ },
+ {
+  "id": "w22",
+  "text": "e",
+  "start": 9.001,
+  "end": 9.035
+ },
+ {
+  "id": "w23",
+  "text": "noite",
+  "start": 9.047,
+  "end": 9.417
+ },
+ {
+  "id": "w24",
+  "text": "sem",
+  "start": 9.649,
+  "end": 9.869
+ },
+ {
+  "id": "w25",
+  "text": "parar",
+  "start": 9.88,
+  "end": 10.193
+ },
+ {
+  "id": "w26",
+  "text": "Agora",
+  "start": 10.723,
+  "end": 11.14
+ },
+ {
+  "id": "w27",
+  "text": "pense",
+  "start": 11.151,
+  "end": 11.498
+ },
+ {
+  "id": "w28",
+  "text": "num",
+  "start": 11.51,
+  "end": 11.649
+ },
+ {
+  "id": "w29",
+  "text": "carro",
+  "start": 11.66,
+  "end": 11.95
+ },
+ {
+  "id": "w30",
+  "text": "popular",
+  "start": 11.961,
+  "end": 12.424
+ },
+ {
+  "id": "w31",
+  "text": "com",
+  "start": 12.667,
+  "end": 12.864
+ },
+ {
+  "id": "w32",
+  "text": "tanque",
+  "start": 12.876,
+  "end": 13.2
+ },
+ {
+  "id": "w33",
+  "text": "de",
+  "start": 13.211,
+  "end": 13.304
+ },
+ {
+  "id": "w34",
+  "text": "cinquenta",
+  "start": 13.315,
+  "end": 13.813
+ },
+ {
+  "id": "w35",
+  "text": "litros",
+  "start": 13.825,
+  "end": 14.276
+ },
+ {
+  "id": "w36",
+  "text": "Um",
+  "start": 14.806,
+  "end": 15.003
+ },
+ {
+  "id": "w37",
+  "text": "tanque",
+  "start": 15.014,
+  "end": 15.35
+ },
+ {
+  "id": "w38",
+  "text": "cheio",
+  "start": 15.362,
+  "end": 15.778
+ },
+ {
+  "id": "w39",
+  "text": "só",
+  "start": 16.021,
+  "end": 16.253
+ },
+ {
+  "id": "w40",
+  "text": "um",
+  "start": 16.264,
+  "end": 16.542
+ },
+ {
+  "id": "w41",
+  "text": "Aí",
+  "start": 17.072,
+  "end": 17.385
+ },
+ {
+  "id": "w42",
+  "text": "chega",
+  "start": 17.396,
+  "end": 17.697
+ },
+ {
+  "id": "w43",
+  "text": "outro",
+  "start": 17.709,
+  "end": 17.952
+ },
+ {
+  "id": "w44",
+  "text": "carro",
+  "start": 17.963,
+  "end": 18.334
+ },
+ {
+  "id": "w45",
+  "text": "e",
+  "start": 18.612,
+  "end": 18.727
+ },
+ {
+  "id": "w46",
+  "text": "outro",
+  "start": 18.739,
+  "end": 19.086
+ },
+ {
+  "id": "w47",
+  "text": "e",
+  "start": 19.341,
+  "end": 19.468
+ },
+ {
+  "id": "w48",
+  "text": "outro",
+  "start": 19.48,
+  "end": 19.792
+ },
+ {
+  "id": "w49",
+  "text": "Cem",
+  "start": 20.322,
+  "end": 20.681
+ },
+ {
+  "id": "w50",
+  "text": "tanques",
+  "start": 20.693,
+  "end": 21.132
+ },
+ {
+  "id": "w51",
+  "text": "e",
+  "start": 21.375,
+  "end": 21.456
+ },
+ {
+  "id": "w52",
+  "text": "o",
+  "start": 21.468,
+  "end": 21.503
+ },
+ {
+  "id": "w53",
+  "text": "navio",
+  "start": 21.514,
+  "end": 21.885
+ },
+ {
+  "id": "w54",
+  "text": "nem",
+  "start": 21.896,
+  "end": 22.105
+ },
+ {
+  "id": "w55",
+  "text": "esquentou",
+  "start": 22.116,
+  "end": 22.614
+ },
+ {
+  "id": "w56",
+  "text": "Mil",
+  "start": 23.144,
+  "end": 23.41
+ },
+ {
+  "id": "w57",
+  "text": "tanques",
+  "start": 23.422,
+  "end": 23.838
+ },
+ {
+  "id": "w58",
+  "text": "e",
+  "start": 24.093,
+  "end": 24.174
+ },
+ {
+  "id": "w59",
+  "text": "ele",
+  "start": 24.186,
+  "end": 24.29
+ },
+ {
+  "id": "w60",
+  "text": "ainda",
+  "start": 24.301,
+  "end": 24.567
+ },
+ {
+  "id": "w61",
+  "text": "não",
+  "start": 24.579,
+  "end": 24.811
+ },
+ {
+  "id": "w62",
+  "text": "terminou",
+  "start": 24.822,
+  "end": 25.273
+ },
+ {
+  "id": "w63",
+  "text": "Dois",
+  "start": 25.803,
+  "end": 26.151
+ },
+ {
+  "id": "w64",
+  "text": "mil",
+  "start": 26.162,
+  "end": 26.417
+ },
+ {
+  "id": "w65",
+  "text": "três",
+  "start": 26.544,
+  "end": 26.903
+ },
+ {
+  "id": "w66",
+  "text": "mil",
+  "start": 26.915,
+  "end": 27.215
+ },
+ {
+  "id": "w67",
+  "text": "Quatro",
+  "start": 27.745,
+  "end": 28.127
+ },
+ {
+  "id": "w68",
+  "text": "mil",
+  "start": 28.139,
+  "end": 28.324
+ },
+ {
+  "id": "w69",
+  "text": "tanques",
+  "start": 28.336,
+  "end": 28.706
+ },
+ {
+  "id": "w70",
+  "text": "de",
+  "start": 28.718,
+  "end": 28.822
+ },
+ {
+  "id": "w71",
+  "text": "carro",
+  "start": 28.833,
+  "end": 29.181
+ },
+ {
+  "id": "w72",
+  "text": "É",
+  "start": 29.711,
+  "end": 29.85
+ },
+ {
+  "id": "w73",
+  "text": "isso",
+  "start": 29.861,
+  "end": 30.174
+ },
+ {
+  "id": "w74",
+  "text": "que",
+  "start": 30.185,
+  "end": 30.266
+ },
+ {
+  "id": "w75",
+  "text": "ele",
+  "start": 30.278,
+  "end": 30.428
+ },
+ {
+  "id": "w76",
+  "text": "queima",
+  "start": 30.44,
+  "end": 30.729
+ },
+ {
+  "id": "w77",
+  "text": "em",
+  "start": 30.741,
+  "end": 30.833
+ },
+ {
+  "id": "w78",
+  "text": "um",
+  "start": 30.845,
+  "end": 30.972
+ },
+ {
+  "id": "w79",
+  "text": "único",
+  "start": 30.984,
+  "end": 31.296
+ },
+ {
+  "id": "w80",
+  "text": "dia",
+  "start": 31.308,
+  "end": 31.597
+ },
+ {
+  "id": "w81",
+  "text": "Estimativas",
+  "start": 32.127,
+  "end": 32.845
+ },
+ {
+  "id": "w82",
+  "text": "variam",
+  "start": 32.856,
+  "end": 33.308
+ },
+ {
+  "id": "w83",
+  "text": "de",
+  "start": 33.539,
+  "end": 33.678
+ },
+ {
+  "id": "w84",
+  "text": "três",
+  "start": 33.69,
+  "end": 33.933
+ },
+ {
+  "id": "w85",
+  "text": "a",
+  "start": 33.944,
+  "end": 34.06
+ },
+ {
+  "id": "w86",
+  "text": "cinco",
+  "start": 34.072,
+  "end": 34.43
+ },
+ {
+  "id": "w87",
+  "text": "mil",
+  "start": 34.442,
+  "end": 34.685
+ },
+ {
+  "id": "w88",
+  "text": "Uma",
+  "start": 35.215,
+  "end": 35.458
+ },
+ {
+  "id": "w89",
+  "text": "fila",
+  "start": 35.47,
+  "end": 35.736
+ },
+ {
+  "id": "w90",
+  "text": "de",
+  "start": 35.748,
+  "end": 35.852
+ },
+ {
+  "id": "w91",
+  "text": "carros",
+  "start": 35.863,
+  "end": 36.222
+ },
+ {
+  "id": "w92",
+  "text": "do",
+  "start": 36.234,
+  "end": 36.338
+ },
+ {
+  "id": "w93",
+  "text": "tamanho",
+  "start": 36.349,
+  "end": 36.697
+ },
+ {
+  "id": "w94",
+  "text": "do",
+  "start": 36.708,
+  "end": 36.801
+ },
+ {
+  "id": "w95",
+  "text": "próprio",
+  "start": 36.812,
+  "end": 37.183
+ },
+ {
+  "id": "w96",
+  "text": "navio",
+  "start": 37.194,
+  "end": 37.623
+ },
+ {
+  "id": "w97",
+  "text": "E",
+  "start": 38.153,
+  "end": 38.257
+ },
+ {
+  "id": "w98",
+  "text": "a",
+  "start": 38.268,
+  "end": 38.349
+ },
+ {
+  "id": "w99",
+  "text": "viagem",
+  "start": 38.361,
+  "end": 38.824
+ },
+ {
+  "id": "w100",
+  "text": "dura",
+  "start": 38.835,
+  "end": 39.125
+ },
+ {
+  "id": "w101",
+  "text": "semanas",
+  "start": 39.136,
+  "end": 39.796
+ },
+ {
+  "id": "w102",
+  "text": "E",
+  "start": 40.326,
+  "end": 40.43
+ },
+ {
+  "id": "w103",
+  "text": "se",
+  "start": 40.442,
+  "end": 40.604
+ },
+ {
+  "id": "w104",
+  "text": "fosse",
+  "start": 40.615,
+  "end": 40.939
+ },
+ {
+  "id": "w105",
+  "text": "um",
+  "start": 40.951,
+  "end": 41.044
+ },
+ {
+  "id": "w106",
+  "text": "mês",
+  "start": 41.055,
+  "end": 41.252
+ },
+ {
+  "id": "w107",
+  "text": "inteiro",
+  "start": 41.264,
+  "end": 41.831
+ }
+]

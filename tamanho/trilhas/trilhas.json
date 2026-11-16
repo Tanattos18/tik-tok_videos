@@ -9,7 +9,8 @@
   "script": "gerar_curiosidade1.py",
   "usada_em": [
    "carros-peso-aviao",
-   "pneu-caminhao-mineracao"
+   "pneu-caminhao-mineracao",
+   "navio-combustivel-dia"
   ]
  },
  {
