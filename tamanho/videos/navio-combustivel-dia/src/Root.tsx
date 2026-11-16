@@ -372,7 +372,7 @@ const ETIQUETAS: Et[] = [
 
 const fmt = (n: number) => Math.round(n).toLocaleString("pt-BR");
 const Contador: React.FC<{ t: number }> = ({ t }) => {
-  const op = janela(t, 15.0, 15.4, 31.0, 31.6);
+  const op = janela(t, 15.0, 15.4, 29.0, 29.4);
   if (op <= 0) return null;
   const n = Math.max(1, nDe(t));
   return (
