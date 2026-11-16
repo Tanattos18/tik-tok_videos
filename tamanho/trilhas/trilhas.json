@@ -21,7 +21,8 @@
   "gerada": "ACE-Step 1.5 (local), semente 34, 14/11/2026",
   "script": "gerar_espaco1.py",
   "usada_em": [
-   "carro-ate-a-lua"
+   "carro-ate-a-lua",
+   "terra-bola-futebol-lua"
   ]
  }
 ]
