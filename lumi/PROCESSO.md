@@ -163,3 +163,29 @@ Motor em `src/clipe/`: `motor.ts` (mundo, turma, gestos pela letra, câmera com 
    Uns 35 min por clipe de 2,5 min com `--concurrency=3`.
 7. Capa (`Capas.tsx`): um personagem enorme olhando para a câmera, 1 a 3 palavras, fundo de uma cor só.
 8. Painel em `revisao`. **Nada vai ao YouTube antes da revisão do usuário.**
+
+## 10. Série "Lumi na Bíblia" (formato do canal desde 16/11/2026)
+
+Modelo aprovado: **EP 14 "O Mar se Abriu!"** (Êxodo 14). Copie `src/ep14` e `audio/ep14` e troque só a história.
+Regras de conteúdo em `POLITICAS.md` (fidelidade à Bíblia, turista que só observa, Versículo da Lumi, sem legenda das falas).
+Fila: `temas/historias.json` (o campo `ep` diz qual EP é cada história; o `.bat` lê dali; marque `status: "feito"` no fim).
+
+Como o EP 14 é montado:
+- **Dois lugares no mesmo mundo** (`mundo.ts`): o quintal (construirCenario, igual ao EP 13) e a história, num grupo
+  deslocado para `DX = 3000`, chão na altura `DY = 4`. Só um fica visível por vez (`naBiblia(t)` em `tempo.ts`).
+  A câmera usa coordenadas locais da história com `D(x, y, z)` (`camera.ts`) e não mistura planos dos dois lugares.
+- **Viagem**: a Lumi abre a Bíblia (páginas emissivas; sprite de brilho + GTAO vira retângulo preto) e acende a lanterna;
+  o clarão (`clarao(t)` + `Clarao` na `ui.tsx`) cobre a troca de lugar, na ida (`VIAGEM_IDA`) e na volta (início da cena "volta").
+  Tem um plano da história começando exatamente em `VIAGEM_IDA`.
+- **Turma de turista**: dois jogos da turma (normal e turista) e troca pela visibilidade. Acessórios opcionais em
+  `src/turma/pessoa.ts`: `chapeu`, `binoculo`, `barba`, `veu`, `cajado`, `semEstampa` (personagens bíblicos: túnica = `vestido`,
+  cabelo `bone` com `acessorio` da cor do véu, `escala` 1,15 a 1,25 para adultos).
+- **Povo**: multidão instanciada (corpo, faixa, cabeça, pano) com caminho por pessoa (chega, espera, atravessa, comemora) e ovelhas.
+- **Momento épico** guiado por funções de tempo (`abertura`, `noite`, `vento`, `nuvemAtras`, `exercito`), todas presas às falas.
+- **Peças**: `bloco()` com geometria do tamanho real (fica bem arredondada pelo visual 3D) e `peca()` unitária só para o que
+  anima de escala; água e o que é transparente entram depois de `aplicarVisual3d` (não arredondam).
+- **Contagem** vira objeto na cena (os 3 peixes crescem quando a palavra é dita) e o número em blocos aparece na tela.
+- Voz de personagem bíblico: chave nova em `VOZES` (Moisés `"O": ("antonio", "-6%", 0.9)`) e `boca.O`.
+- Interface: `Versiculo` (quadro do Versículo da Lumi), `Referencia` (livro e capítulo no canto) e sem `Legenda`.
+- Névoa por lugar em `Video.tsx` (deserto: 0,0011 e cor de areia; quintal: 0,0045).
+- Render: 7 min levaram cerca de 1 h com `--concurrency=4`.

@@ -119,8 +119,17 @@ function DecidirLumi($cfg) {
     $tema = "Este EP já foi começado: MANTENHA o tema e o pilar que ele já tem (veja canais/lumi/audio/ep$n/historia.py e canais/lumi/src/ep$n). Não troque de tema."
     $continuar = "ATENÇÃO: continue de onde parou (canais/lumi/src/ep$n e canais/lumi/audio/ep$n), sem refazer o que já está bom."
   } else {
-    $pilar = $rodizio[$data.DayOfWeek.ToString()]
-    $tema = "Pilar ""$pilar"": escolha um tema original desse pilar que ainda não foi feito (confira os anteriores em canais/lumi/audio/ep*/historia.py) e copie o modelo do episódio anterior (src/ep$anterior e audio/ep$anterior)."
+    # Desde 16/11/2026 o canal é a série "Lumi na Bíblia": a história vem da fila canais\lumi\temas\historias.json (campo ep)
+    $hist = @((Get-Content canais\lumi\temas\historias.json -Raw -Encoding UTF8 | ConvertFrom-Json) | ForEach-Object { $_ })
+    $h = $hist | Where-Object { [int]$_.ep -eq $n } | Select-Object -First 1
+    if (-not $h) { $h = $hist | Where-Object { $_.status -eq 'pendente' } | Select-Object -First 1 }
+    if (-not $h) { throw 'A fila de histórias da Lumi acabou: acrescente histórias em canais\lumi\temas\historias.json.' }
+    $pilar = "Lumi na Bíblia: $($h.titulo)"
+    $tema = "HISTÓRIA DA BÍBLIA (fila canais/lumi/temas/historias.json, n $($h.n)): ""$($h.titulo)"" ($($h.referencia)); slug $($h.slug).`n" +
+      "Roupa de turista da turma: $($h.roupa). Momento épico: $($h.momento).`nVida real da turma: $($h.vida_real). Versículo da Lumi: $($h.versiculo).`n" +
+      "Leia o texto bíblico ($($h.referencia)) com WebFetch numa Bíblia online e siga-o fielmente (POLITICAS seção 2).`n" +
+      "Copie o modelo aprovado src/ep14 e audio/ep14 (o EP 14 'O Mar se Abriu!') e troque só a história, o cenário, as roupas, o louvor e o versículo.`n" +
+      "No fim, marque status ""feito"" nessa história em historias.json."
     $continuar = ''
   }
   $pedido = (Ler 'canais\producao\pedido-lumi.md').Replace('{{EP}}', "$n").Replace('{{NN}}', $nn).Replace('{{TEMA}}', $tema).Replace('{{CONTINUAR}}', $continuar).Replace('{{QUANDO}}', $quando).Replace('{{ACE_MODELOS}}', $aceModelos).Replace('{{ACE}}', $ace)

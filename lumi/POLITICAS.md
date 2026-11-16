@@ -1,65 +1,77 @@
-# Políticas do canal Lumi Bloquinhos
+# Políticas do canal Lumi Bloquinhos: série "Lumi na Bíblia"
 
-Lido **antes de criar qualquer episódio ou Short** (`node scripts/politicas.mjs --lumi`, a partir de `canais/`).
+Lido **antes de criar qualquer episódio** (`node scripts/politicas.mjs --lumi`, a partir de `canais/`).
 Toda ideia ou correção nova do usuário entra aqui (`node scripts/politicas.mjs --lumi adicionar SEÇÃO "regra"`).
 Se uma regra nova contradiz uma antiga, a nova vale: atualize ou remova a antiga.
-Detalhes técnicos: `lumi/PROCESSO.md`. Estratégia: `lumi/ESTRATEGIA-2.md` (aprovada em 09/11/2026).
+Detalhes técnicos: `lumi/PROCESSO.md` (seção 10, série bíblica). Fila de histórias: `lumi/temas/historias.json`.
 
 ## 1. Nicho e temas
-- "A turma da Lumi": aventuras de amizade com música, mundo de blocos, crianças de 3 a 6 anos.
-- Aprendizado dentro da história (cor, número, forma, bicho, rotina, sentimento), nunca aula.
-- Rodízio: seg rotina, ter aprender brincando, qua bichos e natureza, qui sentimentos e amizade, sex festa e dança,
-  sáb aventura, dom coletânea dos Shorts.
+- **Desde 16/11/2026 o canal é evangélico**: a turma conta histórias da Bíblia (decisão do usuário; piloto EP 14 "O Mar se Abriu!" aprovado).
+- A turma visita a história **como turista**: está lá, vê tudo acontecer de perto e comenta baixinho. Ex.: no Mar Vermelho vê
+  Moisés estender a mão e a multidão atravessar; em Jonas, de roupa de mergulho, vê o grande peixe engolir Jonas.
+- Público: crianças de 3 a 8 anos e famílias evangélicas. Uma história por episódio, na ordem de `temas/historias.json`.
+- Toda história liga a um sentimento da vida real da turma (medo, ciúme, desobediência, gratidão, perdão...).
 - Nada do Minecraft (nome, personagens, texturas) no vídeo, título ou tags.
 
-## 2. Personagens
-- Trio fixo e modelo 3D atual aprovado: Lumi (líder curiosa, lanterna, "Vamos descobrir!", apressada),
-  Eloá (7, criativa e cantora, "Tive uma ideia!", quer tudo do jeito dela), Miguel (9, irmão mais velho,
-  construtor forte e tímido, "Deixa que eu construo!", vergonha de falar).
-- Bubu (sapinho) e Tuca (tartaruga): participações curtas. Personagem novo só se o usuário pedir.
-- Toda história tem cena com os três falando entre si; a narradora fala pouco.
-- Fórmula: problema → cada um tenta do seu jeito → não dá sozinho → juntam as forças → música de celebração.
-- Quadro fixo 'Lumi ensina': nos momentos de alegria ou de ideia a Lumi solta 1 a 3 frases curtas em inglês ligadas ao tema; sempre inglês, depois o significado em português, depois a turma repete junto; a palavra aparece grande e colorida na tela com a tradução embaixo (09/11/2026)
+## 2. Fidelidade à Bíblia
+- A turma **só observa**: nunca muda nada na história, nunca ajuda o personagem bíblico, nunca resolve o problema.
+- A narração segue o texto bíblico; referência na tela (ex.: "Êxodo 14") e no `historia.py`. Nada inventado que contradiga o texto.
+- Use as palavras da Bíblia: Jonas foi engolido por um "grande peixe" (a turma pode perguntar se é baleia).
+- Deus aparece como luz, nuvem, coluna de fogo e voz, **nunca com rosto**. Jesus pode aparecer nas histórias dos Evangelhos.
+- Partes duras (morte, guerra, castigo) contadas de leve, sem mostrar violência: "o mar voltou para o seu lugar".
+- O usuário (ou um pastor) revisa o texto bíblico antes de postar; o piloto ainda aguarda essa revisão.
 
-## 3. Música
-- Nada de vídeo só de música (decisão de 09/11/2026); a música faz parte do episódio.
-- Animada: 110 a 128 BPM (testar antes de mudar o padrão), funk/forró/axé infantil, pergunta e resposta entre
-  o trio, palmas e onomatopeias, refrão de 4 versos com gesto para imitar.
+## 3. Personagens
+- Trio fixo e modelo 3D aprovado: Lumi (líder curiosa, lanterna), Eloá (7, criativa e cantora), Miguel (9, irmão mais velho,
+  forte e tímido). Bubu e Tuca: participações curtas. Personagem novo da turma só se o usuário pedir.
+- **Roupa de turista** de cada história (chapéu de sol, binóculo, capa de chuva, roupa de mergulho...), ligada ao cenário.
+- Personagens bíblicos são adultos de blocos (túnica = vestido, `barba`, `veu`, `cajado` em `src/turma/pessoa.ts`); povo em multidão instanciada.
+- Toda história tem cena com os três falando entre si; a narradora conta a parte bíblica.
+- Entrada e saída da história: a Lumi abre a Bíblia e acende a lanterna sobre a página ("Lâmpada para os meus pés é a tua
+  palavra", Salmo 119:105). Nada de "portal mágico" nem "máquina do tempo".
+- Quadro fixo **"Versículo da Lumi"** (no lugar do 'Lumi ensina' em inglês): na volta, a Lumi diz um versículo curto com a
+  referência, a turma repete junto e ele aparece grande e colorido na tela.
+
+## 4. Música
+- Louvor infantil original a cada episódio, ligado à história, com o versículo ou a lição na letra.
+- Animado: 110 a 128 BPM, palmas, mãos para cima, refrão de 4 versos com gesto para imitar.
 - Letra e melodia sempre originais; referência só para medir números. Não afinar voz falada.
-- Vinheta de abertura fixa (marca do canal).
-- A música termina junto com o canto: o fim de cada música é cortado no começo do silêncio (o ACE-Step deixa 7 a 10 s mudos no fim); a turma nunca fica dançando sem som. O corte é automático em audio/gerar.py (crítica de 12/11/2026) (12/11/2026)
+- A música termina junto com o canto: corte garantido no máximo 3,5 s depois da última palavra cantada (`audio/gerar.py`,
+  crítica de 12/11 e 16/11/2026: a turma ficava dançando 20 a 30 s sem som). Conferir na folha de contato.
+- A abertura usa só o começo do louvor (intro + 1º refrão, uns 40 s); a música inteira volta no fim.
 
-## 4. Formato
-- 1 episódio longo por dia (6 a 8 min, 16:9) + 4 Shorts (9:16, 30 a 50 s) do mesmo episódio:
-  refrão com a dança, momento engraçado, pergunta para a criança, cena da solução.
-- Começar com 1 episódio a cada 2 dias até o modelo de episódio ficar pronto.
-- Cenários reaproveitáveis: casa da turma, fazenda, floresta, praia, cidade de blocos.
+## 5. Formato
+- 1 episódio longo (6 a 8 min, 16:9), sem Shorts (o usuário posta sozinho).
+- Estrutura: louvor (40 s) → vida real (problema da turma) → Bíblia aberta e clarão → a história em 3 ou 4 cenas →
+  o momento épico → volta para casa, lição e Versículo da Lumi → louvor inteiro → tchau.
+- O **EP 14 "O Mar se Abriu!" é o modelo aprovado**: copie `src/ep14` e `audio/ep14` e troque a história, o cenário e as roupas.
 - Câmera calma: planos longos, turma inteira no quadro, nada cortado (crítica de 09/11/2026).
-- Um dos 4 Shorts de cada episódio é 'A palavra em inglês da Lumi' (20 a 30 s) (09/11/2026)
-- O EP 08 'Arruma, Arruma!' é o modelo aprovado do formato novo: copiar src/ep8 e audio/ep8 para o próximo episódio; alongar a história para 6 a 8 min e cada Short para 30 a 50 s; o 1º quadro do Short do refrão começa perto da turma (09/11/2026)
+- Sem legenda das falas no vídeo (pedido do usuário em 16/11/2026); só a letra do louvor aparece na tela, no karaokê (16/11/2026)
 
-## 5. Capa
-- Rosto grande de um personagem com expressão forte, 1 a 3 palavras, fundo de uma cor; título visível no 1º quadro.
+## 6. Capa
+- **A turma inteira (Lumi, Eloá e Miguel) aparece na capa**, de roupa de turista, no cenário do momento épico da história
+  (pedido do usuário em 16/11/2026: a Eloá ficou de fora na 1ª capa do EP 14).
+- 1 a 3 palavras grandes, fundo de uma cor ligada à história, título visível no 1º quadro, logo LUMI no canto.
 
-## 6. Conferência
+## 7. Conferência
 - Folha de contato com 1 quadro por plano antes do render; corrigir antes de renderizar.
-- Depois: duração, -14 LUFS, quadros do MP4 e dos Shorts.
+- Depois: duração, -14 a -15 LUFS, quadros do MP4.
 
-## 7. Publicação
+## 8. Publicação
 - **Nada é publicado ou agendado antes da revisão do usuário**: pronto = `revisao` no painel.
+- Desde 13/11/2026 o usuário posta sozinho: a produção (Fazer video Lumi.bat) cria o episódio longo, a capa e o .txt completo
+  (modelo em producao/modelo-postagem-lumi.txt) em videos-prontos/lumi/.
+- Configuração no YouTube: conteúdo para crianças, uso de IA sim, português (Brasil), categoria Filme e animação,
+  conceitos automáticos desligados, remix só do áudio. Tags: história bíblica infantil, nome da história, louvor infantil.
 - Conferir que o canal ativo é o Lumi Bloquinhos antes de mexer no YouTube.
 - Só a versão grande do MP4.
-- Antes de publicar, configurar tudo no YouTube Studio: título, descrição com capítulos, capa, conteúdo para crianças, uso de IA sim, idioma Português (Brasil), categoria Filme e animação, conceitos automáticos desligados, remix só do áudio; episódio no horário e os 4 Shorts espalhados no mesmo dia; esperar a verificação do YouTube (programar 30 min à frente em vez de publicar na hora) (09/11/2026)
-- No YouTube Studio, a hora do agendamento às vezes não pega na primeira tentativa: conferir o valor do campo de hora antes de clicar em Programar e, no fim, abrir cada vídeo e conferir a hora salva (09/11/2026)
-- Desde 13/11/2026 o usuário posta sozinho: a produção (Fazer video Lumi.bat) só cria o episódio longo (sem Shorts), a capa e o .txt completo (modelo em producao/modelo-postagem-lumi.txt) em videos-prontos/lumi/ (13/11/2026)
 
-## 8. Ideias e ajustes do usuário (histórico)
-- 09/11/2026: estratégia 2 aprovada (episódio diário + 4 Shorts, turma em foco, músicas mais animadas).
-- 09/11/2026: não gostou das mudanças dos clipes; cortes e enquadramento precisam ser corrigidos como combinado.
-- 09/11/2026: Quadro fixo 'Lumi ensina': nos momentos de alegria ou de ideia a Lumi solta 1 a 3 frases curtas em inglês ligadas ao tema; sempre inglês, depois o significado em português, depois a turma repete junto; a palavra aparece grande e colorida na tela com a tradução embaixo → seção 2
-- 09/11/2026: Um dos 4 Shorts de cada episódio é 'A palavra em inglês da Lumi' (20 a 30 s) → seção 4
-- 09/11/2026: O EP 08 'Arruma, Arruma!' é o modelo aprovado do formato novo: copiar src/ep8 e audio/ep8 para o próximo episódio; alongar a história para 6 a 8 min e cada Short para 30 a 50 s; o 1º quadro do Short do refrão começa perto da turma → seção 4
-- 09/11/2026: Antes de publicar, configurar tudo no YouTube Studio: título, descrição com capítulos, capa, conteúdo para crianças, uso de IA sim, idioma Português (Brasil), categoria Filme e animação, conceitos automáticos desligados, remix só do áudio; episódio no horário e os 4 Shorts espalhados no mesmo dia; esperar a verificação do YouTube (programar 30 min à frente em vez de publicar na hora) → seção 7
-- 09/11/2026: No YouTube Studio, a hora do agendamento às vezes não pega na primeira tentativa: conferir o valor do campo de hora antes de clicar em Programar e, no fim, abrir cada vídeo e conferir a hora salva → seção 7
-- 12/11/2026: A música termina junto com o canto: o fim de cada música é cortado no começo do silêncio (o ACE-Step deixa 7 a 10 s mudos no fim); a turma nunca fica dançando sem som. O corte é automático em audio/gerar.py (crítica de 12/11/2026) → seção 3
-- 13/11/2026: Desde 13/11/2026 o usuário posta sozinho: a produção (Fazer video Lumi.bat) só cria o episódio longo (sem Shorts), a capa e o .txt completo (modelo em producao/modelo-postagem-lumi.txt) em videos-prontos/lumi/ → seção 7
+## 9. Ideias e ajustes do usuário (histórico)
+- 09/11/2026: estratégia 2 (episódio diário, turma em foco, músicas mais animadas); planos mais longos e enquadramento conferido.
+- 09/11/2026: quadro 'Lumi ensina' em inglês (substituído em 16/11/2026 pelo Versículo da Lumi).
+- 12/11/2026: a música termina junto com o canto (corte do silêncio do ACE-Step).
+- 13/11/2026: o usuário posta sozinho; a produção não faz Shorts.
+- 16/11/2026: **canal vira evangélico, série "Lumi na Bíblia"**: a turma visita as histórias da Bíblia como turista (piloto EP 14 aprovado).
+- 16/11/2026: corte garantido da música 3,5 s depois da última palavra (ainda sobrava 20 a 30 s de dança sem som) → seção 4.
+- 16/11/2026: a turma inteira aparece na capa → seção 6.
+- 16/11/2026: Sem legenda das falas no vídeo (pedido do usuário em 16/11/2026); só a letra do louvor aparece na tela, no karaokê → seção 5

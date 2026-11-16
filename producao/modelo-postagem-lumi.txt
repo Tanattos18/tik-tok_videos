@@ -11,31 +11,29 @@ Capa .........: videos-prontos\lumi\capa-ep<NN>.jpg  (frase da capa: "<frase>")
 Shorts .......: nenhum (só o episódio longo)
 
 == 2. EPISÓDIO =================================================================
-Pilar do dia .: <dia da semana>: <rotina | aprender brincando | bichos e natureza | sentimentos e amizade | festa e dança | aventura>
-Tema .........: <tema em uma linha>
+Série ........: Lumi na Bíblia
+História .....: <título da história>  |  Texto bíblico: <referência>
+Roupa ........: <roupa de turista da turma>
 Resumo .......: <4 a 6 linhas: problema, o que cada um da turma tenta, como resolvem juntos>
-Aprendizado ..: <o que a criança aprende: cor, número, forma, bicho, rotina ou sentimento>
-Música .......: "<nome da música>" (<BPM> BPM, letra original, voz gerada por IA no ACE-Step)
-Lumi ensina ..: <palavra> = <tradução>; <palavra> = <tradução>; ...
+Aprendizado ..: <lição da história ligada à vida real da turma>
+Música .......: "<nome do louvor>" (<BPM> BPM, letra original, voz gerada por IA no ACE-Step)
+Versículo ....: "<versículo da Lumi>" (<referência>)
 
 == 3. YOUTUBE ==================================================================
 TÍTULO (até 100 caracteres):
-<Título> | Lumi Bloquinhos | EP <NN>
+<Título da história> | Lumi na Bíblia | EP <NN>
 
 DESCRIÇÃO:
 <2 a 3 frases chamativas da história, com 1 ou 2 emojis>
 
-<1 frase sobre a música e o aprendizado>
-
-Lumi ensina (palavras em inglês do episódio):
-<Palavra> = <tradução>
-<Palavra> = <tradução>
+<1 frase sobre o texto bíblico (referência) e o louvor>
+Versículo da Lumi: "<versículo>" (<referência>)
 
 00:00 <capítulo>
 <mm:ss> <capítulo>
 (... todos os capítulos, com os tempos do vídeo final)
 
-Lumi Bloquinhos: historinhas e músicas da turma da Lumi, da Eloá e do Miguel num mundo de blocos, para crianças de 3 a 6 anos.
+Lumi Bloquinhos: histórias da Bíblia com a turma da Lumi, da Eloá e do Miguel num mundo de blocos, para crianças.
 Músicas originais geradas com IA (ACE-Step). <créditos dos efeitos sonoros CC0, se houver>
 
 TAGS (14 tags, até 500 caracteres; apague antes as tags padrão do canal, senão passa do limite):

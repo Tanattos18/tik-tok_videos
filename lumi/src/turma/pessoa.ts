@@ -7,6 +7,8 @@ export type Visual = {
   pele: number; cabelo: number; mecha?: number; roupa: number; roupa2: number; perna: number; tenis: number; sola: number;
   estiloCabelo: "coques" | "cachos" | "bone"; acessorio?: number; roupaTipo: "moletom" | "vestido" | "camiseta";
   estampa: "estrela" | "coracao" | "dino"; corEstampa: number; mochila?: number; lanterna?: boolean; escala?: number;
+  // 16/11/2026 (série bíblica): chapéu de turista, binóculo no pescoço, barba, véu/manto de cabeça e cajado
+  chapeu?: number; binoculo?: boolean; barba?: number; veu?: number; cajado?: boolean; semEstampa?: boolean;
 };
 
 export const LUMI: Visual = { pele: 0xc98a5e, cabelo: 0x3a2558, mecha: 0x25d6c6, roupa: 0xff6b4a, roupa2: 0xd94f33, perna: 0x3657c9, tenis: 0xf4f1e8, sola: 0xffc93c, estiloCabelo: "coques", roupaTipo: "moletom", estampa: "estrela", corEstampa: 0xffd84a, mochila: 0x3fbf6a, lanterna: true };
@@ -84,7 +86,7 @@ export const criarPessoa = (v: Visual) => {
     coracao: [[-1, 1], [1, 1], [-1, 0], [0, 0], [1, 0], [0, -1]],
     dino: [[-1, 0], [0, 0], [1, 0], [1, 1], [2, 1], [-1, -1], [1, -1], [-2, 0]],
   } as const;
-  for (const [x, y] of desenhos[v.estampa]) caixa(0.1, 0.1, 0.02, v.corEstampa, x * 0.1, 0.5 + y * 0.1, 0.32, tronco, true);
+  if (!v.semEstampa) for (const [x, y] of desenhos[v.estampa]) caixa(0.1, 0.1, 0.02, v.corEstampa, x * 0.1, 0.5 + y * 0.1, 0.32, tronco, true);
   if (v.mochila) {
     caixa(0.8, 0.8, 0.3, v.mochila, 0, 0.5, -0.44, tronco);
     caixa(0.6, 0.3, 0.1, new THREE.Color(v.mochila).multiplyScalar(0.75).getHex(), 0, 0.32, -0.62, tronco);
@@ -157,6 +159,36 @@ export const criarPessoa = (v: Visual) => {
     caixa(1.2, 0.08, 0.6, new THREE.Color(cor).multiplyScalar(0.8).getHex(), 0, 1.2, 0.86, cabeca);
     caixa(0.16, 0.08, 0.16, 0xffffff, 0, 1.56, -0.02, cabeca);
     caixa(0.5, 0.22, 0.04, 0xffffff, 0, 1.38, 0.7, cabeca);
+  }
+  // Acessórios da série bíblica (opcionais)
+  if (v.chapeu !== undefined) {
+    const topo = v.estiloCabelo === "cachos" ? 1.56 : v.estiloCabelo === "coques" ? 1.5 : 1.6;
+    caixa(2.3, 0.08, 2.1, v.chapeu, 0, topo, 0.02, cabeca);
+    caixa(1.5, 0.42, 1.4, v.chapeu, 0, topo + 0.24, 0, cabeca);
+    caixa(1.52, 0.12, 1.42, 0xff6b4a, 0, topo + 0.08, 0, cabeca);
+  }
+  if (v.veu !== undefined) {
+    caixa(1.62, 0.3, 1.46, v.veu, 0, 1.28, -0.02, cabeca);
+    caixa(1.62, 1.5, 0.3, v.veu, 0, 0.62, -0.66, cabeca);
+    caixa(0.16, 1.5, 1.3, v.veu, -0.78, 0.62, -0.06, cabeca);
+    caixa(0.16, 1.5, 1.3, v.veu, 0.78, 0.62, -0.06, cabeca);
+    caixa(1.64, 0.1, 1.48, new THREE.Color(v.veu).multiplyScalar(0.7).getHex(), 0, 1.14, -0.02, cabeca);
+  }
+  if (v.barba !== undefined) {
+    caixa(1.3, 0.62, 0.14, v.barba, 0, 0.05, 0.62, cabeca);
+    caixa(0.9, 0.32, 0.14, v.barba, 0, -0.38, 0.6, cabeca);
+    caixa(0.2, 0.7, 1.0, v.barba, -0.64, 0.3, 0.12, cabeca);
+    caixa(0.2, 0.7, 1.0, v.barba, 0.64, 0.3, 0.12, cabeca);
+    caixa(0.62, 0.1, 0.12, v.barba, 0, 0.36, 0.66, cabeca); // bigode
+  }
+  if (v.binoculo) {
+    caixa(0.5, 0.3, 0.22, 0x2a2d33, 0, 0.62, 0.42, tronco);
+    for (const s of [-0.13, 0.13]) caixa(0.18, 0.18, 0.08, 0x9fd8ff, s, 0.62, 0.54, tronco, true);
+    caixa(0.06, 0.06, 0.66, 0x2a2d33, 0, 0.9, 0.12, tronco, true);
+  }
+  if (v.cajado) {
+    caixa(0.12, 3.4, 0.12, 0x7a5230, 0, -0.1, 0.12, lanterna);
+    caixa(0.36, 0.12, 0.12, 0x7a5230, -0.12, 1.6, 0.12, lanterna);
   }
   const fz = 0.63;
   const olhos: { g: THREE.Group; p: THREE.Mesh }[] = [];

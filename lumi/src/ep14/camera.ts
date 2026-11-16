@@ -1,0 +1,143 @@
+import * as THREE from "three";
+import { liso } from "../mat";
+import { altura } from "../tempo";
+import { C, CENAS, DX, DY, MA, MESA, MF, OUTRO_LADO, VIAGEM_IDA, YB, naBiblia, pos } from "./tempo";
+
+// Câmera do EP 14: um plano por fala (com os especiais abaixo); no deserto, coordenadas locais somadas a DX/DY.
+type V = [number, number, number];
+type Plano = { t: number; alvo: (t: number) => V; dist?: number; az?: number; el?: number; drift?: number; fov?: number; corte?: boolean };
+
+const P = (q: "L" | "E" | "M", a: number) => (t: number): V => { const p = pos(q, t); return [p[0], p[1] + a, p[2]]; };
+const ALT = { L: 2.2, E: 2.0, M: 2.45 };
+const TRIO = (a = 1.8) => (t: number): V => { const l = pos("L", t), e = pos("E", t), m = pos("M", t); return [(l[0] + e[0] + m[0]) / 3, (l[1] + e[1] + m[1]) / 3 + a, (l[2] + e[2] + m[2]) / 3]; };
+const D = (x: number, y: number, z: number) => (): V => [DX + x, DY + y, z];
+const fixo = (x: number, y: number, z: number) => (): V => [x, y, z];
+const planos: Plano[] = [];
+const add = (p: Plano) => planos.push(p);
+
+const especial: Record<string, Partial<Plano>> = {
+  "casa:0": { alvo: TRIO(1.8), dist: 16, az: 0.12, el: 0.1, drift: 0.006 },
+  "casa:5": { alvo: P("L", ALT.L), dist: 7.5, az: 0.25, el: 0.04, drift: 0.004 },
+  "casa:8": { corte: true, alvo: fixo(MESA.x, YB + 1.3, MESA.z), dist: 5.5, az: 0.15, el: 0.42, drift: 0.004 },
+  "casa:9": { alvo: P("L", ALT.L), dist: 6.5, az: 0.2, el: 0.08 },
+  "casa:10": { corte: true, alvo: fixo(MESA.x, YB + 1.2, MESA.z), dist: 3.2, az: 0.1, el: 0.6, drift: 0.01 },
+  "deserto:0": { corte: true, alvo: D(12, 2.4, 3), dist: 24, az: 0.55, el: 0.12, drift: 0.004 },
+  "deserto:1": { alvo: P("M", ALT.M), dist: 7, az: 0.35, el: 0.04 },
+  "deserto:2": { corte: true, alvo: D(-8, 1.5, 16), dist: 46, az: 0.38, el: 0.24, drift: 0.005 },
+  "deserto:3": { alvo: D(-8, 1.6, 8), dist: 17, az: 0.62, el: 0.12, drift: -0.004 },
+  "deserto:4": { corte: true, alvo: D(-26, 16, -34), dist: 62, az: 0.3, el: 0.04, drift: 0.003 },
+  "deserto:5": { alvo: P("E", ALT.E), dist: 7, az: -0.2, el: 0.04 },
+  "deserto:6": { corte: true, alvo: D(0, 3.4, -6.5), dist: 9, az: 0.45, el: 0.05, drift: 0.004 },
+  "deserto:7": { alvo: P("M", ALT.M), dist: 7, az: 0.3, el: 0.04 },
+  "deserto:8": { corte: true, alvo: D(0, 2, -42), dist: 62, az: 0.12, el: 0.17, drift: 0.003 },
+  "deserto:9": { alvo: P("M", ALT.M), dist: 7, az: -0.2, el: 0.04 },
+  "deserto:10": { corte: true, alvo: D(0, 3, 128), dist: 36, az: Math.PI + 0.15, el: 0.1, drift: 0.003 },
+  "deserto:11": { corte: true, alvo: TRIO(1.9), dist: 11, az: 0.2, el: 0.08 },
+  "deserto:12": { alvo: D(-8, 1.6, 4), dist: 14, az: -0.3, el: 0.1, drift: 0.004 },
+  "deserto:13": { alvo: P("M", ALT.M), dist: 7, az: 0.25, el: 0.04 },
+  "deserto:14": { alvo: D(0, 3.6, -6.5), dist: 11, az: 0.55, el: 0.06 },
+  "deserto:15": { alvo: D(0, 4.1, -6.5), dist: 7.5, az: 0.15, el: 0.02, drift: 0.004 },
+  "deserto:16": { alvo: P("L", ALT.L), dist: 7.5, az: 0.25, el: 0.04 },
+  "deserto:17": { corte: true, alvo: D(-10, 12, 40), dist: 78, az: 1.25, el: 0.14, drift: 0.003 },
+  "deserto:18": { alvo: P("E", ALT.E), dist: 7, az: -0.25, el: 0.04 },
+  "mar:0": { corte: true, alvo: D(0, 4.5, -16), dist: 15, az: 0.3, el: 0.1, drift: -0.004 },
+  "mar:1": { alvo: P("L", ALT.L), dist: 7, az: 0.3, el: 0.04 },
+  "mar:2": { corte: true, alvo: D(0, 3, -42), dist: 52, az: 0.22, el: 0.18, drift: 0.004 },
+  "mar:3": { alvo: P("E", ALT.E + 0.3), dist: 7, az: -0.2, el: 0.04 },
+  "mar:4": { corte: true, alvo: D(0, 3, -55), dist: 44, az: 0.05, el: 0.3, drift: 0.003 },
+  "mar:5": { alvo: P("M", ALT.M), dist: 8, az: 0.3, el: 0.04 },
+  "mar:6": { corte: true, alvo: D(0, 0.5, -22), dist: 15, az: 0.35, el: 0.32 },
+  "mar:7": { corte: true, alvo: D(0, 2, -45), dist: 40, az: 0.6, el: 0.42, drift: 0.004 },
+  "mar:8": { alvo: TRIO(1.9), dist: 12, az: 0.15, el: 0.08 },
+  "mar:9": { alvo: P("M", ALT.M - 0.1), dist: 6.5, az: 0.25, el: 0.03 },
+  "mar:10": { alvo: P("L", ALT.L), dist: 7, az: 0.3, el: 0.04 },
+  "mar:11": { corte: true, alvo: TRIO(2.2), dist: 14, az: Math.PI - 0.15, el: 0.12 },
+  "mar:12": { corte: true, alvo: D(6, 2.6, -52), dist: 10, az: Math.PI / 2 - 0.3, el: 0.08, drift: 0.003 },
+  "mar:13": { corte: true, alvo: D(6, 2.8, -55), dist: 11, az: Math.PI / 2 - 0.1, el: 0.12 },
+  "mar:14": { corte: true, alvo: P("M", ALT.M), dist: 7, az: Math.PI - 0.3, el: 0.06 },
+  "mar:15": { corte: true, alvo: D(0, 3, -70), dist: 52, az: Math.PI + 0.25, el: 0.24, drift: 0.003 },
+  "mar:16": { alvo: P("L", ALT.L), dist: 7.5, az: 0.3, el: 0.04 },
+  "mar:17": { corte: true, alvo: D(-2, 3.4, OUTRO_LADO - 2), dist: 12, az: 0.35, el: 0.22, drift: 0.005 },
+  "mar:18": { alvo: TRIO(1.9), dist: 12, az: -0.15, el: 0.08 },
+  "mar:19": { alvo: P("L", ALT.L), dist: 7.5, az: 0.25, el: 0.04 },
+  "volta:0": { corte: true, alvo: TRIO(1.8), dist: 15, az: -0.1, el: 0.1, drift: 0.006 },
+  "volta:6": { alvo: TRIO(1.9), dist: 13, az: 0.12, el: 0.08 },
+  "volta:7": { alvo: P("L", ALT.L), dist: 7, az: 0.2, el: 0.04 },
+  "volta:10": { alvo: TRIO(1.8), dist: 16, az: -0.15, el: 0.1, drift: 0.006 },
+  "tchau:0": { alvo: TRIO(1.9), dist: 13, az: 0.15, el: 0.1, drift: 0.006 },
+  "tchau:2": { alvo: P("M", ALT.M), dist: 7.5, az: 0.3, el: 0.04 },
+  "tchau:3": { alvo: TRIO(1.9), dist: 12, az: -0.1, el: 0.1, drift: -0.006 },
+};
+let alterna = 1;
+let ultimo = -99;
+for (const c of CENAS) {
+  if (c.falas) c.falas.forEach((f, i) => {
+    alterna = -alterna;
+    const q = f.quem as "L" | "E" | "M" | "N" | "O";
+    const base: Plano = q === "N" || q === "O" ? { t: f.de, alvo: TRIO(1.9), dist: 14, az: 0.26 * alterna, el: 0.1, drift: 0.01 * alterna } : { t: f.de, alvo: P(q, ALT[q]), dist: 8.2, az: 0.24 * alterna, el: 0.04 };
+    const esp = especial[`${c.id}:${i}`];
+    if (i > 0 && !esp && f.de - ultimo < 4) return;
+    ultimo = f.de;
+    add({ ...base, ...(esp ?? {}), t: i === 0 ? c.de : f.de - 0.25, corte: i === 0 || !!esp?.corte });
+  });
+}
+const pc = (id: string, n: number) => C(id).de + C(id).abre! + n;
+add({ t: 0, alvo: TRIO(1.8), dist: 17, az: -0.2, el: 0.08, drift: 0.01, corte: true });
+add({ t: C(MA).abre! + 4, alvo: TRIO(1.8), dist: 12, az: 0.24, el: 0.06, drift: 0.03 });
+add({ t: pc(MA, 12), alvo: P("E", ALT.E), dist: 7, az: -0.2, el: 0.02 });
+add({ t: pc(MA, 20), alvo: P("M", ALT.M), dist: 7.5, az: 0.24, el: 0.02 });
+add({ t: pc(MA, 28), alvo: TRIO(1.8), dist: 15, az: -0.25, el: 0.12, drift: -0.02 });
+add({ t: C(MF).de, alvo: TRIO(1.9), dist: 13, az: 0.14, el: 0.08, drift: 0.01, corte: true });
+add({ t: pc(MF, 8), alvo: P("L", ALT.L), dist: 7, az: 0.3, el: 0, drift: 0.02 });
+add({ t: pc(MF, 16), alvo: TRIO(2), dist: 18, az: -0.2, el: 0.1, drift: 0.02 });
+add({ t: pc(MF, 26), alvo: P("E", ALT.E), dist: 7, az: 0.26, el: 0, drift: 0.02 });
+add({ t: pc(MF, 36), alvo: P("M", ALT.M), dist: 7.5, az: -0.2, el: 0.02 });
+add({ t: pc(MF, 46), alvo: TRIO(1.8), dist: 13, az: -0.22, el: 0.05, drift: 0.04 });
+add({ t: pc(MF, 58), alvo: TRIO(2.2), dist: 20, az: 0.14, el: 0.1, drift: 0.01 });
+// Chegada no deserto (no meio do clarão): já num plano do deserto
+add({ t: VIAGEM_IDA(), alvo: D(12, 2.6, 3), dist: 30, az: 0.5, el: 0.2, drift: 0.006, corte: true });
+planos.sort((a, b) => a.t - b.t);
+
+const avaliar = (p: Plano, t: number) => {
+  const a = p.alvo(t);
+  const az = (p.az ?? 0) + (p.drift ?? 0) * (t - p.t);
+  const el = p.el ?? 0.08;
+  const d = p.dist ?? 12;
+  return { pos: [a[0] + Math.sin(az) * Math.cos(el) * d, a[1] + Math.sin(el) * d, a[2] + Math.cos(az) * Math.cos(el) * d] as V, alvo: a, fov: p.fov ?? 38 };
+};
+export let distanciaFoco = 10;
+export const posicionarCamera = (cam: THREE.PerspectiveCamera, t: number) => {
+  let i = 0;
+  while (i + 1 < planos.length && planos[i + 1].t <= t) i++;
+  const atual = avaliar(planos[i], t);
+  let { pos: ps, alvo, fov } = atual;
+  // Não mistura plano do quintal com plano do deserto (são lugares diferentes)
+  if (i > 0 && !planos[i].corte && naBiblia(planos[i - 1].t) === naBiblia(planos[i].t)) {
+    const m = liso(t, planos[i].t, planos[i].t + 1);
+    if (m < 1) {
+      const ant = avaliar(planos[i - 1], t);
+      ps = ps.map((v, k) => ant.pos[k] + (v - ant.pos[k]) * m) as V;
+      alvo = alvo.map((v, k) => ant.alvo[k] + (v - ant.alvo[k]) * m) as V;
+      fov = ant.fov + (fov - ant.fov) * m;
+    }
+  }
+  let cyy = ps[1];
+  if (ps[0] < DX - 500) {
+    cyy = Math.max(altura(Math.round(ps[0]), Math.round(ps[2])) + 1, ps[1]);
+    for (let k = 1; k < 16; k++) {
+      const s = k / 16;
+      if (s > 0.8) continue;
+      const ch = altura(Math.round(ps[0] + (alvo[0] - ps[0]) * s), Math.round(ps[2] + (alvo[2] - ps[2]) * s));
+      if (ch <= 4) continue;
+      const h = ch + 2.2;
+      const lin = cyy + (alvo[1] - cyy) * s;
+      if (lin < h) cyy += (h - lin) / (1 - s);
+    }
+  } else cyy = Math.max(DY + 0.8, cyy);
+  cam.position.set(ps[0], cyy, ps[2]);
+  cam.lookAt(alvo[0], alvo[1], alvo[2]);
+  distanciaFoco = Math.hypot(ps[0] - alvo[0], cyy - alvo[1], ps[2] - alvo[2]);
+  cam.far = 1300;
+  if (Math.abs(cam.fov - fov) > 0.01) cam.fov = fov;
+  cam.updateProjectionMatrix();
+};

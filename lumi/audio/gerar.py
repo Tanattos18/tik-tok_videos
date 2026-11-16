@@ -174,6 +174,9 @@ def musica_ace(nome, total):
             total = min(total, i / SR + 0.4)
             break
         i += win
+    # 16/11/2026 (crítica do usuário: a turma dançava 20 a 30 s sem música): se o fim da faixa tiver chiado baixo,
+    # a busca de silêncio acima não acha nada. Corte garantido: no máximo 3,5 s depois da última palavra cantada.
+    total = min(total, ultima / SR + 3.5)
     n = int(total * SR)
     x = np.pad(x, (0, max(0, n - len(x))))[:n]
     x = x / (np.abs(x).max() + 1e-9) * 0.8 # as músicas têm volumes diferentes
@@ -185,6 +188,8 @@ def musica_ace(nome, total):
     # Cada verso da letra começa em múltiplo de 8 batidas
     for w, escrita in zip(palavras, MUSICAS[nome]["letra"]):
         w["novaLinha"] = escrita[1] % 8 == 0
+    # Música cortada antes do fim (ex.: abertura só com o 1º refrão): o karaokê não mostra o que não toca
+    palavras = [w for w in palavras if w["start"] < total - 1.0]
     # O transcritor às vezes marca a 1ª palavra da frase cedo demais, na pausa antes dela
     for w, prox in zip(palavras, palavras[1:]):
         if prox["start"] - w["start"] > 1.6:

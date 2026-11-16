@@ -2,7 +2,10 @@ Use a skill lumi-bloquinhos. Antes de tudo rode, a partir de canais/: node scrip
 e siga as políticas, menos a parte de publicar: quem posta é o usuário.
 NÃO faça Shorts: só o episódio longo 16:9 e a capa (decisão do usuário, vale acima da skill e das políticas).
 
-Produza o EP {{EP}} da Lumi Bloquinhos para postar em {{QUANDO}}.
+Produza o EP {{EP}} da Lumi Bloquinhos (série "Lumi na Bíblia") para postar em {{QUANDO}}.
+SÉRIE BÍBLICA (desde 16/11/2026): a turma visita a história como turista e SÓ OBSERVA; fiel ao texto bíblico; Deus nunca com rosto;
+entrada e volta pela Bíblia aberta + lanterna; quadro "Versículo da Lumi" (sem inglês); SEM legenda das falas (só a letra do louvor);
+capa com a turma inteira (Lumi, Eloá e Miguel) de turista no momento épico. Detalhes técnicos: canais/lumi/PROCESSO.md seção 10.
 {{TEMA}}
 {{CONTINUAR}}
 MÚSICA: o ACE-Step já está instalado e conferido pelo .bat antes desta sessão: programa em {{ACE}}\build\ace-synth.exe,
