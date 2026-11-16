@@ -1,0 +1,668 @@
+[
+ {
+  "id": "w0",
+  "text": "Se",
+  "start": 0.2,
+  "end": 0.385
+ },
+ {
+  "id": "w1",
+  "text": "a",
+  "start": 0.397,
+  "end": 0.478
+ },
+ {
+  "id": "w2",
+  "text": "Terra",
+  "start": 0.489,
+  "end": 0.837
+ },
+ {
+  "id": "w3",
+  "text": "fosse",
+  "start": 0.848,
+  "end": 1.126
+ },
+ {
+  "id": "w4",
+  "text": "uma",
+  "start": 1.137,
+  "end": 1.288
+ },
+ {
+  "id": "w5",
+  "text": "bola",
+  "start": 1.3,
+  "end": 1.589
+ },
+ {
+  "id": "w6",
+  "text": "de",
+  "start": 1.6,
+  "end": 1.693
+ },
+ {
+  "id": "w7",
+  "text": "futebol",
+  "start": 1.705,
+  "end": 2.179
+ },
+ {
+  "id": "w8",
+  "text": "onde",
+  "start": 2.399,
+  "end": 2.607
+ },
+ {
+  "id": "w9",
+  "text": "estaria",
+  "start": 2.619,
+  "end": 2.989
+ },
+ {
+  "id": "w10",
+  "text": "a",
+  "start": 3.001,
+  "end": 3.024
+ },
+ {
+  "id": "w11",
+  "text": "Lua",
+  "start": 3.036,
+  "end": 3.371
+ },
+ {
+  "id": "w12",
+  "text": "Isso",
+  "start": 3.901,
+  "end": 4.214
+ },
+ {
+  "id": "w13",
+  "text": "mesmo",
+  "start": 4.225,
+  "end": 4.584
+ },
+ {
+  "id": "w14",
+  "text": "a",
+  "start": 4.827,
+  "end": 4.931
+ },
+ {
+  "id": "w15",
+  "text": "Terra",
+  "start": 4.943,
+  "end": 5.209
+ },
+ {
+  "id": "w16",
+  "text": "inteira",
+  "start": 5.221,
+  "end": 5.637
+ },
+ {
+  "id": "w17",
+  "text": "do",
+  "start": 5.869,
+  "end": 5.985
+ },
+ {
+  "id": "w18",
+  "text": "tamanho",
+  "start": 5.996,
+  "end": 6.413
+ },
+ {
+  "id": "w19",
+  "text": "de",
+  "start": 6.425,
+  "end": 6.494
+ },
+ {
+  "id": "w20",
+  "text": "uma",
+  "start": 6.506,
+  "end": 6.644
+ },
+ {
+  "id": "w21",
+  "text": "bola",
+  "start": 6.656,
+  "end": 6.945
+ },
+ {
+  "id": "w22",
+  "text": "de",
+  "start": 6.957,
+  "end": 7.049
+ },
+ {
+  "id": "w23",
+  "text": "futebol",
+  "start": 7.061,
+  "end": 7.547
+ },
+ {
+  "id": "w24",
+  "text": "E",
+  "start": 8.077,
+  "end": 8.193
+ },
+ {
+  "id": "w25",
+  "text": "a",
+  "start": 8.205,
+  "end": 8.274
+ },
+ {
+  "id": "w26",
+  "text": "Lua",
+  "start": 8.286,
+  "end": 8.563
+ },
+ {
+  "id": "w27",
+  "text": "seria",
+  "start": 8.575,
+  "end": 8.83
+ },
+ {
+  "id": "w28",
+  "text": "uma",
+  "start": 8.841,
+  "end": 8.957
+ },
+ {
+  "id": "w29",
+  "text": "bola",
+  "start": 8.968,
+  "end": 9.258
+ },
+ {
+  "id": "w30",
+  "text": "de",
+  "start": 9.269,
+  "end": 9.397
+ },
+ {
+  "id": "w31",
+  "text": "tênis",
+  "start": 9.408,
+  "end": 9.802
+ },
+ {
+  "id": "w32",
+  "text": "mais",
+  "start": 9.975,
+  "end": 10.172
+ },
+ {
+  "id": "w33",
+  "text": "ou",
+  "start": 10.184,
+  "end": 10.323
+ },
+ {
+  "id": "w34",
+  "text": "menos",
+  "start": 10.334,
+  "end": 10.751
+ },
+ {
+  "id": "w35",
+  "text": "Onde",
+  "start": 11.281,
+  "end": 11.593
+ },
+ {
+  "id": "w36",
+  "text": "você",
+  "start": 11.605,
+  "end": 11.86
+ },
+ {
+  "id": "w37",
+  "text": "colocaria",
+  "start": 11.871,
+  "end": 12.461
+ },
+ {
+  "id": "w38",
+  "text": "ela",
+  "start": 12.473,
+  "end": 12.762
+ },
+ {
+  "id": "w39",
+  "text": "Colada",
+  "start": 13.557,
+  "end": 14.009
+ },
+ {
+  "id": "w40",
+  "text": "na",
+  "start": 14.02,
+  "end": 14.124
+ },
+ {
+  "id": "w41",
+  "text": "bola",
+  "start": 14.136,
+  "end": 14.541
+ },
+ {
+  "id": "w42",
+  "text": "Ou",
+  "start": 15.34,
+  "end": 15.525
+ },
+ {
+  "id": "w43",
+  "text": "lá",
+  "start": 15.536,
+  "end": 15.687
+ },
+ {
+  "id": "w44",
+  "text": "longe",
+  "start": 15.698,
+  "end": 16.15
+ },
+ {
+  "id": "w45",
+  "text": "A",
+  "start": 16.68,
+  "end": 16.784
+ },
+ {
+  "id": "w46",
+  "text": "resposta",
+  "start": 16.796,
+  "end": 17.34
+ },
+ {
+  "id": "w47",
+  "text": "surpreende",
+  "start": 17.351,
+  "end": 18.092
+ },
+ {
+  "id": "w48",
+  "text": "Um",
+  "start": 18.622,
+  "end": 18.795
+ },
+ {
+  "id": "w49",
+  "text": "passo",
+  "start": 18.807,
+  "end": 19.235
+ },
+ {
+  "id": "w50",
+  "text": "e",
+  "start": 19.444,
+  "end": 19.525
+ },
+ {
+  "id": "w51",
+  "text": "a",
+  "start": 19.536,
+  "end": 19.594
+ },
+ {
+  "id": "w52",
+  "text": "Lua",
+  "start": 19.606,
+  "end": 19.86
+ },
+ {
+  "id": "w53",
+  "text": "ainda",
+  "start": 19.872,
+  "end": 20.126
+ },
+ {
+  "id": "w54",
+  "text": "parece",
+  "start": 20.138,
+  "end": 20.485
+ },
+ {
+  "id": "w55",
+  "text": "perto",
+  "start": 20.497,
+  "end": 20.856
+ },
+ {
+  "id": "w56",
+  "text": "Três",
+  "start": 21.386,
+  "end": 21.687
+ },
+ {
+  "id": "w57",
+  "text": "passos",
+  "start": 21.698,
+  "end": 22.184
+ },
+ {
+  "id": "w58",
+  "text": "e",
+  "start": 22.369,
+  "end": 22.439
+ },
+ {
+  "id": "w59",
+  "text": "nada",
+  "start": 22.45,
+  "end": 22.821
+ },
+ {
+  "id": "w60",
+  "text": "Seis",
+  "start": 23.351,
+  "end": 23.756
+ },
+ {
+  "id": "w61",
+  "text": "passos",
+  "start": 23.768,
+  "end": 24.254
+ },
+ {
+  "id": "w62",
+  "text": "e",
+  "start": 24.485,
+  "end": 24.566
+ },
+ {
+  "id": "w63",
+  "text": "ainda",
+  "start": 24.578,
+  "end": 24.89
+ },
+ {
+  "id": "w64",
+  "text": "nada",
+  "start": 24.902,
+  "end": 25.237
+ },
+ {
+  "id": "w65",
+  "text": "Quase",
+  "start": 25.767,
+  "end": 26.091
+ },
+ {
+  "id": "w66",
+  "text": "nove",
+  "start": 26.103,
+  "end": 26.358
+ },
+ {
+  "id": "w67",
+  "text": "passos",
+  "start": 26.369,
+  "end": 26.832
+ },
+ {
+  "id": "w68",
+  "text": "e",
+  "start": 27.029,
+  "end": 27.122
+ },
+ {
+  "id": "w69",
+  "text": "a",
+  "start": 27.133,
+  "end": 27.226
+ },
+ {
+  "id": "w70",
+  "text": "bola",
+  "start": 27.237,
+  "end": 27.538
+ },
+ {
+  "id": "w71",
+  "text": "de",
+  "start": 27.55,
+  "end": 27.677
+ },
+ {
+  "id": "w72",
+  "text": "tênis",
+  "start": 27.689,
+  "end": 27.966
+ },
+ {
+  "id": "w73",
+  "text": "finalmente",
+  "start": 27.978,
+  "end": 28.51
+ },
+ {
+  "id": "w74",
+  "text": "para",
+  "start": 28.522,
+  "end": 28.835
+ },
+ {
+  "id": "w75",
+  "text": "Seis",
+  "start": 29.365,
+  "end": 29.723
+ },
+ {
+  "id": "w76",
+  "text": "metros",
+  "start": 29.735,
+  "end": 30.082
+ },
+ {
+  "id": "w77",
+  "text": "e",
+  "start": 30.094,
+  "end": 30.198
+ },
+ {
+  "id": "w78",
+  "text": "meio",
+  "start": 30.209,
+  "end": 30.534
+ },
+ {
+  "id": "w79",
+  "text": "de",
+  "start": 30.545,
+  "end": 30.638
+ },
+ {
+  "id": "w80",
+  "text": "distância",
+  "start": 30.649,
+  "end": 31.297
+ },
+ {
+  "id": "w81",
+  "text": "Entre",
+  "start": 31.827,
+  "end": 32.094
+ },
+ {
+  "id": "w82",
+  "text": "as",
+  "start": 32.105,
+  "end": 32.198
+ },
+ {
+  "id": "w83",
+  "text": "duas",
+  "start": 32.209,
+  "end": 32.499
+ },
+ {
+  "id": "w84",
+  "text": "cabem",
+  "start": 32.51,
+  "end": 32.823
+ },
+ {
+  "id": "w85",
+  "text": "trinta",
+  "start": 32.834,
+  "end": 33.112
+ },
+ {
+  "id": "w86",
+  "text": "bolas",
+  "start": 33.124,
+  "end": 33.459
+ },
+ {
+  "id": "w87",
+  "text": "de",
+  "start": 33.471,
+  "end": 33.564
+ },
+ {
+  "id": "w88",
+  "text": "futebol",
+  "start": 33.575,
+  "end": 33.992
+ },
+ {
+  "id": "w89",
+  "text": "enfileiradas",
+  "start": 34.003,
+  "end": 34.802
+ },
+ {
+  "id": "w90",
+  "text": "Só",
+  "start": 35.332,
+  "end": 35.621
+ },
+ {
+  "id": "w91",
+  "text": "isso",
+  "start": 35.633,
+  "end": 35.969
+ },
+ {
+  "id": "w92",
+  "text": "a",
+  "start": 36.235,
+  "end": 36.316
+ },
+ {
+  "id": "w93",
+  "text": "Lua",
+  "start": 36.327,
+  "end": 36.536
+ },
+ {
+  "id": "w94",
+  "text": "está",
+  "start": 36.547,
+  "end": 36.767
+ },
+ {
+  "id": "w95",
+  "text": "a",
+  "start": 36.779,
+  "end": 36.813
+ },
+ {
+  "id": "w96",
+  "text": "trinta",
+  "start": 36.825,
+  "end": 37.161
+ },
+ {
+  "id": "w97",
+  "text": "Terras",
+  "start": 37.172,
+  "end": 37.508
+ },
+ {
+  "id": "w98",
+  "text": "de",
+  "start": 37.519,
+  "end": 37.6
+ },
+ {
+  "id": "w99",
+  "text": "distância",
+  "start": 37.612,
+  "end": 38.191
+ },
+ {
+  "id": "w100",
+  "text": "O",
+  "start": 38.721,
+  "end": 38.848
+ },
+ {
+  "id": "w101",
+  "text": "espaço",
+  "start": 38.86,
+  "end": 39.311
+ },
+ {
+  "id": "w102",
+  "text": "é",
+  "start": 39.323,
+  "end": 39.369
+ },
+ {
+  "id": "w103",
+  "text": "quase",
+  "start": 39.38,
+  "end": 39.762
+ },
+ {
+  "id": "w104",
+  "text": "todo",
+  "start": 39.774,
+  "end": 40.04
+ },
+ {
+  "id": "w105",
+  "text": "vazio",
+  "start": 40.052,
+  "end": 40.503
+ },
+ {
+  "id": "w106",
+  "text": "E",
+  "start": 41.033,
+  "end": 41.149
+ },
+ {
+  "id": "w107",
+  "text": "se",
+  "start": 41.161,
+  "end": 41.334
+ },
+ {
+  "id": "w108",
+  "text": "fosse",
+  "start": 41.346,
+  "end": 41.739
+ },
+ {
+  "id": "w109",
+  "text": "o",
+  "start": 41.751,
+  "end": 41.797
+ },
+ {
+  "id": "w110",
+  "text": "Sol",
+  "start": 41.809,
+  "end": 42.121
+ }
+]

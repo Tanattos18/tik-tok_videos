@@ -1,0 +1,5 @@
+Cenas (9:16, 3D, 1 unidade = 1 cm). Gancho em t=0: bola de futebol no gramado + capa "TERRA = BOLA DE FUTEBOL / ONDE ESTÁ A LUA?".
+1 Referência: bola de futebol (Terra, 22 cm) e bola de tênis (Lua, 6 cm) coladas.
+2 Degraus: a bola de tênis rola passo a passo (1, 3, 6, ~9 passos), pegadas no gramado, contador de metros.
+3 Revelação: 6,6 m. Câmera sobe e mostra 30 bolas de futebol enfileiradas entre as duas, depois o campo inteiro.
+4 Loop: "E o Sol?"
