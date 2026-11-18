@@ -9,6 +9,8 @@ export type Visual = {
   estampa: "estrela" | "coracao" | "dino"; corEstampa: number; mochila?: number; lanterna?: boolean; escala?: number;
   // 16/11/2026 (série bíblica): chapéu de turista, binóculo no pescoço, barba, véu/manto de cabeça e cajado
   chapeu?: number; binoculo?: boolean; barba?: number; veu?: number; cajado?: boolean; semEstampa?: boolean;
+  // 18/11/2026 (EP 15): máscara e pé de pato de mergulho
+  mascara?: boolean; nadadeiras?: boolean;
 };
 
 export const LUMI: Visual = { pele: 0xc98a5e, cabelo: 0x3a2558, mecha: 0x25d6c6, roupa: 0xff6b4a, roupa2: 0xd94f33, perna: 0x3657c9, tenis: 0xf4f1e8, sola: 0xffc93c, estiloCabelo: "coques", roupaTipo: "moletom", estampa: "estrela", corEstampa: 0xffd84a, mochila: 0x3fbf6a, lanterna: true };
@@ -72,6 +74,7 @@ export const criarPessoa = (v: Visual) => {
     caixa(0.42, 0.13, 0.5, v.roupaTipo === "vestido" ? v.perna : v.pele, 0, -0.44, 0, p);
     caixa(0.44, 0.12, 0.6, v.tenis, 0, -0.54, 0.04, p);
     caixa(0.45, 0.04, 0.62, v.sola, 0, -0.62, 0.04, p);
+    if (v.nadadeiras) { caixa(0.62, 0.07, 1.0, 0xffb000, 0, -0.6, 0.62, p); caixa(0.7, 0.06, 0.5, 0xff8a00, 0, -0.6, 1.2, p); }
   }
   const tronco = grupo(0, 0.64, 0, corpo);
   caixa(1, 0.98, 0.62, v.roupa, 0, 0.49, 0, tronco);
@@ -185,6 +188,15 @@ export const criarPessoa = (v: Visual) => {
     caixa(0.5, 0.3, 0.22, 0x2a2d33, 0, 0.62, 0.42, tronco);
     for (const s of [-0.13, 0.13]) caixa(0.18, 0.18, 0.08, 0x9fd8ff, s, 0.62, 0.54, tronco, true);
     caixa(0.06, 0.06, 0.66, 0x2a2d33, 0, 0.9, 0.12, tronco, true);
+  }
+  if (v.mascara) {
+    const az = 0x1b2a40;
+    caixa(1.3, 0.1, 0.1, az, 0, 0.94, 0.68, cabeca);
+    caixa(1.3, 0.1, 0.1, az, 0, 0.34, 0.68, cabeca);
+    for (const s of [-1, 1]) caixa(0.1, 0.7, 0.1, az, s * 0.66, 0.64, 0.68, cabeca);
+    caixa(0.1, 0.5, 0.1, az, 0, 0.64, 0.68, cabeca);
+    caixa(1.5, 0.12, 1.3, az, 0, 0.98, -0.02, cabeca);
+    caixa(0.1, 0.9, 0.12, 0xffb000, 0.8, 1.0, 0.1, cabeca);
   }
   if (v.cajado) {
     caixa(0.12, 3.4, 0.12, 0x7a5230, 0, -0.1, 0.12, lanterna);
