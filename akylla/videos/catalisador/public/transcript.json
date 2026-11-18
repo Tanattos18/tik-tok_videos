@@ -1,0 +1,1208 @@
+[
+ {
+  "id": "w0",
+  "text": "Três",
+  "start": 0.2,
+  "end": 0.478
+ },
+ {
+  "id": "w1",
+  "text": "metais",
+  "start": 0.489,
+  "end": 0.86
+ },
+ {
+  "id": "w2",
+  "text": "preciosos",
+  "start": 0.871,
+  "end": 1.531
+ },
+ {
+  "id": "w3",
+  "text": "em",
+  "start": 1.762,
+  "end": 1.855
+ },
+ {
+  "id": "w4",
+  "text": "poucos",
+  "start": 1.867,
+  "end": 2.237
+ },
+ {
+  "id": "w5",
+  "text": "gramas",
+  "start": 2.249,
+  "end": 2.7
+ },
+ {
+  "id": "w6",
+  "text": "limpam",
+  "start": 2.966,
+  "end": 3.36
+ },
+ {
+  "id": "w7",
+  "text": "a",
+  "start": 3.371,
+  "end": 3.418
+ },
+ {
+  "id": "w8",
+  "text": "fumaça",
+  "start": 3.429,
+  "end": 3.892
+ },
+ {
+  "id": "w9",
+  "text": "do",
+  "start": 3.904,
+  "end": 3.985
+ },
+ {
+  "id": "w10",
+  "text": "seu",
+  "start": 3.996,
+  "end": 4.181
+ },
+ {
+  "id": "w11",
+  "text": "carro",
+  "start": 4.193,
+  "end": 4.54
+ },
+ {
+  "id": "w12",
+  "text": "Eles",
+  "start": 5.07,
+  "end": 5.313
+ },
+ {
+  "id": "w13",
+  "text": "ficam",
+  "start": 5.325,
+  "end": 5.672
+ },
+ {
+  "id": "w14",
+  "text": "dentro",
+  "start": 5.684,
+  "end": 6.042
+ },
+ {
+  "id": "w15",
+  "text": "do",
+  "start": 6.054,
+  "end": 6.147
+ },
+ {
+  "id": "w16",
+  "text": "catalisador",
+  "start": 6.158,
+  "end": 6.806
+ },
+ {
+  "id": "w17",
+  "text": "aquela",
+  "start": 7.073,
+  "end": 7.362
+ },
+ {
+  "id": "w18",
+  "text": "caixa",
+  "start": 7.373,
+  "end": 7.686
+ },
+ {
+  "id": "w19",
+  "text": "de",
+  "start": 7.698,
+  "end": 7.779
+ },
+ {
+  "id": "w20",
+  "text": "metal",
+  "start": 7.79,
+  "end": 8.149
+ },
+ {
+  "id": "w21",
+  "text": "no",
+  "start": 8.161,
+  "end": 8.242
+ },
+ {
+  "id": "w22",
+  "text": "escapamento",
+  "start": 8.253,
+  "end": 8.924
+ },
+ {
+  "id": "w23",
+  "text": "Vamos",
+  "start": 9.454,
+  "end": 9.732
+ },
+ {
+  "id": "w24",
+  "text": "abrir",
+  "start": 9.744,
+  "end": 10.091
+ },
+ {
+  "id": "w25",
+  "text": "o",
+  "start": 10.103,
+  "end": 10.137
+ },
+ {
+  "id": "w26",
+  "text": "catalisador",
+  "start": 10.149,
+  "end": 10.797
+ },
+ {
+  "id": "w27",
+  "text": "Por",
+  "start": 11.327,
+  "end": 11.501
+ },
+ {
+  "id": "w28",
+  "text": "dentro",
+  "start": 11.512,
+  "end": 11.848
+ },
+ {
+  "id": "w29",
+  "text": "tem",
+  "start": 11.859,
+  "end": 11.998
+ },
+ {
+  "id": "w30",
+  "text": "uma",
+  "start": 12.01,
+  "end": 12.137
+ },
+ {
+  "id": "w31",
+  "text": "colmeia",
+  "start": 12.149,
+  "end": 12.565
+ },
+ {
+  "id": "w32",
+  "text": "de",
+  "start": 12.577,
+  "end": 12.67
+ },
+ {
+  "id": "w33",
+  "text": "cerâmica",
+  "start": 12.681,
+  "end": 13.19
+ },
+ {
+  "id": "w34",
+  "text": "com",
+  "start": 13.457,
+  "end": 13.584
+ },
+ {
+  "id": "w35",
+  "text": "milhares",
+  "start": 13.596,
+  "end": 14.001
+ },
+ {
+  "id": "w36",
+  "text": "de",
+  "start": 14.012,
+  "end": 14.082
+ },
+ {
+  "id": "w37",
+  "text": "canais",
+  "start": 14.093,
+  "end": 14.394
+ },
+ {
+  "id": "w38",
+  "text": "finos",
+  "start": 14.406,
+  "end": 14.834
+ },
+ {
+  "id": "w39",
+  "text": "Quando",
+  "start": 15.364,
+  "end": 15.63
+ },
+ {
+  "id": "w40",
+  "text": "o",
+  "start": 15.642,
+  "end": 15.653
+ },
+ {
+  "id": "w41",
+  "text": "motor",
+  "start": 15.665,
+  "end": 16.07
+ },
+ {
+  "id": "w42",
+  "text": "queima",
+  "start": 16.082,
+  "end": 16.371
+ },
+ {
+  "id": "w43",
+  "text": "combustível",
+  "start": 16.383,
+  "end": 17.031
+ },
+ {
+  "id": "w44",
+  "text": "sai",
+  "start": 17.309,
+  "end": 17.482
+ },
+ {
+  "id": "w45",
+  "text": "monóxido",
+  "start": 17.494,
+  "end": 18.061
+ },
+ {
+  "id": "w46",
+  "text": "de",
+  "start": 18.072,
+  "end": 18.153
+ },
+ {
+  "id": "w47",
+  "text": "carbono",
+  "start": 18.165,
+  "end": 18.651
+ },
+ {
+  "id": "w48",
+  "text": "combustível",
+  "start": 18.929,
+  "end": 19.565
+ },
+ {
+  "id": "w49",
+  "text": "que",
+  "start": 19.577,
+  "end": 19.67
+ },
+ {
+  "id": "w50",
+  "text": "sobrou",
+  "start": 19.681,
+  "end": 20.052
+ },
+ {
+  "id": "w51",
+  "text": "e",
+  "start": 20.063,
+  "end": 20.144
+ },
+ {
+  "id": "w52",
+  "text": "óxidos",
+  "start": 20.156,
+  "end": 20.596
+ },
+ {
+  "id": "w53",
+  "text": "de",
+  "start": 20.607,
+  "end": 20.677
+ },
+ {
+  "id": "w54",
+  "text": "nitrogênio",
+  "start": 20.688,
+  "end": 21.29
+ },
+ {
+  "id": "w55",
+  "text": "Esses",
+  "start": 21.82,
+  "end": 22.156
+ },
+ {
+  "id": "w56",
+  "text": "gases",
+  "start": 22.167,
+  "end": 22.561
+ },
+ {
+  "id": "w57",
+  "text": "entram",
+  "start": 22.572,
+  "end": 22.873
+ },
+ {
+  "id": "w58",
+  "text": "na",
+  "start": 22.885,
+  "end": 22.989
+ },
+ {
+  "id": "w59",
+  "text": "colmeia",
+  "start": 23.001,
+  "end": 23.51
+ },
+ {
+  "id": "w60",
+  "text": "e",
+  "start": 23.521,
+  "end": 23.591
+ },
+ {
+  "id": "w61",
+  "text": "passam",
+  "start": 23.602,
+  "end": 23.903
+ },
+ {
+  "id": "w62",
+  "text": "colados",
+  "start": 23.915,
+  "end": 24.389
+ },
+ {
+  "id": "w63",
+  "text": "nas",
+  "start": 24.401,
+  "end": 24.551
+ },
+ {
+  "id": "w64",
+  "text": "paredes",
+  "start": 24.563,
+  "end": 24.968
+ },
+ {
+  "id": "w65",
+  "text": "dos",
+  "start": 24.98,
+  "end": 25.188
+ },
+ {
+  "id": "w66",
+  "text": "canais",
+  "start": 25.2,
+  "end": 25.72
+ },
+ {
+  "id": "w67",
+  "text": "As",
+  "start": 26.25,
+  "end": 26.436
+ },
+ {
+  "id": "w68",
+  "text": "paredes",
+  "start": 26.447,
+  "end": 26.864
+ },
+ {
+  "id": "w69",
+  "text": "têm",
+  "start": 26.875,
+  "end": 26.98
+ },
+ {
+  "id": "w70",
+  "text": "uma",
+  "start": 26.991,
+  "end": 27.13
+ },
+ {
+  "id": "w71",
+  "text": "camada",
+  "start": 27.142,
+  "end": 27.535
+ },
+ {
+  "id": "w72",
+  "text": "porosa",
+  "start": 27.547,
+  "end": 27.987
+ },
+ {
+  "id": "w73",
+  "text": "com",
+  "start": 28.253,
+  "end": 28.392
+ },
+ {
+  "id": "w74",
+  "text": "platina",
+  "start": 28.403,
+  "end": 28.947
+ },
+ {
+  "id": "w75",
+  "text": "paládio",
+  "start": 29.156,
+  "end": 29.665
+ },
+ {
+  "id": "w76",
+  "text": "e",
+  "start": 29.676,
+  "end": 29.723
+ },
+ {
+  "id": "w77",
+  "text": "ródio",
+  "start": 29.734,
+  "end": 30.047
+ },
+ {
+  "id": "w78",
+  "text": "espalhados",
+  "start": 30.058,
+  "end": 30.706
+ },
+ {
+  "id": "w79",
+  "text": "Esses",
+  "start": 31.236,
+  "end": 31.537
+ },
+ {
+  "id": "w80",
+  "text": "metais",
+  "start": 31.549,
+  "end": 31.954
+ },
+ {
+  "id": "w81",
+  "text": "não",
+  "start": 31.966,
+  "end": 32.081
+ },
+ {
+  "id": "w82",
+  "text": "se",
+  "start": 32.093,
+  "end": 32.197
+ },
+ {
+  "id": "w83",
+  "text": "gastam",
+  "start": 32.209,
+  "end": 32.625
+ },
+ {
+  "id": "w84",
+  "text": "eles",
+  "start": 32.903,
+  "end": 33.088
+ },
+ {
+  "id": "w85",
+  "text": "só",
+  "start": 33.1,
+  "end": 33.25
+ },
+ {
+  "id": "w86",
+  "text": "ajudam",
+  "start": 33.262,
+  "end": 33.655
+ },
+ {
+  "id": "w87",
+  "text": "a",
+  "start": 33.667,
+  "end": 33.69
+ },
+ {
+  "id": "w88",
+  "text": "reação",
+  "start": 33.702,
+  "end": 34.153
+ },
+ {
+  "id": "w89",
+  "text": "a",
+  "start": 34.165,
+  "end": 34.176
+ },
+ {
+  "id": "w90",
+  "text": "acontecer",
+  "start": 34.188,
+  "end": 34.732
+ },
+ {
+  "id": "w91",
+  "text": "A",
+  "start": 35.262,
+  "end": 35.378
+ },
+ {
+  "id": "w92",
+  "text": "platina",
+  "start": 35.389,
+  "end": 35.829
+ },
+ {
+  "id": "w93",
+  "text": "e",
+  "start": 35.841,
+  "end": 35.875
+ },
+ {
+  "id": "w94",
+  "text": "o",
+  "start": 35.887,
+  "end": 35.933
+ },
+ {
+  "id": "w95",
+  "text": "paládio",
+  "start": 35.945,
+  "end": 36.373
+ },
+ {
+  "id": "w96",
+  "text": "juntam",
+  "start": 36.385,
+  "end": 36.743
+ },
+ {
+  "id": "w97",
+  "text": "oxigênio",
+  "start": 36.755,
+  "end": 37.334
+ },
+ {
+  "id": "w98",
+  "text": "com",
+  "start": 37.345,
+  "end": 37.484
+ },
+ {
+  "id": "w99",
+  "text": "o",
+  "start": 37.496,
+  "end": 37.507
+ },
+ {
+  "id": "w100",
+  "text": "monóxido",
+  "start": 37.519,
+  "end": 38.074
+ },
+ {
+  "id": "w101",
+  "text": "de",
+  "start": 38.086,
+  "end": 38.167
+ },
+ {
+  "id": "w102",
+  "text": "carbono",
+  "start": 38.179,
+  "end": 38.734
+ },
+ {
+  "id": "w103",
+  "text": "e",
+  "start": 38.746,
+  "end": 38.804
+ },
+ {
+  "id": "w104",
+  "text": "com",
+  "start": 38.815,
+  "end": 39.0
+ },
+ {
+  "id": "w105",
+  "text": "o",
+  "start": 39.012,
+  "end": 39.035
+ },
+ {
+  "id": "w106",
+  "text": "combustível",
+  "start": 39.047,
+  "end": 39.66
+ },
+ {
+  "id": "w107",
+  "text": "que",
+  "start": 39.672,
+  "end": 39.764
+ },
+ {
+  "id": "w108",
+  "text": "sobrou",
+  "start": 39.776,
+  "end": 40.192
+ },
+ {
+  "id": "w109",
+  "text": "O",
+  "start": 40.722,
+  "end": 40.815
+ },
+ {
+  "id": "w110",
+  "text": "resultado",
+  "start": 40.827,
+  "end": 41.382
+ },
+ {
+  "id": "w111",
+  "text": "é",
+  "start": 41.394,
+  "end": 41.44
+ },
+ {
+  "id": "w112",
+  "text": "gás",
+  "start": 41.452,
+  "end": 41.637
+ },
+ {
+  "id": "w113",
+  "text": "carbônico",
+  "start": 41.648,
+  "end": 42.308
+ },
+ {
+  "id": "w114",
+  "text": "e",
+  "start": 42.32,
+  "end": 42.354
+ },
+ {
+  "id": "w115",
+  "text": "vapor",
+  "start": 42.366,
+  "end": 42.771
+ },
+ {
+  "id": "w116",
+  "text": "de",
+  "start": 42.783,
+  "end": 42.898
+ },
+ {
+  "id": "w117",
+  "text": "água",
+  "start": 42.91,
+  "end": 43.234
+ },
+ {
+  "id": "w118",
+  "text": "Já",
+  "start": 43.764,
+  "end": 43.984
+ },
+ {
+  "id": "w119",
+  "text": "o",
+  "start": 43.995,
+  "end": 44.088
+ },
+ {
+  "id": "w120",
+  "text": "ródio",
+  "start": 44.1,
+  "end": 44.435
+ },
+ {
+  "id": "w121",
+  "text": "quebra",
+  "start": 44.447,
+  "end": 44.701
+ },
+ {
+  "id": "w122",
+  "text": "o",
+  "start": 44.713,
+  "end": 44.748
+ },
+ {
+  "id": "w123",
+  "text": "óxido",
+  "start": 44.759,
+  "end": 45.176
+ },
+ {
+  "id": "w124",
+  "text": "de",
+  "start": 45.188,
+  "end": 45.269
+ },
+ {
+  "id": "w125",
+  "text": "nitrogênio",
+  "start": 45.28,
+  "end": 45.859
+ },
+ {
+  "id": "w126",
+  "text": "e",
+  "start": 45.87,
+  "end": 45.894
+ },
+ {
+  "id": "w127",
+  "text": "devolve",
+  "start": 45.905,
+  "end": 46.322
+ },
+ {
+  "id": "w128",
+  "text": "nitrogênio",
+  "start": 46.333,
+  "end": 46.924
+ },
+ {
+  "id": "w129",
+  "text": "o",
+  "start": 47.213,
+  "end": 47.294
+ },
+ {
+  "id": "w130",
+  "text": "gás",
+  "start": 47.306,
+  "end": 47.583
+ },
+ {
+  "id": "w131",
+  "text": "que",
+  "start": 47.595,
+  "end": 47.699
+ },
+ {
+  "id": "w132",
+  "text": "já",
+  "start": 47.711,
+  "end": 47.896
+ },
+ {
+  "id": "w133",
+  "text": "é",
+  "start": 47.908,
+  "end": 48.0
+ },
+ {
+  "id": "w134",
+  "text": "a",
+  "start": 48.012,
+  "end": 48.046
+ },
+ {
+  "id": "w135",
+  "text": "maior",
+  "start": 48.058,
+  "end": 48.359
+ },
+ {
+  "id": "w136",
+  "text": "parte",
+  "start": 48.37,
+  "end": 48.718
+ },
+ {
+  "id": "w137",
+  "text": "do",
+  "start": 48.729,
+  "end": 48.833
+ },
+ {
+  "id": "w138",
+  "text": "ar",
+  "start": 48.845,
+  "end": 49.042
+ },
+ {
+  "id": "w139",
+  "text": "Mas",
+  "start": 49.572,
+  "end": 49.769
+ },
+ {
+  "id": "w140",
+  "text": "isso",
+  "start": 49.78,
+  "end": 50.116
+ },
+ {
+  "id": "w141",
+  "text": "só",
+  "start": 50.127,
+  "end": 50.289
+ },
+ {
+  "id": "w142",
+  "text": "funciona",
+  "start": 50.301,
+  "end": 50.787
+ },
+ {
+  "id": "w143",
+  "text": "quente",
+  "start": 50.799,
+  "end": 51.192
+ },
+ {
+  "id": "w144",
+  "text": "a",
+  "start": 51.366,
+  "end": 51.435
+ },
+ {
+  "id": "w145",
+  "text": "partir",
+  "start": 51.447,
+  "end": 51.806
+ },
+ {
+  "id": "w146",
+  "text": "de",
+  "start": 51.817,
+  "end": 51.921
+ },
+ {
+  "id": "w147",
+  "text": "uns",
+  "start": 51.933,
+  "end": 52.095
+ },
+ {
+  "id": "w148",
+  "text": "trezentos",
+  "start": 52.106,
+  "end": 52.604
+ },
+ {
+  "id": "w149",
+  "text": "graus",
+  "start": 52.616,
+  "end": 53.021
+ },
+ {
+  "id": "w150",
+  "text": "Por",
+  "start": 53.551,
+  "end": 53.736
+ },
+ {
+  "id": "w151",
+  "text": "isso",
+  "start": 53.748,
+  "end": 54.002
+ },
+ {
+  "id": "w152",
+  "text": "o",
+  "start": 54.014,
+  "end": 54.037
+ },
+ {
+  "id": "w153",
+  "text": "primeiro",
+  "start": 54.049,
+  "end": 54.349
+ },
+ {
+  "id": "w154",
+  "text": "minuto",
+  "start": 54.361,
+  "end": 54.731
+ },
+ {
+  "id": "w155",
+  "text": "com",
+  "start": 54.743,
+  "end": 54.893
+ },
+ {
+  "id": "w156",
+  "text": "o",
+  "start": 54.905,
+  "end": 54.951
+ },
+ {
+  "id": "w157",
+  "text": "carro",
+  "start": 54.963,
+  "end": 55.252
+ },
+ {
+  "id": "w158",
+  "text": "frio",
+  "start": 55.264,
+  "end": 55.599
+ },
+ {
+  "id": "w159",
+  "text": "é",
+  "start": 55.611,
+  "end": 55.681
+ },
+ {
+  "id": "w160",
+  "text": "o",
+  "start": 55.692,
+  "end": 55.75
+ },
+ {
+  "id": "w161",
+  "text": "que",
+  "start": 55.762,
+  "end": 55.877
+ },
+ {
+  "id": "w162",
+  "text": "mais",
+  "start": 55.889,
+  "end": 56.167
+ },
+ {
+  "id": "w163",
+  "text": "polui",
+  "start": 56.178,
+  "end": 56.56
+ },
+ {
+  "id": "w164",
+  "text": "E",
+  "start": 57.09,
+  "end": 57.206
+ },
+ {
+  "id": "w165",
+  "text": "uma",
+  "start": 57.217,
+  "end": 57.38
+ },
+ {
+  "id": "w166",
+  "text": "sonda",
+  "start": 57.391,
+  "end": 57.727
+ },
+ {
+  "id": "w167",
+  "text": "de",
+  "start": 57.738,
+  "end": 57.831
+ },
+ {
+  "id": "w168",
+  "text": "oxigênio",
+  "start": 57.842,
+  "end": 58.502
+ },
+ {
+  "id": "w169",
+  "text": "antes",
+  "start": 58.699,
+  "end": 58.977
+ },
+ {
+  "id": "w170",
+  "text": "da",
+  "start": 58.988,
+  "end": 59.081
+ },
+ {
+  "id": "w171",
+  "text": "colmeia",
+  "start": 59.092,
+  "end": 59.555
+ },
+ {
+  "id": "w172",
+  "text": "ajuda",
+  "start": 59.787,
+  "end": 60.146
+ },
+ {
+  "id": "w173",
+  "text": "o",
+  "start": 60.157,
+  "end": 60.169
+ },
+ {
+  "id": "w174",
+  "text": "motor",
+  "start": 60.18,
+  "end": 60.493
+ },
+ {
+  "id": "w175",
+  "text": "a",
+  "start": 60.505,
+  "end": 60.539
+ },
+ {
+  "id": "w176",
+  "text": "manter",
+  "start": 60.551,
+  "end": 60.886
+ },
+ {
+  "id": "w177",
+  "text": "a",
+  "start": 60.898,
+  "end": 60.944
+ },
+ {
+  "id": "w178",
+  "text": "mistura",
+  "start": 60.956,
+  "end": 61.361
+ },
+ {
+  "id": "w179",
+  "text": "certa",
+  "start": 61.373,
+  "end": 61.743
+ },
+ {
+  "id": "w180",
+  "text": "de",
+  "start": 61.755,
+  "end": 61.847
+ },
+ {
+  "id": "w181",
+  "text": "ar",
+  "start": 61.859,
+  "end": 61.986
+ },
+ {
+  "id": "w182",
+  "text": "e",
+  "start": 61.998,
+  "end": 62.044
+ },
+ {
+  "id": "w183",
+  "text": "combustível",
+  "start": 62.055,
+  "end": 62.75
+ },
+ {
+  "id": "w184",
+  "text": "Um",
+  "start": 63.28,
+  "end": 63.419
+ },
+ {
+  "id": "w185",
+  "text": "tijolo",
+  "start": 63.43,
+  "end": 63.859
+ },
+ {
+  "id": "w186",
+  "text": "de",
+  "start": 63.87,
+  "end": 63.951
+ },
+ {
+  "id": "w187",
+  "text": "cerâmica",
+  "start": 63.963,
+  "end": 64.414
+ },
+ {
+  "id": "w188",
+  "text": "que",
+  "start": 64.426,
+  "end": 64.518
+ },
+ {
+  "id": "w189",
+  "text": "deixa",
+  "start": 64.53,
+  "end": 64.761
+ },
+ {
+  "id": "w190",
+  "text": "a",
+  "start": 64.773,
+  "end": 64.808
+ },
+ {
+  "id": "w191",
+  "text": "fumaça",
+  "start": 64.819,
+  "end": 65.236
+ },
+ {
+  "id": "w192",
+  "text": "muito",
+  "start": 65.247,
+  "end": 65.629
+ },
+ {
+  "id": "w193",
+  "text": "menos",
+  "start": 65.641,
+  "end": 65.919
+ },
+ {
+  "id": "w194",
+  "text": "nociva",
+  "start": 65.93,
+  "end": 66.393
+ },
+ {
+  "id": "w195",
+  "text": "com",
+  "start": 66.694,
+  "end": 66.879
+ },
+ {
+  "id": "w196",
+  "text": "poucos",
+  "start": 66.891,
+  "end": 67.227
+ },
+ {
+  "id": "w197",
+  "text": "gramas",
+  "start": 67.238,
+  "end": 67.562
+ },
+ {
+  "id": "w198",
+  "text": "de",
+  "start": 67.574,
+  "end": 67.655
+ },
+ {
+  "id": "w199",
+  "text": "metal",
+  "start": 67.666,
+  "end": 68.025
+ },
+ {
+  "id": "w200",
+  "text": "precioso",
+  "start": 68.037,
+  "end": 68.581
+ }
+]
