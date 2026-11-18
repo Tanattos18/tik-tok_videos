@@ -1,0 +1,794 @@
+[
+ {
+  "id": "w0",
+  "text": "Quanto",
+  "start": 0.2,
+  "end": 0.57
+ },
+ {
+  "id": "w1",
+  "text": "tempo",
+  "start": 0.582,
+  "end": 0.918
+ },
+ {
+  "id": "w2",
+  "text": "você",
+  "start": 0.929,
+  "end": 1.137
+ },
+ {
+  "id": "w3",
+  "text": "levaria",
+  "start": 1.149,
+  "end": 1.612
+ },
+ {
+  "id": "w4",
+  "text": "para",
+  "start": 1.624,
+  "end": 1.797
+ },
+ {
+  "id": "w5",
+  "text": "contar",
+  "start": 1.809,
+  "end": 2.179
+ },
+ {
+  "id": "w6",
+  "text": "até",
+  "start": 2.191,
+  "end": 2.411
+ },
+ {
+  "id": "w7",
+  "text": "um",
+  "start": 2.422,
+  "end": 2.538
+ },
+ {
+  "id": "w8",
+  "text": "bilhão",
+  "start": 2.55,
+  "end": 2.943
+ },
+ {
+  "id": "w9",
+  "text": "Um",
+  "start": 3.473,
+  "end": 3.635
+ },
+ {
+  "id": "w10",
+  "text": "número",
+  "start": 3.647,
+  "end": 3.971
+ },
+ {
+  "id": "w11",
+  "text": "por",
+  "start": 3.982,
+  "end": 4.098
+ },
+ {
+  "id": "w12",
+  "text": "segundo",
+  "start": 4.11,
+  "end": 4.538
+ },
+ {
+  "id": "w13",
+  "text": "sem",
+  "start": 4.804,
+  "end": 5.001
+ },
+ {
+  "id": "w14",
+  "text": "parar",
+  "start": 5.012,
+  "end": 5.302
+ },
+ {
+  "id": "w15",
+  "text": "para",
+  "start": 5.313,
+  "end": 5.51
+ },
+ {
+  "id": "w16",
+  "text": "nada",
+  "start": 5.522,
+  "end": 5.857
+ },
+ {
+  "id": "w17",
+  "text": "Vamos",
+  "start": 6.387,
+  "end": 6.735
+ },
+ {
+  "id": "w18",
+  "text": "começar",
+  "start": 6.746,
+  "end": 7.255
+ },
+ {
+  "id": "w19",
+  "text": "de",
+  "start": 7.267,
+  "end": 7.36
+ },
+ {
+  "id": "w20",
+  "text": "leve",
+  "start": 7.371,
+  "end": 7.753
+ },
+ {
+  "id": "w21",
+  "text": "Até",
+  "start": 8.283,
+  "end": 8.549
+ },
+ {
+  "id": "w22",
+  "text": "mil",
+  "start": 8.561,
+  "end": 8.781
+ },
+ {
+  "id": "w23",
+  "text": "leva",
+  "start": 8.792,
+  "end": 9.093
+ },
+ {
+  "id": "w24",
+  "text": "dezesseis",
+  "start": 9.105,
+  "end": 9.556
+ },
+ {
+  "id": "w25",
+  "text": "minutos",
+  "start": 9.568,
+  "end": 10.123
+ },
+ {
+  "id": "w26",
+  "text": "Dá",
+  "start": 10.653,
+  "end": 10.827
+ },
+ {
+  "id": "w27",
+  "text": "para",
+  "start": 10.839,
+  "end": 11.058
+ },
+ {
+  "id": "w28",
+  "text": "ver",
+  "start": 11.07,
+  "end": 11.232
+ },
+ {
+  "id": "w29",
+  "text": "um",
+  "start": 11.244,
+  "end": 11.348
+ },
+ {
+  "id": "w30",
+  "text": "episódio",
+  "start": 11.359,
+  "end": 11.88
+ },
+ {
+  "id": "w31",
+  "text": "de",
+  "start": 11.892,
+  "end": 11.996
+ },
+ {
+  "id": "w32",
+  "text": "série",
+  "start": 12.008,
+  "end": 12.424
+ },
+ {
+  "id": "w33",
+  "text": "Agora",
+  "start": 12.954,
+  "end": 13.382
+ },
+ {
+  "id": "w34",
+  "text": "até",
+  "start": 13.394,
+  "end": 13.614
+ },
+ {
+  "id": "w35",
+  "text": "um",
+  "start": 13.625,
+  "end": 13.73
+ },
+ {
+  "id": "w36",
+  "text": "milhão",
+  "start": 13.741,
+  "end": 14.112
+ },
+ {
+  "id": "w37",
+  "text": "Onze",
+  "start": 14.642,
+  "end": 14.954
+ },
+ {
+  "id": "w38",
+  "text": "dias",
+  "start": 14.966,
+  "end": 15.197
+ },
+ {
+  "id": "w39",
+  "text": "e",
+  "start": 15.209,
+  "end": 15.324
+ },
+ {
+  "id": "w40",
+  "text": "meio",
+  "start": 15.336,
+  "end": 15.625
+ },
+ {
+  "id": "w41",
+  "text": "sem",
+  "start": 15.926,
+  "end": 16.1
+ },
+ {
+  "id": "w42",
+  "text": "comer",
+  "start": 16.112,
+  "end": 16.447
+ },
+ {
+  "id": "w43",
+  "text": "e",
+  "start": 16.459,
+  "end": 16.517
+ },
+ {
+  "id": "w44",
+  "text": "sem",
+  "start": 16.528,
+  "end": 16.702
+ },
+ {
+  "id": "w45",
+  "text": "dormir",
+  "start": 16.713,
+  "end": 17.107
+ },
+ {
+  "id": "w46",
+  "text": "Mas",
+  "start": 17.637,
+  "end": 17.834
+ },
+ {
+  "id": "w47",
+  "text": "um",
+  "start": 17.845,
+  "end": 18.03
+ },
+ {
+  "id": "w48",
+  "text": "bilhão",
+  "start": 18.042,
+  "end": 18.401
+ },
+ {
+  "id": "w49",
+  "text": "é",
+  "start": 18.412,
+  "end": 18.459
+ },
+ {
+  "id": "w50",
+  "text": "mil",
+  "start": 18.47,
+  "end": 18.702
+ },
+ {
+  "id": "w51",
+  "text": "vezes",
+  "start": 18.713,
+  "end": 19.037
+ },
+ {
+  "id": "w52",
+  "text": "isso",
+  "start": 19.049,
+  "end": 19.454
+ },
+ {
+  "id": "w53",
+  "text": "Em",
+  "start": 19.984,
+  "end": 20.123
+ },
+ {
+  "id": "w54",
+  "text": "um",
+  "start": 20.134,
+  "end": 20.285
+ },
+ {
+  "id": "w55",
+  "text": "ano",
+  "start": 20.296,
+  "end": 20.458
+ },
+ {
+  "id": "w56",
+  "text": "inteiro",
+  "start": 20.47,
+  "end": 20.91
+ },
+ {
+  "id": "w57",
+  "text": "contando",
+  "start": 21.188,
+  "end": 21.697
+ },
+ {
+  "id": "w58",
+  "text": "dia",
+  "start": 21.709,
+  "end": 21.894
+ },
+ {
+  "id": "w59",
+  "text": "e",
+  "start": 21.905,
+  "end": 21.94
+ },
+ {
+  "id": "w60",
+  "text": "noite",
+  "start": 21.952,
+  "end": 22.368
+ },
+ {
+  "id": "w61",
+  "text": "Você",
+  "start": 22.898,
+  "end": 23.176
+ },
+ {
+  "id": "w62",
+  "text": "chegaria",
+  "start": 23.188,
+  "end": 23.651
+ },
+ {
+  "id": "w63",
+  "text": "a",
+  "start": 23.662,
+  "end": 23.708
+ },
+ {
+  "id": "w64",
+  "text": "trinta",
+  "start": 23.72,
+  "end": 24.032
+ },
+ {
+  "id": "w65",
+  "text": "e",
+  "start": 24.044,
+  "end": 24.09
+ },
+ {
+  "id": "w66",
+  "text": "um",
+  "start": 24.102,
+  "end": 24.241
+ },
+ {
+  "id": "w67",
+  "text": "milhões",
+  "start": 24.252,
+  "end": 24.889
+ },
+ {
+  "id": "w68",
+  "text": "E",
+  "start": 25.419,
+  "end": 25.535
+ },
+ {
+  "id": "w69",
+  "text": "ainda",
+  "start": 25.546,
+  "end": 25.847
+ },
+ {
+  "id": "w70",
+  "text": "faltaria",
+  "start": 25.859,
+  "end": 26.345
+ },
+ {
+  "id": "w71",
+  "text": "quase",
+  "start": 26.356,
+  "end": 26.727
+ },
+ {
+  "id": "w72",
+  "text": "tudo",
+  "start": 26.738,
+  "end": 27.028
+ },
+ {
+  "id": "w73",
+  "text": "Um",
+  "start": 27.558,
+  "end": 27.743
+ },
+ {
+  "id": "w74",
+  "text": "ano",
+  "start": 27.755,
+  "end": 27.974
+ },
+ {
+  "id": "w75",
+  "text": "dez",
+  "start": 28.171,
+  "end": 28.391
+ },
+ {
+  "id": "w76",
+  "text": "anos",
+  "start": 28.403,
+  "end": 28.877
+ },
+ {
+  "id": "w77",
+  "text": "vinte",
+  "start": 29.051,
+  "end": 29.398
+ },
+ {
+  "id": "w78",
+  "text": "anos",
+  "start": 29.41,
+  "end": 29.78
+ },
+ {
+  "id": "w79",
+  "text": "Trinta",
+  "start": 30.31,
+  "end": 30.565
+ },
+ {
+  "id": "w80",
+  "text": "e",
+  "start": 30.576,
+  "end": 30.611
+ },
+ {
+  "id": "w81",
+  "text": "um",
+  "start": 30.623,
+  "end": 30.796
+ },
+ {
+  "id": "w82",
+  "text": "anos",
+  "start": 30.808,
+  "end": 31.028
+ },
+ {
+  "id": "w83",
+  "text": "e",
+  "start": 31.039,
+  "end": 31.178
+ },
+ {
+  "id": "w84",
+  "text": "oito",
+  "start": 31.19,
+  "end": 31.421
+ },
+ {
+  "id": "w85",
+  "text": "meses",
+  "start": 31.433,
+  "end": 31.93
+ },
+ {
+  "id": "w86",
+  "text": "Um",
+  "start": 32.46,
+  "end": 32.565
+ },
+ {
+  "id": "w87",
+  "text": "bebê",
+  "start": 32.576,
+  "end": 32.9
+ },
+ {
+  "id": "w88",
+  "text": "começaria",
+  "start": 32.912,
+  "end": 33.444
+ },
+ {
+  "id": "w89",
+  "text": "a",
+  "start": 33.456,
+  "end": 33.49
+ },
+ {
+  "id": "w90",
+  "text": "contar",
+  "start": 33.502,
+  "end": 33.93
+ },
+ {
+  "id": "w91",
+  "text": "e",
+  "start": 33.942,
+  "end": 33.988
+ },
+ {
+  "id": "w92",
+  "text": "acabaria",
+  "start": 34.0,
+  "end": 34.44
+ },
+ {
+  "id": "w93",
+  "text": "adulto",
+  "start": 34.451,
+  "end": 34.845
+ },
+ {
+  "id": "w94",
+  "text": "Se",
+  "start": 35.375,
+  "end": 35.583
+ },
+ {
+  "id": "w95",
+  "text": "parasse",
+  "start": 35.595,
+  "end": 36.023
+ },
+ {
+  "id": "w96",
+  "text": "só",
+  "start": 36.034,
+  "end": 36.185
+ },
+ {
+  "id": "w97",
+  "text": "para",
+  "start": 36.196,
+  "end": 36.358
+ },
+ {
+  "id": "w98",
+  "text": "dormir",
+  "start": 36.37,
+  "end": 36.764
+ },
+ {
+  "id": "w99",
+  "text": "seriam",
+  "start": 37.03,
+  "end": 37.354
+ },
+ {
+  "id": "w100",
+  "text": "quase",
+  "start": 37.365,
+  "end": 37.724
+ },
+ {
+  "id": "w101",
+  "text": "quarenta",
+  "start": 37.736,
+  "end": 38.095
+ },
+ {
+  "id": "w102",
+  "text": "e",
+  "start": 38.106,
+  "end": 38.129
+ },
+ {
+  "id": "w103",
+  "text": "oito",
+  "start": 38.141,
+  "end": 38.407
+ },
+ {
+  "id": "w104",
+  "text": "anos",
+  "start": 38.419,
+  "end": 38.812
+ },
+ {
+  "id": "w105",
+  "text": "Um",
+  "start": 39.342,
+  "end": 39.469
+ },
+ {
+  "id": "w106",
+  "text": "bilhão",
+  "start": 39.481,
+  "end": 39.794
+ },
+ {
+  "id": "w107",
+  "text": "de",
+  "start": 39.805,
+  "end": 39.886
+ },
+ {
+  "id": "w108",
+  "text": "segundos",
+  "start": 39.898,
+  "end": 40.245
+ },
+ {
+  "id": "w109",
+  "text": "atrás",
+  "start": 40.257,
+  "end": 40.627
+ },
+ {
+  "id": "w110",
+  "text": "era",
+  "start": 40.638,
+  "end": 40.858
+ },
+ {
+  "id": "w111",
+  "text": "março",
+  "start": 40.87,
+  "end": 41.217
+ },
+ {
+  "id": "w112",
+  "text": "de",
+  "start": 41.229,
+  "end": 41.333
+ },
+ {
+  "id": "w113",
+  "text": "mil",
+  "start": 41.344,
+  "end": 41.483
+ },
+ {
+  "id": "w114",
+  "text": "novecentos",
+  "start": 41.495,
+  "end": 42.039
+ },
+ {
+  "id": "w115",
+  "text": "e",
+  "start": 42.05,
+  "end": 42.131
+ },
+ {
+  "id": "w116",
+  "text": "noventa",
+  "start": 42.143,
+  "end": 42.479
+ },
+ {
+  "id": "w117",
+  "text": "e",
+  "start": 42.49,
+  "end": 42.525
+ },
+ {
+  "id": "w118",
+  "text": "cinco",
+  "start": 42.537,
+  "end": 42.919
+ },
+ {
+  "id": "w119",
+  "text": "E",
+  "start": 43.449,
+  "end": 43.553
+ },
+ {
+  "id": "w120",
+  "text": "se",
+  "start": 43.564,
+  "end": 43.715
+ },
+ {
+  "id": "w121",
+  "text": "fosse",
+  "start": 43.726,
+  "end": 44.108
+ },
+ {
+  "id": "w122",
+  "text": "até",
+  "start": 44.12,
+  "end": 44.351
+ },
+ {
+  "id": "w123",
+  "text": "um",
+  "start": 44.363,
+  "end": 44.479
+ },
+ {
+  "id": "w124",
+  "text": "trilhão",
+  "start": 44.49,
+  "end": 44.918
+ },
+ {
+  "id": "w125",
+  "text": "Mais",
+  "start": 45.448,
+  "end": 45.761
+ },
+ {
+  "id": "w126",
+  "text": "de",
+  "start": 45.773,
+  "end": 45.9
+ },
+ {
+  "id": "w127",
+  "text": "trinta",
+  "start": 45.911,
+  "end": 46.154
+ },
+ {
+  "id": "w128",
+  "text": "e",
+  "start": 46.166,
+  "end": 46.212
+ },
+ {
+  "id": "w129",
+  "text": "um",
+  "start": 46.224,
+  "end": 46.374
+ },
+ {
+  "id": "w130",
+  "text": "mil",
+  "start": 46.386,
+  "end": 46.629
+ },
+ {
+  "id": "w131",
+  "text": "anos",
+  "start": 46.641,
+  "end": 46.999
+ }
+]

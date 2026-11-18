@@ -23,7 +23,8 @@
   "script": "gerar_espaco1.py",
   "usada_em": [
    "carro-ate-a-lua",
-   "terra-bola-futebol-lua"
+   "terra-bola-futebol-lua",
+   "contar-ate-um-bilhao"
   ]
  }
 ]
