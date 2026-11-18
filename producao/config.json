@@ -27,8 +27,7 @@
     "data_ep_base": "2026-11-09"
   },
   "tamanho": {
-    "_leia": "Formato Tamanho de Tudo em teste: posta no Akylla Studio, nos mesmos horários (o .bat não repete horário do Akylla).",
-    "limite_teste": 5,
+    "_leia": "Tamanho de Tudo em produção (sem limite desde 18/11/2026): posta no Akylla Studio, nos mesmos horários (o .bat não repete horário do Akylla).",
     "pasta_videos": "videos-prontos/tamanho"
   }
 }

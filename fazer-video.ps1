@@ -8,7 +8,7 @@
     .\canais\fazer-video.ps1 lumi -Ep 12             um episódio escolhido
     .\canais\fazer-video.ps1 lumi -SoDecidir         só mostra o que seria feito, sem gastar limite
     .\canais\fazer-video.ps1 lumi -SoVerificar       só confere se os programas estão instalados
-    .\canais\fazer-video.ps1 tamanho                1 vídeo do Tamanho de Tudo (teste no Akylla; limite em config.json)
+    .\canais\fazer-video.ps1 tamanho                1 vídeo do Tamanho de Tudo (posta no Akylla)
 
   Tudo o que define o trabalho fica no git (canais\producao): config.json, regras-comuns.md, pedido-*.md e os
   modelos do .txt de postagem. Antes de cada vídeo ele faz git pull nos dois repositórios.
@@ -72,7 +72,7 @@ function Verificar {
 
 # ---------- 2. Escolha do próximo vídeo ----------
 # Próximo horário livre do Akylla: depois do último já marcado (nos .txt e nas filas) e no futuro.
-# O Tamanho de Tudo posta no Akylla durante o teste, então os dois dividem os mesmos horários.
+# O Tamanho de Tudo posta no Akylla, então os dois dividem os mesmos horários.
 function ProximoSlotAkylla($cfg) {
   $ultimo = (Get-Date).AddHours(1)
   foreach ($f in Get-ChildItem videos-prontos\akylla, videos-prontos\tamanho -Filter *.txt -ErrorAction SilentlyContinue) {
@@ -196,25 +196,17 @@ Não faça commit: o .bat envia ao git.
 function DecidirTamanho($cfg) {
   $json = Get-Content canais\tamanho\temas\temas.json -Raw -Encoding UTF8 | ConvertFrom-Json
   $lista = @($json | ForEach-Object { $_ })   # o PowerShell 5.1 entrega o JSON inteiro como um objeto só
-  $feitos = @($lista | Where-Object { $_.status -in 'pronto', 'agendado', 'publicado' })   # pelo git, não pelo MP4
   $continuar = ''
   if ($Slug) { $tema = $lista | Where-Object { $_.slug -eq $Slug } | Select-Object -First 1; if (-not $tema) { throw "Tema não encontrado na fila do Tamanho de Tudo: $Slug" } }
   else {
     $tema = $lista | Where-Object { $_.status -eq 'produzindo' } | Select-Object -First 1
-    if (-not $tema) {
-      $limite = [int]$cfg.tamanho.limite_teste
-      if ($limite -gt 0 -and $feitos.Count -ge $limite) {
-        throw "Fase de teste: os $limite vídeos do Tamanho de Tudo já foram feitos. Poste, meça (canais\tamanho\README.md) e, para fazer mais, aumente 'limite_teste' em canais\producao\config.json."
-      }
-      $tema = $lista | Where-Object { $_.status -eq 'pendente' } | Sort-Object n | Select-Object -First 1
-    }
+    if (-not $tema) { $tema = $lista | Where-Object { $_.status -eq 'pendente' } | Sort-Object n | Select-Object -First 1 }
   }
   if (-not $tema) { throw 'A fila do Tamanho de Tudo acabou: acrescente temas com node scripts/fila.mjs --tamanho adicionar.' }
   $s = $tema.slug
   if (Test-Path "canais\tamanho\videos\$s") { $continuar = "ATENÇÃO: canais/tamanho/videos/$s já existe (produção interrompida): continue de onde parou, sem refazer o que já está bom." }
-  $nTeste = if ($tema.teste) { "$($feitos.Count + 1)" } else { 'fora do teste' }
   $slot = ProximoSlotAkylla $cfg
-  $pedido = (Ler 'canais\producao\pedido-tamanho.md').Replace('{{SLUG}}', $s).Replace('{{TITULO}}', $tema.titulo).Replace('{{TIPO}}', $tema.tipo).Replace('{{ANGULO}}', $tema.angulo).Replace('{{CONTINUAR}}', $continuar).Replace('{{QUANDO}}', (Quando $slot)).Replace('{{TESTE}}', $nTeste).Replace('{{ACE_MODELOS}}', $aceModelos).Replace('{{ACE}}', $ace)
+  $pedido = (Ler 'canais\producao\pedido-tamanho.md').Replace('{{SLUG}}', $s).Replace('{{TITULO}}', $tema.titulo).Replace('{{TIPO}}', $tema.tipo).Replace('{{ANGULO}}', $tema.angulo).Replace('{{CONTINUAR}}', $continuar).Replace('{{QUANDO}}', (Quando $slot)).Replace('{{ACE_MODELOS}}', $aceModelos).Replace('{{ACE}}', $ace)
   return @{ nome = "Tamanho de Tudo: $s - $($tema.titulo) ($($tema.tipo)), para $(Quando $slot) no Akylla" + $(if ($continuar) { ' (retomando)' } else { '' }); pedido = $pedido
     pronto = { (Test-Path "$pastaVideos\$s.mp4") -and [bool]((cmd /c "node canais\scripts\conferir-txt.mjs `"$pastaVideos\$s.txt`" 2>&1") -match '^ok') }.GetNewClosure()
     descartado = { ((Get-Content canais\tamanho\temas\temas.json -Raw -Encoding UTF8 | ConvertFrom-Json) | Where-Object { $_.slug -eq $s }).status -eq 'descartado' }.GetNewClosure()

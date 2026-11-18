@@ -1,4 +1,4 @@
-Formato "Tamanho de Tudo" (comparação de escala), em teste no canal Akylla Studio.
+Formato "Tamanho de Tudo" (comparação de escala), em produção no canal Akylla Studio.
 Antes de tudo rode, a partir de canais/: node scripts/politicas.mjs --tamanho
 e siga as políticas, menos a parte de publicar: quem posta é o usuário. Leia também canais/tamanho/PROCESSO.md.
 Visual 3D: use a skill canal-por-dentro só como referência técnica (base 3D do Akylla), não o processo dela.
@@ -23,7 +23,7 @@ ARQUIVO DE POSTAGEM (obrigatório, é o que o usuário usa para postar):
 Crie videos-prontos/tamanho/{{SLUG}}.txt (UTF-8) copiando EXATAMENTE a estrutura de canais/producao/modelo-postagem-tamanho.txt
 e preenchendo TODOS os campos entre < > com dados reais (duração e tamanho medidos com ffprobe, LUFS medido,
 números e fontes de fontes.md, narração completa de canais/tamanho/videos/{{SLUG}}/narracao.txt,
-créditos de sons de canais/sons/biblioteca/creditos.json). Vídeo de teste nº {{TESTE}}.
+créditos de sons de canais/sons/biblioteca/creditos.json).
 Data e hora de postagem: {{QUANDO}} (use em todos os campos de data/hora). Não deixe nenhum < > no arquivo final.
 
 Registre no painel (node programas/painel/registrar.mjs {{SLUG}} "TÍTULO" revisao "notas" tamanho/{{SLUG}}.mp4 tamanho/{{SLUG}}.txt)

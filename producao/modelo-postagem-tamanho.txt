@@ -1,5 +1,5 @@
 ################################################################################
-  TAMANHO DE TUDO (teste no AKYLLA STUDIO)  |  <TÍTULO CURTO DO TEMA>
+  TAMANHO DE TUDO (no AKYLLA STUDIO)  |  <TÍTULO CURTO DO TEMA>
   Postar em: <dia da semana> <dd/mm/aaaa> às <HH>h (Brasília), mesmo horário no YouTube e no TikTok
   Canal: Akylla Studio (YouTube e TikTok @akylla.studio). Facebook: não posta mais (16/11/2026)
 ################################################################################
@@ -10,10 +10,10 @@ Duração ......: <m>min<ss>  |  Formato: 9:16, 1080x1920, 30 fps  |  Tamanho: <
 Volume .......: <-14,0> LUFS (medido)
 Capa sugerida : 1º quadro do vídeo (a pergunta já aparece em t=0)
 
-== 2. TEMA E TESTE =============================================================
+== 2. TEMA ======================================================================
 Tema .........: <título do tema na fila>
 Tipo .........: <tamanho | pilha | distância | velocidade | dinheiro | tempo | volume/peso | mergulho | e se>
-Nº na fila ...: <n>  |  Vídeo de teste nº <1, 2 ou 3, ou "fora do teste">
+Nº na fila ...: <n>
 Gancho (1º s) : <a pergunta exagerada>
 Degraus ......: <as 3 ou 4 comparações, na ordem>
 Revelação ....: <o número ou a imagem final>
@@ -58,7 +58,7 @@ CONFIGURAÇÃO:
 - Quando publicar: Programar <dd/mm/aaaa> às <HH>:00 (Horário local GMT-3)
 - Capa: o quadro da pergunta (início do vídeo)
 
-== 6. CHECKLIST E MEDIÇÃO DO TESTE =============================================
+== 6. CHECKLIST E MEDIÇÃO ======================================================
 [ ] YouTube programado e hora conferida      Link: ______________________
 [ ] TikTok programado (perfil @akylla.studio)
 [ ] Depois de postar: avisar o Claude para marcar "agendado" na fila (--tamanho)

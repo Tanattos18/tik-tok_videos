@@ -4,13 +4,12 @@ Lido **antes de criar qualquer vídeo** (`node scripts/politicas.mjs --tamanho`,
 correção nova do usuário entra aqui (`node scripts/politicas.mjs --tamanho adicionar SEÇÃO "regra"`).
 Se uma regra nova contradiz uma antiga, a nova vale. Passo a passo técnico: `PROCESSO.md`. Visão e teste: `README.md`.
 
-## 1. Fase atual: teste dentro do Akylla Studio
-- Criado em 14/11/2026. Os vídeos são postados **no canal Akylla Studio** como a fatia de 10% "tema de teste" do nicho.
-  Se o teste for bem, o formato ganha canal próprio (ver `README.md`, seções 3 e 4).
-- O teste tem **3 vídeos** (`limite_teste` em `canais/producao/config.json`). O `.bat` não faz o 4º até o usuário
-  aumentar esse número. Ordem dos 3: os temas 0, 1 e 2 da fila (peso, distância, dinheiro).
+## 1. Fase atual: produção dentro do Akylla Studio
+- Criado em 14/11/2026 como teste; **desde 18/11/2026 é produção, sem limite de vídeos**. Os vídeos são postados
+  **no canal Akylla Studio**, nos horários livres dele. Canal próprio continua sendo ideia para depois (`README.md`, seção 4).
+- A produção não para: quando sobram 5 temas pendentes ou menos, o `.bat` pede ao Claude mais 25 temas novos e envia ao git.
 - Se uma regra daqui contradisser `canais/akylla/POLITICAS.md` em algo do canal Akylla (postagem, identidade),
-  vale a do Akylla enquanto o teste durar; avise a diferença no resumo.
+  vale a do Akylla enquanto o formato postar lá; avise a diferença no resumo.
 
 ## 2. O formato
 - Pega algo impossível de imaginar (gigante, minúsculo, rápido, caro, longo demais) e torna visível por comparação
@@ -99,7 +98,7 @@ Se uma regra nova contradiz uma antiga, a nova vale. Passo a passo técnico: `PR
 
 ## 9. Postagem (o usuário posta)
 - Desde 13/11/2026 o usuário posta sozinho: a produção só cria o MP4 e o `.txt` completo. Não publicar nem agendar.
-- Durante o teste: postar no **Akylla Studio** (YouTube e TikTok; o Facebook saiu em 16/11/2026), nos horários livres do Akylla.
+- Postar no **Akylla Studio** (YouTube e TikTok; o Facebook saiu em 16/11/2026), nos horários livres do Akylla.
 - Título: a pergunta exagerada, até ~60 caracteres, sem clickbait mentiroso. Descrição: a pergunta + uma frase de
   curiosidade + linha "Fontes:" no fim. Hashtags: as do Akylla + `#escala #comparacao #curiosidades`.
 - Comentário fixado: uma pergunta que puxe o próximo tema ("qual coisa gigante você quer ver comparada?").
@@ -114,3 +113,4 @@ Se uma regra nova contradiz uma antiga, a nova vale. Passo a passo técnico: `PR
   visualizações, vira canal próprio.
 - 14/11/2026: música de fundo sutil obrigatória (seção 6), legendas animadas em nível profissional (seção 7) e arte
   refinada e polida (seção 5), pedidos do usuário.
+- 18/11/2026: não é mais teste, é produção (sem `limite_teste`); com 5 temas ou menos na fila, entram mais 25 sozinhos.
