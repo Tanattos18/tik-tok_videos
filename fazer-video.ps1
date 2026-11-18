@@ -47,6 +47,13 @@ function Tem($c) { [bool](Get-Command $c -ErrorAction SilentlyContinue) }
 function Verificar {
   $falta = @()
   foreach ($c in 'git', 'node', 'npx', 'ffmpeg', 'ffprobe', 'claude') { if (-not (Tem $c)) { $falta += "programa '$c' (rode .\instalar.ps1)" } }
+  # Login do Claude Code (18/11/2026: num notebook sem login a produção parava com "Not logged in"). Só o plano (claude.ai):
+  # login por chave de API seria cobrado à parte (regra do custo zero).
+  if (Tem 'claude') {
+    $auth = (cmd /c "claude auth status 2>&1") -join ' '
+    if ($auth -notmatch '"loggedIn":\s*true') { $falta += 'login do Claude Code: abra o PowerShell, rode  claude  , digite /login e escolha "Claude account with subscription"' }
+    elseif ($auth -notmatch '"authMethod":\s*"claude.ai"') { $falta += 'o Claude Code está logado por chave de API (cobrada à parte): rode  claude  , /logout e depois /login com "Claude account with subscription"' }
+  }
   foreach ($v in 'programas\voz\.venv', 'programas\legendas\.venv') { if (-not (Test-Path "$v\Scripts\python.exe")) { $falta += "Python de $v (rode .\instalar.ps1)" } }
   # Tamanho de Tudo usa os mesmos pacotes do Akylla (atalho/junção: um React só, e as peças 3D vêm de akylla\base)
   if ($Canal -eq 'tamanho' -and (Test-Path 'canais\akylla\node_modules') -and -not (Test-Path 'canais\tamanho\node_modules')) { cmd /c mklink /J "canais\tamanho\node_modules" "canais\akylla\node_modules" | Out-Null }
