@@ -1,0 +1,698 @@
+[
+ {
+  "id": "w0",
+  "text": "Quantos",
+  "start": 0.2,
+  "end": 0.594
+ },
+ {
+  "id": "w1",
+  "text": "carros",
+  "start": 0.605,
+  "end": 0.987
+ },
+ {
+  "id": "w2",
+  "text": "cabem",
+  "start": 0.999,
+  "end": 1.311
+ },
+ {
+  "id": "w3",
+  "text": "no",
+  "start": 1.323,
+  "end": 1.381
+ },
+ {
+  "id": "w4",
+  "text": "maior",
+  "start": 1.392,
+  "end": 1.693
+ },
+ {
+  "id": "w5",
+  "text": "navio",
+  "start": 1.705,
+  "end": 2.006
+ },
+ {
+  "id": "w6",
+  "text": "de",
+  "start": 2.017,
+  "end": 2.133
+ },
+ {
+  "id": "w7",
+  "text": "carros",
+  "start": 2.144,
+  "end": 2.492
+ },
+ {
+  "id": "w8",
+  "text": "do",
+  "start": 2.503,
+  "end": 2.607
+ },
+ {
+  "id": "w9",
+  "text": "mundo",
+  "start": 2.619,
+  "end": 2.931
+ },
+ {
+  "id": "w10",
+  "text": "Isso",
+  "start": 3.462,
+  "end": 3.751
+ },
+ {
+  "id": "w11",
+  "text": "mesmo",
+  "start": 3.762,
+  "end": 4.133
+ },
+ {
+  "id": "w12",
+  "text": "carros",
+  "start": 4.364,
+  "end": 4.862
+ },
+ {
+  "id": "w13",
+  "text": "não",
+  "start": 5.036,
+  "end": 5.279
+ },
+ {
+  "id": "w14",
+  "text": "contêineres",
+  "start": 5.29,
+  "end": 5.962
+ },
+ {
+  "id": "w15",
+  "text": "Ele",
+  "start": 6.491,
+  "end": 6.677
+ },
+ {
+  "id": "w16",
+  "text": "tem",
+  "start": 6.688,
+  "end": 6.839
+ },
+ {
+  "id": "w17",
+  "text": "quase",
+  "start": 6.85,
+  "end": 7.197
+ },
+ {
+  "id": "w18",
+  "text": "duzentos",
+  "start": 7.209,
+  "end": 7.684
+ },
+ {
+  "id": "w19",
+  "text": "metros",
+  "start": 7.695,
+  "end": 8.031
+ },
+ {
+  "id": "w20",
+  "text": "e",
+  "start": 8.042,
+  "end": 8.135
+ },
+ {
+  "id": "w21",
+  "text": "catorze",
+  "start": 8.147,
+  "end": 8.61
+ },
+ {
+  "id": "w22",
+  "text": "andares",
+  "start": 8.621,
+  "end": 9.154
+ },
+ {
+  "id": "w23",
+  "text": "Cada",
+  "start": 9.684,
+  "end": 9.938
+ },
+ {
+  "id": "w24",
+  "text": "andar",
+  "start": 9.95,
+  "end": 10.274
+ },
+ {
+  "id": "w25",
+  "text": "é",
+  "start": 10.285,
+  "end": 10.332
+ },
+ {
+  "id": "w26",
+  "text": "um",
+  "start": 10.343,
+  "end": 10.459
+ },
+ {
+  "id": "w27",
+  "text": "estacionamento",
+  "start": 10.471,
+  "end": 11.119
+ },
+ {
+  "id": "w28",
+  "text": "fechado",
+  "start": 11.13,
+  "end": 11.651
+ },
+ {
+  "id": "w29",
+  "text": "Um",
+  "start": 12.181,
+  "end": 12.343
+ },
+ {
+  "id": "w30",
+  "text": "carro",
+  "start": 12.355,
+  "end": 12.679
+ },
+ {
+  "id": "w31",
+  "text": "popular",
+  "start": 12.69,
+  "end": 13.177
+ },
+ {
+  "id": "w32",
+  "text": "tem",
+  "start": 13.188,
+  "end": 13.362
+ },
+ {
+  "id": "w33",
+  "text": "uns",
+  "start": 13.373,
+  "end": 13.512
+ },
+ {
+  "id": "w34",
+  "text": "quatro",
+  "start": 13.524,
+  "end": 13.871
+ },
+ {
+  "id": "w35",
+  "text": "metros",
+  "start": 13.883,
+  "end": 14.369
+ },
+ {
+  "id": "w36",
+  "text": "Entra",
+  "start": 14.899,
+  "end": 15.2
+ },
+ {
+  "id": "w37",
+  "text": "um",
+  "start": 15.211,
+  "end": 15.292
+ },
+ {
+  "id": "w38",
+  "text": "carro",
+  "start": 15.304,
+  "end": 15.674
+ },
+ {
+  "id": "w39",
+  "text": "entra",
+  "start": 15.882,
+  "end": 16.206
+ },
+ {
+  "id": "w40",
+  "text": "outro",
+  "start": 16.218,
+  "end": 16.577
+ },
+ {
+  "id": "w41",
+  "text": "e",
+  "start": 16.866,
+  "end": 16.982
+ },
+ {
+  "id": "w42",
+  "text": "outro",
+  "start": 16.994,
+  "end": 17.306
+ },
+ {
+  "id": "w43",
+  "text": "Uns",
+  "start": 17.836,
+  "end": 18.044
+ },
+ {
+  "id": "w44",
+  "text": "seiscentos",
+  "start": 18.056,
+  "end": 18.6
+ },
+ {
+  "id": "w45",
+  "text": "e",
+  "start": 18.612,
+  "end": 18.704
+ },
+ {
+  "id": "w46",
+  "text": "cinquenta",
+  "start": 18.716,
+  "end": 19.167
+ },
+ {
+  "id": "w47",
+  "text": "por",
+  "start": 19.179,
+  "end": 19.306
+ },
+ {
+  "id": "w48",
+  "text": "andar",
+  "start": 19.318,
+  "end": 19.63
+ },
+ {
+  "id": "w49",
+  "text": "E",
+  "start": 20.16,
+  "end": 20.276
+ },
+ {
+  "id": "w50",
+  "text": "o",
+  "start": 20.287,
+  "end": 20.322
+ },
+ {
+  "id": "w51",
+  "text": "navio",
+  "start": 20.334,
+  "end": 20.692
+ },
+ {
+  "id": "w52",
+  "text": "ainda",
+  "start": 20.704,
+  "end": 20.947
+ },
+ {
+  "id": "w53",
+  "text": "está",
+  "start": 20.959,
+  "end": 21.144
+ },
+ {
+  "id": "w54",
+  "text": "só",
+  "start": 21.155,
+  "end": 21.364
+ },
+ {
+  "id": "w55",
+  "text": "começando",
+  "start": 21.375,
+  "end": 21.954
+ },
+ {
+  "id": "w56",
+  "text": "Mil",
+  "start": 22.484,
+  "end": 22.785
+ },
+ {
+  "id": "w57",
+  "text": "carros",
+  "start": 22.797,
+  "end": 23.248
+ },
+ {
+  "id": "w58",
+  "text": "três",
+  "start": 23.491,
+  "end": 23.815
+ },
+ {
+  "id": "w59",
+  "text": "mil",
+  "start": 23.827,
+  "end": 24.081
+ },
+ {
+  "id": "w60",
+  "text": "cinco",
+  "start": 24.301,
+  "end": 24.672
+ },
+ {
+  "id": "w61",
+  "text": "mil",
+  "start": 24.683,
+  "end": 24.949
+ },
+ {
+  "id": "w62",
+  "text": "Sete",
+  "start": 25.479,
+  "end": 25.954
+ },
+ {
+  "id": "w63",
+  "text": "mil",
+  "start": 25.965,
+  "end": 26.232
+ },
+ {
+  "id": "w64",
+  "text": "oito",
+  "start": 26.428,
+  "end": 26.718
+ },
+ {
+  "id": "w65",
+  "text": "mil",
+  "start": 26.729,
+  "end": 26.996
+ },
+ {
+  "id": "w66",
+  "text": "Nove",
+  "start": 27.526,
+  "end": 27.907
+ },
+ {
+  "id": "w67",
+  "text": "mil",
+  "start": 27.919,
+  "end": 28.127
+ },
+ {
+  "id": "w68",
+  "text": "e",
+  "start": 28.139,
+  "end": 28.197
+ },
+ {
+  "id": "w69",
+  "text": "cem",
+  "start": 28.208,
+  "end": 28.451
+ },
+ {
+  "id": "w70",
+  "text": "carros",
+  "start": 28.463,
+  "end": 28.949
+ },
+ {
+  "id": "w71",
+  "text": "É",
+  "start": 29.479,
+  "end": 29.606
+ },
+ {
+  "id": "w72",
+  "text": "isso",
+  "start": 29.618,
+  "end": 29.931
+ },
+ {
+  "id": "w73",
+  "text": "que",
+  "start": 29.942,
+  "end": 30.069
+ },
+ {
+  "id": "w74",
+  "text": "cabe",
+  "start": 30.081,
+  "end": 30.417
+ },
+ {
+  "id": "w75",
+  "text": "de",
+  "start": 30.625,
+  "end": 30.718
+ },
+ {
+  "id": "w76",
+  "text": "uma",
+  "start": 30.729,
+  "end": 30.903
+ },
+ {
+  "id": "w77",
+  "text": "vez",
+  "start": 30.914,
+  "end": 31.181
+ },
+ {
+  "id": "w78",
+  "text": "só",
+  "start": 31.192,
+  "end": 31.447
+ },
+ {
+  "id": "w79",
+  "text": "Mais",
+  "start": 31.977,
+  "end": 32.301
+ },
+ {
+  "id": "w80",
+  "text": "de",
+  "start": 32.312,
+  "end": 32.393
+ },
+ {
+  "id": "w81",
+  "text": "um",
+  "start": 32.405,
+  "end": 32.509
+ },
+ {
+  "id": "w82",
+  "text": "dia",
+  "start": 32.521,
+  "end": 32.671
+ },
+ {
+  "id": "w83",
+  "text": "inteiro",
+  "start": 32.683,
+  "end": 33.053
+ },
+ {
+  "id": "w84",
+  "text": "de",
+  "start": 33.065,
+  "end": 33.192
+ },
+ {
+  "id": "w85",
+  "text": "carros",
+  "start": 33.204,
+  "end": 33.562
+ },
+ {
+  "id": "w86",
+  "text": "novos",
+  "start": 33.574,
+  "end": 33.933
+ },
+ {
+  "id": "w87",
+  "text": "do",
+  "start": 33.944,
+  "end": 34.037
+ },
+ {
+  "id": "w88",
+  "text": "Brasil",
+  "start": 34.049,
+  "end": 34.477
+ },
+ {
+  "id": "w89",
+  "text": "Agora",
+  "start": 35.007,
+  "end": 35.423
+ },
+ {
+  "id": "w90",
+  "text": "ponha",
+  "start": 35.435,
+  "end": 35.759
+ },
+ {
+  "id": "w91",
+  "text": "todos",
+  "start": 35.771,
+  "end": 36.06
+ },
+ {
+  "id": "w92",
+  "text": "em",
+  "start": 36.072,
+  "end": 36.211
+ },
+ {
+  "id": "w93",
+  "text": "fila",
+  "start": 36.222,
+  "end": 36.581
+ },
+ {
+  "id": "w94",
+  "text": "para-choque",
+  "start": 36.824,
+  "end": 37.391
+ },
+ {
+  "id": "w95",
+  "text": "com",
+  "start": 37.403,
+  "end": 37.542
+ },
+ {
+  "id": "w96",
+  "text": "para-choque",
+  "start": 37.553,
+  "end": 38.166
+ },
+ {
+  "id": "w97",
+  "text": "Dá",
+  "start": 38.697,
+  "end": 38.893
+ },
+ {
+  "id": "w98",
+  "text": "uns",
+  "start": 38.905,
+  "end": 39.09
+ },
+ {
+  "id": "w99",
+  "text": "quarenta",
+  "start": 39.102,
+  "end": 39.553
+ },
+ {
+  "id": "w100",
+  "text": "quilômetros",
+  "start": 39.565,
+  "end": 40.236
+ },
+ {
+  "id": "w101",
+  "text": "Três",
+  "start": 40.766,
+  "end": 41.09
+ },
+ {
+  "id": "w102",
+  "text": "pontes",
+  "start": 41.102,
+  "end": 41.472
+ },
+ {
+  "id": "w103",
+  "text": "Rio-Niterói",
+  "start": 41.483,
+  "end": 42.143
+ },
+ {
+  "id": "w104",
+  "text": "uma",
+  "start": 42.375,
+  "end": 42.514
+ },
+ {
+  "id": "w105",
+  "text": "atrás",
+  "start": 42.525,
+  "end": 42.838
+ },
+ {
+  "id": "w106",
+  "text": "da",
+  "start": 42.849,
+  "end": 42.988
+ },
+ {
+  "id": "w107",
+  "text": "outra",
+  "start": 43.0,
+  "end": 43.324
+ },
+ {
+  "id": "w108",
+  "text": "E",
+  "start": 43.854,
+  "end": 43.958
+ },
+ {
+  "id": "w109",
+  "text": "se",
+  "start": 43.969,
+  "end": 44.12
+ },
+ {
+  "id": "w110",
+  "text": "fosse",
+  "start": 44.132,
+  "end": 44.456
+ },
+ {
+  "id": "w111",
+  "text": "um",
+  "start": 44.467,
+  "end": 44.618
+ },
+ {
+  "id": "w112",
+  "text": "ano",
+  "start": 44.629,
+  "end": 44.791
+ },
+ {
+  "id": "w113",
+  "text": "inteiro",
+  "start": 44.803,
+  "end": 45.173
+ },
+ {
+  "id": "w114",
+  "text": "de",
+  "start": 45.185,
+  "end": 45.289
+ },
+ {
+  "id": "w115",
+  "text": "vendas",
+  "start": 45.3,
+  "end": 45.81
+ }
+]
