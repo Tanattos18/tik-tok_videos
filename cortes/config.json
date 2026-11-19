@@ -1,0 +1,19 @@
+{
+ "_leia": "Configuração dos cortes automáticos (Fazer cortes.bat). Mude aqui e faça commit: o .bat lê do git antes de cada live. As regras de conteúdo ficam em POLITICAS.md.",
+ "modelo": "sonnet",
+ "nota_minima": 62,
+ "_nota_minima": "Momento abaixo disso não vira corte. Não há limite de quantidade: entram todos os que passam.",
+ "trechos_por_hora": 6,
+ "trechos_min": 12,
+ "trechos_max": 80,
+ "_trechos": "Quantos trechos quentes o Claude lê por live (6 por hora de live, entre 12 e 80).",
+ "min_inscritos": 100000,
+ "duracao_minima_min": 30,
+ "termos_gta6": ["GTA 6 ao vivo", "GTA 6 live", "GTA VI gameplay português", "GTA 6 jogando"],
+ "termos_outros": ["live ao vivo jogando", "gameplay ao vivo pt-br", "live games brasil"],
+ "resultados_por_termo": 40,
+ "checar_no_maximo": 25,
+ "bloqueados": [],
+ "_bloqueados": "Nome ou ID do canal que pediu para não cortar ou que deu reivindicação: nunca mais é cortado.",
+ "pasta_videos": "videos-prontos/cortes"
+}
