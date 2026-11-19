@@ -1,0 +1,5287 @@
+{
+"duracao": 414.3433560090702,
+"cenas": [
+{
+"id": "musica_abertura",
+"de": 0.0,
+"ate": 40.0,
+"musica": "abertura",
+"abre": 3.795,
+"periodo": 0.518,
+"fase": 0.0,
+"palavras": [
+{
+"text": "Ei",
+"start": 3.795,
+"end": 4.609,
+"nota": 60,
+"novaLinha": true
+},
+{
+"text": "turminha",
+"start": 4.7,
+"end": 5.66,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "Vem",
+"start": 5.68,
+"end": 7.02,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "cantar",
+"start": 7.02,
+"end": 8.12,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "Deus",
+"start": 8.12,
+"end": 8.72,
+"nota": 60,
+"novaLinha": true
+},
+{
+"text": "cumpre",
+"start": 8.72,
+"end": 9.18,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "o",
+"start": 9.18,
+"end": 9.36,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "que",
+"start": 9.36,
+"end": 9.5,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "promete",
+"start": 9.5,
+"end": 10.4,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "Arca",
+"start": 10.4,
+"end": 10.74,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "Arca",
+"start": 10.96,
+"end": 11.28,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "Dois",
+"start": 11.6,
+"end": 11.64,
+"nota": 60,
+"novaLinha": true
+},
+{
+"text": "a",
+"start": 11.64,
+"end": 11.86,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "dois",
+"start": 11.86,
+"end": 12.24,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "os",
+"start": 12.48,
+"end": 12.9,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "bichos",
+"start": 12.9,
+"end": 13.34,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "vão",
+"start": 13.34,
+"end": 13.72,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "Uô",
+"start": 14.92,
+"end": 15.44,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "uô",
+"start": 15.54,
+"end": 15.86,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "Mão",
+"start": 16.02,
+"end": 16.2,
+"nota": 60,
+"novaLinha": true
+},
+{
+"text": "pra",
+"start": 16.2,
+"end": 16.46,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "cima",
+"start": 16.46,
+"end": 16.9,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "eu",
+"start": 17.12,
+"end": 17.38,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "confio",
+"start": 17.38,
+"end": 18.18,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "em",
+"start": 18.18,
+"end": 18.62,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "Deus",
+"start": 18.62,
+"end": 18.92,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "Bate",
+"start": 18.92,
+"end": 19.52,
+"nota": 60,
+"novaLinha": true
+},
+{
+"text": "palma",
+"start": 19.52,
+"end": 20.1,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "bate",
+"start": 20.28,
+"end": 20.5,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "o",
+"start": 20.5,
+"end": 20.68,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "pé",
+"start": 20.68,
+"end": 21.02,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "Aleluia",
+"start": 24.34,
+"end": 24.64,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "Noé",
+"start": 24.94,
+"end": 25.62,
+"nota": 60,
+"novaLinha": true
+},
+{
+"text": "fez",
+"start": 26.46,
+"end": 26.46,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "uma",
+"start": 26.46,
+"end": 26.74,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "arca",
+"start": 26.74,
+"end": 27.32,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "bem",
+"start": 27.32,
+"end": 27.66,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "grande",
+"start": 27.66,
+"end": 28.3,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "Os",
+"start": 29.19,
+"end": 29.72,
+"nota": 60,
+"novaLinha": true
+},
+{
+"text": "bichos",
+"start": 29.72,
+"end": 30.26,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "entraram",
+"start": 30.26,
+"end": 31.52,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "de",
+"start": 31.52,
+"end": 31.72,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "dois",
+"start": 31.72,
+"end": 32.3,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "em",
+"start": 32.3,
+"end": 32.54,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "dois",
+"start": 32.54,
+"end": 32.9,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "A",
+"start": 32.9,
+"end": 33.78,
+"nota": 60,
+"novaLinha": true
+},
+{
+"text": "chuva",
+"start": 33.78,
+"end": 34.38,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "caiu",
+"start": 34.38,
+"end": 35.2,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "e",
+"start": 35.2,
+"end": 35.7,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "a",
+"start": 35.7,
+"end": 36.0,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "arca",
+"start": 36.0,
+"end": 36.44,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "boiou",
+"start": 36.44,
+"end": 37.16,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "E",
+"start": 37.16,
+"end": 38.06,
+"nota": 60,
+"novaLinha": true
+},
+{
+"text": "o",
+"start": 38.06,
+"end": 38.34,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "arco-íris",
+"start": 38.72,
+"end": 39.74,
+"nota": 60,
+"novaLinha": false
+}
+]
+},
+{
+"id": "casa",
+"de": 40.3,
+"ate": 92.95814058956917,
+"falas": [
+{
+"quem": "N",
+"texto": "Naquela tarde, o Miguel estava construindo um castelo de blocos bem alto no quintal.",
+"de": 41.0,
+"ate": 46.211,
+"palavras": [
+{
+"text": "Naquela",
+"start": 41.05,
+"end": 41.493
+},
+{
+"text": "tarde",
+"start": 41.506,
+"end": 42.014
+},
+{
+"text": "o",
+"start": 42.053,
+"end": 42.105
+},
+{
+"text": "Miguel",
+"start": 42.118,
+"end": 42.495
+},
+{
+"text": "estava",
+"start": 42.508,
+"end": 42.873
+},
+{
+"text": "construindo",
+"start": 42.886,
+"end": 43.537
+},
+{
+"text": "um",
+"start": 43.55,
+"end": 43.615
+},
+{
+"text": "castelo",
+"start": 43.628,
+"end": 44.136
+},
+{
+"text": "de",
+"start": 44.149,
+"end": 44.24
+},
+{
+"text": "blocos",
+"start": 44.253,
+"end": 44.722
+},
+{
+"text": "bem",
+"start": 44.735,
+"end": 45.034
+},
+{
+"text": "alto",
+"start": 45.047,
+"end": 45.36
+},
+{
+"text": "no",
+"start": 45.373,
+"end": 45.477
+},
+{
+"text": "quintal",
+"start": 45.49,
+"end": 46.011
+}
+]
+},
+{
+"quem": "L",
+"texto": "Uau, Miguel! Que castelo gigante!",
+"de": 46.761,
+"ate": 49.375,
+"palavras": [
+{
+"text": "Uau",
+"start": 46.811,
+"end": 47.142
+},
+{
+"text": "Miguel",
+"start": 47.203,
+"end": 47.669
+},
+{
+"text": "Que",
+"start": 47.925,
+"end": 48.036
+},
+{
+"text": "castelo",
+"start": 48.048,
+"end": 48.526
+},
+{
+"text": "gigante",
+"start": 48.538,
+"end": 49.175
+}
+]
+},
+{
+"quem": "M",
+"texto": "Os meninos da rua riram e disseram que ele vai cair... Eu fiquei com vontade de parar.",
+"de": 49.795,
+"ate": 55.277,
+"palavras": [
+{
+"text": "Os",
+"start": 49.845,
+"end": 50.029
+},
+{
+"text": "meninos",
+"start": 50.041,
+"end": 50.458
+},
+{
+"text": "da",
+"start": 50.47,
+"end": 50.593
+},
+{
+"text": "rua",
+"start": 50.605,
+"end": 50.887
+},
+{
+"text": "riram",
+"start": 50.899,
+"end": 51.279
+},
+{
+"text": "e",
+"start": 51.291,
+"end": 51.328
+},
+{
+"text": "disseram",
+"start": 51.34,
+"end": 51.818
+},
+{
+"text": "que",
+"start": 51.831,
+"end": 51.941
+},
+{
+"text": "ele",
+"start": 51.953,
+"end": 52.088
+},
+{
+"text": "vai",
+"start": 52.1,
+"end": 52.259
+},
+{
+"text": "cair",
+"start": 52.272,
+"end": 52.615
+},
+{
+"text": "Eu",
+"start": 53.459,
+"end": 53.631
+},
+{
+"text": "fiquei",
+"start": 53.643,
+"end": 53.962
+},
+{
+"text": "com",
+"start": 53.974,
+"end": 54.121
+},
+{
+"text": "vontade",
+"start": 54.133,
+"end": 54.673
+},
+{
+"text": "de",
+"start": 54.685,
+"end": 54.771
+},
+{
+"text": "parar",
+"start": 54.783,
+"end": 55.077
+}
+]
+},
+{
+"quem": "E",
+"texto": "Mas você já fez tanta coisa, Miguel! Não desiste!",
+"de": 55.697,
+"ate": 59.046,
+"palavras": [
+{
+"text": "Mas",
+"start": 55.747,
+"end": 55.939
+},
+{
+"text": "você",
+"start": 55.951,
+"end": 56.204
+},
+{
+"text": "já",
+"start": 56.216,
+"end": 56.336
+},
+{
+"text": "fez",
+"start": 56.348,
+"end": 56.576
+},
+{
+"text": "tanta",
+"start": 56.588,
+"end": 56.865
+},
+{
+"text": "coisa",
+"start": 56.877,
+"end": 57.249
+},
+{
+"text": "Miguel",
+"start": 57.274,
+"end": 57.706
+},
+{
+"text": "Não",
+"start": 57.957,
+"end": 58.197
+},
+{
+"text": "desiste",
+"start": 58.209,
+"end": 58.846
+}
+]
+},
+{
+"quem": "M",
+"texto": "É difícil continuar quando todo mundo ri...",
+"de": 59.466,
+"ate": 62.167,
+"palavras": [
+{
+"text": "É",
+"start": 59.516,
+"end": 59.651
+},
+{
+"text": "difícil",
+"start": 59.663,
+"end": 60.166
+},
+{
+"text": "continuar",
+"start": 60.178,
+"end": 60.778
+},
+{
+"text": "quando",
+"start": 60.791,
+"end": 61.073
+},
+{
+"text": "todo",
+"start": 61.085,
+"end": 61.391
+},
+{
+"text": "mundo",
+"start": 61.403,
+"end": 61.71
+},
+{
+"text": "ri",
+"start": 61.722,
+"end": 61.967
+}
+]
+},
+{
+"quem": "L",
+"texto": "Sabe de uma coisa? Tem uma história na Bíblia de um homem que construiu um barco gigante só porque Deus mandou!",
+"de": 62.587,
+"ate": 68.719,
+"palavras": [
+{
+"text": "Sabe",
+"start": 62.637,
+"end": 62.98
+},
+{
+"text": "de",
+"start": 62.993,
+"end": 63.078
+},
+{
+"text": "uma",
+"start": 63.091,
+"end": 63.238
+},
+{
+"text": "coisa",
+"start": 63.25,
+"end": 63.716
+},
+{
+"text": "Tem",
+"start": 63.972,
+"end": 64.107
+},
+{
+"text": "uma",
+"start": 64.119,
+"end": 64.242
+},
+{
+"text": "história",
+"start": 64.254,
+"end": 64.621
+},
+{
+"text": "na",
+"start": 64.634,
+"end": 64.756
+},
+{
+"text": "Bíblia",
+"start": 64.768,
+"end": 65.124
+},
+{
+"text": "de",
+"start": 65.136,
+"end": 65.222
+},
+{
+"text": "um",
+"start": 65.234,
+"end": 65.32
+},
+{
+"text": "homem",
+"start": 65.332,
+"end": 65.614
+},
+{
+"text": "que",
+"start": 65.626,
+"end": 65.724
+},
+{
+"text": "construiu",
+"start": 65.737,
+"end": 66.239
+},
+{
+"text": "um",
+"start": 66.251,
+"end": 66.349
+},
+{
+"text": "barco",
+"start": 66.362,
+"end": 66.717
+},
+{
+"text": "gigante",
+"start": 66.729,
+"end": 67.219
+},
+{
+"text": "só",
+"start": 67.232,
+"end": 67.452
+},
+{
+"text": "porque",
+"start": 67.465,
+"end": 67.795
+},
+{
+"text": "Deus",
+"start": 67.808,
+"end": 68.053
+},
+{
+"text": "mandou",
+"start": 68.065,
+"end": 68.518
+}
+]
+},
+{
+"quem": "E",
+"texto": "Um barco gigante? Eu quero ver!",
+"de": 69.139,
+"ate": 71.418,
+"palavras": [
+{
+"text": "Um",
+"start": 69.189,
+"end": 69.345
+},
+{
+"text": "barco",
+"start": 69.357,
+"end": 69.669
+},
+{
+"text": "gigante",
+"start": 69.681,
+"end": 70.282
+},
+{
+"text": "Eu",
+"start": 70.533,
+"end": 70.665
+},
+{
+"text": "quero",
+"start": 70.677,
+"end": 70.941
+},
+{
+"text": "ver",
+"start": 70.953,
+"end": 71.218
+}
+]
+},
+{
+"quem": "L",
+"texto": "Vamos ver de pertinho?",
+"de": 71.838,
+"ate": 73.448,
+"palavras": [
+{
+"text": "Vamos",
+"start": 71.888,
+"end": 72.256
+},
+{
+"text": "ver",
+"start": 72.268,
+"end": 72.464
+},
+{
+"text": "de",
+"start": 72.476,
+"end": 72.586
+},
+{
+"text": "pertinho",
+"start": 72.599,
+"end": 73.248
+}
+]
+},
+{
+"quem": "N",
+"texto": "A Lumi abriu a Bíblia no livro de Gênesis, capítulo seis, e acendeu a sua lanterna em cima da página.",
+"de": 73.868,
+"ate": 80.329,
+"palavras": [
+{
+"text": "A",
+"start": 73.918,
+"end": 74.009
+},
+{
+"text": "Lumi",
+"start": 74.022,
+"end": 74.257
+},
+{
+"text": "abriu",
+"start": 74.27,
+"end": 74.608
+},
+{
+"text": "a",
+"start": 74.621,
+"end": 74.699
+},
+{
+"text": "Bíblia",
+"start": 74.712,
+"end": 75.09
+},
+{
+"text": "no",
+"start": 75.103,
+"end": 75.207
+},
+{
+"text": "livro",
+"start": 75.22,
+"end": 75.559
+},
+{
+"text": "de",
+"start": 75.572,
+"end": 75.663
+},
+{
+"text": "Gênesis",
+"start": 75.676,
+"end": 76.275
+},
+{
+"text": "capítulo",
+"start": 76.301,
+"end": 76.848
+},
+{
+"text": "seis",
+"start": 76.861,
+"end": 77.317
+},
+{
+"text": "e",
+"start": 77.603,
+"end": 77.681
+},
+{
+"text": "acendeu",
+"start": 77.694,
+"end": 78.163
+},
+{
+"text": "a",
+"start": 78.176,
+"end": 78.228
+},
+{
+"text": "sua",
+"start": 78.241,
+"end": 78.449
+},
+{
+"text": "lanterna",
+"start": 78.462,
+"end": 79.009
+},
+{
+"text": "em",
+"start": 79.022,
+"end": 79.113
+},
+{
+"text": "cima",
+"start": 79.126,
+"end": 79.413
+},
+{
+"text": "da",
+"start": 79.426,
+"end": 79.543
+},
+{
+"text": "página",
+"start": 79.556,
+"end": 80.129
+}
+]
+},
+{
+"quem": "L",
+"texto": "A Bíblia diz: lâmpada para os meus pés é a tua palavra. Segura firme, turma!",
+"de": 80.879,
+"ate": 86.177,
+"palavras": [
+{
+"text": "A",
+"start": 80.929,
+"end": 81.039
+},
+{
+"text": "Bíblia",
+"start": 81.052,
+"end": 81.432
+},
+{
+"text": "diz",
+"start": 81.444,
+"end": 81.811
+},
+{
+"text": "lâmpada",
+"start": 82.032,
+"end": 82.498
+},
+{
+"text": "para",
+"start": 82.51,
+"end": 82.682
+},
+{
+"text": "os",
+"start": 82.694,
+"end": 82.804
+},
+{
+"text": "meus",
+"start": 82.816,
+"end": 83.049
+},
+{
+"text": "pés",
+"start": 83.061,
+"end": 83.294
+},
+{
+"text": "é",
+"start": 83.307,
+"end": 83.454
+},
+{
+"text": "a",
+"start": 83.466,
+"end": 83.552
+},
+{
+"text": "tua",
+"start": 83.576,
+"end": 83.785
+},
+{
+"text": "palavra",
+"start": 83.797,
+"end": 84.348
+},
+{
+"text": "Segura",
+"start": 84.605,
+"end": 85.095
+},
+{
+"text": "firme",
+"start": 85.107,
+"end": 85.511
+},
+{
+"text": "turma",
+"start": 85.548,
+"end": 85.977
+}
+]
+},
+{
+"quem": "N",
+"texto": "A luz ficou forte, cada vez mais forte... e a turma foi parar dentro da história!",
+"de": 86.597,
+"ate": 91.808,
+"palavras": [
+{
+"text": "A",
+"start": 86.647,
+"end": 86.751
+},
+{
+"text": "luz",
+"start": 86.764,
+"end": 86.986
+},
+{
+"text": "ficou",
+"start": 86.999,
+"end": 87.272
+},
+{
+"text": "forte",
+"start": 87.285,
+"end": 87.832
+},
+{
+"text": "cada",
+"start": 87.897,
+"end": 88.197
+},
+{
+"text": "vez",
+"start": 88.21,
+"end": 88.457
+},
+{
+"text": "mais",
+"start": 88.47,
+"end": 88.704
+},
+{
+"text": "forte",
+"start": 88.717,
+"end": 89.225
+},
+{
+"text": "e",
+"start": 89.473,
+"end": 89.551
+},
+{
+"text": "a",
+"start": 89.564,
+"end": 89.655
+},
+{
+"text": "turma",
+"start": 89.668,
+"end": 90.033
+},
+{
+"text": "foi",
+"start": 90.046,
+"end": 90.176
+},
+{
+"text": "parar",
+"start": 90.189,
+"end": 90.54
+},
+{
+"text": "dentro",
+"start": 90.553,
+"end": 90.944
+},
+{
+"text": "da",
+"start": 90.957,
+"end": 91.061
+},
+{
+"text": "história",
+"start": 91.074,
+"end": 91.608
+}
+]
+}
+]
+},
+{
+"id": "arca",
+"de": 92.95814058956917,
+"ate": 192.3559410430839,
+"falas": [
+{
+"quem": "E",
+"texto": "Uau! Olha o tamanho disso! Ainda bem que eu trouxe a minha capa de chuva amarela!",
+"de": 93.658,
+"ate": 98.522,
+"palavras": [
+{
+"text": "Uau",
+"start": 93.708,
+"end": 94.105
+},
+{
+"text": "Olha",
+"start": 94.367,
+"end": 94.608
+},
+{
+"text": "o",
+"start": 94.62,
+"end": 94.656
+},
+{
+"text": "tamanho",
+"start": 94.668,
+"end": 95.004
+},
+{
+"text": "disso",
+"start": 95.016,
+"end": 95.449
+},
+{
+"text": "Ainda",
+"start": 95.701,
+"end": 96.038
+},
+{
+"text": "bem",
+"start": 96.05,
+"end": 96.302
+},
+{
+"text": "que",
+"start": 96.314,
+"end": 96.374
+},
+{
+"text": "eu",
+"start": 96.387,
+"end": 96.483
+},
+{
+"text": "trouxe",
+"start": 96.495,
+"end": 96.855
+},
+{
+"text": "a",
+"start": 96.867,
+"end": 96.903
+},
+{
+"text": "minha",
+"start": 96.915,
+"end": 97.108
+},
+{
+"text": "capa",
+"start": 97.12,
+"end": 97.408
+},
+{
+"text": "de",
+"start": 97.42,
+"end": 97.516
+},
+{
+"text": "chuva",
+"start": 97.528,
+"end": 97.805
+},
+{
+"text": "amarela",
+"start": 97.817,
+"end": 98.322
+}
+]
+},
+{
+"quem": "M",
+"texto": "E as minhas galochas! Olha, Lumi! Que barco enorme!",
+"de": 98.942,
+"ate": 104.436,
+"palavras": [
+{
+"text": "E",
+"start": 98.992,
+"end": 99.126
+},
+{
+"text": "as",
+"start": 99.139,
+"end": 99.335
+},
+{
+"text": "minhas",
+"start": 99.347,
+"end": 99.653
+},
+{
+"text": "galochas",
+"start": 99.666,
+"end": 100.438
+},
+{
+"text": "Olha",
+"start": 101.282,
+"end": 101.662
+},
+{
+"text": "Lumi",
+"start": 101.834,
+"end": 102.238
+},
+{
+"text": "Que",
+"start": 103.084,
+"end": 103.243
+},
+{
+"text": "barco",
+"start": 103.255,
+"end": 103.672
+},
+{
+"text": "enorme",
+"start": 103.684,
+"end": 104.236
+}
+]
+},
+{
+"quem": "N",
+"texto": "Era a arca. Naquele tempo, as pessoas faziam coisas ruins, mas Noé era um homem justo e andava com Deus.",
+"de": 104.856,
+"ate": 111.775,
+"palavras": [
+{
+"text": "Era",
+"start": 104.906,
+"end": 105.101
+},
+{
+"text": "a",
+"start": 105.114,
+"end": 105.166
+},
+{
+"text": "arca",
+"start": 105.179,
+"end": 105.622
+},
+{
+"text": "Naquele",
+"start": 105.897,
+"end": 106.301
+},
+{
+"text": "tempo",
+"start": 106.314,
+"end": 106.731
+},
+{
+"text": "as",
+"start": 106.757,
+"end": 106.874
+},
+{
+"text": "pessoas",
+"start": 106.887,
+"end": 107.356
+},
+{
+"text": "faziam",
+"start": 107.369,
+"end": 107.798
+},
+{
+"text": "coisas",
+"start": 107.811,
+"end": 108.137
+},
+{
+"text": "ruins",
+"start": 108.15,
+"end": 108.619
+},
+{
+"text": "mas",
+"start": 108.892,
+"end": 109.061
+},
+{
+"text": "Noé",
+"start": 109.074,
+"end": 109.322
+},
+{
+"text": "era",
+"start": 109.335,
+"end": 109.491
+},
+{
+"text": "um",
+"start": 109.504,
+"end": 109.608
+},
+{
+"text": "homem",
+"start": 109.621,
+"end": 109.908
+},
+{
+"text": "justo",
+"start": 109.921,
+"end": 110.416
+},
+{
+"text": "e",
+"start": 110.429,
+"end": 110.507
+},
+{
+"text": "andava",
+"start": 110.52,
+"end": 110.923
+},
+{
+"text": "com",
+"start": 110.936,
+"end": 111.106
+},
+{
+"text": "Deus",
+"start": 111.119,
+"end": 111.575
+}
+]
+},
+{
+"quem": "L",
+"texto": "É o Noé! Ele tem uma barba branquinha!",
+"de": 112.325,
+"ate": 114.902,
+"palavras": [
+{
+"text": "É",
+"start": 112.375,
+"end": 112.509
+},
+{
+"text": "o",
+"start": 112.522,
+"end": 112.571
+},
+{
+"text": "Noé",
+"start": 112.583,
+"end": 112.926
+},
+{
+"text": "Ele",
+"start": 113.182,
+"end": 113.366
+},
+{
+"text": "tem",
+"start": 113.378,
+"end": 113.513
+},
+{
+"text": "uma",
+"start": 113.526,
+"end": 113.673
+},
+{
+"text": "barba",
+"start": 113.685,
+"end": 114.028
+},
+{
+"text": "branquinha",
+"start": 114.04,
+"end": 114.702
+}
+]
+},
+{
+"quem": "N",
+"texto": "Deus disse a Noé: Faça uma arca de madeira, com três andares, uma porta ao lado e uma janela no alto.",
+"de": 115.322,
+"ate": 121.861,
+"palavras": [
+{
+"text": "Deus",
+"start": 115.372,
+"end": 115.75
+},
+{
+"text": "disse",
+"start": 115.763,
+"end": 116.023
+},
+{
+"text": "a",
+"start": 116.036,
+"end": 116.075
+},
+{
+"text": "Noé",
+"start": 116.088,
+"end": 116.388
+},
+{
+"text": "Faça",
+"start": 116.596,
+"end": 116.961
+},
+{
+"text": "uma",
+"start": 116.974,
+"end": 117.13
+},
+{
+"text": "arca",
+"start": 117.143,
+"end": 117.455
+},
+{
+"text": "de",
+"start": 117.468,
+"end": 117.56
+},
+{
+"text": "madeira",
+"start": 117.573,
+"end": 118.067
+},
+{
+"text": "com",
+"start": 118.106,
+"end": 118.289
+},
+{
+"text": "três",
+"start": 118.302,
+"end": 118.471
+},
+{
+"text": "andares",
+"start": 118.484,
+"end": 119.109
+},
+{
+"text": "uma",
+"start": 119.33,
+"end": 119.526
+},
+{
+"text": "porta",
+"start": 119.539,
+"end": 119.851
+},
+{
+"text": "ao",
+"start": 119.864,
+"end": 119.968
+},
+{
+"text": "lado",
+"start": 119.981,
+"end": 120.385
+},
+{
+"text": "e",
+"start": 120.398,
+"end": 120.476
+},
+{
+"text": "uma",
+"start": 120.489,
+"end": 120.645
+},
+{
+"text": "janela",
+"start": 120.658,
+"end": 121.088
+},
+{
+"text": "no",
+"start": 121.101,
+"end": 121.244
+},
+{
+"text": "alto",
+"start": 121.257,
+"end": 121.661
+}
+]
+},
+{
+"quem": "E",
+"texto": "Três andares! É um prédio que flutua!",
+"de": 122.411,
+"ate": 125.027,
+"palavras": [
+{
+"text": "Três",
+"start": 122.461,
+"end": 122.665
+},
+{
+"text": "andares",
+"start": 122.677,
+"end": 123.375
+},
+{
+"text": "É",
+"start": 123.625,
+"end": 123.721
+},
+{
+"text": "um",
+"start": 123.733,
+"end": 123.829
+},
+{
+"text": "prédio",
+"start": 123.841,
+"end": 124.178
+},
+{
+"text": "que",
+"start": 124.19,
+"end": 124.286
+},
+{
+"text": "flutua",
+"start": 124.298,
+"end": 124.827
+}
+]
+},
+{
+"quem": "N",
+"texto": "E Noé fez tudo como o Senhor tinha mandado. Ele e os seus filhos, Sem, Cam e Jafé, cortaram e martelaram a madeira, dia após dia.",
+"de": 125.447,
+"ate": 133.72,
+"palavras": [
+{
+"text": "E",
+"start": 125.497,
+"end": 125.588
+},
+{
+"text": "Noé",
+"start": 125.601,
+"end": 125.796
+},
+{
+"text": "fez",
+"start": 125.809,
+"end": 126.057
+},
+{
+"text": "tudo",
+"start": 126.07,
+"end": 126.382
+},
+{
+"text": "como",
+"start": 126.395,
+"end": 126.591
+},
+{
+"text": "o",
+"start": 126.604,
+"end": 126.63
+},
+{
+"text": "Senhor",
+"start": 126.643,
+"end": 127.033
+},
+{
+"text": "tinha",
+"start": 127.046,
+"end": 127.333
+},
+{
+"text": "mandado",
+"start": 127.346,
+"end": 127.919
+},
+{
+"text": "Ele",
+"start": 128.194,
+"end": 128.442
+},
+{
+"text": "e",
+"start": 128.455,
+"end": 128.507
+},
+{
+"text": "os",
+"start": 128.52,
+"end": 128.598
+},
+{
+"text": "seus",
+"start": 128.611,
+"end": 128.832
+},
+{
+"text": "filhos",
+"start": 128.845,
+"end": 129.288
+},
+{
+"text": "Sem",
+"start": 129.314,
+"end": 129.575
+},
+{
+"text": "Cam",
+"start": 129.601,
+"end": 129.809
+},
+{
+"text": "e",
+"start": 129.822,
+"end": 129.874
+},
+{
+"text": "Jafé",
+"start": 129.887,
+"end": 130.369
+},
+{
+"text": "cortaram",
+"start": 130.408,
+"end": 131.02
+},
+{
+"text": "e",
+"start": 131.046,
+"end": 131.111
+},
+{
+"text": "martelaram",
+"start": 131.124,
+"end": 131.788
+},
+{
+"text": "a",
+"start": 131.801,
+"end": 131.84
+},
+{
+"text": "madeira",
+"start": 131.853,
+"end": 132.322
+},
+{
+"text": "dia",
+"start": 132.53,
+"end": 132.778
+},
+{
+"text": "após",
+"start": 132.791,
+"end": 133.155
+},
+{
+"text": "dia",
+"start": 133.168,
+"end": 133.52
+}
+]
+},
+{
+"quem": "M",
+"texto": "É muito maior que o meu castelo!",
+"de": 134.27,
+"ate": 136.468,
+"palavras": [
+{
+"text": "É",
+"start": 134.32,
+"end": 134.442
+},
+{
+"text": "muito",
+"start": 134.455,
+"end": 134.92
+},
+{
+"text": "maior",
+"start": 134.933,
+"end": 135.288
+},
+{
+"text": "que",
+"start": 135.3,
+"end": 135.411
+},
+{
+"text": "o",
+"start": 135.423,
+"end": 135.472
+},
+{
+"text": "meu",
+"start": 135.484,
+"end": 135.643
+},
+{
+"text": "castelo",
+"start": 135.656,
+"end": 136.268
+}
+]
+},
+{
+"quem": "N",
+"texto": "Então Deus disse: Vou mandar uma chuva sobre a terra. Entre na arca com a sua família e leve os animais, de dois em dois.",
+"de": 136.888,
+"ate": 144.667,
+"palavras": [
+{
+"text": "Então",
+"start": 136.938,
+"end": 137.303
+},
+{
+"text": "Deus",
+"start": 137.316,
+"end": 137.589
+},
+{
+"text": "disse",
+"start": 137.602,
+"end": 138.006
+},
+{
+"text": "Vou",
+"start": 138.267,
+"end": 138.384
+},
+{
+"text": "mandar",
+"start": 138.397,
+"end": 138.761
+},
+{
+"text": "uma",
+"start": 138.774,
+"end": 138.931
+},
+{
+"text": "chuva",
+"start": 138.944,
+"end": 139.334
+},
+{
+"text": "sobre",
+"start": 139.347,
+"end": 139.621
+},
+{
+"text": "a",
+"start": 139.634,
+"end": 139.699
+},
+{
+"text": "terra",
+"start": 139.712,
+"end": 140.129
+},
+{
+"text": "Entre",
+"start": 140.404,
+"end": 140.69
+},
+{
+"text": "na",
+"start": 140.704,
+"end": 140.821
+},
+{
+"text": "arca",
+"start": 140.834,
+"end": 141.211
+},
+{
+"text": "com",
+"start": 141.224,
+"end": 141.368
+},
+{
+"text": "a",
+"start": 141.381,
+"end": 141.433
+},
+{
+"text": "sua",
+"start": 141.446,
+"end": 141.68
+},
+{
+"text": "família",
+"start": 141.693,
+"end": 142.214
+},
+{
+"text": "e",
+"start": 142.227,
+"end": 142.292
+},
+{
+"text": "leve",
+"start": 142.305,
+"end": 142.618
+},
+{
+"text": "os",
+"start": 142.631,
+"end": 142.657
+},
+{
+"text": "animais",
+"start": 142.67,
+"end": 143.334
+},
+{
+"text": "de",
+"start": 143.386,
+"end": 143.516
+},
+{
+"text": "dois",
+"start": 143.529,
+"end": 143.789
+},
+{
+"text": "em",
+"start": 143.802,
+"end": 143.998
+},
+{
+"text": "dois",
+"start": 144.011,
+"end": 144.467
+}
+]
+},
+{
+"quem": "L",
+"texto": "Mas não tem nenhuma nuvem no céu...",
+"de": 145.217,
+"ate": 147.231,
+"palavras": [
+{
+"text": "Mas",
+"start": 145.267,
+"end": 145.499
+},
+{
+"text": "não",
+"start": 145.512,
+"end": 145.696
+},
+{
+"text": "tem",
+"start": 145.708,
+"end": 145.855
+},
+{
+"text": "nenhuma",
+"start": 145.867,
+"end": 146.247
+},
+{
+"text": "nuvem",
+"start": 146.259,
+"end": 146.566
+},
+{
+"text": "no",
+"start": 146.578,
+"end": 146.676
+},
+{
+"text": "céu",
+"start": 146.688,
+"end": 147.031
+}
+]
+},
+{
+"quem": "N",
+"texto": "Mesmo assim, Noé acreditou em Deus e fez tudo o que ele mandou.",
+"de": 147.651,
+"ate": 151.456,
+"palavras": [
+{
+"text": "Mesmo",
+"start": 147.701,
+"end": 148.079
+},
+{
+"text": "assim",
+"start": 148.092,
+"end": 148.47
+},
+{
+"text": "Noé",
+"start": 148.613,
+"end": 148.834
+},
+{
+"text": "acreditou",
+"start": 148.847,
+"end": 149.42
+},
+{
+"text": "em",
+"start": 149.433,
+"end": 149.537
+},
+{
+"text": "Deus",
+"start": 149.55,
+"end": 149.785
+},
+{
+"text": "e",
+"start": 149.798,
+"end": 149.915
+},
+{
+"text": "fez",
+"start": 149.928,
+"end": 150.227
+},
+{
+"text": "tudo",
+"start": 150.24,
+"end": 150.501
+},
+{
+"text": "o",
+"start": 150.514,
+"end": 150.54
+},
+{
+"text": "que",
+"start": 150.553,
+"end": 150.644
+},
+{
+"text": "ele",
+"start": 150.657,
+"end": 150.787
+},
+{
+"text": "mandou",
+"start": 150.8,
+"end": 151.256
+}
+]
+},
+{
+"quem": "M",
+"texto": "Ele confiou mesmo sem ver a chuva...",
+"de": 152.006,
+"ate": 154.254,
+"palavras": [
+{
+"text": "Ele",
+"start": 152.056,
+"end": 152.24
+},
+{
+"text": "confiou",
+"start": 152.252,
+"end": 152.706
+},
+{
+"text": "mesmo",
+"start": 152.718,
+"end": 153.122
+},
+{
+"text": "sem",
+"start": 153.134,
+"end": 153.367
+},
+{
+"text": "ver",
+"start": 153.38,
+"end": 153.551
+},
+{
+"text": "a",
+"start": 153.563,
+"end": 153.625
+},
+{
+"text": "chuva",
+"start": 153.637,
+"end": 154.054
+}
+]
+},
+{
+"quem": "N",
+"texto": "Quando a arca ficou pronta, os animais começaram a chegar. Eles vinham de dois em dois, um macho e uma fêmea.",
+"de": 154.674,
+"ate": 161.358,
+"palavras": [
+{
+"text": "Quando",
+"start": 154.724,
+"end": 154.971
+},
+{
+"text": "a",
+"start": 154.984,
+"end": 155.036
+},
+{
+"text": "arca",
+"start": 155.049,
+"end": 155.375
+},
+{
+"text": "ficou",
+"start": 155.388,
+"end": 155.687
+},
+{
+"text": "pronta",
+"start": 155.7,
+"end": 156.143
+},
+{
+"text": "os",
+"start": 156.26,
+"end": 156.312
+},
+{
+"text": "animais",
+"start": 156.325,
+"end": 156.859
+},
+{
+"text": "começaram",
+"start": 156.872,
+"end": 157.419
+},
+{
+"text": "a",
+"start": 157.432,
+"end": 157.471
+},
+{
+"text": "chegar",
+"start": 157.484,
+"end": 157.94
+},
+{
+"text": "Eles",
+"start": 158.215,
+"end": 158.554
+},
+{
+"text": "vinham",
+"start": 158.567,
+"end": 158.827
+},
+{
+"text": "de",
+"start": 158.84,
+"end": 158.958
+},
+{
+"text": "dois",
+"start": 158.971,
+"end": 159.192
+},
+{
+"text": "em",
+"start": 159.205,
+"end": 159.387
+},
+{
+"text": "dois",
+"start": 159.4,
+"end": 159.804
+},
+{
+"text": "um",
+"start": 159.908,
+"end": 160.012
+},
+{
+"text": "macho",
+"start": 160.025,
+"end": 160.442
+},
+{
+"text": "e",
+"start": 160.455,
+"end": 160.507
+},
+{
+"text": "uma",
+"start": 160.52,
+"end": 160.689
+},
+{
+"text": "fêmea",
+"start": 160.702,
+"end": 161.158
+}
+]
+},
+{
+"quem": "E",
+"texto": "Olha os elefantes! Dois elefantes!",
+"de": 161.908,
+"ate": 164.584,
+"palavras": [
+{
+"text": "Olha",
+"start": 161.958,
+"end": 162.222
+},
+{
+"text": "os",
+"start": 162.234,
+"end": 162.271
+},
+{
+"text": "elefantes",
+"start": 162.283,
+"end": 163.088
+},
+{
+"text": "Dois",
+"start": 163.338,
+"end": 163.591
+},
+{
+"text": "elefantes",
+"start": 163.603,
+"end": 164.384
+}
+]
+},
+{
+"quem": "M",
+"texto": "Um casal de girafas! Dois casais de ovelhas! Três casais de leões!",
+"de": 165.004,
+"ate": 171.479,
+"palavras": [
+{
+"text": "Um",
+"start": 165.054,
+"end": 165.201
+},
+{
+"text": "casal",
+"start": 165.213,
+"end": 165.667
+},
+{
+"text": "de",
+"start": 165.679,
+"end": 165.753
+},
+{
+"text": "girafas",
+"start": 165.765,
+"end": 166.5
+},
+{
+"text": "Dois",
+"start": 167.345,
+"end": 167.676
+},
+{
+"text": "casais",
+"start": 167.688,
+"end": 168.19
+},
+{
+"text": "de",
+"start": 168.203,
+"end": 168.301
+},
+{
+"text": "ovelhas",
+"start": 168.313,
+"end": 168.95
+},
+{
+"text": "Três",
+"start": 169.796,
+"end": 170.078
+},
+{
+"text": "casais",
+"start": 170.09,
+"end": 170.58
+},
+{
+"text": "de",
+"start": 170.592,
+"end": 170.678
+},
+{
+"text": "leões",
+"start": 170.69,
+"end": 171.279
+}
+]
+},
+{
+"quem": "N",
+"texto": "E Noé, a sua esposa, os três filhos e as mulheres deles entraram na arca também.",
+"de": 171.899,
+"ate": 177.044,
+"palavras": [
+{
+"text": "E",
+"start": 171.949,
+"end": 172.04
+},
+{
+"text": "Noé",
+"start": 172.053,
+"end": 172.378
+},
+{
+"text": "a",
+"start": 172.469,
+"end": 172.521
+},
+{
+"text": "sua",
+"start": 172.535,
+"end": 172.73
+},
+{
+"text": "esposa",
+"start": 172.743,
+"end": 173.355
+},
+{
+"text": "os",
+"start": 173.485,
+"end": 173.602
+},
+{
+"text": "três",
+"start": 173.615,
+"end": 173.954
+},
+{
+"text": "filhos",
+"start": 173.967,
+"end": 174.292
+},
+{
+"text": "e",
+"start": 174.305,
+"end": 174.423
+},
+{
+"text": "as",
+"start": 174.449,
+"end": 174.566
+},
+{
+"text": "mulheres",
+"start": 174.579,
+"end": 175.061
+},
+{
+"text": "deles",
+"start": 175.074,
+"end": 175.373
+},
+{
+"text": "entraram",
+"start": 175.386,
+"end": 175.92
+},
+{
+"text": "na",
+"start": 175.933,
+"end": 176.037
+},
+{
+"text": "arca",
+"start": 176.05,
+"end": 176.389
+},
+{
+"text": "também",
+"start": 176.402,
+"end": 176.844
+}
+]
+},
+{
+"quem": "L",
+"texto": "Cada um no seu lugarzinho!",
+"de": 177.594,
+"ate": 179.303,
+"palavras": [
+{
+"text": "Cada",
+"start": 177.644,
+"end": 177.939
+},
+{
+"text": "um",
+"start": 177.951,
+"end": 178.073
+},
+{
+"text": "no",
+"start": 178.086,
+"end": 178.184
+},
+{
+"text": "seu",
+"start": 178.196,
+"end": 178.392
+},
+{
+"text": "lugarzinho",
+"start": 178.404,
+"end": 179.103
+}
+]
+},
+{
+"quem": "N",
+"texto": "Então o próprio Senhor fechou a porta da arca.",
+"de": 179.723,
+"ate": 182.59,
+"palavras": [
+{
+"text": "Então",
+"start": 179.773,
+"end": 180.137
+},
+{
+"text": "o",
+"start": 180.15,
+"end": 180.203
+},
+{
+"text": "próprio",
+"start": 180.216,
+"end": 180.619
+},
+{
+"text": "Senhor",
+"start": 180.632,
+"end": 181.023
+},
+{
+"text": "fechou",
+"start": 181.036,
+"end": 181.413
+},
+{
+"text": "a",
+"start": 181.426,
+"end": 181.505
+},
+{
+"text": "porta",
+"start": 181.518,
+"end": 181.843
+},
+{
+"text": "da",
+"start": 181.856,
+"end": 181.973
+},
+{
+"text": "arca",
+"start": 181.986,
+"end": 182.39
+}
+]
+},
+{
+"quem": "E",
+"texto": "Foi Deus quem fechou a porta! Ele cuida de todos!",
+"de": 184.14,
+"ate": 187.333,
+"palavras": [
+{
+"text": "Foi",
+"start": 184.19,
+"end": 184.394
+},
+{
+"text": "Deus",
+"start": 184.406,
+"end": 184.683
+},
+{
+"text": "quem",
+"start": 184.695,
+"end": 184.851
+},
+{
+"text": "fechou",
+"start": 184.863,
+"end": 185.188
+},
+{
+"text": "a",
+"start": 185.2,
+"end": 185.272
+},
+{
+"text": "porta",
+"start": 185.284,
+"end": 185.728
+},
+{
+"text": "Ele",
+"start": 185.979,
+"end": 186.171
+},
+{
+"text": "cuida",
+"start": 186.183,
+"end": 186.46
+},
+{
+"text": "de",
+"start": 186.472,
+"end": 186.604
+},
+{
+"text": "todos",
+"start": 186.652,
+"end": 187.133
+}
+]
+},
+{
+"quem": "N",
+"texto": "Sete dias depois, as nuvens escureceram o céu.",
+"de": 187.753,
+"ate": 191.206,
+"palavras": [
+{
+"text": "Sete",
+"start": 187.803,
+"end": 188.285
+},
+{
+"text": "dias",
+"start": 188.298,
+"end": 188.584
+},
+{
+"text": "depois",
+"start": 188.597,
+"end": 189.157
+},
+{
+"text": "as",
+"start": 189.313,
+"end": 189.456
+},
+{
+"text": "nuvens",
+"start": 189.469,
+"end": 189.795
+},
+{
+"text": "escureceram",
+"start": 189.808,
+"end": 190.55
+},
+{
+"text": "o",
+"start": 190.563,
+"end": 190.615
+},
+{
+"text": "céu",
+"start": 190.628,
+"end": 191.006
+}
+]
+}
+]
+},
+{
+"id": "chuva",
+"de": 192.3559410430839,
+"ate": 280.3108390022675,
+"falas": [
+{
+"quem": "N",
+"texto": "E a chuva começou a cair. Choveu quarenta dias e quarenta noites.",
+"de": 193.056,
+"ate": 197.579,
+"palavras": [
+{
+"text": "E",
+"start": 193.106,
+"end": 193.223
+},
+{
+"text": "a",
+"start": 193.236,
+"end": 193.314
+},
+{
+"text": "chuva",
+"start": 193.327,
+"end": 193.731
+},
+{
+"text": "começou",
+"start": 193.744,
+"end": 194.187
+},
+{
+"text": "a",
+"start": 194.2,
+"end": 194.265
+},
+{
+"text": "cair",
+"start": 194.278,
+"end": 194.694
+},
+{
+"text": "Choveu",
+"start": 194.97,
+"end": 195.374
+},
+{
+"text": "quarenta",
+"start": 195.387,
+"end": 195.855
+},
+{
+"text": "dias",
+"start": 195.868,
+"end": 196.168
+},
+{
+"text": "e",
+"start": 196.181,
+"end": 196.311
+},
+{
+"text": "quarenta",
+"start": 196.324,
+"end": 196.767
+},
+{
+"text": "noites",
+"start": 196.78,
+"end": 197.379
+}
+]
+},
+{
+"quem": "E",
+"texto": "Que chuva forte! Ainda bem que a gente está de capa!",
+"de": 199.329,
+"ate": 202.642,
+"palavras": [
+{
+"text": "Que",
+"start": 199.379,
+"end": 199.487
+},
+{
+"text": "chuva",
+"start": 199.499,
+"end": 199.8
+},
+{
+"text": "forte",
+"start": 199.812,
+"end": 200.34
+},
+{
+"text": "Ainda",
+"start": 200.591,
+"end": 200.903
+},
+{
+"text": "bem",
+"start": 200.915,
+"end": 201.192
+},
+{
+"text": "que",
+"start": 201.204,
+"end": 201.288
+},
+{
+"text": "a",
+"start": 201.3,
+"end": 201.348
+},
+{
+"text": "gente",
+"start": 201.36,
+"end": 201.637
+},
+{
+"text": "está",
+"start": 201.649,
+"end": 201.841
+},
+{
+"text": "de",
+"start": 201.853,
+"end": 201.985
+},
+{
+"text": "capa",
+"start": 201.997,
+"end": 202.442
+}
+]
+},
+{
+"quem": "N",
+"texto": "A água foi subindo, subindo, e a arca começou a flutuar.",
+"de": 203.062,
+"ate": 206.762,
+"palavras": [
+{
+"text": "A",
+"start": 203.112,
+"end": 203.19
+},
+{
+"text": "água",
+"start": 203.203,
+"end": 203.529
+},
+{
+"text": "foi",
+"start": 203.542,
+"end": 203.685
+},
+{
+"text": "subindo",
+"start": 203.698,
+"end": 204.232
+},
+{
+"text": "subindo",
+"start": 204.258,
+"end": 204.857
+},
+{
+"text": "e",
+"start": 204.922,
+"end": 205.026
+},
+{
+"text": "a",
+"start": 205.039,
+"end": 205.091
+},
+{
+"text": "arca",
+"start": 205.104,
+"end": 205.456
+},
+{
+"text": "começou",
+"start": 205.469,
+"end": 205.898
+},
+{
+"text": "a",
+"start": 205.911,
+"end": 205.976
+},
+{
+"text": "flutuar",
+"start": 205.989,
+"end": 206.562
+}
+]
+},
+{
+"quem": "M",
+"texto": "A arca está boiando! Ela é um barco de verdade!",
+"de": 207.312,
+"ate": 211.409,
+"palavras": [
+{
+"text": "A",
+"start": 207.362,
+"end": 207.497
+},
+{
+"text": "arca",
+"start": 207.509,
+"end": 207.853
+},
+{
+"text": "está",
+"start": 207.865,
+"end": 208.085
+},
+{
+"text": "boiando",
+"start": 208.098,
+"end": 208.698
+},
+{
+"text": "Ela",
+"start": 209.543,
+"end": 209.825
+},
+{
+"text": "é",
+"start": 209.837,
+"end": 209.886
+},
+{
+"text": "um",
+"start": 209.898,
+"end": 210.033
+},
+{
+"text": "barco",
+"start": 210.045,
+"end": 210.474
+},
+{
+"text": "de",
+"start": 210.486,
+"end": 210.584
+},
+{
+"text": "verdade",
+"start": 210.597,
+"end": 211.209
+}
+]
+},
+{
+"quem": "N",
+"texto": "Lá dentro, Noé, a sua família e todos os animais estavam seguros.",
+"de": 211.829,
+"ate": 216.572,
+"palavras": [
+{
+"text": "Lá",
+"start": 211.879,
+"end": 212.049
+},
+{
+"text": "dentro",
+"start": 212.062,
+"end": 212.53
+},
+{
+"text": "Noé",
+"start": 212.622,
+"end": 212.921
+},
+{
+"text": "a",
+"start": 213.142,
+"end": 213.195
+},
+{
+"text": "sua",
+"start": 213.208,
+"end": 213.429
+},
+{
+"text": "família",
+"start": 213.442,
+"end": 213.963
+},
+{
+"text": "e",
+"start": 213.976,
+"end": 214.093
+},
+{
+"text": "todos",
+"start": 214.132,
+"end": 214.458
+},
+{
+"text": "os",
+"start": 214.471,
+"end": 214.588
+},
+{
+"text": "animais",
+"start": 214.601,
+"end": 215.135
+},
+{
+"text": "estavam",
+"start": 215.148,
+"end": 215.642
+},
+{
+"text": "seguros",
+"start": 215.655,
+"end": 216.372
+}
+]
+},
+{
+"quem": "L",
+"texto": "Eles estão sequinhos e protegidos!",
+"de": 217.122,
+"ate": 219.308,
+"palavras": [
+{
+"text": "Eles",
+"start": 217.172,
+"end": 217.356
+},
+{
+"text": "estão",
+"start": 217.368,
+"end": 217.674
+},
+{
+"text": "sequinhos",
+"start": 217.686,
+"end": 218.164
+},
+{
+"text": "e",
+"start": 218.177,
+"end": 218.287
+},
+{
+"text": "protegidos",
+"start": 218.299,
+"end": 219.108
+}
+]
+},
+{
+"quem": "N",
+"texto": "Passou muito tempo. Mas Deus não se esqueceu de Noé nem dos animais, e mandou um vento para a água baixar.",
+"de": 219.728,
+"ate": 226.256,
+"palavras": [
+{
+"text": "Passou",
+"start": 219.778,
+"end": 220.169
+},
+{
+"text": "muito",
+"start": 220.182,
+"end": 220.533
+},
+{
+"text": "tempo",
+"start": 220.546,
+"end": 221.002
+},
+{
+"text": "Mas",
+"start": 221.277,
+"end": 221.512
+},
+{
+"text": "Deus",
+"start": 221.525,
+"end": 221.798
+},
+{
+"text": "não",
+"start": 221.811,
+"end": 221.968
+},
+{
+"text": "se",
+"start": 221.981,
+"end": 222.085
+},
+{
+"text": "esqueceu",
+"start": 222.098,
+"end": 222.554
+},
+{
+"text": "de",
+"start": 222.567,
+"end": 222.684
+},
+{
+"text": "Noé",
+"start": 222.697,
+"end": 222.931
+},
+{
+"text": "nem",
+"start": 222.944,
+"end": 223.166
+},
+{
+"text": "dos",
+"start": 223.179,
+"end": 223.283
+},
+{
+"text": "animais",
+"start": 223.296,
+"end": 223.921
+},
+{
+"text": "e",
+"start": 224.116,
+"end": 224.168
+},
+{
+"text": "mandou",
+"start": 224.181,
+"end": 224.52
+},
+{
+"text": "um",
+"start": 224.533,
+"end": 224.65
+},
+{
+"text": "vento",
+"start": 224.663,
+"end": 225.001
+},
+{
+"text": "para",
+"start": 225.014,
+"end": 225.184
+},
+{
+"text": "a",
+"start": 225.197,
+"end": 225.21
+},
+{
+"text": "água",
+"start": 225.223,
+"end": 225.509
+},
+{
+"text": "baixar",
+"start": 225.522,
+"end": 226.056
+}
+]
+},
+{
+"quem": "E",
+"texto": "A chuva parou! Olha o solzinho!",
+"de": 226.806,
+"ate": 229.013,
+"palavras": [
+{
+"text": "A",
+"start": 226.856,
+"end": 226.964
+},
+{
+"text": "chuva",
+"start": 226.976,
+"end": 227.265
+},
+{
+"text": "parou",
+"start": 227.277,
+"end": 227.686
+},
+{
+"text": "Olha",
+"start": 227.936,
+"end": 228.164
+},
+{
+"text": "o",
+"start": 228.176,
+"end": 228.212
+},
+{
+"text": "solzinho",
+"start": 228.224,
+"end": 228.813
+}
+]
+},
+{
+"quem": "N",
+"texto": "E a arca pousou nas montanhas de Ararate.",
+"de": 229.433,
+"ate": 232.249,
+"palavras": [
+{
+"text": "E",
+"start": 229.483,
+"end": 229.601
+},
+{
+"text": "a",
+"start": 229.614,
+"end": 229.705
+},
+{
+"text": "arca",
+"start": 229.718,
+"end": 230.108
+},
+{
+"text": "pousou",
+"start": 230.121,
+"end": 230.551
+},
+{
+"text": "nas",
+"start": 230.564,
+"end": 230.746
+},
+{
+"text": "montanhas",
+"start": 230.759,
+"end": 231.293
+},
+{
+"text": "de",
+"start": 231.306,
+"end": 231.371
+},
+{
+"text": "Ararate",
+"start": 231.384,
+"end": 232.049
+}
+]
+},
+{
+"quem": "M",
+"texto": "Parou em cima de uma montanha!",
+"de": 232.799,
+"ate": 234.813,
+"palavras": [
+{
+"text": "Parou",
+"start": 232.849,
+"end": 233.167
+},
+{
+"text": "em",
+"start": 233.179,
+"end": 233.29
+},
+{
+"text": "cima",
+"start": 233.302,
+"end": 233.67
+},
+{
+"text": "de",
+"start": 233.682,
+"end": 233.768
+},
+{
+"text": "uma",
+"start": 233.78,
+"end": 233.915
+},
+{
+"text": "montanha",
+"start": 233.927,
+"end": 234.613
+}
+]
+},
+{
+"quem": "N",
+"texto": "Noé soltou uma pomba. Ela voltou. Ele esperou mais sete dias e soltou de novo. Ao entardecer, a pomba voltou com uma folha nova de oliveira no bico.",
+"de": 235.233,
+"ate": 245.186,
+"palavras": [
+{
+"text": "Noé",
+"start": 235.283,
+"end": 235.596
+},
+{
+"text": "soltou",
+"start": 235.609,
+"end": 236.052
+},
+{
+"text": "uma",
+"start": 236.065,
+"end": 236.247
+},
+{
+"text": "pomba",
+"start": 236.26,
+"end": 236.716
+},
+{
+"text": "Ela",
+"start": 236.991,
+"end": 237.225
+},
+{
+"text": "voltou",
+"start": 237.238,
+"end": 237.759
+},
+{
+"text": "Ele",
+"start": 238.033,
+"end": 238.215
+},
+{
+"text": "esperou",
+"start": 238.228,
+"end": 238.619
+},
+{
+"text": "mais",
+"start": 238.632,
+"end": 238.853
+},
+{
+"text": "sete",
+"start": 238.866,
+"end": 239.218
+},
+{
+"text": "dias",
+"start": 239.231,
+"end": 239.543
+},
+{
+"text": "e",
+"start": 239.556,
+"end": 239.673
+},
+{
+"text": "soltou",
+"start": 239.712,
+"end": 240.116
+},
+{
+"text": "de",
+"start": 240.129,
+"end": 240.233
+},
+{
+"text": "novo",
+"start": 240.246,
+"end": 240.663
+},
+{
+"text": "Ao",
+"start": 240.936,
+"end": 241.119
+},
+{
+"text": "entardecer",
+"start": 241.132,
+"end": 241.887
+},
+{
+"text": "a",
+"start": 242.082,
+"end": 242.16
+},
+{
+"text": "pomba",
+"start": 242.173,
+"end": 242.512
+},
+{
+"text": "voltou",
+"start": 242.525,
+"end": 242.916
+},
+{
+"text": "com",
+"start": 242.929,
+"end": 243.059
+},
+{
+"text": "uma",
+"start": 243.072,
+"end": 243.228
+},
+{
+"text": "folha",
+"start": 243.241,
+"end": 243.554
+},
+{
+"text": "nova",
+"start": 243.567,
+"end": 243.918
+},
+{
+"text": "de",
+"start": 243.931,
+"end": 244.009
+},
+{
+"text": "oliveira",
+"start": 244.022,
+"end": 244.452
+},
+{
+"text": "no",
+"start": 244.465,
+"end": 244.569
+},
+{
+"text": "bico",
+"start": 244.582,
+"end": 244.986
+}
+]
+},
+{
+"quem": "L",
+"texto": "Uma folhinha de oliveira! A água já baixou!",
+"de": 245.736,
+"ate": 248.534,
+"palavras": [
+{
+"text": "Uma",
+"start": 245.786,
+"end": 245.97
+},
+{
+"text": "folhinha",
+"start": 245.982,
+"end": 246.374
+},
+{
+"text": "de",
+"start": 246.386,
+"end": 246.46
+},
+{
+"text": "oliveira",
+"start": 246.472,
+"end": 247.011
+},
+{
+"text": "A",
+"start": 247.268,
+"end": 247.354
+},
+{
+"text": "água",
+"start": 247.366,
+"end": 247.66
+},
+{
+"text": "já",
+"start": 247.672,
+"end": 247.795
+},
+{
+"text": "baixou",
+"start": 247.807,
+"end": 248.334
+}
+]
+},
+{
+"quem": "N",
+"texto": "Então Deus disse: Podem sair! E todos saíram da arca, uma espécie atrás da outra.",
+"de": 248.954,
+"ate": 254.545,
+"palavras": [
+{
+"text": "Então",
+"start": 249.004,
+"end": 249.356
+},
+{
+"text": "Deus",
+"start": 249.369,
+"end": 249.642
+},
+{
+"text": "disse",
+"start": 249.655,
+"end": 250.072
+},
+{
+"text": "Podem",
+"start": 250.228,
+"end": 250.579
+},
+{
+"text": "sair",
+"start": 250.592,
+"end": 251.009
+},
+{
+"text": "E",
+"start": 251.285,
+"end": 251.402
+},
+{
+"text": "todos",
+"start": 251.415,
+"end": 251.766
+},
+{
+"text": "saíram",
+"start": 251.779,
+"end": 252.144
+},
+{
+"text": "da",
+"start": 252.157,
+"end": 252.274
+},
+{
+"text": "arca",
+"start": 252.287,
+"end": 252.717
+},
+{
+"text": "uma",
+"start": 252.821,
+"end": 252.964
+},
+{
+"text": "espécie",
+"start": 252.977,
+"end": 253.42
+},
+{
+"text": "atrás",
+"start": 253.433,
+"end": 253.785
+},
+{
+"text": "da",
+"start": 253.798,
+"end": 253.941
+},
+{
+"text": "outra",
+"start": 253.954,
+"end": 254.345
+}
+]
+},
+{
+"quem": "E",
+"texto": "Olha todos saindo! Que alegria!",
+"de": 255.095,
+"ate": 257.41,
+"palavras": [
+{
+"text": "Olha",
+"start": 255.145,
+"end": 255.433
+},
+{
+"text": "todos",
+"start": 255.445,
+"end": 255.733
+},
+{
+"text": "saindo",
+"start": 255.746,
+"end": 256.238
+},
+{
+"text": "Que",
+"start": 256.489,
+"end": 256.609
+},
+{
+"text": "alegria",
+"start": 256.621,
+"end": 257.21
+}
+]
+},
+{
+"quem": "N",
+"texto": "Deus fez uma promessa: Nunca mais haverá um dilúvio para destruir a terra. E, como sinal da promessa, Deus colocou o seu arco nas nuvens.",
+"de": 257.83,
+"ate": 266.441,
+"palavras": [
+{
+"text": "Deus",
+"start": 257.88,
+"end": 258.232
+},
+{
+"text": "fez",
+"start": 258.245,
+"end": 258.388
+},
+{
+"text": "uma",
+"start": 258.401,
+"end": 258.609
+},
+{
+"text": "promessa",
+"start": 258.622,
+"end": 259.247
+},
+{
+"text": "Nunca",
+"start": 259.495,
+"end": 259.82
+},
+{
+"text": "mais",
+"start": 259.833,
+"end": 260.054
+},
+{
+"text": "haverá",
+"start": 260.067,
+"end": 260.419
+},
+{
+"text": "um",
+"start": 260.432,
+"end": 260.523
+},
+{
+"text": "dilúvio",
+"start": 260.536,
+"end": 261.044
+},
+{
+"text": "para",
+"start": 261.057,
+"end": 261.278
+},
+{
+"text": "destruir",
+"start": 261.291,
+"end": 261.799
+},
+{
+"text": "a",
+"start": 261.812,
+"end": 261.89
+},
+{
+"text": "terra",
+"start": 261.903,
+"end": 262.32
+},
+{
+"text": "E",
+"start": 262.596,
+"end": 262.674
+},
+{
+"text": "como",
+"start": 262.7,
+"end": 262.947
+},
+{
+"text": "sinal",
+"start": 262.96,
+"end": 263.286
+},
+{
+"text": "da",
+"start": 263.299,
+"end": 263.403
+},
+{
+"text": "promessa",
+"start": 263.416,
+"end": 264.015
+},
+{
+"text": "Deus",
+"start": 264.106,
+"end": 264.392
+},
+{
+"text": "colocou",
+"start": 264.405,
+"end": 264.822
+},
+{
+"text": "o",
+"start": 264.835,
+"end": 264.887
+},
+{
+"text": "seu",
+"start": 264.9,
+"end": 265.148
+},
+{
+"text": "arco",
+"start": 265.161,
+"end": 265.447
+},
+{
+"text": "nas",
+"start": 265.46,
+"end": 265.655
+},
+{
+"text": "nuvens",
+"start": 265.668,
+"end": 266.241
+}
+]
+},
+{
+"quem": "M",
+"texto": "O arco-íris! Olha o arco-íris!",
+"de": 267.991,
+"ate": 271.01,
+"palavras": [
+{
+"text": "O",
+"start": 268.041,
+"end": 268.176
+},
+{
+"text": "arco-íris",
+"start": 268.189,
+"end": 268.912
+},
+{
+"text": "Olha",
+"start": 269.756,
+"end": 270.038
+},
+{
+"text": "o",
+"start": 270.05,
+"end": 270.099
+},
+{
+"text": "arco-íris",
+"start": 270.112,
+"end": 270.81
+}
+]
+},
+{
+"quem": "L",
+"texto": "Deus cumpre o que promete!",
+"de": 271.43,
+"ate": 273.089,
+"palavras": [
+{
+"text": "Deus",
+"start": 271.48,
+"end": 271.786
+},
+{
+"text": "cumpre",
+"start": 271.799,
+"end": 272.117
+},
+{
+"text": "o",
+"start": 272.13,
+"end": 272.166
+},
+{
+"text": "que",
+"start": 272.179,
+"end": 272.264
+},
+{
+"text": "promete",
+"start": 272.277,
+"end": 272.889
+}
+]
+},
+{
+"quem": "E",
+"texto": "Que lindo! Tem todas as cores!",
+"de": 273.509,
+"ate": 275.681,
+"palavras": [
+{
+"text": "Que",
+"start": 273.559,
+"end": 273.668
+},
+{
+"text": "lindo",
+"start": 273.68,
+"end": 274.124
+},
+{
+"text": "Tem",
+"start": 274.375,
+"end": 274.555
+},
+{
+"text": "todas",
+"start": 274.579,
+"end": 274.82
+},
+{
+"text": "as",
+"start": 274.832,
+"end": 275.0
+},
+{
+"text": "cores",
+"start": 275.012,
+"end": 275.481
+}
+]
+},
+{
+"quem": "L",
+"texto": "Turma, segura firme! Hora de voltar para casa!",
+"de": 276.101,
+"ate": 279.291,
+"palavras": [
+{
+"text": "Turma",
+"start": 276.151,
+"end": 276.518
+},
+{
+"text": "segura",
+"start": 276.543,
+"end": 276.996
+},
+{
+"text": "firme",
+"start": 277.008,
+"end": 277.462
+},
+{
+"text": "Hora",
+"start": 277.718,
+"end": 277.951
+},
+{
+"text": "de",
+"start": 277.963,
+"end": 278.049
+},
+{
+"text": "voltar",
+"start": 278.061,
+"end": 278.405
+},
+{
+"text": "para",
+"start": 278.417,
+"end": 278.625
+},
+{
+"text": "casa",
+"start": 278.637,
+"end": 279.091
+}
+]
+}
+]
+},
+{
+"id": "volta",
+"de": 280.3108390022675,
+"ate": 328.169342403628,
+"falas": [
+{
+"quem": "N",
+"texto": "E a luz da lanterna trouxe a turma de volta para o quintal.",
+"de": 281.011,
+"ate": 284.529,
+"palavras": [
+{
+"text": "E",
+"start": 281.061,
+"end": 281.165
+},
+{
+"text": "a",
+"start": 281.178,
+"end": 281.256
+},
+{
+"text": "luz",
+"start": 281.269,
+"end": 281.478
+},
+{
+"text": "da",
+"start": 281.491,
+"end": 281.582
+},
+{
+"text": "lanterna",
+"start": 281.595,
+"end": 282.207
+},
+{
+"text": "trouxe",
+"start": 282.22,
+"end": 282.584
+},
+{
+"text": "a",
+"start": 282.597,
+"end": 282.662
+},
+{
+"text": "turma",
+"start": 282.688,
+"end": 283.04
+},
+{
+"text": "de",
+"start": 283.053,
+"end": 283.17
+},
+{
+"text": "volta",
+"start": 283.183,
+"end": 283.6
+},
+{
+"text": "para",
+"start": 283.613,
+"end": 283.769
+},
+{
+"text": "o",
+"start": 283.782,
+"end": 283.808
+},
+{
+"text": "quintal",
+"start": 283.821,
+"end": 284.329
+}
+]
+},
+{
+"quem": "M",
+"texto": "Lumi... O Noé construiu a arca sem ver a chuva, e Deus cumpriu tudo o que prometeu.",
+"de": 285.079,
+"ate": 291.21,
+"palavras": [
+{
+"text": "Lumi",
+"start": 285.129,
+"end": 285.619
+},
+{
+"text": "O",
+"start": 286.464,
+"end": 286.562
+},
+{
+"text": "Noé",
+"start": 286.574,
+"end": 286.844
+},
+{
+"text": "construiu",
+"start": 286.856,
+"end": 287.42
+},
+{
+"text": "a",
+"start": 287.432,
+"end": 287.506
+},
+{
+"text": "arca",
+"start": 287.518,
+"end": 287.873
+},
+{
+"text": "sem",
+"start": 287.885,
+"end": 288.131
+},
+{
+"text": "ver",
+"start": 288.143,
+"end": 288.314
+},
+{
+"text": "a",
+"start": 288.327,
+"end": 288.388
+},
+{
+"text": "chuva",
+"start": 288.4,
+"end": 288.817
+},
+{
+"text": "e",
+"start": 289.111,
+"end": 289.209
+},
+{
+"text": "Deus",
+"start": 289.221,
+"end": 289.54
+},
+{
+"text": "cumpriu",
+"start": 289.552,
+"end": 289.969
+},
+{
+"text": "tudo",
+"start": 289.981,
+"end": 290.287
+},
+{
+"text": "o",
+"start": 290.3,
+"end": 290.324
+},
+{
+"text": "que",
+"start": 290.336,
+"end": 290.447
+},
+{
+"text": "prometeu",
+"start": 290.459,
+"end": 291.01
+}
+]
+},
+{
+"quem": "L",
+"texto": "Isso mesmo! Quando os outros riem, a gente continua confiando em Deus.",
+"de": 291.63,
+"ate": 295.985,
+"palavras": [
+{
+"text": "Isso",
+"start": 291.68,
+"end": 291.938
+},
+{
+"text": "mesmo",
+"start": 291.95,
+"end": 292.416
+},
+{
+"text": "Quando",
+"start": 292.672,
+"end": 292.905
+},
+{
+"text": "os",
+"start": 292.917,
+"end": 292.954
+},
+{
+"text": "outros",
+"start": 292.966,
+"end": 293.371
+},
+{
+"text": "riem",
+"start": 293.383,
+"end": 293.738
+},
+{
+"text": "a",
+"start": 293.836,
+"end": 293.898
+},
+{
+"text": "gente",
+"start": 293.91,
+"end": 294.216
+},
+{
+"text": "continua",
+"start": 294.229,
+"end": 294.706
+},
+{
+"text": "confiando",
+"start": 294.719,
+"end": 295.246
+},
+{
+"text": "em",
+"start": 295.258,
+"end": 295.344
+},
+{
+"text": "Deus",
+"start": 295.356,
+"end": 295.785
+}
+]
+},
+{
+"quem": "E",
+"texto": "Então termina o seu castelo, Miguel!",
+"de": 296.405,
+"ate": 298.602,
+"palavras": [
+{
+"text": "Então",
+"start": 296.455,
+"end": 296.767
+},
+{
+"text": "termina",
+"start": 296.779,
+"end": 297.2
+},
+{
+"text": "o",
+"start": 297.212,
+"end": 297.248
+},
+{
+"text": "seu",
+"start": 297.26,
+"end": 297.416
+},
+{
+"text": "castelo",
+"start": 297.428,
+"end": 297.933
+},
+{
+"text": "Miguel",
+"start": 297.957,
+"end": 298.402
+}
+]
+},
+{
+"quem": "M",
+"texto": "Vou terminar! Vocês me ajudam?",
+"de": 299.022,
+"ate": 302.077,
+"palavras": [
+{
+"text": "Vou",
+"start": 299.072,
+"end": 299.366
+},
+{
+"text": "terminar",
+"start": 299.378,
+"end": 299.942
+},
+{
+"text": "Vocês",
+"start": 300.787,
+"end": 301.228
+},
+{
+"text": "me",
+"start": 301.24,
+"end": 301.338
+},
+{
+"text": "ajudam",
+"start": 301.35,
+"end": 301.877
+}
+]
+},
+{
+"quem": "L",
+"texto": "Claro! A gente vai junto!",
+"de": 302.497,
+"ate": 304.536,
+"palavras": [
+{
+"text": "Claro",
+"start": 302.547,
+"end": 303.025
+},
+{
+"text": "A",
+"start": 303.294,
+"end": 303.392
+},
+{
+"text": "gente",
+"start": 303.404,
+"end": 303.674
+},
+{
+"text": "vai",
+"start": 303.686,
+"end": 303.858
+},
+{
+"text": "junto",
+"start": 303.87,
+"end": 304.336
+}
+]
+},
+{
+"quem": "N",
+"texto": "É hora do Versículo da Lumi! Vamos repetir juntos?",
+"de": 304.956,
+"ate": 308.723,
+"palavras": [
+{
+"text": "É",
+"start": 305.006,
+"end": 305.136
+},
+{
+"text": "hora",
+"start": 305.149,
+"end": 305.448
+},
+{
+"text": "do",
+"start": 305.461,
+"end": 305.566
+},
+{
+"text": "Versículo",
+"start": 305.579,
+"end": 306.165
+},
+{
+"text": "da",
+"start": 306.178,
+"end": 306.295
+},
+{
+"text": "Lumi",
+"start": 306.308,
+"end": 306.724
+},
+{
+"text": "Vamos",
+"start": 307.0,
+"end": 307.378
+},
+{
+"text": "repetir",
+"start": 307.391,
+"end": 307.872
+},
+{
+"text": "juntos",
+"start": 307.885,
+"end": 308.523
+}
+]
+},
+{
+"quem": "L",
+"texto": "Aquele que prometeu é fiel. Hebreus, capítulo dez, versículo vinte e três.",
+"de": 309.273,
+"ate": 314.302,
+"palavras": [
+{
+"text": "Aquele",
+"start": 309.323,
+"end": 309.691
+},
+{
+"text": "que",
+"start": 309.703,
+"end": 309.789
+},
+{
+"text": "prometeu",
+"start": 309.801,
+"end": 310.292
+},
+{
+"text": "é",
+"start": 310.304,
+"end": 310.353
+},
+{
+"text": "fiel",
+"start": 310.365,
+"end": 310.806
+},
+{
+"text": "Hebreus",
+"start": 311.063,
+"end": 311.553
+},
+{
+"text": "capítulo",
+"start": 311.59,
+"end": 312.141
+},
+{
+"text": "dez",
+"start": 312.153,
+"end": 312.546
+},
+{
+"text": "versículo",
+"start": 312.742,
+"end": 313.342
+},
+{
+"text": "vinte",
+"start": 313.354,
+"end": 313.612
+},
+{
+"text": "e",
+"start": 313.624,
+"end": 313.661
+},
+{
+"text": "três",
+"start": 313.673,
+"end": 314.102
+}
+]
+},
+{
+"quem": "E",
+"texto": "Aquele que prometeu é fiel!",
+"de": 314.722,
+"ate": 316.426,
+"palavras": [
+{
+"text": "Aquele",
+"start": 314.772,
+"end": 315.144
+},
+{
+"text": "que",
+"start": 315.157,
+"end": 315.241
+},
+{
+"text": "prometeu",
+"start": 315.253,
+"end": 315.721
+},
+{
+"text": "é",
+"start": 315.733,
+"end": 315.782
+},
+{
+"text": "fiel",
+"start": 315.794,
+"end": 316.226
+}
+]
+},
+{
+"quem": "M",
+"texto": "Aquele que prometeu é fiel!",
+"de": 316.846,
+"ate": 318.726,
+"palavras": [
+{
+"text": "Aquele",
+"start": 316.896,
+"end": 317.35
+},
+{
+"text": "que",
+"start": 317.362,
+"end": 317.46
+},
+{
+"text": "prometeu",
+"start": 317.472,
+"end": 317.962
+},
+{
+"text": "é",
+"start": 317.975,
+"end": 318.036
+},
+{
+"text": "fiel",
+"start": 318.048,
+"end": 318.526
+}
+]
+},
+{
+"quem": "N",
+"texto": "Quando os outros rirem, lembre: Deus cumpre o que promete, até depois da maior chuva.",
+"de": 319.146,
+"ate": 324.318,
+"palavras": [
+{
+"text": "Quando",
+"start": 319.196,
+"end": 319.431
+},
+{
+"text": "os",
+"start": 319.444,
+"end": 319.47
+},
+{
+"text": "outros",
+"start": 319.483,
+"end": 319.899
+},
+{
+"text": "rirem",
+"start": 319.912,
+"end": 320.316
+},
+{
+"text": "lembre",
+"start": 320.342,
+"end": 320.746
+},
+{
+"text": "Deus",
+"start": 320.993,
+"end": 321.241
+},
+{
+"text": "cumpre",
+"start": 321.254,
+"end": 321.592
+},
+{
+"text": "o",
+"start": 321.605,
+"end": 321.644
+},
+{
+"text": "que",
+"start": 321.657,
+"end": 321.761
+},
+{
+"text": "promete",
+"start": 321.774,
+"end": 322.373
+},
+{
+"text": "até",
+"start": 322.464,
+"end": 322.673
+},
+{
+"text": "depois",
+"start": 322.686,
+"end": 323.076
+},
+{
+"text": "da",
+"start": 323.089,
+"end": 323.194
+},
+{
+"text": "maior",
+"start": 323.207,
+"end": 323.584
+},
+{
+"text": "chuva",
+"start": 323.597,
+"end": 324.118
+}
+]
+},
+{
+"quem": "E",
+"texto": "Agora, vamos cantar o louvor da arca!",
+"de": 324.868,
+"ate": 327.149,
+"palavras": [
+{
+"text": "Agora",
+"start": 324.918,
+"end": 325.363
+},
+{
+"text": "vamos",
+"start": 325.387,
+"end": 325.639
+},
+{
+"text": "cantar",
+"start": 325.651,
+"end": 326.0
+},
+{
+"text": "o",
+"start": 326.012,
+"end": 326.048
+},
+{
+"text": "louvor",
+"start": 326.06,
+"end": 326.396
+},
+{
+"text": "da",
+"start": 326.408,
+"end": 326.529
+},
+{
+"text": "arca",
+"start": 326.541,
+"end": 326.949
+}
+]
+}
+]
+},
+{
+"id": "musica_final",
+"de": 328.169342403628,
+"ate": 398.9383219954647,
+"musica": "final",
+"abre": 3.795,
+"periodo": 0.518,
+"fase": 0.0,
+"palavras": [
+{
+"text": "Ei",
+"start": 331.964,
+"end": 332.778,
+"nota": 60,
+"novaLinha": true
+},
+{
+"text": "turminha",
+"start": 332.869,
+"end": 333.829,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "Vem",
+"start": 333.849,
+"end": 335.189,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "cantar",
+"start": 335.189,
+"end": 336.289,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "Deus",
+"start": 336.289,
+"end": 336.889,
+"nota": 60,
+"novaLinha": true
+},
+{
+"text": "cumpre",
+"start": 336.889,
+"end": 337.349,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "o",
+"start": 337.349,
+"end": 337.529,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "que",
+"start": 337.529,
+"end": 337.669,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "promete",
+"start": 337.669,
+"end": 338.569,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "Arca",
+"start": 338.569,
+"end": 338.909,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "Arca",
+"start": 339.129,
+"end": 339.449,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "Dois",
+"start": 339.769,
+"end": 339.809,
+"nota": 60,
+"novaLinha": true
+},
+{
+"text": "a",
+"start": 339.809,
+"end": 340.029,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "dois",
+"start": 340.029,
+"end": 340.409,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "os",
+"start": 340.649,
+"end": 341.069,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "bichos",
+"start": 341.069,
+"end": 341.509,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "vão",
+"start": 341.509,
+"end": 341.889,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "Uô",
+"start": 343.089,
+"end": 343.609,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "uô",
+"start": 343.709,
+"end": 344.029,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "Mão",
+"start": 344.189,
+"end": 344.369,
+"nota": 60,
+"novaLinha": true
+},
+{
+"text": "pra",
+"start": 344.369,
+"end": 344.629,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "cima",
+"start": 344.629,
+"end": 345.069,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "eu",
+"start": 345.289,
+"end": 345.549,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "confio",
+"start": 345.549,
+"end": 346.349,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "em",
+"start": 346.349,
+"end": 346.789,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "Deus",
+"start": 346.789,
+"end": 347.089,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "Bate",
+"start": 347.089,
+"end": 347.689,
+"nota": 60,
+"novaLinha": true
+},
+{
+"text": "palma",
+"start": 347.689,
+"end": 348.269,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "bate",
+"start": 348.449,
+"end": 348.669,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "o",
+"start": 348.669,
+"end": 348.849,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "pé",
+"start": 348.849,
+"end": 349.189,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "Aleluia",
+"start": 352.509,
+"end": 352.809,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "Noé",
+"start": 353.109,
+"end": 353.789,
+"nota": 60,
+"novaLinha": true
+},
+{
+"text": "fez",
+"start": 354.629,
+"end": 354.629,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "uma",
+"start": 354.629,
+"end": 354.909,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "arca",
+"start": 354.909,
+"end": 355.489,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "bem",
+"start": 355.489,
+"end": 355.829,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "grande",
+"start": 355.829,
+"end": 356.469,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "Os",
+"start": 357.359,
+"end": 357.889,
+"nota": 60,
+"novaLinha": true
+},
+{
+"text": "bichos",
+"start": 357.889,
+"end": 358.429,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "entraram",
+"start": 358.429,
+"end": 359.689,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "de",
+"start": 359.689,
+"end": 359.889,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "dois",
+"start": 359.889,
+"end": 360.469,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "em",
+"start": 360.469,
+"end": 360.709,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "dois",
+"start": 360.709,
+"end": 361.069,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "A",
+"start": 361.069,
+"end": 361.949,
+"nota": 60,
+"novaLinha": true
+},
+{
+"text": "chuva",
+"start": 361.949,
+"end": 362.549,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "caiu",
+"start": 362.549,
+"end": 363.369,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "e",
+"start": 363.369,
+"end": 363.869,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "a",
+"start": 363.869,
+"end": 364.169,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "arca",
+"start": 364.169,
+"end": 364.609,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "boiou",
+"start": 364.609,
+"end": 365.329,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "E",
+"start": 365.329,
+"end": 366.229,
+"nota": 60,
+"novaLinha": true
+},
+{
+"text": "o",
+"start": 366.229,
+"end": 366.509,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "arco-íris",
+"start": 366.889,
+"end": 367.909,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "no",
+"start": 367.909,
+"end": 368.129,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "céu",
+"start": 368.129,
+"end": 368.569,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "brilhou",
+"start": 368.569,
+"end": 369.389,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "Deus",
+"start": 369.389,
+"end": 370.289,
+"nota": 60,
+"novaLinha": true
+},
+{
+"text": "cumpre",
+"start": 370.289,
+"end": 370.649,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "o",
+"start": 370.649,
+"end": 370.649,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "que",
+"start": 370.649,
+"end": 370.769,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "promete",
+"start": 370.769,
+"end": 371.669,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "Arca",
+"start": 371.669,
+"end": 372.529,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "Arca",
+"start": 372.729,
+"end": 373.109,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "Dois",
+"start": 373.109,
+"end": 374.329,
+"nota": 60,
+"novaLinha": true
+},
+{
+"text": "a",
+"start": 374.329,
+"end": 374.709,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "dois",
+"start": 374.709,
+"end": 375.249,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "os",
+"start": 375.309,
+"end": 376.249,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "bichos",
+"start": 376.249,
+"end": 376.709,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "vão",
+"start": 376.709,
+"end": 376.969,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "Uô",
+"start": 376.969,
+"end": 377.203,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "uô",
+"start": 381.221,
+"end": 381.521,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "Mão",
+"start": 381.821,
+"end": 382.721,
+"nota": 60,
+"novaLinha": true
+},
+{
+"text": "pra",
+"start": 383.252,
+"end": 384.152,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "cima",
+"start": 384.684,
+"end": 385.584,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "eu",
+"start": 386.115,
+"end": 387.015,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "confio",
+"start": 387.546,
+"end": 388.446,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "em",
+"start": 388.978,
+"end": 389.878,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "Deus",
+"start": 390.409,
+"end": 390.992,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "Bate",
+"start": 390.992,
+"end": 391.176,
+"nota": 60,
+"novaLinha": true
+},
+{
+"text": "palma",
+"start": 391.197,
+"end": 391.38,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "bate",
+"start": 391.401,
+"end": 391.584,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "o",
+"start": 391.605,
+"end": 391.789,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "pé",
+"start": 391.809,
+"end": 392.069,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "Aleluia",
+"start": 392.849,
+"end": 394.349,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "Deus",
+"start": 394.349,
+"end": 395.929,
+"nota": 60,
+"novaLinha": true
+},
+{
+"text": "é",
+"start": 395.929,
+"end": 396.189,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "fiel",
+"start": 396.189,
+"end": 396.913,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "Aleluia",
+"start": 396.913,
+"end": 397.565,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "Êêê",
+"start": 397.638,
+"end": 398.538,
+"nota": 60,
+"novaLinha": false
+}
+]
+},
+{
+"id": "tchau",
+"de": 399.23832199546473,
+"ate": 412.3433560090702,
+"falas": [
+{
+"quem": "L",
+"texto": "Até logo, turminha! Gostou de entrar na arca com a gente?",
+"de": 399.938,
+"ate": 403.57,
+"palavras": [
+{
+"text": "Até",
+"start": 399.988,
+"end": 400.233
+},
+{
+"text": "logo",
+"start": 400.246,
+"end": 400.613
+},
+{
+"text": "turminha",
+"start": 400.638,
+"end": 401.153
+},
+{
+"text": "Gostou",
+"start": 401.409,
+"end": 401.764
+},
+{
+"text": "de",
+"start": 401.777,
+"end": 401.875
+},
+{
+"text": "entrar",
+"start": 401.887,
+"end": 402.181
+},
+{
+"text": "na",
+"start": 402.193,
+"end": 402.316
+},
+{
+"text": "arca",
+"start": 402.328,
+"end": 402.634
+},
+{
+"text": "com",
+"start": 402.647,
+"end": 402.781
+},
+{
+"text": "a",
+"start": 402.794,
+"end": 402.843
+},
+{
+"text": "gente",
+"start": 402.855,
+"end": 403.37
+}
+]
+},
+{
+"quem": "E",
+"texto": "Aquele que prometeu é fiel!",
+"de": 403.99,
+"ate": 405.694,
+"palavras": [
+{
+"text": "Aquele",
+"start": 404.04,
+"end": 404.412
+},
+{
+"text": "que",
+"start": 404.424,
+"end": 404.508
+},
+{
+"text": "prometeu",
+"start": 404.52,
+"end": 404.989
+},
+{
+"text": "é",
+"start": 405.001,
+"end": 405.049
+},
+{
+"text": "fiel",
+"start": 405.061,
+"end": 405.494
+}
+]
+},
+{
+"quem": "M",
+"texto": "E na próxima história da Bíblia, você vem com a gente!",
+"de": 406.114,
+"ate": 409.416,
+"palavras": [
+{
+"text": "E",
+"start": 406.164,
+"end": 406.274
+},
+{
+"text": "na",
+"start": 406.287,
+"end": 406.421
+},
+{
+"text": "próxima",
+"start": 406.434,
+"end": 406.85
+},
+{
+"text": "história",
+"start": 406.863,
+"end": 407.218
+},
+{
+"text": "da",
+"start": 407.23,
+"end": 407.341
+},
+{
+"text": "Bíblia",
+"start": 407.353,
+"end": 407.72
+},
+{
+"text": "você",
+"start": 407.978,
+"end": 408.26
+},
+{
+"text": "vem",
+"start": 408.272,
+"end": 408.529
+},
+{
+"text": "com",
+"start": 408.541,
+"end": 408.701
+},
+{
+"text": "a",
+"start": 408.713,
+"end": 408.762
+},
+{
+"text": "gente",
+"start": 408.774,
+"end": 409.216
+}
+]
+},
+{
+"quem": "L",
+"texto": "Até a próxima história!",
+"de": 409.836,
+"ate": 411.323,
+"palavras": [
+{
+"text": "Até",
+"start": 409.886,
+"end": 410.118
+},
+{
+"text": "a",
+"start": 410.131,
+"end": 410.192
+},
+{
+"text": "próxima",
+"start": 410.204,
+"end": 410.609
+},
+{
+"text": "história",
+"start": 410.621,
+"end": 411.123
+}
+]
+}
+]
+}
+]
+}
