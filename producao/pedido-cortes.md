@@ -32,6 +32,7 @@ Não rode programa nenhum, não baixe nada, não mexa em outro arquivo.
 - `titulo`: gancho em MAIÚSCULAS, até ~45 letras, sem spoiler do final; use o nome do streamer quando ajudar.
 - `post`: 1–2 frases + 4 a 6 hashtags (a do jogo primeiro; sempre `#cortes`).
 - `revisar`: vazio, ou o motivo (spoiler grande, palavrão pesado, assunto sexual/censura) — seção 4.
-- Duração de 20 a 60 s; momentos não podem se sobrepor.
+- Duração de **20 a 35 s** (até 45 s só se a história não fechar antes): só a parte que interessa. Momentos não
+  podem se sobrepor.
 
 4. Termine respondendo numa linha: quantos momentos escreveu e a maior nota.

@@ -40,7 +40,9 @@ para encher.
 
 ## 3. Formato de cada corte
 
-- 20 a 60 segundos. Começa 1–2 s antes da frase ou do grito que prende e termina logo depois da reação.
+- **20 a 35 segundos** (até 45 só se a história não fechar antes): retenção conta mais que tamanho. Começa 1–2 s
+  antes da frase ou do grito que prende e termina logo depois da reação.
+- A montagem abre com 1,5 s do clímax (gancho), dá zoom na câmera nas reações e nivela o áudio em -14 LUFS.
 - Vídeo 1080×1920, 60 fps: câmera do streamer em cima, jogo embaixo (sem câmera: zoom no jogo com fundo desfocado).
 - Título de gancho visível desde o primeiro quadro (é a miniatura), em MAIÚSCULAS, até ~45 letras, em português, sem
   spoiler do final. Legenda palavra por palavra, palavra falada em rosa.

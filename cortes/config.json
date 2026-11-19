@@ -3,6 +3,8 @@
  "modelo": "sonnet",
  "nota_minima": 62,
  "_nota_minima": "Momento abaixo disso não vira corte. Não há limite de quantidade: entram todos os que passam.",
+ "modelo_escuta": "small",
+ "_modelo_escuta": "Modelo do Whisper que escuta a live: 'small' entende melhor (a escolha dos momentos melhora), ~50% mais lento que 'base'. Em PC fraco, troque para 'base'.",
  "trechos_por_hora": 6,
  "trechos_min": 12,
  "trechos_max": 80,

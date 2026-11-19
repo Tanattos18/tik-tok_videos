@@ -271,7 +271,8 @@ def processar(cfg, lives, live):
         salvar(status="preparando")
         passo(f"Escutando a live inteira ({live['duracao_min']} min). Live longa leva horas: pode deixar rodando.")
         for tentativa in range(3):
-            rc, out = clip(cfg, "preparar", live["url"], "--trechos", str(live["trechos"]))
+            rc, out = clip(cfg, "preparar", live["url"], "--trechos", str(live["trechos"]),
+                           "--modelo", cfg.get("modelo_escuta", "small"))
             if "PRONTO PRA ESCOLHER" in out or "AINDA ESTÁ AO VIVO" in out or "NÃO DÁ PRA BAIXAR" in out:
                 break
             if tentativa < 2 and ("yt-dlp" in out or "DEU ERRO" in out):
