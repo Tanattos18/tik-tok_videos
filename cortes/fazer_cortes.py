@@ -233,19 +233,21 @@ def rodar_claude(cfg, live, pasta):
     pedido = (RAIZ / "canais" / "producao" / "pedido-cortes.md").read_text(encoding="utf-8")
     for k, v in trocas.items():
         pedido = pedido.replace(k, v)
-    arq_pedido = LOGS / "pedido-cortes.md"
-    arq_pedido.write_text((AQUI / "POLITICAS.md").read_text(encoding="utf-8") + "\n\n" + pedido, encoding="utf-8")
+    texto_pedido = (AQUI / "POLITICAS.md").read_text(encoding="utf-8") + "\n\n" + pedido
+    (LOGS / "pedido-cortes.md").write_text(texto_pedido, encoding="utf-8")  # cópia só para consulta
     saida = pasta / "momentos" / "candidatos.json"
     for t in range(1, int(prod.get("tentativas_se_limite", 10)) + 1):
         log = LOGS / f"{datetime.now():%Y-%m-%d-%H%M}-cortes.txt"
         passo(f"O Claude está lendo a live e escolhendo os momentos (tentativa {t}, modelo {modelo}). Log: {log.name}")
         with open(log, "w", encoding="utf-8") as f:
+            # o pedido vai pela entrada (stdin), não por arquivo: plugins do Claude (ex.: context-mode) bloqueiam a
+            # leitura de arquivo grande e o Claude parava sem fazer nada (20/11/2026)
             p = subprocess.Popen([shutil.which("claude"), "-p",
-                                  "Leia o arquivo logs/pedido-cortes.md inteiro (é o seu pedido de trabalho desta "
-                                  "sessão) e siga exatamente o que ele manda.",
                                   "--model", modelo, "--allowedTools", "Read,Write,Glob,Grep", "--output-format", "text"],
-                                 cwd=str(RAIZ), stdout=subprocess.PIPE, stderr=subprocess.STDOUT, text=True,
-                                 encoding="utf-8", errors="replace")
+                                 cwd=str(RAIZ), stdin=subprocess.PIPE, stdout=subprocess.PIPE, stderr=subprocess.STDOUT,
+                                 text=True, encoding="utf-8", errors="replace")
+            p.stdin.write(texto_pedido)
+            p.stdin.close()
             for linha in p.stdout:
                 print("   " + linha.rstrip(), flush=True)
                 f.write(linha)
