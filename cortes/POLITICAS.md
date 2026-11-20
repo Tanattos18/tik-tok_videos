@@ -4,8 +4,14 @@ Lidas pelo `Fazer cortes.bat` antes de cada live e enviadas ao Claude junto com 
 
 ## 1. O que entra
 
-- **Só PT-BR.** A live tem de ser falada em português do Brasil. O .bat confere o idioma pela própria fala depois de
-  escutar: se não for `pt`, a live é descartada. Títulos, legendas e textos de postagem sempre em português.
+- **Duas trilhas, sempre para o público brasileiro** (decisão do usuário, 20/11/2026):
+  - **PT-BR:** live falada em português; legenda palavra por palavra.
+  - **Legendado:** live em **inglês** (os maiores streamers de GTA 6 do mundo); a legenda é a fala **traduzida para
+    PT-BR** pelo Claude, frase por frase. Nada de dublagem (mata a reação e esbarra na Regra nº 2).
+  - O .bat **alterna**: uma live PT-BR, a próxima em inglês. Confere o idioma pela fala depois de escutar: se não bater
+    com a trilha, descarta. Outros idiomas (hindi etc.) ficam fora. Na postagem, no máximo `max_legendados_por_dia`
+    (hoje 5 de 10) legendados por dia.
+  - Títulos, legendas e textos de postagem sempre em português.
 - **Canais com relevância** no cenário de games do Brasil (mínimo de inscritos em `config.json`), as maiores lives
   do dia por visualizações. **GTA 6 primeiro**; se não houver, outros jogos em alta.
 - Só lives que já terminaram, públicas, sem trava de idade ou de membros. **Só live** (transmitida ao vivo):

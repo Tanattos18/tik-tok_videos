@@ -149,7 +149,7 @@ def detalhes(vid):
                                   "duration", "language", "live_status", "was_live", "availability", "age_limit")}
 
 
-def motivo_descarte(d, cfg):
+def motivo_descarte(d, cfg, trilha="pt"):
     if not d.get("id"):
         return "não consegui ler a live"
     if d["live_status"] in ("is_live", "is_upcoming", "post_live"):
@@ -160,12 +160,18 @@ def motivo_descarte(d, cfg):
         return "trancada (idade, membros ou privada)"
     if d["channel"] in cfg["bloqueados"] or d["channel_id"] in cfg["bloqueados"]:
         return "canal bloqueado nas políticas"
-    if (d["channel_follower_count"] or 0) < cfg["min_inscritos"]:
+    minimo = cfg["legendado"]["min_inscritos"] if trilha == "en" else cfg["min_inscritos"]
+    if (d["channel_follower_count"] or 0) < minimo:
         return f"canal pequeno ({d['channel_follower_count'] or 0:,} inscritos)".replace(",", ".")
     lang = (d["language"] or "").lower()
-    if lang and not lang.startswith("pt"):
+    if trilha == "en":  # trilha legendada: só inglês (a fala é conferida de novo depois de escutar)
+        if lang and not lang.startswith("en"):
+            return f"não é inglês (idioma {lang})"
+        if not lang and PT.search(d["title"] or ""):
+            return "o título parece PT-BR (vai na trilha PT-BR)"
+    elif lang and not lang.startswith("pt"):
         return f"não é PT-BR (idioma {lang})"
-    if not lang and not PT.search(d["title"] or ""):
+    elif not lang and not PT.search(d["title"] or ""):
         return "o título não parece PT-BR"
     if (d["duration"] or 0) < cfg["duracao_minima_min"] * 60:
         return "curta demais"
@@ -177,12 +183,14 @@ def chave(canal, titulo):
     return f"{(canal or '').lower()}|{re.sub(r'[^a-z0-9]+', '', (titulo or '').lower())}"
 
 
-def buscar(cfg, lives):
-    """As maiores lives de hoje em PT-BR: primeiro GTA 6, depois outros jogos. Nunca uma que já está no lives.json."""
+def buscar(cfg, lives, trilha="pt"):
+    """As maiores lives de hoje: trilha "pt" (PT-BR, GTA 6 primeiro, depois outros jogos) ou "en" (inglês, GTA 6,
+    vira legendado PT-BR). Nunca uma que já está no lives.json."""
     conhecidos = {l["id"] for l in lives}
     ja_usadas = {chave(l.get("canal"), l.get("titulo")) for l in lives}
     vistos = {}
-    for prio, termos in ((0, cfg["termos_gta6"]), (1, cfg["termos_outros"])):
+    buscas = ((0, cfg["legendado"]["termos"]),) if trilha == "en" else ((0, cfg["termos_gta6"]), (1, cfg["termos_outros"]))
+    for prio, termos in buscas:
         for termo in termos:
             url = f"https://www.youtube.com/results?search_query={quote_plus(termo)}&sp=EgQIAhgC"  # hoje + 20 min+
             j = ytdlp_json(["--flat-playlist", "-J", "--playlist-end", str(cfg["resultados_por_termo"]), url]) or {}
@@ -197,7 +205,7 @@ def buscar(cfg, lives):
                 vistos.setdefault(v["id"], {**v, "_prio": prio})
     for v in sorted(vistos.values(), key=lambda v: (v["_prio"], -(v.get("view_count") or 0)))[:cfg["checar_no_maximo"]]:
         d = detalhes(v["id"])
-        motivo = motivo_descarte(d, cfg)
+        motivo = motivo_descarte(d, cfg, trilha)
         if motivo:
             aviso(f"pulei '{(v.get('title') or '')[:60]}' ({v.get('channel') or '?'}): {motivo}")
             conhecidos.add(v["id"])
@@ -207,16 +215,33 @@ def buscar(cfg, lives):
         return {"id": d["id"], "url": f"https://www.youtube.com/watch?v={d['id']}", "titulo": d["title"],
                 "canal": d["channel"], "inscritos": d["channel_follower_count"], "views": d["view_count"],
                 "duracao_min": round((d["duration"] or 0) / 60), "jogo": "GTA 6" if v["_prio"] == 0 else "outro",
-                "trechos": trechos, "status": "pendente", "atualizado": datetime.now().isoformat(timespec="minutes")}
+                "idioma": trilha, "trechos": trechos, "status": "pendente",
+                "atualizado": datetime.now().isoformat(timespec="minutes")}
     return None
+
+
+def proxima_trilha(cfg, lives):
+    """Alterna: depois de uma live PT-BR cortada, uma em inglês (legendado), e vice-versa."""
+    if not cfg.get("legendado", {}).get("ativo"):
+        return "pt"
+    cortadas = [l for l in lives if l["status"] == "cortada"]
+    return "en" if not cortadas or cortadas[-1].get("idioma", "pt") == "pt" else "pt"
 
 
 def proxima(cfg, lives, so_ver=False):
     em_andamento = [l for l in lives if l["status"] not in ("cortada", "descartada")]
     if em_andamento:
         return em_andamento[0]  # retoma a que ficou pela metade
-    passo("Buscando as maiores lives de games em PT-BR de hoje (GTA 6 primeiro)")
-    nova = buscar(cfg, lives)
+    nova = None
+    primeira = proxima_trilha(cfg, lives)
+    for trilha in (primeira, "pt" if primeira == "en" else "en"):  # sem live numa trilha hoje, tenta a outra
+        if trilha == "en" and not cfg.get("legendado", {}).get("ativo"):
+            continue
+        passo("Buscando as maiores lives de hoje: " + ("em inglês (vai legendado em PT-BR)" if trilha == "en"
+                                                       else "em PT-BR (GTA 6 primeiro)"))
+        nova = buscar(cfg, lives, trilha)
+        if nova:
+            break
     if nova and not so_ver:  # a opção V só mostra: não mexe na fila
         lives.append(nova)
         gravar(LIVES, lives)
@@ -232,7 +257,8 @@ def rodar_claude(cfg, live, pasta):
     trocas = {"{{CANDIDATOS}}": str(pasta / "candidatos.txt"), "{{SAIDA}}": str(pasta / "momentos" / "candidatos.json"),
               "{{NOTA}}": str(cfg["nota_minima"]), "{{STREAMER}}": live["canal"] or "?",
               "{{TITULO_LIVE}}": live["titulo"] or "", "{{JOGO}}": live["jogo"]}
-    pedido = (RAIZ / "canais" / "producao" / "pedido-cortes.md").read_text(encoding="utf-8")
+    arq = "pedido-cortes-legendado.md" if live.get("idioma") == "en" else "pedido-cortes.md"
+    pedido = (RAIZ / "canais" / "producao" / arq).read_text(encoding="utf-8")
     for k, v in trocas.items():
         pedido = pedido.replace(k, v)
     texto_pedido = (AQUI / "POLITICAS.md").read_text(encoding="utf-8") + "\n\n" + pedido
@@ -293,8 +319,9 @@ def processar(cfg, lives, live):
             raise Parou("a escuta não terminou:\n" + "\n".join(out.splitlines()[-12:]))
         salvar(nome=m.group(1))
         idioma = ler(CASA / "trabalho" / live["nome"] / "transcricao.json", {}).get("idioma")
-        if idioma != "pt":
-            salvar(status="descartada", motivo=f"a fala é em '{idioma}', não PT-BR")
+        esperado = live.get("idioma", "pt")
+        if idioma != esperado:
+            salvar(status="descartada", motivo=f"a fala é em '{idioma}', não {'PT-BR' if esperado == 'pt' else 'inglês'}")
             return "descartada"
         salvar(status="escolhendo")
     pasta = CASA / "trabalho" / live["nome"]
