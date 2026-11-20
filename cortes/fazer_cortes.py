@@ -146,7 +146,7 @@ def enviar_git(msg, live):
 def detalhes(vid):
     j = ytdlp_json(["-J", "--skip-download", f"https://www.youtube.com/watch?v={vid}"]) or {}
     return {k: j.get(k) for k in ("id", "title", "channel", "channel_id", "channel_follower_count", "view_count",
-                                  "duration", "language", "live_status", "availability", "age_limit")}
+                                  "duration", "language", "live_status", "was_live", "availability", "age_limit")}
 
 
 def motivo_descarte(d, cfg):
@@ -154,6 +154,8 @@ def motivo_descarte(d, cfg):
         return "não consegui ler a live"
     if d["live_status"] in ("is_live", "is_upcoming", "post_live"):
         return "ainda ao vivo"
+    if not d["was_live"] and d["live_status"] != "was_live":
+        return "não é live (vídeo editado/postado)"  # vídeo editado: Content ID certo e conteúdo reutilizado
     if d["availability"] not in (None, "public") or (d["age_limit"] or 0) >= 18:
         return "trancada (idade, membros ou privada)"
     if d["channel"] in cfg["bloqueados"] or d["channel_id"] in cfg["bloqueados"]:

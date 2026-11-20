@@ -8,7 +8,9 @@ Lidas pelo `Fazer cortes.bat` antes de cada live e enviadas ao Claude junto com 
   escutar: se não for `pt`, a live é descartada. Títulos, legendas e textos de postagem sempre em português.
 - **Canais com relevância** no cenário de games do Brasil (mínimo de inscritos em `config.json`), as maiores lives
   do dia por visualizações. **GTA 6 primeiro**; se não houver, outros jogos em alta.
-- Só lives que já terminaram, públicas, sem trava de idade ou de membros.
+- Só lives que já terminaram, públicas, sem trava de idade ou de membros. **Só live** (transmitida ao vivo):
+  vídeo editado/postado fica de fora, mesmo de canal enorme ou dublado em PT-BR (ex.: MrBeast, 20/11/2026), porque
+  quase sempre tem Content ID e rende pouco corte.
 - **Nunca repetir:** toda live usada (cortada ou descartada) fica em `lives.json` e vai para o git no mesmo instante
   em que é escolhida. A busca pula qualquer live que já esteja lá, inclusive a mesma live subida de novo com outro link
   (mesmo canal + mesmo título). Dentro de uma live, os cortes nunca se sobrepõem; na postagem, o mesmo arquivo nunca
