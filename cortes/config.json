@@ -14,7 +14,7 @@
  "termos_gta6": ["GTA 6 ao vivo", "GTA 6 live", "GTA VI gameplay português", "GTA 6 jogando"],
  "termos_outros": ["live ao vivo jogando", "gameplay ao vivo pt-br", "live games brasil"],
  "legendado": {
-  "ativo": true,
+  "ativo": false,
   "_leia": "Trilha legendada: lives em INGLÊS com legenda traduzida para PT-BR. O .bat alterna: uma live PT-BR, uma em inglês.",
   "termos": ["GTA 6 live", "GTA 6 stream", "GTA VI live stream", "GTA 6 first time playing"],
   "min_inscritos": 500000
