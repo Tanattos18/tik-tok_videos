@@ -1,0 +1,1268 @@
+[
+ {
+  "id": "w0",
+  "text": "13",
+  "start": 0.0,
+  "end": 0.52
+ },
+ {
+  "id": "w1",
+  "text": "quilos",
+  "start": 0.52,
+  "end": 0.88
+ },
+ {
+  "id": "w2",
+  "text": "de",
+  "start": 0.88,
+  "end": 1.0
+ },
+ {
+  "id": "w3",
+  "text": "gás",
+  "start": 1.0,
+  "end": 1.18
+ },
+ {
+  "id": "w4",
+  "text": "cabem",
+  "start": 1.18,
+  "end": 1.54
+ },
+ {
+  "id": "w5",
+  "text": "num",
+  "start": 1.54,
+  "end": 1.64
+ },
+ {
+  "id": "w6",
+  "text": "botijão",
+  "start": 1.64,
+  "end": 2.08
+ },
+ {
+  "id": "w7",
+  "text": "porque,",
+  "start": 2.08,
+  "end": 2.42
+ },
+ {
+  "id": "w8",
+  "text": "lá",
+  "start": 2.72,
+  "end": 2.88
+ },
+ {
+  "id": "w9",
+  "text": "dentro,",
+  "start": 2.88,
+  "end": 3.22
+ },
+ {
+  "id": "w10",
+  "text": "ele",
+  "start": 3.46,
+  "end": 3.58
+ },
+ {
+  "id": "w11",
+  "text": "não",
+  "start": 3.58,
+  "end": 3.72
+ },
+ {
+  "id": "w12",
+  "text": "é",
+  "start": 3.72,
+  "end": 3.88
+ },
+ {
+  "id": "w13",
+  "text": "gás.",
+  "start": 3.88,
+  "end": 4.2
+ },
+ {
+  "id": "w14",
+  "text": "É",
+  "start": 4.58,
+  "end": 4.94
+ },
+ {
+  "id": "w15",
+  "text": "líquido,",
+  "start": 4.94,
+  "end": 5.28
+ },
+ {
+  "id": "w16",
+  "text": "uns",
+  "start": 5.64,
+  "end": 5.84
+ },
+ {
+  "id": "w17",
+  "text": "24",
+  "start": 5.84,
+  "end": 6.28
+ },
+ {
+  "id": "w18",
+  "text": "litros,",
+  "start": 6.28,
+  "end": 6.8
+ },
+ {
+  "id": "w19",
+  "text": "parados",
+  "start": 7.08,
+  "end": 7.52
+ },
+ {
+  "id": "w20",
+  "text": "como",
+  "start": 7.52,
+  "end": 7.8
+ },
+ {
+  "id": "w21",
+  "text": "água.",
+  "start": 7.8,
+  "end": 8.1
+ },
+ {
+  "id": "w22",
+  "text": "Vamos",
+  "start": 8.76,
+  "end": 8.96
+ },
+ {
+  "id": "w23",
+  "text": "abrir",
+  "start": 8.96,
+  "end": 9.34
+ },
+ {
+  "id": "w24",
+  "text": "esse",
+  "start": 9.34,
+  "end": 9.56
+ },
+ {
+  "id": "w25",
+  "text": "botijão",
+  "start": 9.56,
+  "end": 10.04
+ },
+ {
+  "id": "w26",
+  "text": "ao",
+  "start": 10.04,
+  "end": 10.18
+ },
+ {
+  "id": "w27",
+  "text": "meio.",
+  "start": 10.18,
+  "end": 10.4
+ },
+ {
+  "id": "w28",
+  "text": "Embaixo",
+  "start": 11.04,
+  "end": 11.46
+ },
+ {
+  "id": "w29",
+  "text": "fica",
+  "start": 11.46,
+  "end": 11.74
+ },
+ {
+  "id": "w30",
+  "text": "o",
+  "start": 11.74,
+  "end": 11.84
+ },
+ {
+  "id": "w31",
+  "text": "líquido,",
+  "start": 11.84,
+  "end": 12.16
+ },
+ {
+  "id": "w32",
+  "text": "e",
+  "start": 12.4,
+  "end": 12.5
+ },
+ {
+  "id": "w33",
+  "text": "em",
+  "start": 12.5,
+  "end": 12.62
+ },
+ {
+  "id": "w34",
+  "text": "cima,",
+  "start": 12.62,
+  "end": 12.96
+ },
+ {
+  "id": "w35",
+  "text": "só",
+  "start": 13.18,
+  "end": 13.34
+ },
+ {
+  "id": "w36",
+  "text": "um",
+  "start": 13.34,
+  "end": 13.5
+ },
+ {
+  "id": "w37",
+  "text": "pouco",
+  "start": 13.5,
+  "end": 13.7
+ },
+ {
+  "id": "w38",
+  "text": "de",
+  "start": 13.7,
+  "end": 13.9
+ },
+ {
+  "id": "w39",
+  "text": "gás.",
+  "start": 13.9,
+  "end": 14.2
+ },
+ {
+  "id": "w40",
+  "text": "Ele",
+  "start": 14.74,
+  "end": 14.98
+ },
+ {
+  "id": "w41",
+  "text": "é",
+  "start": 14.98,
+  "end": 15.06
+ },
+ {
+  "id": "w42",
+  "text": "líquido",
+  "start": 15.06,
+  "end": 15.4
+ },
+ {
+  "id": "w43",
+  "text": "porque",
+  "start": 15.4,
+  "end": 15.62
+ },
+ {
+  "id": "w44",
+  "text": "está",
+  "start": 15.62,
+  "end": 15.88
+ },
+ {
+  "id": "w45",
+  "text": "espremido,",
+  "start": 15.88,
+  "end": 16.38
+ },
+ {
+  "id": "w46",
+  "text": "lá",
+  "start": 16.58,
+  "end": 16.74
+ },
+ {
+  "id": "w47",
+  "text": "dentro,",
+  "start": 16.74,
+  "end": 17.1
+ },
+ {
+  "id": "w48",
+  "text": "a",
+  "start": 17.36,
+  "end": 17.48
+ },
+ {
+  "id": "w49",
+  "text": "pressão",
+  "start": 17.48,
+  "end": 17.86
+ },
+ {
+  "id": "w50",
+  "text": "é",
+  "start": 17.86,
+  "end": 17.96
+ },
+ {
+  "id": "w51",
+  "text": "várias",
+  "start": 17.96,
+  "end": 18.2
+ },
+ {
+  "id": "w52",
+  "text": "vezes",
+  "start": 18.2,
+  "end": 18.6
+ },
+ {
+  "id": "w53",
+  "text": "a",
+  "start": 18.6,
+  "end": 18.8
+ },
+ {
+  "id": "w54",
+  "text": "do ar.",
+  "start": 18.8,
+  "end": 19.1
+ },
+ {
+  "id": "w55",
+  "text": "O",
+  "start": 19.62,
+  "end": 19.78
+ },
+ {
+  "id": "w56",
+  "text": "gás",
+  "start": 19.78,
+  "end": 19.94
+ },
+ {
+  "id": "w57",
+  "text": "de",
+  "start": 19.94,
+  "end": 20.08
+ },
+ {
+  "id": "w58",
+  "text": "cozinha",
+  "start": 20.08,
+  "end": 20.42
+ },
+ {
+  "id": "w59",
+  "text": "é",
+  "start": 20.42,
+  "end": 20.54
+ },
+ {
+  "id": "w60",
+  "text": "uma",
+  "start": 20.54,
+  "end": 20.62
+ },
+ {
+  "id": "w61",
+  "text": "mistura",
+  "start": 20.62,
+  "end": 20.94
+ },
+ {
+  "id": "w62",
+  "text": "de",
+  "start": 20.94,
+  "end": 21.08
+ },
+ {
+  "id": "w63",
+  "text": "propano",
+  "start": 21.08,
+  "end": 21.52
+ },
+ {
+  "id": "w64",
+  "text": "e",
+  "start": 21.52,
+  "end": 21.62
+ },
+ {
+  "id": "w65",
+  "text": "butano,",
+  "start": 21.62,
+  "end": 21.98
+ },
+ {
+  "id": "w66",
+  "text": "e",
+  "start": 22.2,
+  "end": 22.42
+ },
+ {
+  "id": "w67",
+  "text": "os",
+  "start": 22.42,
+  "end": 22.58
+ },
+ {
+  "id": "w68",
+  "text": "dois",
+  "start": 22.58,
+  "end": 22.76
+ },
+ {
+  "id": "w69",
+  "text": "viram",
+  "start": 22.76,
+  "end": 23.08
+ },
+ {
+  "id": "w70",
+  "text": "líquido",
+  "start": 23.08,
+  "end": 23.44
+ },
+ {
+  "id": "w71",
+  "text": "com",
+  "start": 23.44,
+  "end": 23.58
+ },
+ {
+  "id": "w72",
+  "text": "facilidade.",
+  "start": 23.58,
+  "end": 24.18
+ },
+ {
+  "id": "w73",
+  "text": "1",
+  "start": 24.8,
+  "end": 25.04
+ },
+ {
+  "id": "w74",
+  "text": "litro",
+  "start": 25.04,
+  "end": 25.38
+ },
+ {
+  "id": "w75",
+  "text": "desse",
+  "start": 25.38,
+  "end": 25.54
+ },
+ {
+  "id": "w76",
+  "text": "líquido",
+  "start": 25.54,
+  "end": 25.96
+ },
+ {
+  "id": "w77",
+  "text": "vira",
+  "start": 25.96,
+  "end": 26.2
+ },
+ {
+  "id": "w78",
+  "text": "uns",
+  "start": 26.2,
+  "end": 26.32
+ },
+ {
+  "id": "w79",
+  "text": "250",
+  "start": 26.32,
+  "end": 26.76
+ },
+ {
+  "id": "w80",
+  "text": "litros",
+  "start": 26.76,
+  "end": 27.66
+ },
+ {
+  "id": "w81",
+  "text": "de",
+  "start": 27.66,
+  "end": 27.82
+ },
+ {
+  "id": "w82",
+  "text": "gás.",
+  "start": 27.82,
+  "end": 28.16
+ },
+ {
+  "id": "w83",
+  "text": "Por",
+  "start": 28.16,
+  "end": 28.9
+ },
+ {
+  "id": "w84",
+  "text": "isso",
+  "start": 28.9,
+  "end": 29.14
+ },
+ {
+  "id": "w85",
+  "text": "cabe",
+  "start": 29.14,
+  "end": 29.46
+ },
+ {
+  "id": "w86",
+  "text": "tanta",
+  "start": 29.46,
+  "end": 29.7
+ },
+ {
+  "id": "w87",
+  "text": "coisa",
+  "start": 29.7,
+  "end": 30.1
+ },
+ {
+  "id": "w88",
+  "text": "num",
+  "start": 30.1,
+  "end": 30.24
+ },
+ {
+  "id": "w89",
+  "text": "recipiente",
+  "start": 30.24,
+  "end": 30.76
+ },
+ {
+  "id": "w90",
+  "text": "tão",
+  "start": 30.76,
+  "end": 30.98
+ },
+ {
+  "id": "w91",
+  "text": "pequeno.",
+  "start": 30.98,
+  "end": 31.42
+ },
+ {
+  "id": "w92",
+  "text": "Agora,",
+  "start": 31.94,
+  "end": 32.34
+ },
+ {
+  "id": "w93",
+  "text": "abro o",
+  "start": 32.52,
+  "end": 32.68
+ },
+ {
+  "id": "w94",
+  "text": "registro",
+  "start": 32.68,
+  "end": 33.16
+ },
+ {
+  "id": "w95",
+  "text": "do",
+  "start": 33.16,
+  "end": 33.28
+ },
+ {
+  "id": "w96",
+  "text": "fogão.",
+  "start": 33.28,
+  "end": 33.6
+ },
+ {
+  "id": "w97",
+  "text": "O",
+  "start": 33.98,
+  "end": 34.14
+ },
+ {
+  "id": "w98",
+  "text": "gás",
+  "start": 34.14,
+  "end": 34.36
+ },
+ {
+  "id": "w99",
+  "text": "que",
+  "start": 34.36,
+  "end": 34.52
+ },
+ {
+  "id": "w100",
+  "text": "está",
+  "start": 34.52,
+  "end": 34.68
+ },
+ {
+  "id": "w101",
+  "text": "em",
+  "start": 34.68,
+  "end": 34.78
+ },
+ {
+  "id": "w102",
+  "text": "cima",
+  "start": 34.78,
+  "end": 35.08
+ },
+ {
+  "id": "w103",
+  "text": "sai",
+  "start": 35.08,
+  "end": 35.3
+ },
+ {
+  "id": "w104",
+  "text": "pela",
+  "start": 35.3,
+  "end": 35.52
+ },
+ {
+  "id": "w105",
+  "text": "válvula",
+  "start": 35.52,
+  "end": 35.96
+ },
+ {
+  "id": "w106",
+  "text": "e",
+  "start": 35.96,
+  "end": 36.16
+ },
+ {
+  "id": "w107",
+  "text": "vai",
+  "start": 36.16,
+  "end": 36.3
+ },
+ {
+  "id": "w108",
+  "text": "pela",
+  "start": 36.3,
+  "end": 36.52
+ },
+ {
+  "id": "w109",
+  "text": "mangueira.",
+  "start": 36.52,
+  "end": 36.96
+ },
+ {
+  "id": "w110",
+  "text": "Com",
+  "start": 37.48,
+  "end": 37.7
+ },
+ {
+  "id": "w111",
+  "text": "o",
+  "start": 37.7,
+  "end": 37.84
+ },
+ {
+  "id": "w112",
+  "text": "gás",
+  "start": 37.84,
+  "end": 38.0
+ },
+ {
+  "id": "w113",
+  "text": "saindo,",
+  "start": 38.0,
+  "end": 38.42
+ },
+ {
+  "id": "w114",
+  "text": "a",
+  "start": 38.72,
+  "end": 38.8
+ },
+ {
+  "id": "w115",
+  "text": "pressão,",
+  "start": 38.8,
+  "end": 39.1
+ },
+ {
+  "id": "w116",
+  "text": "lá",
+  "start": 39.14,
+  "end": 39.24
+ },
+ {
+  "id": "w117",
+  "text": "dentro,",
+  "start": 39.24,
+  "end": 39.5
+ },
+ {
+  "id": "w118",
+  "text": "cai",
+  "start": 39.64,
+  "end": 39.74
+ },
+ {
+  "id": "w119",
+  "text": "um",
+  "start": 39.74,
+  "end": 39.9
+ },
+ {
+  "id": "w120",
+  "text": "pouquinho.",
+  "start": 39.9,
+  "end": 40.18
+ },
+ {
+  "id": "w121",
+  "text": "E",
+  "start": 40.82,
+  "end": 41.0
+ },
+ {
+  "id": "w122",
+  "text": "o",
+  "start": 41.0,
+  "end": 41.08
+ },
+ {
+  "id": "w123",
+  "text": "líquido",
+  "start": 41.08,
+  "end": 41.36
+ },
+ {
+  "id": "w124",
+  "text": "responde",
+  "start": 41.36,
+  "end": 41.86
+ },
+ {
+  "id": "w125",
+  "text": "na",
+  "start": 41.86,
+  "end": 41.98
+ },
+ {
+  "id": "w126",
+  "text": "hora.",
+  "start": 41.98,
+  "end": 42.2
+ },
+ {
+  "id": "w127",
+  "text": "Ferve",
+  "start": 42.62,
+  "end": 42.92
+ },
+ {
+  "id": "w128",
+  "text": "e",
+  "start": 42.92,
+  "end": 43.08
+ },
+ {
+  "id": "w129",
+  "text": "vira",
+  "start": 43.08,
+  "end": 43.24
+ },
+ {
+  "id": "w130",
+  "text": "gás",
+  "start": 43.24,
+  "end": 43.48
+ },
+ {
+  "id": "w131",
+  "text": "de",
+  "start": 43.48,
+  "end": 43.58
+ },
+ {
+  "id": "w132",
+  "text": "novo,",
+  "start": 43.58,
+  "end": 43.86
+ },
+ {
+  "id": "w133",
+  "text": "para",
+  "start": 44.14,
+  "end": 44.34
+ },
+ {
+  "id": "w134",
+  "text": "repor",
+  "start": 44.34,
+  "end": 44.68
+ },
+ {
+  "id": "w135",
+  "text": "o",
+  "start": 44.68,
+  "end": 44.78
+ },
+ {
+  "id": "w136",
+  "text": "que",
+  "start": 44.78,
+  "end": 44.88
+ },
+ {
+  "id": "w137",
+  "text": "saiu.",
+  "start": 44.88,
+  "end": 45.22
+ },
+ {
+  "id": "w138",
+  "text": "Para",
+  "start": 45.76,
+  "end": 46.0
+ },
+ {
+  "id": "w139",
+  "text": "ferver,",
+  "start": 46.0,
+  "end": 46.4
+ },
+ {
+  "id": "w140",
+  "text": "ele",
+  "start": 46.66,
+  "end": 46.78
+ },
+ {
+  "id": "w141",
+  "text": "rouba",
+  "start": 46.78,
+  "end": 47.04
+ },
+ {
+  "id": "w142",
+  "text": "calor",
+  "start": 47.04,
+  "end": 47.34
+ },
+ {
+  "id": "w143",
+  "text": "do",
+  "start": 47.34,
+  "end": 47.5
+ },
+ {
+  "id": "w144",
+  "text": "próprio",
+  "start": 47.5,
+  "end": 47.76
+ },
+ {
+  "id": "w145",
+  "text": "ferro,",
+  "start": 47.76,
+  "end": 48.22
+ },
+ {
+  "id": "w146",
+  "text": "e",
+  "start": 48.42,
+  "end": 48.58
+ },
+ {
+  "id": "w147",
+  "text": "o",
+  "start": 48.58,
+  "end": 48.68
+ },
+ {
+  "id": "w148",
+  "text": "botijão",
+  "start": 48.68,
+  "end": 49.1
+ },
+ {
+  "id": "w149",
+  "text": "esfria,",
+  "start": 49.1,
+  "end": 49.54
+ },
+ {
+  "id": "w150",
+  "text": "até",
+  "start": 49.7,
+  "end": 49.94
+ },
+ {
+  "id": "w151",
+  "text": "congela",
+  "start": 49.94,
+  "end": 50.5
+ },
+ {
+  "id": "w152",
+  "text": "por",
+  "start": 50.5,
+  "end": 50.66
+ },
+ {
+  "id": "w153",
+  "text": "fora.",
+  "start": 50.66,
+  "end": 50.96
+ },
+ {
+  "id": "w154",
+  "text": "Antes",
+  "start": 51.5,
+  "end": 51.8
+ },
+ {
+  "id": "w155",
+  "text": "de",
+  "start": 51.8,
+  "end": 51.98
+ },
+ {
+  "id": "w156",
+  "text": "chegar",
+  "start": 51.98,
+  "end": 52.2
+ },
+ {
+  "id": "w157",
+  "text": "ao",
+  "start": 52.2,
+  "end": 52.38
+ },
+ {
+  "id": "w158",
+  "text": "fogão,",
+  "start": 52.38,
+  "end": 52.74
+ },
+ {
+  "id": "w159",
+  "text": "o",
+  "start": 53.04,
+  "end": 53.14
+ },
+ {
+  "id": "w160",
+  "text": "gás",
+  "start": 53.14,
+  "end": 53.34
+ },
+ {
+  "id": "w161",
+  "text": "passa",
+  "start": 53.34,
+  "end": 53.6
+ },
+ {
+  "id": "w162",
+  "text": "pelo",
+  "start": 53.6,
+  "end": 53.84
+ },
+ {
+  "id": "w163",
+  "text": "regulador,",
+  "start": 53.84,
+  "end": 54.36
+ },
+ {
+  "id": "w164",
+  "text": "uma",
+  "start": 54.68,
+  "end": 54.98
+ },
+ {
+  "id": "w165",
+  "text": "mola",
+  "start": 54.98,
+  "end": 55.28
+ },
+ {
+  "id": "w166",
+  "text": "e",
+  "start": 55.28,
+  "end": 55.4
+ },
+ {
+  "id": "w167",
+  "text": "uma",
+  "start": 55.4,
+  "end": 55.52
+ },
+ {
+  "id": "w168",
+  "text": "membrana",
+  "start": 55.52,
+  "end": 55.9
+ },
+ {
+  "id": "w169",
+  "text": "que",
+  "start": 55.9,
+  "end": 56.08
+ },
+ {
+  "id": "w170",
+  "text": "seguram",
+  "start": 56.08,
+  "end": 56.5
+ },
+ {
+  "id": "w171",
+  "text": "a",
+  "start": 56.5,
+  "end": 56.6
+ },
+ {
+  "id": "w172",
+  "text": "pressão.",
+  "start": 56.6,
+  "end": 56.94
+ },
+ {
+  "id": "w173",
+  "text": "O",
+  "start": 56.94,
+  "end": 57.64
+ },
+ {
+  "id": "w174",
+  "text": "gás",
+  "start": 57.64,
+  "end": 57.9
+ },
+ {
+  "id": "w175",
+  "text": "de",
+  "start": 57.9,
+  "end": 58.0
+ },
+ {
+  "id": "w176",
+  "text": "cozinha",
+  "start": 58.0,
+  "end": 58.36
+ },
+ {
+  "id": "w177",
+  "text": "não",
+  "start": 58.36,
+  "end": 58.5
+ },
+ {
+  "id": "w178",
+  "text": "tem",
+  "start": 58.5,
+  "end": 58.7
+ },
+ {
+  "id": "w179",
+  "text": "cheiro,",
+  "start": 58.7,
+  "end": 59.08
+ },
+ {
+  "id": "w180",
+  "text": "o",
+  "start": 59.46,
+  "end": 59.54
+ },
+ {
+  "id": "w181",
+  "text": "cheiro",
+  "start": 59.54,
+  "end": 59.86
+ },
+ {
+  "id": "w182",
+  "text": "é",
+  "start": 59.86,
+  "end": 59.94
+ },
+ {
+  "id": "w183",
+  "text": "colocado",
+  "start": 59.94,
+  "end": 60.34
+ },
+ {
+  "id": "w184",
+  "text": "de",
+  "start": 60.34,
+  "end": 60.46
+ },
+ {
+  "id": "w185",
+  "text": "propósito,",
+  "start": 60.46,
+  "end": 61.04
+ },
+ {
+  "id": "w186",
+  "text": "para",
+  "start": 61.2,
+  "end": 61.42
+ },
+ {
+  "id": "w187",
+  "text": "você",
+  "start": 61.42,
+  "end": 61.66
+ },
+ {
+  "id": "w188",
+  "text": "notar",
+  "start": 61.66,
+  "end": 62.0
+ },
+ {
+  "id": "w189",
+  "text": "se",
+  "start": 62.0,
+  "end": 62.16
+ },
+ {
+  "id": "w190",
+  "text": "vazar.",
+  "start": 62.16,
+  "end": 62.58
+ },
+ {
+  "id": "w191",
+  "text": "Líquido",
+  "start": 63.02,
+  "end": 63.46
+ },
+ {
+  "id": "w192",
+  "text": "embaixo,",
+  "start": 63.46,
+  "end": 63.84
+ },
+ {
+  "id": "w193",
+  "text": "gás",
+  "start": 64.18,
+  "end": 64.36
+ },
+ {
+  "id": "w194",
+  "text": "em",
+  "start": 64.36,
+  "end": 64.5
+ },
+ {
+  "id": "w195",
+  "text": "cima,",
+  "start": 64.5,
+  "end": 64.86
+ },
+ {
+  "id": "w196",
+  "text": "e",
+  "start": 65.12,
+  "end": 65.22
+ },
+ {
+  "id": "w197",
+  "text": "uma",
+  "start": 65.22,
+  "end": 65.38
+ },
+ {
+  "id": "w198",
+  "text": "válvula",
+  "start": 65.38,
+  "end": 65.8
+ },
+ {
+  "id": "w199",
+  "text": "no",
+  "start": 65.8,
+  "end": 65.94
+ },
+ {
+  "id": "w200",
+  "text": "meio.",
+  "start": 65.94,
+  "end": 66.18
+ },
+ {
+  "id": "w201",
+  "text": "É",
+  "start": 66.78,
+  "end": 66.92
+ },
+ {
+  "id": "w202",
+  "text": "assim",
+  "start": 66.92,
+  "end": 67.2
+ },
+ {
+  "id": "w203",
+  "text": "que",
+  "start": 67.2,
+  "end": 67.36
+ },
+ {
+  "id": "w204",
+  "text": "13",
+  "start": 67.36,
+  "end": 67.66
+ },
+ {
+  "id": "w205",
+  "text": "quilos",
+  "start": 67.66,
+  "end": 68.04
+ },
+ {
+  "id": "w206",
+  "text": "de",
+  "start": 68.04,
+  "end": 68.16
+ },
+ {
+  "id": "w207",
+  "text": "gás",
+  "start": 68.16,
+  "end": 68.38
+ },
+ {
+  "id": "w208",
+  "text": "cabem",
+  "start": 68.38,
+  "end": 68.74
+ },
+ {
+  "id": "w209",
+  "text": "num",
+  "start": 68.74,
+  "end": 68.84
+ },
+ {
+  "id": "w210",
+  "text": "botijão.",
+  "start": 68.84,
+  "end": 69.34
+ }
+]
