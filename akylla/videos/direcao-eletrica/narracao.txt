@@ -1,0 +1,18 @@
+Você não vira o volante sozinho: tem um motorzinho elétrico empurrando junto com você
+Sem ele, girar o volante com o carro parado seria bem pesado
+Vamos olhar por dentro dessa direção
+O volante gira uma haste comprida, a coluna de direção
+Lá embaixo, na ponta dela, fica uma engrenagem pequena, o pinhão
+O pinhão encaixa numa barra cheia de dentes, a cremalheira
+Quando o pinhão gira, a barra anda para o lado e empurra as duas rodas
+Só que fazer isso só com a mão é cansativo
+Aí entra o sensor de torque, uma barrinha de metal que se torce um pouquinho quando você força o volante
+Quanto mais ela torce, mais força você está fazendo
+Essa medida vai para um computador, a central da direção
+Ele também lê a velocidade do carro
+Feita a conta, ele liga o motor elétrico, que ajuda a girar a coluna ou empurra a cremalheira
+Devagar, no estacionamento, ele ajuda muito, e o volante fica leve
+Em alta velocidade, ele ajuda pouco, e o volante fica mais firme, para o carro não ficar nervoso
+E tem outra vantagem: o motor só trabalha quando você vira, e a direção hidráulica antiga tinha uma bomba sempre girando
+Se o sistema falhar, a direção continua ligada às rodas, só fica mais pesada
+Sensor, computador e motor: é o motorzinho que ajuda a virar o volante
