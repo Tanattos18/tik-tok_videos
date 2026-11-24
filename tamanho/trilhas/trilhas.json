@@ -27,5 +27,17 @@
    "terra-bola-futebol-lua",
    "contar-ate-um-bilhao"
   ]
+ },
+ {
+  "arquivo": "velocidade-1.mp3",
+  "nome": "Velocidade 1",
+  "clima": "curiosidade/velocidade, piano leve e pulso que cresce",
+  "bpm": 100,
+  "duracao_s": 52,
+  "gerada": "ACE-Step 1.5 (local), semente 71, 24/11/2026",
+  "script": "../videos/velocidade-caracol-luz/sons/trilha.py",
+  "usada_em": [
+   "velocidade-caracol-luz"
+  ]
  }
 ]
