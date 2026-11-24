@@ -8,7 +8,7 @@ FORMATO NOVO (padrão desde 24/11/2026, aprovado pelo usuário; vale acima do qu
 leia canais/producao/FORMATO-HISTORIA.md e copie o modelo canais/akylla/videos/catalisador-historia (src/Root.tsx, src/tempo.ts,
 src/camera.ts, src/mundo.ts, sons/trilha.py, sons/efeitos.py). História verdadeira com gente e conflito no 1º segundo, cena nova a
 cada 1 a 3 s, kit canais/akylla/base/kit/boneco3d.ts, legenda grande no centro, chicote nos cortes, trilha própria do ACE-Step
-(programa {{ACE}}\build\ace-synth.exe, modelos em {{ACE_MODELOS}}; rode em segundo plano), fatos com duas fontes em fontes.md.
+(programa {{ACE}}\build\ace-synth.exe, modelos em {{ACE_MODELOS}}; gere a trilha logo no começo e, enquanto ela roda, só escreva código: nada de render, remotion still ou Whisper junto, o notebook tem 8 GB), fatos com duas fontes em fontes.md.
 
 {{CONTINUAR}}
 Marque o tema como "produzindo" logo no começo (a partir de canais/: node scripts/fila.mjs --tamanho marcar {{SLUG}} produzindo).

@@ -41,12 +41,13 @@ Tiger" (BruuunoBC Clips). Aprender o ritmo e a estrutura; **nunca copiar persona
 - Número grande sozinho no terço de cima quando ele é o assunto (o "16×").
 
 ## 4. Som
-- Trilha o tempo todo, baixa (~0,16): uma instrumental própria do ACE-Step por vídeo (`sons/trilha.py`, ~15 min em segundo plano).
+- Trilha o tempo todo, baixa (~0,16): uma instrumental própria do ACE-Step por vídeo (`sons/trilha.py`, ~15 min). Gere logo no começo e, enquanto roda, só escreva código: **um processo pesado por vez**
+  (ACE-Step usa até 7 GB; junto com render, still ou Whisper o notebook de 8 GB derruba a sessão, como em 24/11/2026).
 - Efeito em cada corte (whoosh) e em cada ação (serra, tosse, plim da ideia, carimbo, moedas, máquina): `sons/efeitos.py`
   com `Mix` de `base/sons.py` (não chame o arquivo de `sons.py`: conflita com o módulo). Efeitos reais CC0 são bem-vindos.
 - Final: -14 LUFS (`loudnorm`), pico até -1,5 dBTP.
 
 ## 5. Ritmo de postagem e conferência
 - Qualidade acima de quantidade: com esse formato, prefira **1 vídeo melhor por dia** por canal.
-- Folha de contato de 1 quadro por cena antes do render (stills de 3 em 3, nunca junto com outro processo pesado).
+- Folha de contato de 1 quadro por cena antes do render (stills de 2 em 2, nunca junto com o ACE-Step ou outro processo pesado).
 - Depois de postar, comparar com os antigos: visualizações em 48 h e "% que escolheu assistir" (YouTube Studio, Alcance).
