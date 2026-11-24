@@ -32,7 +32,7 @@
 {"slug":"botijao-gas","titulo":"O que tem dentro do botijão de gás","categoria":"casa","angulo":"Gás líquido sob pressão e a válvula que vira gás de novo.","status":"pronto","n":30},
 {"slug":"direcao-eletrica","titulo":"Como funciona a direção elétrica","categoria":"carro","angulo":"O motorzinho que ajuda a virar o volante.","status":"pronto","n":31},
 {"n":32,"slug":"olho-humano","titulo":"Como funciona o olho humano por dentro","categoria":"corpo","angulo":"A luz atravessando córnea, cristalino e retina até o nervo.","status":"pronto"},
-{"slug":"motor-moto","titulo":"Como funciona o motor de uma moto","categoria":"carro","angulo":"Monocilíndrico, corrente e câmbio sequencial.","status":"produzindo","n":33},
+{"slug":"motor-moto","titulo":"Como funciona o motor de uma moto","categoria":"carro","angulo":"Monocilíndrico, corrente e câmbio sequencial.","status":"pronto","n":33},
 {"slug":"disjuntor","titulo":"Como o disjuntor desarma e salva a casa","categoria":"casa","angulo":"A lâmina que entorta com o calor e o ímã do curto.","status":"pendente","n":34},
 {"slug":"radar-velocidade","titulo":"Como o radar de velocidade te pega","categoria":"carro","angulo":"Laços no asfalto e câmera: o tempo entre dois sensores.","status":"pendente","n":35},
 {"slug":"bateria-carro","titulo":"Como a bateria do carro dá partida","categoria":"carro","angulo":"Placas de chumbo e ácido entregando 300 ampères ao motor de partida.","status":"pendente","n":36},
