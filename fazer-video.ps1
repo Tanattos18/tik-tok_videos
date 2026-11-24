@@ -308,7 +308,9 @@ try {
       # MP4 feito mas .txt fora do padrão: diz o motivo (rodando de novo, a sessão retoma e refaz só o que falta)
       Get-ChildItem $pastaVideos -Filter *.txt | Where-Object { $_.LastWriteTime -gt $inicio } | ForEach-Object { cmd /c "node canais\scripts\conferir-txt.mjs `"$($_.FullName)`" 2>&1" } | Where-Object { $_ -notmatch '^ok' } | ForEach-Object { Write-Host "   $_" -ForegroundColor Yellow }
       Write-Host "   Últimas linhas do log ($log):" -ForegroundColor Yellow
-      Get-Content $log -Encoding UTF8 -Tail 15 | ForEach-Object { Write-Host "   $_" }
+      if (Test-Path $log) { Get-Content $log -Encoding UTF8 -Tail 15 | ForEach-Object { Write-Host "   $_" } }
+      # --output-format text só escreve no fim: log vazio = o Claude fechou no meio (24/11/2026: falta de memória)
+      else { Write-Host "   (vazio) O Claude fechou no meio do trabalho, sem resposta. Causa comum: falta de memória (música + render juntos). Rode de novo: ele retoma de onde parou." }
       exit 1
     }
     # Tamanho de Tudo: número sem graça ou incerto = tema descartado (regra das políticas); o próximo da fila entra no lugar

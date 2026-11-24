@@ -7,6 +7,8 @@ REGRAS DE ECONOMIA E DE TRABALHO (valem para toda a sessão, acima de qualquer s
 - Imagens custam caro: confira os quadros com UMA folha de contato (uma imagem só) antes do render e no máximo uma depois.
 - Comandos longos (render, música): rode em segundo plano e espere com `sleep 540` seguido de uma checagem curta
   (arquivo existe? processo terminou?). Nunca termine a sessão enquanto o render roda: só termine com o MP4 pronto e conferido.
+- UM processo pesado por vez (o notebook tem 8 GB): enquanto o ACE-Step (`ace-synth.exe`, usa até 7 GB) gera música, não rode
+  render, `remotion still`, folha de contato nem Whisper; espere ele terminar (24/11/2026 a sessão morreu por falta de memória).
 - Não publique, não agende e não abra o navegador: o usuário posta sozinho.
 - Se der erro repetido no mesmo passo (3 vezes), pare e explique no resumo em vez de insistir.
   Se faltar algum programa, escreva no resumo a linha "FALTA PROGRAMA: <qual>" e pare (o .bat mostra isso ao usuário).
