@@ -39,5 +39,17 @@
   "usada_em": [
    "velocidade-caracol-luz"
   ]
+ },
+ {
+  "arquivo": "../videos/gastar-bilhao-mil-por-dia/sons/trilha.mp3",
+  "nome": "Séculos 1",
+  "clima": "passagem do tempo, piano quente e cordas suaves, pulso de relógio",
+  "bpm": 96,
+  "duracao_s": 75,
+  "gerada": "ACE-Step 1.5 (local), semente 88, 24/11/2026",
+  "script": "../videos/gastar-bilhao-mil-por-dia/sons/trilha.py",
+  "usada_em": [
+   "gastar-bilhao-mil-por-dia"
+  ]
  }
 ]
