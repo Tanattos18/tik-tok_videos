@@ -3,7 +3,7 @@
 Lido **antes de criar qualquer vídeo** (`node scripts/politicas.mjs`, a partir de `canais/`). Toda ideia ou correção nova do usuário entra
 aqui (`node scripts/politicas.mjs adicionar SEÇÃO "regra"`) e passa a valer para todos os vídeos seguintes.
 Se uma regra nova contradiz uma antiga, a nova vale: atualize ou remova a antiga.
-Detalhes técnicos de cada etapa: `PROCESSO.md`. Estudos: `ESTUDO-NICHO.md`, `NICHO-AKYLLA.md`, `ESTRATEGIA-VISUAL.md`.
+Detalhes técnicos de cada etapa: `PROCESSO.md`. Estudos antigos (contexto): `estudos/ESTUDO-NICHO.md`, `estudos/NICHO-AKYLLA.md`, `estudos/ESTRATEGIA-VISUAL.md`.
 
 ## 1. Nicho e temas
 - Nicho: "as máquinas do seu dia a dia" — 60% carro e moto, 30% casa, 10% tema de teste (aprovado 09/11/2026).

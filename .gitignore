@@ -29,3 +29,6 @@ logs/
 
 # Tamanho de Tudo: as trilhas de fundo da biblioteca entram no Git (reaproveitadas entre vídeos)
 !tamanho/trilhas/*.mp3
+
+# Efeitos sonoros reais CC0 (Openverse) usados pelos três canais: entram no git para o outro notebook ter os mesmos sons (24/11/2026)
+!sons/biblioteca/*.mp3

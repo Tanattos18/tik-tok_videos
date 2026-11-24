@@ -2,17 +2,21 @@
 
 Antes de tudo: `node ../scripts/politicas.mjs` (políticas do canal; ideias novas do usuário entram lá com `adicionar`).
 
-Tudo automático e **sem pedir aprovação** (decisão do usuário em 06/11/2026). Só pare se uma conferência falhar ou algo depender dele. Foco só em vídeos novos. Kwai fora do plano.
+**Desde 24/11/2026 o formato é "história com gente"**: siga `../producao/FORMATO-HISTORIA.md` e copie o modelo
+`videos/catalisador-historia` (vale acima do que este passo a passo antigo disser sobre roteiro, tela e cena única).
+
+**Desde 13/11/2026 o usuário posta sozinho** pelo `.txt` de postagem: as seções de agendar e postar abaixo ficam só como
+referência (não agende nem publique). Produza sem pedir aprovação; só pare se uma conferência falhar.
 
 Comandos a partir de `canais/akylla/` (o projeto Remotion do Akylla). Python: `../../programas/voz/.venv/Scripts/python`.
 Vídeo pronto e `.txt` de postagem: `../../videos-prontos/akylla/`.
 
-Estratégia visual (09/11/2026): `ESTRATEGIA-VISUAL.md` — acabamento 3D obrigatório, biblioteca de peças, tela com 1 informação por vez.
+Estratégia visual (09/11/2026): `estudos/ESTRATEGIA-VISUAL.md` — acabamento 3D obrigatório, biblioteca de peças, tela com 1 informação por vez.
 
-Estudo do nicho (08/11/2026): `ESTUDO-NICHO.md` — concorrentes, como abrir o Short (o resultado no 1º segundo),
+Estudo do nicho (08/11/2026): `estudos/ESTUDO-NICHO.md` — concorrentes, como abrir o Short (o resultado no 1º segundo),
 20 temas do dia a dia/corpo fora da fila e 15 títulos.
 
-**Nicho aprovado pelo usuário em 09/11/2026** (`NICHO-AKYLLA.md`): "as máquinas do seu dia a dia", 60% carro e moto,
+**Nicho aprovado pelo usuário em 09/11/2026** (`estudos/NICHO-AKYLLA.md`): "as máquinas do seu dia a dia", 60% carro e moto,
 30% casa, 10% teste. A fila foi reordenada nesse padrão; megaestruturas foram para o fim. Prefira reaproveitar
 peças 3D (carro, motor, cozinha) entre vídeos.
 
