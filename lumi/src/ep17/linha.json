@@ -1,0 +1,5554 @@
+{
+"duracao": 433.5513378684806,
+"cenas": [
+{
+"id": "musica_abertura",
+"de": 0.0,
+"ate": 40.0,
+"musica": "abertura",
+"abre": 3.72,
+"periodo": 0.518,
+"fase": 0.32,
+"palavras": [
+{
+"text": "Ei",
+"start": 3.72,
+"end": 4.02,
+"nota": 60,
+"novaLinha": true
+},
+{
+"text": "turminha",
+"start": 4.32,
+"end": 5.68,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "Vem",
+"start": 6.84,
+"end": 7.44,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "cantar",
+"start": 7.44,
+"end": 8.46,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "Com",
+"start": 8.76,
+"end": 9.24,
+"nota": 60,
+"novaLinha": true
+},
+{
+"text": "Deus",
+"start": 9.24,
+"end": 9.6,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "eu",
+"start": 9.6,
+"end": 9.78,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "posso",
+"start": 9.78,
+"end": 10.26,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "Eu",
+"start": 10.68,
+"end": 11.34,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "posso",
+"start": 11.34,
+"end": 11.82,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "Eu",
+"start": 12.18,
+"end": 12.38,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "posso",
+"start": 12.38,
+"end": 12.9,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "Mão",
+"start": 13.24,
+"end": 13.72,
+"nota": 60,
+"novaLinha": true
+},
+{
+"text": "pra",
+"start": 13.72,
+"end": 13.88,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "cima",
+"start": 13.88,
+"end": 14.3,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "louva",
+"start": 14.3,
+"end": 14.89,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "a",
+"start": 14.89,
+"end": 15.421,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "Deus",
+"start": 15.48,
+"end": 15.716,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "Uô",
+"start": 15.716,
+"end": 15.929,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "uô",
+"start": 15.953,
+"end": 16.733,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "Mesmo",
+"start": 16.82,
+"end": 17.78,
+"nota": 60,
+"novaLinha": true
+},
+{
+"text": "pequeno",
+"start": 17.78,
+"end": 17.999,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "Deus",
+"start": 17.999,
+"end": 18.196,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "me",
+"start": 18.218,
+"end": 18.415,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "fortalece",
+"start": 18.436,
+"end": 18.962,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "Bate",
+"start": 19.02,
+"end": 19.44,
+"nota": 60,
+"novaLinha": true
+},
+{
+"text": "palma",
+"start": 19.44,
+"end": 20.1,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "bate",
+"start": 20.1,
+"end": 20.58,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "o",
+"start": 20.58,
+"end": 20.72,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "pé",
+"start": 20.72,
+"end": 21.02,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "Aleluia",
+"start": 24.12,
+"end": 24.42,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "Davi",
+"start": 24.72,
+"end": 25.68,
+"nota": 60,
+"novaLinha": true
+},
+{
+"text": "era",
+"start": 25.68,
+"end": 26.02,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "pequeno",
+"start": 26.02,
+"end": 26.86,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "e",
+"start": 26.86,
+"end": 27.06,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "o",
+"start": 27.06,
+"end": 27.18,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "gigante",
+"start": 27.18,
+"end": 27.76,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "gritou",
+"start": 28.9,
+"end": 29.2,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "Uma",
+"start": 29.5,
+"end": 29.98,
+"nota": 60,
+"novaLinha": true
+},
+{
+"text": "funda",
+"start": 29.98,
+"end": 30.48,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "uma",
+"start": 30.64,
+"end": 30.9,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "pedra",
+"start": 30.9,
+"end": 31.52,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "e",
+"start": 31.52,
+"end": 31.82,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "Deus",
+"start": 31.82,
+"end": 32.1,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "ajudou",
+"start": 32.1,
+"end": 33.14,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "O",
+"start": 33.14,
+"end": 34.14,
+"nota": 60,
+"novaLinha": true
+},
+{
+"text": "grande",
+"start": 34.14,
+"end": 34.38,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "caiu",
+"start": 34.38,
+"end": 35.02,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "o",
+"start": 35.02,
+"end": 35.14,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "pequeno",
+"start": 35.14,
+"end": 35.42,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "ficou",
+"start": 35.42,
+"end": 35.88,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "Com",
+"start": 35.98,
+"end": 36.22,
+"nota": 60,
+"novaLinha": true
+},
+{
+"text": "Deus",
+"start": 36.22,
+"end": 36.5,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "a",
+"start": 36.5,
+"end": 36.76,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "vitória",
+"start": 36.76,
+"end": 37.5,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "chegou",
+"start": 37.5,
+"end": 38.12,
+"nota": 60,
+"novaLinha": false
+}
+]
+},
+{
+"id": "casa",
+"de": 40.3,
+"ate": 94.06519274376416,
+"falas": [
+{
+"quem": "N",
+"texto": "Naquela tarde, a turma estava ensaiando um louvor no quintal.",
+"de": 41.0,
+"ate": 44.766,
+"palavras": [
+{
+"text": "Naquela",
+"start": 41.05,
+"end": 41.519
+},
+{
+"text": "tarde",
+"start": 41.532,
+"end": 42.027
+},
+{
+"text": "a",
+"start": 42.105,
+"end": 42.183
+},
+{
+"text": "turma",
+"start": 42.196,
+"end": 42.534
+},
+{
+"text": "estava",
+"start": 42.547,
+"end": 42.886
+},
+{
+"text": "ensaiando",
+"start": 42.899,
+"end": 43.446
+},
+{
+"text": "um",
+"start": 43.459,
+"end": 43.511
+},
+{
+"text": "louvor",
+"start": 43.524,
+"end": 43.889
+},
+{
+"text": "no",
+"start": 43.902,
+"end": 44.032
+},
+{
+"text": "quintal",
+"start": 44.045,
+"end": 44.566
+}
+]
+},
+{
+"quem": "L",
+"texto": "Eloá! Amanhã você vai cantar sozinha na festa da igreja! Que legal!",
+"de": 45.316,
+"ate": 50.025,
+"palavras": [
+{
+"text": "Eloá",
+"start": 45.366,
+"end": 45.856
+},
+{
+"text": "Amanhã",
+"start": 46.112,
+"end": 46.529
+},
+{
+"text": "você",
+"start": 46.541,
+"end": 46.774
+},
+{
+"text": "vai",
+"start": 46.786,
+"end": 46.921
+},
+{
+"text": "cantar",
+"start": 46.933,
+"end": 47.264
+},
+{
+"text": "sozinha",
+"start": 47.276,
+"end": 47.791
+},
+{
+"text": "na",
+"start": 47.803,
+"end": 47.938
+},
+{
+"text": "festa",
+"start": 47.95,
+"end": 48.257
+},
+{
+"text": "da",
+"start": 48.269,
+"end": 48.367
+},
+{
+"text": "igreja",
+"start": 48.379,
+"end": 48.919
+},
+{
+"text": "Que",
+"start": 49.176,
+"end": 49.298
+},
+{
+"text": "legal",
+"start": 49.311,
+"end": 49.825
+}
+]
+},
+{
+"quem": "E",
+"texto": "Eu não vou conseguir... Eu sou a menor da turma. E se a minha voz não aparecer?",
+"de": 50.445,
+"ate": 55.225,
+"palavras": [
+{
+"text": "Eu",
+"start": 50.495,
+"end": 50.616
+},
+{
+"text": "não",
+"start": 50.628,
+"end": 50.856
+},
+{
+"text": "vou",
+"start": 50.868,
+"end": 51.012
+},
+{
+"text": "conseguir",
+"start": 51.024,
+"end": 51.565
+},
+{
+"text": "Eu",
+"start": 51.816,
+"end": 51.936
+},
+{
+"text": "sou",
+"start": 51.948,
+"end": 52.14
+},
+{
+"text": "a",
+"start": 52.152,
+"end": 52.2
+},
+{
+"text": "menor",
+"start": 52.212,
+"end": 52.549
+},
+{
+"text": "da",
+"start": 52.561,
+"end": 52.705
+},
+{
+"text": "turma",
+"start": 52.717,
+"end": 53.15
+},
+{
+"text": "E",
+"start": 53.402,
+"end": 53.474
+},
+{
+"text": "se",
+"start": 53.486,
+"end": 53.619
+},
+{
+"text": "a",
+"start": 53.631,
+"end": 53.715
+},
+{
+"text": "minha",
+"start": 53.727,
+"end": 53.979
+},
+{
+"text": "voz",
+"start": 53.991,
+"end": 54.232
+},
+{
+"text": "não",
+"start": 54.244,
+"end": 54.412
+},
+{
+"text": "aparecer",
+"start": 54.424,
+"end": 55.025
+}
+]
+},
+{
+"quem": "M",
+"texto": "Mas você canta muito bonito, Eloá!",
+"de": 55.645,
+"ate": 58.493,
+"palavras": [
+{
+"text": "Mas",
+"start": 55.695,
+"end": 55.964
+},
+{
+"text": "você",
+"start": 55.977,
+"end": 56.271
+},
+{
+"text": "canta",
+"start": 56.283,
+"end": 56.626
+},
+{
+"text": "muito",
+"start": 56.638,
+"end": 57.08
+},
+{
+"text": "bonito",
+"start": 57.092,
+"end": 57.57
+},
+{
+"text": "Eloá",
+"start": 57.754,
+"end": 58.293
+}
+]
+},
+{
+"quem": "E",
+"texto": "Todo mundo é maior do que eu... Eu sou pequenininha demais.",
+"de": 58.913,
+"ate": 62.418,
+"palavras": [
+{
+"text": "Todo",
+"start": 58.963,
+"end": 59.215
+},
+{
+"text": "mundo",
+"start": 59.227,
+"end": 59.516
+},
+{
+"text": "é",
+"start": 59.528,
+"end": 59.564
+},
+{
+"text": "maior",
+"start": 59.576,
+"end": 59.972
+},
+{
+"text": "do",
+"start": 59.984,
+"end": 60.105
+},
+{
+"text": "que",
+"start": 60.117,
+"end": 60.213
+},
+{
+"text": "eu",
+"start": 60.225,
+"end": 60.453
+},
+{
+"text": "Eu",
+"start": 60.704,
+"end": 60.824
+},
+{
+"text": "sou",
+"start": 60.836,
+"end": 61.028
+},
+{
+"text": "pequenininha",
+"start": 61.04,
+"end": 61.641
+},
+{
+"text": "demais",
+"start": 61.653,
+"end": 62.218
+}
+]
+},
+{
+"quem": "L",
+"texto": "Sabe de uma coisa? Tem uma história na Bíblia de um menino pequeno que enfrentou um gigante!",
+"de": 62.838,
+"ate": 67.891,
+"palavras": [
+{
+"text": "Sabe",
+"start": 62.888,
+"end": 63.231
+},
+{
+"text": "de",
+"start": 63.244,
+"end": 63.329
+},
+{
+"text": "uma",
+"start": 63.342,
+"end": 63.489
+},
+{
+"text": "coisa",
+"start": 63.501,
+"end": 63.967
+},
+{
+"text": "Tem",
+"start": 64.223,
+"end": 64.346
+},
+{
+"text": "uma",
+"start": 64.358,
+"end": 64.48
+},
+{
+"text": "história",
+"start": 64.493,
+"end": 64.885
+},
+{
+"text": "na",
+"start": 64.897,
+"end": 65.032
+},
+{
+"text": "Bíblia",
+"start": 65.044,
+"end": 65.412
+},
+{
+"text": "de",
+"start": 65.424,
+"end": 65.51
+},
+{
+"text": "um",
+"start": 65.522,
+"end": 65.571
+},
+{
+"text": "menino",
+"start": 65.583,
+"end": 65.951
+},
+{
+"text": "pequeno",
+"start": 65.963,
+"end": 66.453
+},
+{
+"text": "que",
+"start": 66.466,
+"end": 66.564
+},
+{
+"text": "enfrentou",
+"start": 66.576,
+"end": 67.005
+},
+{
+"text": "um",
+"start": 67.017,
+"end": 67.091
+},
+{
+"text": "gigante",
+"start": 67.103,
+"end": 67.691
+}
+]
+},
+{
+"quem": "E",
+"texto": "Um gigante? De verdade?",
+"de": 68.311,
+"ate": 70.434,
+"palavras": [
+{
+"text": "Um",
+"start": 68.361,
+"end": 68.493
+},
+{
+"text": "gigante",
+"start": 68.505,
+"end": 69.118
+},
+{
+"text": "De",
+"start": 69.369,
+"end": 69.537
+},
+{
+"text": "verdade",
+"start": 69.549,
+"end": 70.234
+}
+]
+},
+{
+"quem": "L",
+"texto": "Um gigante enorme! Vamos ver de pertinho?",
+"de": 70.854,
+"ate": 73.787,
+"palavras": [
+{
+"text": "Um",
+"start": 70.904,
+"end": 71.014
+},
+{
+"text": "gigante",
+"start": 71.027,
+"end": 71.468
+},
+{
+"text": "enorme",
+"start": 71.48,
+"end": 71.97
+},
+{
+"text": "Vamos",
+"start": 72.227,
+"end": 72.594
+},
+{
+"text": "ver",
+"start": 72.607,
+"end": 72.803
+},
+{
+"text": "de",
+"start": 72.815,
+"end": 72.925
+},
+{
+"text": "pertinho",
+"start": 72.937,
+"end": 73.587
+}
+]
+},
+{
+"quem": "N",
+"texto": "A Lumi abriu a Bíblia no livro de Primeiro Samuel, capítulo dezessete, e acendeu a sua lanterna em cima da página.",
+"de": 74.207,
+"ate": 81.436,
+"palavras": [
+{
+"text": "A",
+"start": 74.257,
+"end": 74.348
+},
+{
+"text": "Lumi",
+"start": 74.361,
+"end": 74.622
+},
+{
+"text": "abriu",
+"start": 74.635,
+"end": 74.973
+},
+{
+"text": "a",
+"start": 74.986,
+"end": 75.064
+},
+{
+"text": "Bíblia",
+"start": 75.077,
+"end": 75.442
+},
+{
+"text": "no",
+"start": 75.455,
+"end": 75.559
+},
+{
+"text": "livro",
+"start": 75.572,
+"end": 75.924
+},
+{
+"text": "de",
+"start": 75.937,
+"end": 76.041
+},
+{
+"text": "Primeiro",
+"start": 76.054,
+"end": 76.444
+},
+{
+"text": "Samuel",
+"start": 76.458,
+"end": 77.004
+},
+{
+"text": "capítulo",
+"start": 77.109,
+"end": 77.655
+},
+{
+"text": "dezessete",
+"start": 77.668,
+"end": 78.437
+},
+{
+"text": "e",
+"start": 78.71,
+"end": 78.788
+},
+{
+"text": "acendeu",
+"start": 78.801,
+"end": 79.27
+},
+{
+"text": "a",
+"start": 79.283,
+"end": 79.335
+},
+{
+"text": "sua",
+"start": 79.348,
+"end": 79.556
+},
+{
+"text": "lanterna",
+"start": 79.569,
+"end": 80.116
+},
+{
+"text": "em",
+"start": 80.129,
+"end": 80.221
+},
+{
+"text": "cima",
+"start": 80.234,
+"end": 80.52
+},
+{
+"text": "da",
+"start": 80.533,
+"end": 80.65
+},
+{
+"text": "página",
+"start": 80.663,
+"end": 81.236
+}
+]
+},
+{
+"quem": "L",
+"texto": "A Bíblia diz: lâmpada para os meus pés é a tua palavra. Segura firme, turma!",
+"de": 81.986,
+"ate": 87.284,
+"palavras": [
+{
+"text": "A",
+"start": 82.036,
+"end": 82.146
+},
+{
+"text": "Bíblia",
+"start": 82.159,
+"end": 82.539
+},
+{
+"text": "diz",
+"start": 82.551,
+"end": 82.919
+},
+{
+"text": "lâmpada",
+"start": 83.139,
+"end": 83.605
+},
+{
+"text": "para",
+"start": 83.617,
+"end": 83.789
+},
+{
+"text": "os",
+"start": 83.801,
+"end": 83.911
+},
+{
+"text": "meus",
+"start": 83.923,
+"end": 84.156
+},
+{
+"text": "pés",
+"start": 84.169,
+"end": 84.401
+},
+{
+"text": "é",
+"start": 84.414,
+"end": 84.561
+},
+{
+"text": "a",
+"start": 84.573,
+"end": 84.659
+},
+{
+"text": "tua",
+"start": 84.683,
+"end": 84.892
+},
+{
+"text": "palavra",
+"start": 84.904,
+"end": 85.455
+},
+{
+"text": "Segura",
+"start": 85.712,
+"end": 86.202
+},
+{
+"text": "firme",
+"start": 86.214,
+"end": 86.619
+},
+{
+"text": "turma",
+"start": 86.655,
+"end": 87.084
+}
+]
+},
+{
+"quem": "N",
+"texto": "A luz ficou forte, cada vez mais forte... e a turma foi parar dentro da história!",
+"de": 87.704,
+"ate": 92.915,
+"palavras": [
+{
+"text": "A",
+"start": 87.754,
+"end": 87.858
+},
+{
+"text": "luz",
+"start": 87.871,
+"end": 88.093
+},
+{
+"text": "ficou",
+"start": 88.106,
+"end": 88.379
+},
+{
+"text": "forte",
+"start": 88.392,
+"end": 88.939
+},
+{
+"text": "cada",
+"start": 89.004,
+"end": 89.304
+},
+{
+"text": "vez",
+"start": 89.317,
+"end": 89.564
+},
+{
+"text": "mais",
+"start": 89.577,
+"end": 89.812
+},
+{
+"text": "forte",
+"start": 89.825,
+"end": 90.332
+},
+{
+"text": "e",
+"start": 90.58,
+"end": 90.658
+},
+{
+"text": "a",
+"start": 90.671,
+"end": 90.762
+},
+{
+"text": "turma",
+"start": 90.775,
+"end": 91.14
+},
+{
+"text": "foi",
+"start": 91.153,
+"end": 91.283
+},
+{
+"text": "parar",
+"start": 91.296,
+"end": 91.647
+},
+{
+"text": "dentro",
+"start": 91.66,
+"end": 92.051
+},
+{
+"text": "da",
+"start": 92.064,
+"end": 92.168
+},
+{
+"text": "história",
+"start": 92.181,
+"end": 92.715
+}
+]
+}
+]
+},
+{
+"id": "deserto",
+"de": 94.06519274376416,
+"ate": 207.68476190476187,
+"falas": [
+{
+"quem": "E",
+"texto": "Uau! Quanta gente! Ainda bem que eu trouxe o meu chapéu de pastor!",
+"de": 94.765,
+"ate": 98.992,
+"palavras": [
+{
+"text": "Uau",
+"start": 94.815,
+"end": 95.212
+},
+{
+"text": "Quanta",
+"start": 95.474,
+"end": 95.763
+},
+{
+"text": "gente",
+"start": 95.775,
+"end": 96.256
+},
+{
+"text": "Ainda",
+"start": 96.508,
+"end": 96.845
+},
+{
+"text": "bem",
+"start": 96.857,
+"end": 97.097
+},
+{
+"text": "que",
+"start": 97.109,
+"end": 97.181
+},
+{
+"text": "eu",
+"start": 97.193,
+"end": 97.289
+},
+{
+"text": "trouxe",
+"start": 97.301,
+"end": 97.65
+},
+{
+"text": "o",
+"start": 97.662,
+"end": 97.686
+},
+{
+"text": "meu",
+"start": 97.698,
+"end": 97.818
+},
+{
+"text": "chapéu",
+"start": 97.83,
+"end": 98.203
+},
+{
+"text": "de",
+"start": 98.215,
+"end": 98.299
+},
+{
+"text": "pastor",
+"start": 98.311,
+"end": 98.792
+}
+]
+},
+{
+"quem": "M",
+"texto": "E eu trouxe o meu cajadinho! Olha quantos soldados!",
+"de": 99.412,
+"ate": 103.582,
+"palavras": [
+{
+"text": "E",
+"start": 99.462,
+"end": 99.584
+},
+{
+"text": "eu",
+"start": 99.596,
+"end": 99.768
+},
+{
+"text": "trouxe",
+"start": 99.78,
+"end": 100.16
+},
+{
+"text": "o",
+"start": 100.172,
+"end": 100.197
+},
+{
+"text": "meu",
+"start": 100.209,
+"end": 100.393
+},
+{
+"text": "cajadinho",
+"start": 100.405,
+"end": 101.116
+},
+{
+"text": "Olha",
+"start": 101.961,
+"end": 102.304
+},
+{
+"text": "quantos",
+"start": 102.316,
+"end": 102.684
+},
+{
+"text": "soldados",
+"start": 102.696,
+"end": 103.382
+}
+]
+},
+{
+"quem": "N",
+"texto": "Era o vale de Elá. De um lado do vale, o exército dos filisteus. Do outro lado, o exército de Israel, com o rei Saul.",
+"de": 104.002,
+"ate": 111.989,
+"palavras": [
+{
+"text": "Era",
+"start": 104.052,
+"end": 104.287
+},
+{
+"text": "o",
+"start": 104.3,
+"end": 104.339
+},
+{
+"text": "vale",
+"start": 104.352,
+"end": 104.677
+},
+{
+"text": "de",
+"start": 104.69,
+"end": 104.781
+},
+{
+"text": "Elá",
+"start": 104.794,
+"end": 105.094
+},
+{
+"text": "De",
+"start": 105.369,
+"end": 105.513
+},
+{
+"text": "um",
+"start": 105.526,
+"end": 105.656
+},
+{
+"text": "lado",
+"start": 105.669,
+"end": 105.981
+},
+{
+"text": "do",
+"start": 105.994,
+"end": 106.125
+},
+{
+"text": "vale",
+"start": 106.138,
+"end": 106.567
+},
+{
+"text": "o",
+"start": 106.606,
+"end": 106.698
+},
+{
+"text": "exército",
+"start": 106.711,
+"end": 107.297
+},
+{
+"text": "dos",
+"start": 107.31,
+"end": 107.479
+},
+{
+"text": "filisteus",
+"start": 107.492,
+"end": 108.234
+},
+{
+"text": "Do",
+"start": 108.507,
+"end": 108.651
+},
+{
+"text": "outro",
+"start": 108.664,
+"end": 109.002
+},
+{
+"text": "lado",
+"start": 109.015,
+"end": 109.419
+},
+{
+"text": "o",
+"start": 109.484,
+"end": 109.575
+},
+{
+"text": "exército",
+"start": 109.588,
+"end": 110.2
+},
+{
+"text": "de",
+"start": 110.213,
+"end": 110.291
+},
+{
+"text": "Israel",
+"start": 110.304,
+"end": 110.851
+},
+{
+"text": "com",
+"start": 110.877,
+"end": 111.047
+},
+{
+"text": "o",
+"start": 111.06,
+"end": 111.086
+},
+{
+"text": "rei",
+"start": 111.099,
+"end": 111.294
+},
+{
+"text": "Saul",
+"start": 111.307,
+"end": 111.789
+}
+]
+},
+{
+"quem": "L",
+"texto": "Dois exércitos, um de cada lado, e o vale bem no meio!",
+"de": 112.539,
+"ate": 116.049,
+"palavras": [
+{
+"text": "Dois",
+"start": 112.589,
+"end": 112.822
+},
+{
+"text": "exércitos",
+"start": 112.834,
+"end": 113.643
+},
+{
+"text": "um",
+"start": 113.778,
+"end": 113.863
+},
+{
+"text": "de",
+"start": 113.876,
+"end": 113.998
+},
+{
+"text": "cada",
+"start": 114.01,
+"end": 114.28
+},
+{
+"text": "lado",
+"start": 114.292,
+"end": 114.697
+},
+{
+"text": "e",
+"start": 114.746,
+"end": 114.819
+},
+{
+"text": "o",
+"start": 114.831,
+"end": 114.88
+},
+{
+"text": "vale",
+"start": 114.893,
+"end": 115.15
+},
+{
+"text": "bem",
+"start": 115.162,
+"end": 115.371
+},
+{
+"text": "no",
+"start": 115.383,
+"end": 115.481
+},
+{
+"text": "meio",
+"start": 115.493,
+"end": 115.849
+}
+]
+},
+{
+"quem": "N",
+"texto": "Do meio dos filisteus saiu um guerreiro enorme. O nome dele era Golias, e ele tinha quase três metros de altura.",
+"de": 116.469,
+"ate": 123.505,
+"palavras": [
+{
+"text": "Do",
+"start": 116.519,
+"end": 116.688
+},
+{
+"text": "meio",
+"start": 116.701,
+"end": 116.961
+},
+{
+"text": "dos",
+"start": 116.974,
+"end": 117.144
+},
+{
+"text": "filisteus",
+"start": 117.157,
+"end": 117.73
+},
+{
+"text": "saiu",
+"start": 117.743,
+"end": 118.029
+},
+{
+"text": "um",
+"start": 118.042,
+"end": 118.12
+},
+{
+"text": "guerreiro",
+"start": 118.133,
+"end": 118.511
+},
+{
+"text": "enorme",
+"start": 118.524,
+"end": 119.071
+},
+{
+"text": "O",
+"start": 119.346,
+"end": 119.437
+},
+{
+"text": "nome",
+"start": 119.45,
+"end": 119.75
+},
+{
+"text": "dele",
+"start": 119.763,
+"end": 119.984
+},
+{
+"text": "era",
+"start": 119.997,
+"end": 120.14
+},
+{
+"text": "Golias",
+"start": 120.153,
+"end": 120.726
+},
+{
+"text": "e",
+"start": 120.961,
+"end": 121.039
+},
+{
+"text": "ele",
+"start": 121.052,
+"end": 121.221
+},
+{
+"text": "tinha",
+"start": 121.234,
+"end": 121.521
+},
+{
+"text": "quase",
+"start": 121.534,
+"end": 121.924
+},
+{
+"text": "três",
+"start": 121.937,
+"end": 122.263
+},
+{
+"text": "metros",
+"start": 122.276,
+"end": 122.693
+},
+{
+"text": "de",
+"start": 122.706,
+"end": 122.771
+},
+{
+"text": "altura",
+"start": 122.784,
+"end": 123.305
+}
+]
+},
+{
+"quem": "M",
+"texto": "Olha o tamanho dele! É um gigante de verdade!",
+"de": 124.055,
+"ate": 127.931,
+"palavras": [
+{
+"text": "Olha",
+"start": 124.105,
+"end": 124.399
+},
+{
+"text": "o",
+"start": 124.411,
+"end": 124.448
+},
+{
+"text": "tamanho",
+"start": 124.46,
+"end": 124.926
+},
+{
+"text": "dele",
+"start": 124.938,
+"end": 125.355
+},
+{
+"text": "É",
+"start": 126.199,
+"end": 126.297
+},
+{
+"text": "um",
+"start": 126.309,
+"end": 126.432
+},
+{
+"text": "gigante",
+"start": 126.444,
+"end": 127.02
+},
+{
+"text": "de",
+"start": 127.032,
+"end": 127.118
+},
+{
+"text": "verdade",
+"start": 127.131,
+"end": 127.731
+}
+]
+},
+{
+"quem": "N",
+"texto": "Golias usava um capacete de bronze, uma armadura brilhante, e carregava uma lança muito grande.",
+"de": 128.351,
+"ate": 134.343,
+"palavras": [
+{
+"text": "Golias",
+"start": 128.401,
+"end": 128.818
+},
+{
+"text": "usava",
+"start": 128.831,
+"end": 129.286
+},
+{
+"text": "um",
+"start": 129.299,
+"end": 129.378
+},
+{
+"text": "capacete",
+"start": 129.391,
+"end": 129.977
+},
+{
+"text": "de",
+"start": 129.99,
+"end": 130.081
+},
+{
+"text": "bronze",
+"start": 130.094,
+"end": 130.602
+},
+{
+"text": "uma",
+"start": 130.706,
+"end": 130.862
+},
+{
+"text": "armadura",
+"start": 130.875,
+"end": 131.344
+},
+{
+"text": "brilhante",
+"start": 131.357,
+"end": 132.008
+},
+{
+"text": "e",
+"start": 132.112,
+"end": 132.164
+},
+{
+"text": "carregava",
+"start": 132.177,
+"end": 132.698
+},
+{
+"text": "uma",
+"start": 132.711,
+"end": 132.854
+},
+{
+"text": "lança",
+"start": 132.867,
+"end": 133.258
+},
+{
+"text": "muito",
+"start": 133.271,
+"end": 133.609
+},
+{
+"text": "grande",
+"start": 133.622,
+"end": 134.143
+}
+]
+},
+{
+"quem": "E",
+"texto": "Até o meu pescoço doeu de olhar para cima!",
+"de": 134.893,
+"ate": 137.367,
+"palavras": [
+{
+"text": "Até",
+"start": 134.943,
+"end": 135.196
+},
+{
+"text": "o",
+"start": 135.208,
+"end": 135.244
+},
+{
+"text": "meu",
+"start": 135.256,
+"end": 135.388
+},
+{
+"text": "pescoço",
+"start": 135.4,
+"end": 135.905
+},
+{
+"text": "doeu",
+"start": 135.917,
+"end": 136.181
+},
+{
+"text": "de",
+"start": 136.193,
+"end": 136.277
+},
+{
+"text": "olhar",
+"start": 136.289,
+"end": 136.566
+},
+{
+"text": "para",
+"start": 136.578,
+"end": 136.77
+},
+{
+"text": "cima",
+"start": 136.782,
+"end": 137.167
+}
+]
+},
+{
+"quem": "N",
+"texto": "Todas as manhãs e todas as tardes, durante quarenta dias, Golias gritava para o exército de Israel:",
+"de": 137.787,
+"ate": 143.961,
+"palavras": [
+{
+"text": "Todas",
+"start": 137.837,
+"end": 138.11
+},
+{
+"text": "as",
+"start": 138.123,
+"end": 138.306
+},
+{
+"text": "manhãs",
+"start": 138.319,
+"end": 138.67
+},
+{
+"text": "e",
+"start": 138.683,
+"end": 138.826
+},
+{
+"text": "todas",
+"start": 138.839,
+"end": 139.087
+},
+{
+"text": "as",
+"start": 139.1,
+"end": 139.308
+},
+{
+"text": "tardes",
+"start": 139.321,
+"end": 139.842
+},
+{
+"text": "durante",
+"start": 139.894,
+"end": 140.259
+},
+{
+"text": "quarenta",
+"start": 140.272,
+"end": 140.714
+},
+{
+"text": "dias",
+"start": 140.727,
+"end": 141.183
+},
+{
+"text": "Golias",
+"start": 141.261,
+"end": 141.665
+},
+{
+"text": "gritava",
+"start": 141.678,
+"end": 142.212
+},
+{
+"text": "para",
+"start": 142.225,
+"end": 142.407
+},
+{
+"text": "o",
+"start": 142.42,
+"end": 142.472
+},
+{
+"text": "exército",
+"start": 142.485,
+"end": 143.123
+},
+{
+"text": "de",
+"start": 143.136,
+"end": 143.214
+},
+{
+"text": "Israel",
+"start": 143.227,
+"end": 143.761
+}
+]
+},
+{
+"quem": "G",
+"texto": "Escolham um homem para lutar comigo! Se ele me vencer, nós seremos seus servos!",
+"de": 144.511,
+"ate": 151.487,
+"palavras": [
+{
+"text": "Escolham",
+"start": 144.561,
+"end": 145.201
+},
+{
+"text": "um",
+"start": 145.215,
+"end": 145.343
+},
+{
+"text": "homem",
+"start": 145.357,
+"end": 145.698
+},
+{
+"text": "para",
+"start": 145.712,
+"end": 145.939
+},
+{
+"text": "lutar",
+"start": 145.953,
+"end": 146.365
+},
+{
+"text": "comigo",
+"start": 146.379,
+"end": 146.962
+},
+{
+"text": "Se",
+"start": 147.949,
+"end": 148.233
+},
+{
+"text": "ele",
+"start": 148.247,
+"end": 148.474
+},
+{
+"text": "me",
+"start": 148.489,
+"end": 148.588
+},
+{
+"text": "vencer",
+"start": 148.602,
+"end": 149.213
+},
+{
+"text": "nós",
+"start": 149.511,
+"end": 149.81
+},
+{
+"text": "seremos",
+"start": 149.824,
+"end": 150.321
+},
+{
+"text": "seus",
+"start": 150.335,
+"end": 150.605
+},
+{
+"text": "servos",
+"start": 150.619,
+"end": 151.287
+}
+]
+},
+{
+"quem": "N",
+"texto": "Quando o rei Saul e os soldados ouviam isso, ficavam com muito medo. Ninguém queria lutar.",
+"de": 151.907,
+"ate": 157.693,
+"palavras": [
+{
+"text": "Quando",
+"start": 151.957,
+"end": 152.217
+},
+{
+"text": "o",
+"start": 152.23,
+"end": 152.256
+},
+{
+"text": "rei",
+"start": 152.269,
+"end": 152.465
+},
+{
+"text": "Saul",
+"start": 152.478,
+"end": 152.999
+},
+{
+"text": "e",
+"start": 153.012,
+"end": 153.077
+},
+{
+"text": "os",
+"start": 153.09,
+"end": 153.181
+},
+{
+"text": "soldados",
+"start": 153.194,
+"end": 153.702
+},
+{
+"text": "ouviam",
+"start": 153.715,
+"end": 154.223
+},
+{
+"text": "isso",
+"start": 154.236,
+"end": 154.548
+},
+{
+"text": "ficavam",
+"start": 154.6,
+"end": 155.095
+},
+{
+"text": "com",
+"start": 155.108,
+"end": 155.238
+},
+{
+"text": "muito",
+"start": 155.251,
+"end": 155.551
+},
+{
+"text": "medo",
+"start": 155.564,
+"end": 155.967
+},
+{
+"text": "Ninguém",
+"start": 156.243,
+"end": 156.659
+},
+{
+"text": "queria",
+"start": 156.672,
+"end": 157.024
+},
+{
+"text": "lutar",
+"start": 157.037,
+"end": 157.493
+}
+]
+},
+{
+"quem": "M",
+"texto": "Eu entendo eles... Ele é gigante demais!",
+"de": 158.243,
+"ate": 162.095,
+"palavras": [
+{
+"text": "Eu",
+"start": 158.293,
+"end": 158.452
+},
+{
+"text": "entendo",
+"start": 158.464,
+"end": 158.967
+},
+{
+"text": "eles",
+"start": 158.979,
+"end": 159.408
+},
+{
+"text": "Ele",
+"start": 160.253,
+"end": 160.547
+},
+{
+"text": "é",
+"start": 160.559,
+"end": 160.645
+},
+{
+"text": "gigante",
+"start": 160.657,
+"end": 161.233
+},
+{
+"text": "demais",
+"start": 161.245,
+"end": 161.895
+}
+]
+},
+{
+"quem": "N",
+"texto": "Mas no meio do povo havia um menino pastor chamado Davi. Ele era o mais novo dos irmãos, e tinha vindo levar pão e queijo para os irmãos que estavam no exército.",
+"de": 162.515,
+"ate": 172.402,
+"palavras": [
+{
+"text": "Mas",
+"start": 162.565,
+"end": 162.799
+},
+{
+"text": "no",
+"start": 162.812,
+"end": 162.916
+},
+{
+"text": "meio",
+"start": 162.929,
+"end": 163.203
+},
+{
+"text": "do",
+"start": 163.216,
+"end": 163.346
+},
+{
+"text": "povo",
+"start": 163.359,
+"end": 163.737
+},
+{
+"text": "havia",
+"start": 163.75,
+"end": 164.088
+},
+{
+"text": "um",
+"start": 164.101,
+"end": 164.166
+},
+{
+"text": "menino",
+"start": 164.179,
+"end": 164.596
+},
+{
+"text": "pastor",
+"start": 164.609,
+"end": 165.039
+},
+{
+"text": "chamado",
+"start": 165.052,
+"end": 165.521
+},
+{
+"text": "Davi",
+"start": 165.534,
+"end": 165.963
+},
+{
+"text": "Ele",
+"start": 166.239,
+"end": 166.46
+},
+{
+"text": "era",
+"start": 166.473,
+"end": 166.642
+},
+{
+"text": "o",
+"start": 166.655,
+"end": 166.695
+},
+{
+"text": "mais",
+"start": 166.708,
+"end": 166.968
+},
+{
+"text": "novo",
+"start": 166.981,
+"end": 167.28
+},
+{
+"text": "dos",
+"start": 167.293,
+"end": 167.398
+},
+{
+"text": "irmãos",
+"start": 167.411,
+"end": 167.997
+},
+{
+"text": "e",
+"start": 168.283,
+"end": 168.348
+},
+{
+"text": "tinha",
+"start": 168.361,
+"end": 168.635
+},
+{
+"text": "vindo",
+"start": 168.648,
+"end": 168.908
+},
+{
+"text": "levar",
+"start": 168.921,
+"end": 169.273
+},
+{
+"text": "pão",
+"start": 169.338,
+"end": 169.598
+},
+{
+"text": "e",
+"start": 169.611,
+"end": 169.676
+},
+{
+"text": "queijo",
+"start": 169.689,
+"end": 170.054
+},
+{
+"text": "para",
+"start": 170.067,
+"end": 170.236
+},
+{
+"text": "os",
+"start": 170.249,
+"end": 170.275
+},
+{
+"text": "irmãos",
+"start": 170.288,
+"end": 170.835
+},
+{
+"text": "que",
+"start": 170.861,
+"end": 170.939
+},
+{
+"text": "estavam",
+"start": 170.952,
+"end": 171.369
+},
+{
+"text": "no",
+"start": 171.382,
+"end": 171.486
+},
+{
+"text": "exército",
+"start": 171.499,
+"end": 172.202
+}
+]
+},
+{
+"quem": "E",
+"texto": "Olha! Ele é pequeno, igual a mim!",
+"de": 172.952,
+"ate": 175.316,
+"palavras": [
+{
+"text": "Olha",
+"start": 173.002,
+"end": 173.387
+},
+{
+"text": "Ele",
+"start": 173.637,
+"end": 173.782
+},
+{
+"text": "é",
+"start": 173.794,
+"end": 173.842
+},
+{
+"text": "pequeno",
+"start": 173.854,
+"end": 174.395
+},
+{
+"text": "igual",
+"start": 174.467,
+"end": 174.755
+},
+{
+"text": "a",
+"start": 174.767,
+"end": 174.827
+},
+{
+"text": "mim",
+"start": 174.839,
+"end": 175.116
+}
+]
+},
+{
+"quem": "D",
+"texto": "Ninguém precisa ter medo por causa dele! Eu vou lutar contra esse filisteu!",
+"de": 175.736,
+"ate": 181.113,
+"palavras": [
+{
+"text": "Ninguém",
+"start": 175.786,
+"end": 176.234
+},
+{
+"text": "precisa",
+"start": 176.246,
+"end": 176.658
+},
+{
+"text": "ter",
+"start": 176.67,
+"end": 176.823
+},
+{
+"text": "medo",
+"start": 176.835,
+"end": 177.189
+},
+{
+"text": "por",
+"start": 177.201,
+"end": 177.354
+},
+{
+"text": "causa",
+"start": 177.366,
+"end": 177.72
+},
+{
+"text": "dele",
+"start": 177.732,
+"end": 178.097
+},
+{
+"text": "Eu",
+"start": 178.908,
+"end": 179.073
+},
+{
+"text": "vou",
+"start": 179.085,
+"end": 179.262
+},
+{
+"text": "lutar",
+"start": 179.274,
+"end": 179.651
+},
+{
+"text": "contra",
+"start": 179.663,
+"end": 180.052
+},
+{
+"text": "esse",
+"start": 180.064,
+"end": 180.311
+},
+{
+"text": "filisteu",
+"start": 180.323,
+"end": 180.913
+}
+]
+},
+{
+"quem": "N",
+"texto": "O rei Saul respondeu: Você é só um menino, e ele é guerreiro desde a juventude!",
+"de": 181.533,
+"ate": 186.639,
+"palavras": [
+{
+"text": "O",
+"start": 181.583,
+"end": 181.687
+},
+{
+"text": "rei",
+"start": 181.7,
+"end": 181.882
+},
+{
+"text": "Saul",
+"start": 181.895,
+"end": 182.208
+},
+{
+"text": "respondeu",
+"start": 182.221,
+"end": 182.859
+},
+{
+"text": "Você",
+"start": 183.106,
+"end": 183.367
+},
+{
+"text": "é",
+"start": 183.38,
+"end": 183.445
+},
+{
+"text": "só",
+"start": 183.458,
+"end": 183.679
+},
+{
+"text": "um",
+"start": 183.692,
+"end": 183.77
+},
+{
+"text": "menino",
+"start": 183.783,
+"end": 184.278
+},
+{
+"text": "e",
+"start": 184.512,
+"end": 184.617
+},
+{
+"text": "ele",
+"start": 184.63,
+"end": 184.773
+},
+{
+"text": "é",
+"start": 184.786,
+"end": 184.825
+},
+{
+"text": "guerreiro",
+"start": 184.838,
+"end": 185.281
+},
+{
+"text": "desde",
+"start": 185.294,
+"end": 185.619
+},
+{
+"text": "a",
+"start": 185.632,
+"end": 185.671
+},
+{
+"text": "juventude",
+"start": 185.684,
+"end": 186.439
+}
+]
+},
+{
+"quem": "D",
+"texto": "Eu cuido das ovelhas do meu pai. Quando veio um leão e um urso, o Senhor me livrou. Ele também vai me livrar deste gigante!",
+"de": 187.189,
+"ate": 195.868,
+"palavras": [
+{
+"text": "Eu",
+"start": 187.239,
+"end": 187.428
+},
+{
+"text": "cuido",
+"start": 187.44,
+"end": 187.735
+},
+{
+"text": "das",
+"start": 187.747,
+"end": 187.853
+},
+{
+"text": "ovelhas",
+"start": 187.864,
+"end": 188.336
+},
+{
+"text": "do",
+"start": 188.348,
+"end": 188.466
+},
+{
+"text": "meu",
+"start": 188.478,
+"end": 188.655
+},
+{
+"text": "pai",
+"start": 188.666,
+"end": 188.973
+},
+{
+"text": "Quando",
+"start": 189.784,
+"end": 190.102
+},
+{
+"text": "veio",
+"start": 190.114,
+"end": 190.409
+},
+{
+"text": "um",
+"start": 190.421,
+"end": 190.503
+},
+{
+"text": "leão",
+"start": 190.515,
+"end": 190.833
+},
+{
+"text": "e",
+"start": 190.845,
+"end": 190.88
+},
+{
+"text": "um",
+"start": 190.892,
+"end": 191.057
+},
+{
+"text": "urso",
+"start": 191.069,
+"end": 191.352
+},
+{
+"text": "o",
+"start": 191.6,
+"end": 191.647
+},
+{
+"text": "Senhor",
+"start": 191.659,
+"end": 192.024
+},
+{
+"text": "me",
+"start": 192.036,
+"end": 192.119
+},
+{
+"text": "livrou",
+"start": 192.13,
+"end": 192.52
+},
+{
+"text": "Ele",
+"start": 193.333,
+"end": 193.569
+},
+{
+"text": "também",
+"start": 193.581,
+"end": 193.958
+},
+{
+"text": "vai",
+"start": 193.97,
+"end": 194.135
+},
+{
+"text": "me",
+"start": 194.147,
+"end": 194.23
+},
+{
+"text": "livrar",
+"start": 194.241,
+"end": 194.642
+},
+{
+"text": "deste",
+"start": 194.654,
+"end": 195.043
+},
+{
+"text": "gigante",
+"start": 195.055,
+"end": 195.668
+}
+]
+},
+{
+"quem": "N",
+"texto": "Então o rei Saul quis vestir Davi com a sua armadura. Mas era tão grande que Davi nem conseguia andar. Davi tirou tudo.",
+"de": 196.288,
+"ate": 204.223,
+"palavras": [
+{
+"text": "Então",
+"start": 196.338,
+"end": 196.729
+},
+{
+"text": "o",
+"start": 196.742,
+"end": 196.781
+},
+{
+"text": "rei",
+"start": 196.794,
+"end": 196.976
+},
+{
+"text": "Saul",
+"start": 196.989,
+"end": 197.38
+},
+{
+"text": "quis",
+"start": 197.393,
+"end": 197.653
+},
+{
+"text": "vestir",
+"start": 197.666,
+"end": 198.031
+},
+{
+"text": "Davi",
+"start": 198.044,
+"end": 198.409
+},
+{
+"text": "com",
+"start": 198.422,
+"end": 198.578
+},
+{
+"text": "a",
+"start": 198.591,
+"end": 198.643
+},
+{
+"text": "sua",
+"start": 198.656,
+"end": 198.851
+},
+{
+"text": "armadura",
+"start": 198.864,
+"end": 199.502
+},
+{
+"text": "Mas",
+"start": 199.778,
+"end": 199.947
+},
+{
+"text": "era",
+"start": 199.96,
+"end": 200.286
+},
+{
+"text": "tão",
+"start": 200.325,
+"end": 200.546
+},
+{
+"text": "grande",
+"start": 200.559,
+"end": 200.989
+},
+{
+"text": "que",
+"start": 201.002,
+"end": 201.093
+},
+{
+"text": "Davi",
+"start": 201.106,
+"end": 201.431
+},
+{
+"text": "nem",
+"start": 201.444,
+"end": 201.653
+},
+{
+"text": "conseguia",
+"start": 201.666,
+"end": 202.174
+},
+{
+"text": "andar",
+"start": 202.187,
+"end": 202.577
+},
+{
+"text": "Davi",
+"start": 202.851,
+"end": 203.241
+},
+{
+"text": "tirou",
+"start": 203.254,
+"end": 203.567
+},
+{
+"text": "tudo",
+"start": 203.632,
+"end": 204.023
+}
+]
+},
+{
+"quem": "L",
+"texto": "Ele vai do jeitinho dele mesmo!",
+"de": 204.773,
+"ate": 206.665,
+"palavras": [
+{
+"text": "Ele",
+"start": 204.823,
+"end": 205.006
+},
+{
+"text": "vai",
+"start": 205.019,
+"end": 205.166
+},
+{
+"text": "do",
+"start": 205.178,
+"end": 205.276
+},
+{
+"text": "jeitinho",
+"start": 205.288,
+"end": 205.779
+},
+{
+"text": "dele",
+"start": 205.791,
+"end": 205.999
+},
+{
+"text": "mesmo",
+"start": 206.011,
+"end": 206.465
+}
+]
+}
+]
+},
+{
+"id": "mar",
+"de": 207.68476190476187,
+"ate": 298.6288888888888,
+"falas": [
+{
+"quem": "N",
+"texto": "Davi pegou o seu cajado, escolheu cinco pedrinhas lisas no riacho e guardou no seu alforje de pastor. Com a funda na mão, foi andando em direção ao gigante.",
+"de": 208.385,
+"ate": 218.22,
+"palavras": [
+{
+"text": "Davi",
+"start": 208.435,
+"end": 208.76
+},
+{
+"text": "pegou",
+"start": 208.773,
+"end": 209.099
+},
+{
+"text": "o",
+"start": 209.112,
+"end": 209.164
+},
+{
+"text": "seu",
+"start": 209.177,
+"end": 209.346
+},
+{
+"text": "cajado",
+"start": 209.359,
+"end": 209.971
+},
+{
+"text": "escolheu",
+"start": 210.271,
+"end": 210.713
+},
+{
+"text": "cinco",
+"start": 210.726,
+"end": 211.091
+},
+{
+"text": "pedrinhas",
+"start": 211.104,
+"end": 211.625
+},
+{
+"text": "lisas",
+"start": 211.638,
+"end": 212.042
+},
+{
+"text": "no",
+"start": 212.055,
+"end": 212.159
+},
+{
+"text": "riacho",
+"start": 212.172,
+"end": 212.745
+},
+{
+"text": "e",
+"start": 212.771,
+"end": 212.849
+},
+{
+"text": "guardou",
+"start": 212.862,
+"end": 213.305
+},
+{
+"text": "no",
+"start": 213.318,
+"end": 213.422
+},
+{
+"text": "seu",
+"start": 213.435,
+"end": 213.63
+},
+{
+"text": "alforje",
+"start": 213.643,
+"end": 214.164
+},
+{
+"text": "de",
+"start": 214.177,
+"end": 214.255
+},
+{
+"text": "pastor",
+"start": 214.268,
+"end": 214.763
+},
+{
+"text": "Com",
+"start": 215.038,
+"end": 215.195
+},
+{
+"text": "a",
+"start": 215.208,
+"end": 215.273
+},
+{
+"text": "funda",
+"start": 215.286,
+"end": 215.611
+},
+{
+"text": "na",
+"start": 215.624,
+"end": 215.742
+},
+{
+"text": "mão",
+"start": 215.755,
+"end": 216.041
+},
+{
+"text": "foi",
+"start": 216.054,
+"end": 216.249
+},
+{
+"text": "andando",
+"start": 216.262,
+"end": 216.666
+},
+{
+"text": "em",
+"start": 216.679,
+"end": 216.744
+},
+{
+"text": "direção",
+"start": 216.757,
+"end": 217.278
+},
+{
+"text": "ao",
+"start": 217.291,
+"end": 217.369
+},
+{
+"text": "gigante",
+"start": 217.382,
+"end": 218.02
+}
+]
+},
+{
+"quem": "E",
+"texto": "Só cinco pedrinhas? E uma funda?",
+"de": 218.77,
+"ate": 221.362,
+"palavras": [
+{
+"text": "Só",
+"start": 218.82,
+"end": 219.049
+},
+{
+"text": "cinco",
+"start": 219.061,
+"end": 219.397
+},
+{
+"text": "pedrinhas",
+"start": 219.409,
+"end": 220.106
+},
+{
+"text": "E",
+"start": 220.357,
+"end": 220.477
+},
+{
+"text": "uma",
+"start": 220.489,
+"end": 220.681
+},
+{
+"text": "funda",
+"start": 220.693,
+"end": 221.162
+}
+]
+},
+{
+"quem": "N",
+"texto": "Golias olhou para Davi e achou que ele não era ninguém.",
+"de": 221.782,
+"ate": 225.001,
+"palavras": [
+{
+"text": "Golias",
+"start": 221.832,
+"end": 222.197
+},
+{
+"text": "olhou",
+"start": 222.21,
+"end": 222.587
+},
+{
+"text": "para",
+"start": 222.6,
+"end": 222.796
+},
+{
+"text": "Davi",
+"start": 222.809,
+"end": 223.186
+},
+{
+"text": "e",
+"start": 223.225,
+"end": 223.303
+},
+{
+"text": "achou",
+"start": 223.316,
+"end": 223.707
+},
+{
+"text": "que",
+"start": 223.72,
+"end": 223.811
+},
+{
+"text": "ele",
+"start": 223.824,
+"end": 223.954
+},
+{
+"text": "não",
+"start": 223.967,
+"end": 224.176
+},
+{
+"text": "era",
+"start": 224.189,
+"end": 224.319
+},
+{
+"text": "ninguém",
+"start": 224.332,
+"end": 224.801
+}
+]
+},
+{
+"quem": "G",
+"texto": "Venha cá, menino! Você não me assusta!",
+"de": 225.551,
+"ate": 230.055,
+"palavras": [
+{
+"text": "Venha",
+"start": 225.601,
+"end": 226.084
+},
+{
+"text": "cá",
+"start": 226.098,
+"end": 226.41
+},
+{
+"text": "menino",
+"start": 226.68,
+"end": 227.305
+},
+{
+"text": "Você",
+"start": 228.292,
+"end": 228.761
+},
+{
+"text": "não",
+"start": 228.775,
+"end": 229.031
+},
+{
+"text": "me",
+"start": 229.045,
+"end": 229.13
+},
+{
+"text": "assusta",
+"start": 229.145,
+"end": 229.855
+}
+]
+},
+{
+"quem": "M",
+"texto": "Davi está indo sozinho! Sem armadura e sem espada!",
+"de": 230.475,
+"ate": 234.878,
+"palavras": [
+{
+"text": "Davi",
+"start": 230.525,
+"end": 230.892
+},
+{
+"text": "está",
+"start": 230.905,
+"end": 231.138
+},
+{
+"text": "indo",
+"start": 231.15,
+"end": 231.383
+},
+{
+"text": "sozinho",
+"start": 231.395,
+"end": 232.02
+},
+{
+"text": "Sem",
+"start": 232.864,
+"end": 233.183
+},
+{
+"text": "armadura",
+"start": 233.195,
+"end": 233.784
+},
+{
+"text": "e",
+"start": 233.796,
+"end": 233.857
+},
+{
+"text": "sem",
+"start": 233.869,
+"end": 234.127
+},
+{
+"text": "espada",
+"start": 234.139,
+"end": 234.678
+}
+]
+},
+{
+"quem": "N",
+"texto": "Mas Davi respondeu com coragem:",
+"de": 235.298,
+"ate": 237.449,
+"palavras": [
+{
+"text": "Mas",
+"start": 235.348,
+"end": 235.57
+},
+{
+"text": "Davi",
+"start": 235.583,
+"end": 235.869
+},
+{
+"text": "respondeu",
+"start": 235.882,
+"end": 236.429
+},
+{
+"text": "com",
+"start": 236.442,
+"end": 236.598
+},
+{
+"text": "coragem",
+"start": 236.611,
+"end": 237.249
+}
+]
+},
+{
+"quem": "D",
+"texto": "Você vem a mim com espada, com lança e com escudo. Mas eu vou a você em nome do Senhor dos Exércitos! A batalha é do Senhor!",
+"de": 237.999,
+"ate": 246.831,
+"palavras": [
+{
+"text": "Você",
+"start": 238.049,
+"end": 238.356
+},
+{
+"text": "vem",
+"start": 238.368,
+"end": 238.58
+},
+{
+"text": "a",
+"start": 238.592,
+"end": 238.651
+},
+{
+"text": "mim",
+"start": 238.663,
+"end": 238.875
+},
+{
+"text": "com",
+"start": 238.887,
+"end": 239.028
+},
+{
+"text": "espada",
+"start": 239.04,
+"end": 239.523
+},
+{
+"text": "com",
+"start": 239.724,
+"end": 239.936
+},
+{
+"text": "lança",
+"start": 239.948,
+"end": 240.266
+},
+{
+"text": "e",
+"start": 240.278,
+"end": 240.313
+},
+{
+"text": "com",
+"start": 240.325,
+"end": 240.467
+},
+{
+"text": "escudo",
+"start": 240.479,
+"end": 240.915
+},
+{
+"text": "Mas",
+"start": 241.726,
+"end": 241.926
+},
+{
+"text": "eu",
+"start": 241.938,
+"end": 242.174
+},
+{
+"text": "vou",
+"start": 242.186,
+"end": 242.363
+},
+{
+"text": "a",
+"start": 242.374,
+"end": 242.421
+},
+{
+"text": "você",
+"start": 242.433,
+"end": 242.681
+},
+{
+"text": "em",
+"start": 242.693,
+"end": 242.787
+},
+{
+"text": "nome",
+"start": 242.799,
+"end": 243.129
+},
+{
+"text": "do",
+"start": 243.141,
+"end": 243.235
+},
+{
+"text": "Senhor",
+"start": 243.247,
+"end": 243.636
+},
+{
+"text": "dos",
+"start": 243.648,
+"end": 243.754
+},
+{
+"text": "Exércitos",
+"start": 243.766,
+"end": 244.638
+},
+{
+"text": "A",
+"start": 245.452,
+"end": 245.546
+},
+{
+"text": "batalha",
+"start": 245.558,
+"end": 246.018
+},
+{
+"text": "é",
+"start": 246.03,
+"end": 246.077
+},
+{
+"text": "do",
+"start": 246.089,
+"end": 246.207
+},
+{
+"text": "Senhor",
+"start": 246.219,
+"end": 246.631
+}
+]
+},
+{
+"quem": "L",
+"texto": "Ele não confia na própria força. Ele confia em Deus!",
+"de": 247.251,
+"ate": 250.662,
+"palavras": [
+{
+"text": "Ele",
+"start": 247.301,
+"end": 247.485
+},
+{
+"text": "não",
+"start": 247.497,
+"end": 247.657
+},
+{
+"text": "confia",
+"start": 247.669,
+"end": 248.073
+},
+{
+"text": "na",
+"start": 248.086,
+"end": 248.208
+},
+{
+"text": "própria",
+"start": 248.221,
+"end": 248.551
+},
+{
+"text": "força",
+"start": 248.564,
+"end": 249.078
+},
+{
+"text": "Ele",
+"start": 249.335,
+"end": 249.531
+},
+{
+"text": "confia",
+"start": 249.543,
+"end": 249.923
+},
+{
+"text": "em",
+"start": 249.935,
+"end": 250.009
+},
+{
+"text": "Deus",
+"start": 250.021,
+"end": 250.462
+}
+]
+},
+{
+"quem": "N",
+"texto": "O gigante começou a andar para cima de Davi. E Davi correu ao encontro dele.",
+"de": 251.082,
+"ate": 255.996,
+"palavras": [
+{
+"text": "O",
+"start": 251.132,
+"end": 251.21
+},
+{
+"text": "gigante",
+"start": 251.223,
+"end": 251.744
+},
+{
+"text": "começou",
+"start": 251.757,
+"end": 252.226
+},
+{
+"text": "a",
+"start": 252.239,
+"end": 252.291
+},
+{
+"text": "andar",
+"start": 252.304,
+"end": 252.656
+},
+{
+"text": "para",
+"start": 252.669,
+"end": 252.877
+},
+{
+"text": "cima",
+"start": 252.89,
+"end": 253.229
+},
+{
+"text": "de",
+"start": 253.242,
+"end": 253.32
+},
+{
+"text": "Davi",
+"start": 253.333,
+"end": 253.749
+},
+{
+"text": "E",
+"start": 254.025,
+"end": 254.103
+},
+{
+"text": "Davi",
+"start": 254.116,
+"end": 254.429
+},
+{
+"text": "correu",
+"start": 254.442,
+"end": 254.806
+},
+{
+"text": "ao",
+"start": 254.819,
+"end": 254.923
+},
+{
+"text": "encontro",
+"start": 254.936,
+"end": 255.392
+},
+{
+"text": "dele",
+"start": 255.405,
+"end": 255.796
+}
+]
+},
+{
+"quem": "E",
+"texto": "Ai, ai, ai! Eu não consigo olhar!",
+"de": 256.546,
+"ate": 259.017,
+"palavras": [
+{
+"text": "Ai",
+"start": 256.596,
+"end": 256.8
+},
+{
+"text": "ai",
+"start": 256.944,
+"end": 257.125
+},
+{
+"text": "ai",
+"start": 257.173,
+"end": 257.485
+},
+{
+"text": "Eu",
+"start": 257.736,
+"end": 257.832
+},
+{
+"text": "não",
+"start": 257.844,
+"end": 258.036
+},
+{
+"text": "consigo",
+"start": 258.048,
+"end": 258.445
+},
+{
+"text": "olhar",
+"start": 258.457,
+"end": 258.817
+}
+]
+},
+{
+"quem": "N",
+"texto": "Davi pôs a mão no alforje, pegou uma pedrinha, girou a funda, e atirou.",
+"de": 259.437,
+"ate": 263.958,
+"palavras": [
+{
+"text": "Davi",
+"start": 259.487,
+"end": 259.852
+},
+{
+"text": "pôs",
+"start": 259.865,
+"end": 260.034
+},
+{
+"text": "a",
+"start": 260.047,
+"end": 260.204
+},
+{
+"text": "mão",
+"start": 260.217,
+"end": 260.399
+},
+{
+"text": "no",
+"start": 260.412,
+"end": 260.503
+},
+{
+"text": "alforje",
+"start": 260.516,
+"end": 261.141
+},
+{
+"text": "pegou",
+"start": 261.167,
+"end": 261.493
+},
+{
+"text": "uma",
+"start": 261.506,
+"end": 261.662
+},
+{
+"text": "pedrinha",
+"start": 261.675,
+"end": 262.248
+},
+{
+"text": "girou",
+"start": 262.274,
+"end": 262.573
+},
+{
+"text": "a",
+"start": 262.586,
+"end": 262.651
+},
+{
+"text": "funda",
+"start": 262.664,
+"end": 263.107
+},
+{
+"text": "e",
+"start": 263.146,
+"end": 263.237
+},
+{
+"text": "atirou",
+"start": 263.25,
+"end": 263.758
+}
+]
+},
+{
+"quem": "M",
+"texto": "A pedra voou! Voou! Voou!",
+"de": 265.708,
+"ate": 269.952,
+"palavras": [
+{
+"text": "A",
+"start": 265.758,
+"end": 265.918
+},
+{
+"text": "pedra",
+"start": 265.93,
+"end": 266.347
+},
+{
+"text": "voou",
+"start": 266.359,
+"end": 266.812
+},
+{
+"text": "Voou",
+"start": 267.657,
+"end": 268.282
+},
+{
+"text": "Voou",
+"start": 269.127,
+"end": 269.752
+}
+]
+},
+{
+"quem": "N",
+"texto": "A pedrinha acertou a testa de Golias, e o gigante caiu no chão.",
+"de": 270.372,
+"ate": 274.424,
+"palavras": [
+{
+"text": "A",
+"start": 270.422,
+"end": 270.54
+},
+{
+"text": "pedrinha",
+"start": 270.553,
+"end": 271.034
+},
+{
+"text": "acertou",
+"start": 271.047,
+"end": 271.503
+},
+{
+"text": "a",
+"start": 271.516,
+"end": 271.594
+},
+{
+"text": "testa",
+"start": 271.633,
+"end": 271.972
+},
+{
+"text": "de",
+"start": 271.985,
+"end": 272.076
+},
+{
+"text": "Golias",
+"start": 272.089,
+"end": 272.636
+},
+{
+"text": "e",
+"start": 272.74,
+"end": 272.805
+},
+{
+"text": "o",
+"start": 272.818,
+"end": 272.857
+},
+{
+"text": "gigante",
+"start": 272.87,
+"end": 273.391
+},
+{
+"text": "caiu",
+"start": 273.404,
+"end": 273.704
+},
+{
+"text": "no",
+"start": 273.717,
+"end": 273.821
+},
+{
+"text": "chão",
+"start": 273.834,
+"end": 274.224
+}
+]
+},
+{
+"quem": "L",
+"texto": "O gigante caiu! Com uma pedrinha só!",
+"de": 276.174,
+"ate": 278.776,
+"palavras": [
+{
+"text": "O",
+"start": 276.224,
+"end": 276.31
+},
+{
+"text": "gigante",
+"start": 276.323,
+"end": 276.788
+},
+{
+"text": "caiu",
+"start": 276.8,
+"end": 277.242
+},
+{
+"text": "Com",
+"start": 277.498,
+"end": 277.645
+},
+{
+"text": "uma",
+"start": 277.657,
+"end": 277.792
+},
+{
+"text": "pedrinha",
+"start": 277.804,
+"end": 278.27
+},
+{
+"text": "só",
+"start": 278.282,
+"end": 278.576
+}
+]
+},
+{
+"quem": "N",
+"texto": "Davi nem tinha uma espada na mão. Foi Deus quem deu a vitória! Quando os filisteus viram que o seu campeão tinha caído, saíram correndo. E o povo de Israel gritou de alegria.",
+"de": 279.196,
+"ate": 290.1,
+"palavras": [
+{
+"text": "Davi",
+"start": 279.246,
+"end": 279.637
+},
+{
+"text": "nem",
+"start": 279.65,
+"end": 279.872
+},
+{
+"text": "tinha",
+"start": 279.885,
+"end": 280.171
+},
+{
+"text": "uma",
+"start": 280.184,
+"end": 280.314
+},
+{
+"text": "espada",
+"start": 280.327,
+"end": 280.77
+},
+{
+"text": "na",
+"start": 280.783,
+"end": 280.9
+},
+{
+"text": "mão",
+"start": 280.913,
+"end": 281.239
+},
+{
+"text": "Foi",
+"start": 281.514,
+"end": 281.71
+},
+{
+"text": "Deus",
+"start": 281.723,
+"end": 282.035
+},
+{
+"text": "quem",
+"start": 282.048,
+"end": 282.256
+},
+{
+"text": "deu",
+"start": 282.269,
+"end": 282.439
+},
+{
+"text": "a",
+"start": 282.452,
+"end": 282.517
+},
+{
+"text": "vitória",
+"start": 282.53,
+"end": 283.077
+},
+{
+"text": "Quando",
+"start": 283.35,
+"end": 283.585
+},
+{
+"text": "os",
+"start": 283.598,
+"end": 283.689
+},
+{
+"text": "filisteus",
+"start": 283.702,
+"end": 284.301
+},
+{
+"text": "viram",
+"start": 284.314,
+"end": 284.6
+},
+{
+"text": "que",
+"start": 284.613,
+"end": 284.717
+},
+{
+"text": "o",
+"start": 284.73,
+"end": 284.769
+},
+{
+"text": "seu",
+"start": 284.782,
+"end": 284.965
+},
+{
+"text": "campeão",
+"start": 284.978,
+"end": 285.446
+},
+{
+"text": "tinha",
+"start": 285.46,
+"end": 285.733
+},
+{
+"text": "caído",
+"start": 285.746,
+"end": 286.189
+},
+{
+"text": "saíram",
+"start": 286.332,
+"end": 286.749
+},
+{
+"text": "correndo",
+"start": 286.762,
+"end": 287.335
+},
+{
+"text": "E",
+"start": 287.608,
+"end": 287.712
+},
+{
+"text": "o",
+"start": 287.725,
+"end": 287.79
+},
+{
+"text": "povo",
+"start": 287.803,
+"end": 288.129
+},
+{
+"text": "de",
+"start": 288.142,
+"end": 288.22
+},
+{
+"text": "Israel",
+"start": 288.233,
+"end": 288.741
+},
+{
+"text": "gritou",
+"start": 288.754,
+"end": 289.196
+},
+{
+"text": "de",
+"start": 289.21,
+"end": 289.288
+},
+{
+"text": "alegria",
+"start": 289.301,
+"end": 289.9
+}
+]
+},
+{
+"quem": "E",
+"texto": "Ele era pequeno, mas Deus estava com ele! Que festa!",
+"de": 290.65,
+"ate": 293.999,
+"palavras": [
+{
+"text": "Ele",
+"start": 290.7,
+"end": 290.856
+},
+{
+"text": "era",
+"start": 290.868,
+"end": 291.0
+},
+{
+"text": "pequeno",
+"start": 291.012,
+"end": 291.505
+},
+{
+"text": "mas",
+"start": 291.577,
+"end": 291.757
+},
+{
+"text": "Deus",
+"start": 291.769,
+"end": 291.95
+},
+{
+"text": "estava",
+"start": 291.962,
+"end": 292.37
+},
+{
+"text": "com",
+"start": 292.382,
+"end": 292.587
+},
+{
+"text": "ele",
+"start": 292.599,
+"end": 292.863
+},
+{
+"text": "Que",
+"start": 293.114,
+"end": 293.246
+},
+{
+"text": "festa",
+"start": 293.258,
+"end": 293.799
+}
+]
+},
+{
+"quem": "L",
+"texto": "Turma, segura firme! Hora de voltar para casa!",
+"de": 294.419,
+"ate": 297.609,
+"palavras": [
+{
+"text": "Turma",
+"start": 294.469,
+"end": 294.836
+},
+{
+"text": "segura",
+"start": 294.861,
+"end": 295.314
+},
+{
+"text": "firme",
+"start": 295.327,
+"end": 295.78
+},
+{
+"text": "Hora",
+"start": 296.036,
+"end": 296.269
+},
+{
+"text": "de",
+"start": 296.281,
+"end": 296.367
+},
+{
+"text": "voltar",
+"start": 296.379,
+"end": 296.723
+},
+{
+"text": "para",
+"start": 296.735,
+"end": 296.943
+},
+{
+"text": "casa",
+"start": 296.955,
+"end": 297.409
+}
+]
+}
+]
+},
+{
+"id": "volta",
+"de": 298.6288888888888,
+"ate": 348.3313151927436,
+"falas": [
+{
+"quem": "N",
+"texto": "E a luz da lanterna trouxe a turma de volta para o quintal.",
+"de": 299.329,
+"ate": 302.847,
+"palavras": [
+{
+"text": "E",
+"start": 299.379,
+"end": 299.483
+},
+{
+"text": "a",
+"start": 299.496,
+"end": 299.574
+},
+{
+"text": "luz",
+"start": 299.587,
+"end": 299.796
+},
+{
+"text": "da",
+"start": 299.809,
+"end": 299.9
+},
+{
+"text": "lanterna",
+"start": 299.913,
+"end": 300.525
+},
+{
+"text": "trouxe",
+"start": 300.538,
+"end": 300.902
+},
+{
+"text": "a",
+"start": 300.915,
+"end": 300.98
+},
+{
+"text": "turma",
+"start": 301.007,
+"end": 301.358
+},
+{
+"text": "de",
+"start": 301.371,
+"end": 301.488
+},
+{
+"text": "volta",
+"start": 301.501,
+"end": 301.918
+},
+{
+"text": "para",
+"start": 301.931,
+"end": 302.087
+},
+{
+"text": "o",
+"start": 302.1,
+"end": 302.126
+},
+{
+"text": "quintal",
+"start": 302.139,
+"end": 302.647
+}
+]
+},
+{
+"quem": "E",
+"texto": "Lumi... O Davi era pequeno, mas não teve medo, porque Deus estava com ele.",
+"de": 303.397,
+"ate": 307.72,
+"palavras": [
+{
+"text": "Lumi",
+"start": 303.447,
+"end": 303.916
+},
+{
+"text": "O",
+"start": 304.166,
+"end": 304.25
+},
+{
+"text": "Davi",
+"start": 304.263,
+"end": 304.539
+},
+{
+"text": "era",
+"start": 304.551,
+"end": 304.683
+},
+{
+"text": "pequeno",
+"start": 304.695,
+"end": 305.188
+},
+{
+"text": "mas",
+"start": 305.236,
+"end": 305.392
+},
+{
+"text": "não",
+"start": 305.404,
+"end": 305.549
+},
+{
+"text": "teve",
+"start": 305.561,
+"end": 305.777
+},
+{
+"text": "medo",
+"start": 305.789,
+"end": 306.126
+},
+{
+"text": "porque",
+"start": 306.162,
+"end": 306.45
+},
+{
+"text": "Deus",
+"start": 306.462,
+"end": 306.63
+},
+{
+"text": "estava",
+"start": 306.642,
+"end": 307.051
+},
+{
+"text": "com",
+"start": 307.063,
+"end": 307.255
+},
+{
+"text": "ele",
+"start": 307.267,
+"end": 307.52
+}
+]
+},
+{
+"quem": "L",
+"texto": "Isso mesmo! Davi era pequeno, mas Deus era grande na vida dele.",
+"de": 308.14,
+"ate": 312.126,
+"palavras": [
+{
+"text": "Isso",
+"start": 308.19,
+"end": 308.447
+},
+{
+"text": "mesmo",
+"start": 308.459,
+"end": 308.925
+},
+{
+"text": "Davi",
+"start": 309.181,
+"end": 309.512
+},
+{
+"text": "era",
+"start": 309.525,
+"end": 309.659
+},
+{
+"text": "pequeno",
+"start": 309.672,
+"end": 310.162
+},
+{
+"text": "mas",
+"start": 310.235,
+"end": 310.407
+},
+{
+"text": "Deus",
+"start": 310.419,
+"end": 310.566
+},
+{
+"text": "era",
+"start": 310.578,
+"end": 310.824
+},
+{
+"text": "grande",
+"start": 310.836,
+"end": 311.179
+},
+{
+"text": "na",
+"start": 311.191,
+"end": 311.314
+},
+{
+"text": "vida",
+"start": 311.326,
+"end": 311.559
+},
+{
+"text": "dele",
+"start": 311.571,
+"end": 311.926
+}
+]
+},
+{
+"quem": "M",
+"texto": "Então, Eloá, amanhã Deus vai estar com você na hora de cantar!",
+"de": 312.546,
+"ate": 316.706,
+"palavras": [
+{
+"text": "Então",
+"start": 312.596,
+"end": 313.099
+},
+{
+"text": "Eloá",
+"start": 313.356,
+"end": 313.773
+},
+{
+"text": "amanhã",
+"start": 314.03,
+"end": 314.422
+},
+{
+"text": "Deus",
+"start": 314.435,
+"end": 314.668
+},
+{
+"text": "vai",
+"start": 314.68,
+"end": 314.815
+},
+{
+"text": "estar",
+"start": 314.827,
+"end": 315.084
+},
+{
+"text": "com",
+"start": 315.096,
+"end": 315.231
+},
+{
+"text": "você",
+"start": 315.244,
+"end": 315.513
+},
+{
+"text": "na",
+"start": 315.525,
+"end": 315.672
+},
+{
+"text": "hora",
+"start": 315.685,
+"end": 315.918
+},
+{
+"text": "de",
+"start": 315.93,
+"end": 316.028
+},
+{
+"text": "cantar",
+"start": 316.04,
+"end": 316.506
+}
+]
+},
+{
+"quem": "E",
+"texto": "Mas eu ainda sou pequenininha...",
+"de": 317.126,
+"ate": 319.01,
+"palavras": [
+{
+"text": "Mas",
+"start": 317.176,
+"end": 317.344
+},
+{
+"text": "eu",
+"start": 317.356,
+"end": 317.56
+},
+{
+"text": "ainda",
+"start": 317.572,
+"end": 317.873
+},
+{
+"text": "sou",
+"start": 317.885,
+"end": 318.077
+},
+{
+"text": "pequenininha",
+"start": 318.089,
+"end": 318.81
+}
+]
+},
+{
+"quem": "L",
+"texto": "E o Davi também era! O que importa não é o tamanho. É Deus que fortalece a gente!",
+"de": 319.43,
+"ate": 324.68,
+"palavras": [
+{
+"text": "E",
+"start": 319.48,
+"end": 319.578
+},
+{
+"text": "o",
+"start": 319.591,
+"end": 319.628
+},
+{
+"text": "Davi",
+"start": 319.64,
+"end": 319.958
+},
+{
+"text": "também",
+"start": 319.971,
+"end": 320.351
+},
+{
+"text": "era",
+"start": 320.363,
+"end": 320.645
+},
+{
+"text": "O",
+"start": 320.901,
+"end": 320.999
+},
+{
+"text": "que",
+"start": 321.011,
+"end": 321.109
+},
+{
+"text": "importa",
+"start": 321.122,
+"end": 321.612
+},
+{
+"text": "não",
+"start": 321.624,
+"end": 321.82
+},
+{
+"text": "é",
+"start": 321.832,
+"end": 321.918
+},
+{
+"text": "o",
+"start": 321.93,
+"end": 321.979
+},
+{
+"text": "tamanho",
+"start": 321.992,
+"end": 322.494
+},
+{
+"text": "É",
+"start": 322.752,
+"end": 322.874
+},
+{
+"text": "Deus",
+"start": 322.886,
+"end": 323.18
+},
+{
+"text": "que",
+"start": 323.193,
+"end": 323.303
+},
+{
+"text": "fortalece",
+"start": 323.315,
+"end": 323.904
+},
+{
+"text": "a",
+"start": 323.916,
+"end": 323.965
+},
+{
+"text": "gente",
+"start": 323.977,
+"end": 324.479
+}
+]
+},
+{
+"quem": "N",
+"texto": "É hora do Versículo da Lumi! Vamos repetir juntos?",
+"de": 325.1,
+"ate": 328.867,
+"palavras": [
+{
+"text": "É",
+"start": 325.15,
+"end": 325.28
+},
+{
+"text": "hora",
+"start": 325.293,
+"end": 325.592
+},
+{
+"text": "do",
+"start": 325.605,
+"end": 325.709
+},
+{
+"text": "Versículo",
+"start": 325.722,
+"end": 326.308
+},
+{
+"text": "da",
+"start": 326.321,
+"end": 326.439
+},
+{
+"text": "Lumi",
+"start": 326.452,
+"end": 326.868
+},
+{
+"text": "Vamos",
+"start": 327.144,
+"end": 327.521
+},
+{
+"text": "repetir",
+"start": 327.534,
+"end": 328.016
+},
+{
+"text": "juntos",
+"start": 328.029,
+"end": 328.667
+}
+]
+},
+{
+"quem": "L",
+"texto": "Tudo posso naquele que me fortalece. Filipenses, capítulo quatro, versículo treze.",
+"de": 329.417,
+"ate": 334.764,
+"palavras": [
+{
+"text": "Tudo",
+"start": 329.467,
+"end": 329.7
+},
+{
+"text": "posso",
+"start": 329.712,
+"end": 330.043
+},
+{
+"text": "naquele",
+"start": 330.056,
+"end": 330.46
+},
+{
+"text": "que",
+"start": 330.472,
+"end": 330.558
+},
+{
+"text": "me",
+"start": 330.57,
+"end": 330.668
+},
+{
+"text": "fortalece",
+"start": 330.681,
+"end": 331.44
+},
+{
+"text": "Filipenses",
+"start": 331.697,
+"end": 332.444
+},
+{
+"text": "capítulo",
+"start": 332.469,
+"end": 332.983
+},
+{
+"text": "quatro",
+"start": 332.996,
+"end": 333.449
+},
+{
+"text": "versículo",
+"start": 333.498,
+"end": 334.074
+},
+{
+"text": "treze",
+"start": 334.086,
+"end": 334.564
+}
+]
+},
+{
+"quem": "E",
+"texto": "Tudo posso naquele que me fortalece!",
+"de": 335.184,
+"ate": 337.321,
+"palavras": [
+{
+"text": "Tudo",
+"start": 335.234,
+"end": 335.451
+},
+{
+"text": "posso",
+"start": 335.463,
+"end": 335.763
+},
+{
+"text": "naquele",
+"start": 335.775,
+"end": 336.172
+},
+{
+"text": "que",
+"start": 336.184,
+"end": 336.268
+},
+{
+"text": "me",
+"start": 336.28,
+"end": 336.364
+},
+{
+"text": "fortalece",
+"start": 336.376,
+"end": 337.121
+}
+]
+},
+{
+"quem": "M",
+"texto": "Tudo posso naquele que me fortalece!",
+"de": 337.741,
+"ate": 340.038,
+"palavras": [
+{
+"text": "Tudo",
+"start": 337.791,
+"end": 338.086
+},
+{
+"text": "posso",
+"start": 338.098,
+"end": 338.416
+},
+{
+"text": "naquele",
+"start": 338.429,
+"end": 338.833
+},
+{
+"text": "que",
+"start": 338.845,
+"end": 338.931
+},
+{
+"text": "me",
+"start": 338.943,
+"end": 339.054
+},
+{
+"text": "fortalece",
+"start": 339.066,
+"end": 339.838
+}
+]
+},
+{
+"quem": "N",
+"texto": "Quando você se sentir pequeno, lembre: com Deus, você pode!",
+"de": 340.458,
+"ate": 344.276,
+"palavras": [
+{
+"text": "Quando",
+"start": 340.508,
+"end": 340.794
+},
+{
+"text": "você",
+"start": 340.807,
+"end": 341.081
+},
+{
+"text": "se",
+"start": 341.094,
+"end": 341.211
+},
+{
+"text": "sentir",
+"start": 341.224,
+"end": 341.628
+},
+{
+"text": "pequeno",
+"start": 341.641,
+"end": 342.123
+},
+{
+"text": "lembre",
+"start": 342.149,
+"end": 342.578
+},
+{
+"text": "com",
+"start": 342.643,
+"end": 342.839
+},
+{
+"text": "Deus",
+"start": 342.852,
+"end": 343.242
+},
+{
+"text": "você",
+"start": 343.281,
+"end": 343.555
+},
+{
+"text": "pode",
+"start": 343.568,
+"end": 344.076
+}
+]
+},
+{
+"quem": "E",
+"texto": "Agora, vamos cantar o louvor do pequenino!",
+"de": 344.826,
+"ate": 347.311,
+"palavras": [
+{
+"text": "Agora",
+"start": 344.876,
+"end": 345.308
+},
+{
+"text": "vamos",
+"start": 345.332,
+"end": 345.585
+},
+{
+"text": "cantar",
+"start": 345.597,
+"end": 345.957
+},
+{
+"text": "o",
+"start": 345.969,
+"end": 346.006
+},
+{
+"text": "louvor",
+"start": 346.018,
+"end": 346.378
+},
+{
+"text": "do",
+"start": 346.39,
+"end": 346.486
+},
+{
+"text": "pequenino",
+"start": 346.498,
+"end": 347.111
+}
+]
+}
+]
+},
+{
+"id": "musica_final",
+"de": 348.3313151927436,
+"ate": 417.60331065759624,
+"musica": "final",
+"abre": 3.72,
+"periodo": 0.518,
+"fase": 0.32,
+"palavras": [
+{
+"text": "Ei",
+"start": 352.051,
+"end": 352.351,
+"nota": 60,
+"novaLinha": true
+},
+{
+"text": "turminha",
+"start": 352.651,
+"end": 354.011,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "Vem",
+"start": 355.171,
+"end": 355.771,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "cantar",
+"start": 355.771,
+"end": 356.791,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "Com",
+"start": 357.091,
+"end": 357.571,
+"nota": 60,
+"novaLinha": true
+},
+{
+"text": "Deus",
+"start": 357.571,
+"end": 357.931,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "eu",
+"start": 357.931,
+"end": 358.111,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "posso",
+"start": 358.111,
+"end": 358.591,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "Eu",
+"start": 359.011,
+"end": 359.671,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "posso",
+"start": 359.671,
+"end": 360.151,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "Eu",
+"start": 360.511,
+"end": 360.711,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "posso",
+"start": 360.711,
+"end": 361.231,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "Mão",
+"start": 361.571,
+"end": 362.051,
+"nota": 60,
+"novaLinha": true
+},
+{
+"text": "pra",
+"start": 362.051,
+"end": 362.211,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "cima",
+"start": 362.211,
+"end": 362.631,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "louva",
+"start": 362.631,
+"end": 363.221,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "a",
+"start": 363.221,
+"end": 363.752,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "Deus",
+"start": 363.811,
+"end": 364.047,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "Uô",
+"start": 364.047,
+"end": 364.26,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "uô",
+"start": 364.284,
+"end": 365.064,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "Mesmo",
+"start": 365.151,
+"end": 366.111,
+"nota": 60,
+"novaLinha": true
+},
+{
+"text": "pequeno",
+"start": 366.111,
+"end": 366.33,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "Deus",
+"start": 366.33,
+"end": 366.527,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "me",
+"start": 366.549,
+"end": 366.746,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "fortalece",
+"start": 366.767,
+"end": 367.293,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "Bate",
+"start": 367.351,
+"end": 367.771,
+"nota": 60,
+"novaLinha": true
+},
+{
+"text": "palma",
+"start": 367.771,
+"end": 368.431,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "bate",
+"start": 368.431,
+"end": 368.911,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "o",
+"start": 368.911,
+"end": 369.051,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "pé",
+"start": 369.051,
+"end": 369.351,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "Aleluia",
+"start": 372.451,
+"end": 372.751,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "Davi",
+"start": 373.051,
+"end": 374.011,
+"nota": 60,
+"novaLinha": true
+},
+{
+"text": "era",
+"start": 374.011,
+"end": 374.351,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "pequeno",
+"start": 374.351,
+"end": 375.191,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "e",
+"start": 375.191,
+"end": 375.391,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "o",
+"start": 375.391,
+"end": 375.511,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "gigante",
+"start": 375.511,
+"end": 376.091,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "gritou",
+"start": 377.231,
+"end": 377.531,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "Uma",
+"start": 377.831,
+"end": 378.311,
+"nota": 60,
+"novaLinha": true
+},
+{
+"text": "funda",
+"start": 378.311,
+"end": 378.811,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "uma",
+"start": 378.971,
+"end": 379.231,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "pedra",
+"start": 379.231,
+"end": 379.851,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "e",
+"start": 379.851,
+"end": 380.151,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "Deus",
+"start": 380.151,
+"end": 380.431,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "ajudou",
+"start": 380.431,
+"end": 381.471,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "O",
+"start": 381.471,
+"end": 382.471,
+"nota": 60,
+"novaLinha": true
+},
+{
+"text": "grande",
+"start": 382.471,
+"end": 382.711,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "caiu",
+"start": 382.711,
+"end": 383.351,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "o",
+"start": 383.351,
+"end": 383.471,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "pequeno",
+"start": 383.471,
+"end": 383.751,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "ficou",
+"start": 383.751,
+"end": 384.211,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "Com",
+"start": 384.311,
+"end": 384.551,
+"nota": 60,
+"novaLinha": true
+},
+{
+"text": "Deus",
+"start": 384.551,
+"end": 384.831,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "a",
+"start": 384.831,
+"end": 385.091,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "vitória",
+"start": 385.091,
+"end": 385.831,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "chegou",
+"start": 389.311,
+"end": 389.611,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "Com",
+"start": 389.911,
+"end": 390.671,
+"nota": 60,
+"novaLinha": true
+},
+{
+"text": "Deus",
+"start": 390.671,
+"end": 391.051,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "eu",
+"start": 391.051,
+"end": 391.231,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "posso",
+"start": 391.231,
+"end": 391.671,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "Eu",
+"start": 392.051,
+"end": 392.771,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "posso",
+"start": 392.771,
+"end": 393.271,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "Eu",
+"start": 393.611,
+"end": 393.791,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "posso",
+"start": 393.791,
+"end": 394.651,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "Mão",
+"start": 394.651,
+"end": 395.171,
+"nota": 60,
+"novaLinha": true
+},
+{
+"text": "pra",
+"start": 395.171,
+"end": 395.331,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "cima",
+"start": 395.331,
+"end": 395.387,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "louva",
+"start": 395.387,
+"end": 395.442,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "a",
+"start": 395.442,
+"end": 395.498,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "Deus",
+"start": 395.498,
+"end": 395.553,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "Uô",
+"start": 395.553,
+"end": 395.609,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "uô",
+"start": 395.609,
+"end": 395.793,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "Mesmo",
+"start": 395.813,
+"end": 395.902,
+"nota": 60,
+"novaLinha": true
+},
+{
+"text": "pequeno",
+"start": 395.902,
+"end": 395.991,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "Deus",
+"start": 395.991,
+"end": 397.231,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "me",
+"start": 397.231,
+"end": 397.431,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "fortalece",
+"start": 399.971,
+"end": 400.271,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "Bate",
+"start": 400.571,
+"end": 400.911,
+"nota": 60,
+"novaLinha": true
+},
+{
+"text": "palma",
+"start": 400.911,
+"end": 401.551,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "bate",
+"start": 401.551,
+"end": 401.911,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "o",
+"start": 401.911,
+"end": 402.171,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "pé",
+"start": 402.171,
+"end": 402.551,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "Aleluia",
+"start": 409.531,
+"end": 409.831,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "Deus",
+"start": 410.131,
+"end": 411.531,
+"nota": 60,
+"novaLinha": true
+},
+{
+"text": "é",
+"start": 411.531,
+"end": 411.891,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "fiel",
+"start": 411.891,
+"end": 412.651,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "Aleluia",
+"start": 413.031,
+"end": 413.753,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "Êêê",
+"start": 413.753,
+"end": 414.653,
+"nota": 60,
+"novaLinha": false
+}
+]
+},
+{
+"id": "tchau",
+"de": 417.9033106575962,
+"ate": 431.5513378684806,
+"falas": [
+{
+"quem": "L",
+"texto": "Até logo, turminha! Gostou de conhecer o Davi com a gente?",
+"de": 418.603,
+"ate": 422.345,
+"palavras": [
+{
+"text": "Até",
+"start": 418.653,
+"end": 418.898
+},
+{
+"text": "logo",
+"start": 418.911,
+"end": 419.278
+},
+{
+"text": "turminha",
+"start": 419.303,
+"end": 419.818
+},
+{
+"text": "Gostou",
+"start": 420.074,
+"end": 420.442
+},
+{
+"text": "de",
+"start": 420.454,
+"end": 420.54
+},
+{
+"text": "conhecer",
+"start": 420.552,
+"end": 421.018
+},
+{
+"text": "o",
+"start": 421.03,
+"end": 421.067
+},
+{
+"text": "Davi",
+"start": 421.079,
+"end": 421.385
+},
+{
+"text": "com",
+"start": 421.397,
+"end": 421.532
+},
+{
+"text": "a",
+"start": 421.545,
+"end": 421.594
+},
+{
+"text": "gente",
+"start": 421.606,
+"end": 422.145
+}
+]
+},
+{
+"quem": "E",
+"texto": "Tudo posso naquele que me fortalece!",
+"de": 422.765,
+"ate": 424.902,
+"palavras": [
+{
+"text": "Tudo",
+"start": 422.815,
+"end": 423.031
+},
+{
+"text": "posso",
+"start": 423.043,
+"end": 423.344
+},
+{
+"text": "naquele",
+"start": 423.356,
+"end": 423.752
+},
+{
+"text": "que",
+"start": 423.764,
+"end": 423.849
+},
+{
+"text": "me",
+"start": 423.861,
+"end": 423.945
+},
+{
+"text": "fortalece",
+"start": 423.957,
+"end": 424.702
+}
+]
+},
+{
+"quem": "M",
+"texto": "E na próxima história da Bíblia, você vem com a gente!",
+"de": 425.322,
+"ate": 428.624,
+"palavras": [
+{
+"text": "E",
+"start": 425.372,
+"end": 425.482
+},
+{
+"text": "na",
+"start": 425.495,
+"end": 425.629
+},
+{
+"text": "próxima",
+"start": 425.642,
+"end": 426.058
+},
+{
+"text": "história",
+"start": 426.071,
+"end": 426.426
+},
+{
+"text": "da",
+"start": 426.438,
+"end": 426.549
+},
+{
+"text": "Bíblia",
+"start": 426.561,
+"end": 426.928
+},
+{
+"text": "você",
+"start": 427.186,
+"end": 427.468
+},
+{
+"text": "vem",
+"start": 427.48,
+"end": 427.737
+},
+{
+"text": "com",
+"start": 427.749,
+"end": 427.909
+},
+{
+"text": "a",
+"start": 427.921,
+"end": 427.97
+},
+{
+"text": "gente",
+"start": 427.982,
+"end": 428.424
+}
+]
+},
+{
+"quem": "L",
+"texto": "Até a próxima história!",
+"de": 429.044,
+"ate": 430.531,
+"palavras": [
+{
+"text": "Até",
+"start": 429.094,
+"end": 429.326
+},
+{
+"text": "a",
+"start": 429.339,
+"end": 429.4
+},
+{
+"text": "próxima",
+"start": 429.412,
+"end": 429.817
+},
+{
+"text": "história",
+"start": 429.829,
+"end": 430.331
+}
+]
+}
+]
+}
+]
+}

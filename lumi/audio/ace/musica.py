@@ -46,6 +46,6 @@ TRAB.mkdir(parents=True, exist_ok=True)
 with tempfile.TemporaryDirectory(dir=str(TRAB)) as d:
     (Path(d) / "p.json").write_text(json.dumps({"synth_model": "acestep-v15-turbo-Q8_0.gguf", "caption": estilo, "lyrics": arq.read_text(encoding="utf-8"), "bpm": bpm, "duration": dur, "keyscale": "C major", "timesignature": "4", "vocal_language": "pt", "seed": 7, "inference_steps": 8, "guidance_scale": 1.0, "shift": 3.0, "output_format": "mp3", "mp3_bitrate": 192}, ensure_ascii=False), encoding="utf-8")
     # 13/11/2026: stdio herdado — o DEVNULL escondia o erro do gguf (diagnóstico impossível).
-    subprocess.run([str(BASE / "build" / "ace-synth.exe"), "--models", MODELS, "--request", "p.json", "--device", "CPU"], cwd=d, check=True)
+    subprocess.run([str(BASE / "build" / "ace-synth.exe"), "--models", MODELS, "--request", "p.json", "--device", "CPU", "--vae-chunk", "256", "--vae-overlap", "32"], cwd=d, check=True)
     subprocess.run(["ffmpeg", "-y", "-v", "error", "-i", str(Path(d) / "p0.mp3"), "-af", EQ, "-b:a", "192k", str(AQUI / f"{nome}.mp3")], check=True)
 print("pronta:", nome)

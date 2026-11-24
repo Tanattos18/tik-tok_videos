@@ -1,0 +1,711 @@
+{
+"palavras": [
+{
+"text": "Ei",
+"start": 0.0,
+"end": 0.3,
+"nota": 60,
+"ouvida": true,
+"linha": 0
+},
+{
+"text": "turminha",
+"start": 4.32,
+"end": 5.68,
+"nota": 60,
+"ouvida": true,
+"linha": 0
+},
+{
+"text": "Vem",
+"start": 5.68,
+"end": 7.44,
+"nota": 60,
+"ouvida": true,
+"linha": 0
+},
+{
+"text": "cantar",
+"start": 7.44,
+"end": 8.46,
+"nota": 60,
+"ouvida": true,
+"linha": 0
+},
+{
+"text": "Com",
+"start": 8.76,
+"end": 9.24,
+"nota": 60,
+"ouvida": true,
+"linha": 1
+},
+{
+"text": "Deus",
+"start": 9.24,
+"end": 9.6,
+"nota": 60,
+"ouvida": true,
+"linha": 1
+},
+{
+"text": "eu",
+"start": 9.6,
+"end": 9.78,
+"nota": 60,
+"ouvida": true,
+"linha": 1
+},
+{
+"text": "posso",
+"start": 9.78,
+"end": 10.26,
+"nota": 60,
+"ouvida": true,
+"linha": 1
+},
+{
+"text": "Eu",
+"start": 10.68,
+"end": 11.34,
+"nota": 60,
+"ouvida": true,
+"linha": 1
+},
+{
+"text": "posso",
+"start": 11.34,
+"end": 11.82,
+"nota": 60,
+"ouvida": true,
+"linha": 1
+},
+{
+"text": "Eu",
+"start": 12.18,
+"end": 12.38,
+"nota": 60,
+"ouvida": true,
+"linha": 1
+},
+{
+"text": "posso",
+"start": 12.38,
+"end": 12.9,
+"nota": 60,
+"ouvida": true,
+"linha": 1
+},
+{
+"text": "Mão",
+"start": 13.24,
+"end": 13.72,
+"nota": 60,
+"ouvida": true,
+"linha": 2
+},
+{
+"text": "pra",
+"start": 13.72,
+"end": 13.88,
+"nota": 60,
+"ouvida": true,
+"linha": 2
+},
+{
+"text": "cima",
+"start": 13.88,
+"end": 14.3,
+"nota": 60,
+"ouvida": true,
+"linha": 2
+},
+{
+"text": "louva",
+"start": 14.3,
+"end": 14.89,
+"nota": 60,
+"ouvida": true,
+"linha": 2
+},
+{
+"text": "a",
+"start": 14.89,
+"end": 15.421,
+"nota": 60,
+"ouvida": false,
+"linha": 2
+},
+{
+"text": "Deus",
+"start": 15.48,
+"end": 15.716,
+"nota": 60,
+"ouvida": true,
+"linha": 2
+},
+{
+"text": "Uô",
+"start": 15.716,
+"end": 15.929,
+"nota": 60,
+"ouvida": false,
+"linha": 2
+},
+{
+"text": "uô",
+"start": 15.953,
+"end": 16.733,
+"nota": 60,
+"ouvida": false,
+"linha": 2
+},
+{
+"text": "Mesmo",
+"start": 16.82,
+"end": 17.78,
+"nota": 60,
+"ouvida": true,
+"linha": 3
+},
+{
+"text": "pequeno",
+"start": 17.78,
+"end": 17.999,
+"nota": 60,
+"ouvida": true,
+"linha": 3
+},
+{
+"text": "Deus",
+"start": 17.999,
+"end": 18.196,
+"nota": 60,
+"ouvida": false,
+"linha": 3
+},
+{
+"text": "me",
+"start": 18.218,
+"end": 18.415,
+"nota": 60,
+"ouvida": false,
+"linha": 3
+},
+{
+"text": "fortalece",
+"start": 18.436,
+"end": 18.962,
+"nota": 60,
+"ouvida": false,
+"linha": 3
+},
+{
+"text": "Bate",
+"start": 19.02,
+"end": 19.44,
+"nota": 60,
+"ouvida": true,
+"linha": 4
+},
+{
+"text": "palma",
+"start": 19.44,
+"end": 20.1,
+"nota": 60,
+"ouvida": true,
+"linha": 4
+},
+{
+"text": "bate",
+"start": 20.1,
+"end": 20.58,
+"nota": 60,
+"ouvida": true,
+"linha": 4
+},
+{
+"text": "o",
+"start": 20.58,
+"end": 20.72,
+"nota": 60,
+"ouvida": true,
+"linha": 4
+},
+{
+"text": "pé",
+"start": 20.72,
+"end": 21.02,
+"nota": 60,
+"ouvida": true,
+"linha": 4
+},
+{
+"text": "Aleluia",
+"start": 21.38,
+"end": 22.42,
+"nota": 60,
+"ouvida": true,
+"linha": 4
+},
+{
+"text": "Davi",
+"start": 24.72,
+"end": 25.68,
+"nota": 60,
+"ouvida": true,
+"linha": 5
+},
+{
+"text": "era",
+"start": 25.68,
+"end": 26.02,
+"nota": 60,
+"ouvida": true,
+"linha": 5
+},
+{
+"text": "pequeno",
+"start": 26.02,
+"end": 26.86,
+"nota": 60,
+"ouvida": true,
+"linha": 5
+},
+{
+"text": "e",
+"start": 26.86,
+"end": 27.06,
+"nota": 60,
+"ouvida": true,
+"linha": 5
+},
+{
+"text": "o",
+"start": 27.06,
+"end": 27.18,
+"nota": 60,
+"ouvida": true,
+"linha": 5
+},
+{
+"text": "gigante",
+"start": 27.18,
+"end": 27.76,
+"nota": 60,
+"ouvida": true,
+"linha": 5
+},
+{
+"text": "gritou",
+"start": 27.76,
+"end": 28.5,
+"nota": 60,
+"ouvida": true,
+"linha": 5
+},
+{
+"text": "Uma",
+"start": 29.5,
+"end": 29.98,
+"nota": 60,
+"ouvida": true,
+"linha": 6
+},
+{
+"text": "funda",
+"start": 29.98,
+"end": 30.48,
+"nota": 60,
+"ouvida": true,
+"linha": 6
+},
+{
+"text": "uma",
+"start": 30.64,
+"end": 30.9,
+"nota": 60,
+"ouvida": true,
+"linha": 6
+},
+{
+"text": "pedra",
+"start": 30.9,
+"end": 31.52,
+"nota": 60,
+"ouvida": true,
+"linha": 6
+},
+{
+"text": "e",
+"start": 31.52,
+"end": 31.82,
+"nota": 60,
+"ouvida": true,
+"linha": 6
+},
+{
+"text": "Deus",
+"start": 31.82,
+"end": 32.1,
+"nota": 60,
+"ouvida": true,
+"linha": 6
+},
+{
+"text": "ajudou",
+"start": 32.1,
+"end": 33.14,
+"nota": 60,
+"ouvida": true,
+"linha": 6
+},
+{
+"text": "O",
+"start": 33.14,
+"end": 34.14,
+"nota": 60,
+"ouvida": true,
+"linha": 7
+},
+{
+"text": "grande",
+"start": 34.14,
+"end": 34.38,
+"nota": 60,
+"ouvida": true,
+"linha": 7
+},
+{
+"text": "caiu",
+"start": 34.38,
+"end": 35.02,
+"nota": 60,
+"ouvida": true,
+"linha": 7
+},
+{
+"text": "o",
+"start": 35.02,
+"end": 35.14,
+"nota": 60,
+"ouvida": true,
+"linha": 7
+},
+{
+"text": "pequeno",
+"start": 35.14,
+"end": 35.42,
+"nota": 60,
+"ouvida": true,
+"linha": 7
+},
+{
+"text": "ficou",
+"start": 35.42,
+"end": 35.88,
+"nota": 60,
+"ouvida": true,
+"linha": 7
+},
+{
+"text": "Com",
+"start": 35.98,
+"end": 36.22,
+"nota": 60,
+"ouvida": true,
+"linha": 8
+},
+{
+"text": "Deus",
+"start": 36.22,
+"end": 36.5,
+"nota": 60,
+"ouvida": true,
+"linha": 8
+},
+{
+"text": "a",
+"start": 36.5,
+"end": 36.76,
+"nota": 60,
+"ouvida": true,
+"linha": 8
+},
+{
+"text": "vitória",
+"start": 36.76,
+"end": 37.5,
+"nota": 60,
+"ouvida": true,
+"linha": 8
+},
+{
+"text": "chegou",
+"start": 37.5,
+"end": 38.12,
+"nota": 60,
+"ouvida": true,
+"linha": 8
+},
+{
+"text": "Com",
+"start": 41.58,
+"end": 42.34,
+"nota": 60,
+"ouvida": true,
+"linha": 9
+},
+{
+"text": "Deus",
+"start": 42.34,
+"end": 42.72,
+"nota": 60,
+"ouvida": true,
+"linha": 9
+},
+{
+"text": "eu",
+"start": 42.72,
+"end": 42.9,
+"nota": 60,
+"ouvida": true,
+"linha": 9
+},
+{
+"text": "posso",
+"start": 42.9,
+"end": 43.34,
+"nota": 60,
+"ouvida": true,
+"linha": 9
+},
+{
+"text": "Eu",
+"start": 43.72,
+"end": 44.44,
+"nota": 60,
+"ouvida": true,
+"linha": 9
+},
+{
+"text": "posso",
+"start": 44.44,
+"end": 44.94,
+"nota": 60,
+"ouvida": true,
+"linha": 9
+},
+{
+"text": "Eu",
+"start": 45.28,
+"end": 45.46,
+"nota": 60,
+"ouvida": true,
+"linha": 9
+},
+{
+"text": "posso",
+"start": 45.46,
+"end": 46.32,
+"nota": 60,
+"ouvida": true,
+"linha": 9
+},
+{
+"text": "Mão",
+"start": 46.32,
+"end": 46.84,
+"nota": 60,
+"ouvida": true,
+"linha": 10
+},
+{
+"text": "pra",
+"start": 46.84,
+"end": 47.0,
+"nota": 60,
+"ouvida": true,
+"linha": 10
+},
+{
+"text": "cima",
+"start": 47.0,
+"end": 47.1,
+"nota": 60,
+"ouvida": true,
+"linha": 10
+},
+{
+"text": "louva",
+"start": 47.056,
+"end": 47.156,
+"nota": 60,
+"ouvida": false,
+"linha": 10
+},
+{
+"text": "a",
+"start": 47.111,
+"end": 47.211,
+"nota": 60,
+"ouvida": false,
+"linha": 10
+},
+{
+"text": "Deus",
+"start": 47.167,
+"end": 47.267,
+"nota": 60,
+"ouvida": false,
+"linha": 10
+},
+{
+"text": "Uô",
+"start": 47.222,
+"end": 47.322,
+"nota": 60,
+"ouvida": false,
+"linha": 10
+},
+{
+"text": "uô",
+"start": 47.278,
+"end": 47.462,
+"nota": 60,
+"ouvida": false,
+"linha": 10
+},
+{
+"text": "Mesmo",
+"start": 47.482,
+"end": 47.582,
+"nota": 60,
+"ouvida": false,
+"linha": 11
+},
+{
+"text": "pequeno",
+"start": 47.571,
+"end": 47.671,
+"nota": 60,
+"ouvida": false,
+"linha": 11
+},
+{
+"text": "Deus",
+"start": 47.66,
+"end": 48.9,
+"nota": 60,
+"ouvida": true,
+"linha": 11
+},
+{
+"text": "me",
+"start": 48.9,
+"end": 49.1,
+"nota": 60,
+"ouvida": true,
+"linha": 11
+},
+{
+"text": "fortalece",
+"start": 49.1,
+"end": 50.08,
+"nota": 60,
+"ouvida": true,
+"linha": 11
+},
+{
+"text": "Bate",
+"start": 52.24,
+"end": 52.58,
+"nota": 60,
+"ouvida": true,
+"linha": 12
+},
+{
+"text": "palma",
+"start": 52.58,
+"end": 53.22,
+"nota": 60,
+"ouvida": true,
+"linha": 12
+},
+{
+"text": "bate",
+"start": 53.22,
+"end": 53.58,
+"nota": 60,
+"ouvida": true,
+"linha": 12
+},
+{
+"text": "o",
+"start": 53.58,
+"end": 53.84,
+"nota": 60,
+"ouvida": true,
+"linha": 12
+},
+{
+"text": "pé",
+"start": 53.84,
+"end": 54.22,
+"nota": 60,
+"ouvida": true,
+"linha": 12
+},
+{
+"text": "Aleluia",
+"start": 54.5,
+"end": 55.48,
+"nota": 60,
+"ouvida": true,
+"linha": 12
+},
+{
+"text": "Deus",
+"start": 61.8,
+"end": 63.2,
+"nota": 60,
+"ouvida": true,
+"linha": 13
+},
+{
+"text": "é",
+"start": 63.2,
+"end": 63.56,
+"nota": 60,
+"ouvida": true,
+"linha": 13
+},
+{
+"text": "fiel",
+"start": 63.56,
+"end": 64.32,
+"nota": 60,
+"ouvida": true,
+"linha": 13
+},
+{
+"text": "Aleluia",
+"start": 64.7,
+"end": 65.422,
+"nota": 60,
+"ouvida": true,
+"linha": 13
+},
+{
+"text": "Êêê",
+"start": 65.422,
+"end": 66.322,
+"nota": 60,
+"ouvida": false,
+"linha": 13
+}
+],
+"periodo": 0.518,
+"fase": 0.32,
+"duracao": 75.04802721088436
+}
