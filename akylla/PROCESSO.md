@@ -56,55 +56,25 @@ npx remotion render videos/SLUG/src/index.ts ID ../../videos-prontos/akylla/SLUG
 ffmpeg -i ../../videos-prontos/akylla/SLUG-bruto.mp4 -c:v copy -af loudnorm=I=-14:TP=-1.5:LRA=11 -ar 48000 -c:a aac -b:a 192k -movflags +faststart ../../videos-prontos/akylla/SLUG.mp4
 ```
 
-## 4. Conferir antes de agendar
+## 4. Conferir
 
-- Fotos de vários momentos (`npx remotion still`, mesmos caminhos): texto, legenda, enquadramento, primeiro quadro.
-- Áudio medido: cerca de -14 LUFS, pico até -1 dBTP, voz acima dos sons. Medir não é ouvir; diga isso no relatório.
+- Folha de contato com 1 quadro por cena (`npx remotion still`, de 3 em 3): texto, legenda, enquadramento, primeiro quadro.
+- Áudio medido: -14 LUFS (`loudnorm`), pico até -1,5 dBTP, voz acima dos sons. Medir não é ouvir; diga isso no relatório.
 - Duração e arquivo (`ffprobe`).
 
-## 5. Agendar
+## 5. Entregar (o usuário posta)
 
-`node ../scripts/fila.mjs horario` dá o próximo horário livre (em `temas/horarios.md`). Use o **mesmo horário nas duas redes**, com o agendamento da própria rede: assim ela publica mesmo com o computador desligado. Se o horário passar do limite de antecedência da rede, produza mais tarde.
-
-Use o Claude in Chrome (navegador do usuário, com os logins dele). Se a extensão estiver desconectada ou o login tiver caído, avise: senha é com ele.
-
-- **Descrição:** `[pergunta que abre o vídeo]. Entre em [tema] e veja o que acontece lá dentro.` + `#comofunciona #pordentro #animacao3d #[tema]`
-
-A extensão só envia até 10 MB, então cada rede recebe o arquivo de um jeito. Os dois foram testados em 06/11/2026.
-
-### YouTube
-
-- Envio: `https://studio.youtube.com/channel/UCsLzJpBfuXqzJ-TwVYfE5nw/videos/upload?d=ud`
-- **Confira o canal ativo: Akylla Studio.** O navegador também tem Tanattos Nerd e DKS GAMES; nunca mexa neles.
-- **Arquivo:** o Studio não abre a janela "Abrir" por clique automatizado. Em segundo plano, `node ../scripts/servir_arquivo.mjs ../../videos-prontos/akylla/SLUG.mp4`, leia a URL na saída e, na página: `fetch(URL, {mode:'cors', targetAddressSpace:'loopback'})` → `blob` → `new File([blob], 'SLUG.mp4', {type:'video/mp4'})` → `DataTransfer` → `input[type=file].files` → evento `change`. Encerre o servidor depois.
-- Não é para crianças; sem promoção paga; conteúdo alterado "Não" (`tp-yt-paper-radio-button[name=VIDEO_HAS_ALTERED_CONTENT_NO]`; animação 3D, não realista). Categoria Ciência e tecnologia, português (Brasil).
-- Depois de digitar hashtags, clique fora para fechar as sugestões.
-- Visibilidade: abra **Programar**, escolha o dia, a hora e o fuso local (GMT-3), confirme e guarde o link.
-
-### TikTok
-
-- Envio: `https://www.tiktok.com/tiktokstudio/upload`. Confira que é @akylla.studio.
-- **Arquivo:** a política de segurança do TikTok proíbe o caminho do servidor local, e não se contorna bloqueio de site. Use a janela "Abrir" do Windows:
-  1. Em segundo plano: `powershell -NoProfile -ExecutionPolicy Bypass -File ../scripts/escolher_arquivo.ps1 -Arquivo ../../videos-prontos/akylla/SLUG.mp4 -Segundos 900`
-  2. Abra a tela de envio e peça ao usuário para clicar em **Selecionar vídeo**. O script preenche sozinho, termina com `OK` e a notificação avisa que o arquivo entrou.
-  3. Em 06/11/2026 o clique automático funcionou com a aba numa janela própria do Edge, depois de `aba_frente.ps1` e `AppActivate('TikTok Studio')`: tente assim primeiro. Em geral, o clique automático só abre a janela com o Edge como janela ativa do Windows, com a aba na frente e a tela desbloqueada, e o Windows não deixa um programa tomar o foco. Se o Edge já estiver ativo, tente uma vez o clique automático; se não abrir, peça o clique em vez de insistir. Não contorne o bloqueio de foco.
-- O nome do arquivo vira a descrição: apague e escreva a certa.
-- Se aparecer "Um vídeo que você estava editando não foi salvo", ignore.
-- Quem pode ver: Todos. Rótulo de IA desligado, como no motor. Quando publicar: **Programar**; aceite "Permitir", que só guarda o vídeo até o horário. Fuso local, hora e minuto, e clique em **Agendar**. Confira em Publicações.
-- O link individual só existe depois da publicação: até lá, registre o perfil `https://www.tiktok.com/@akylla.studio`.
-- A foto e a bio do perfil não gravam pela automação; não insista.
+Desde 13/11/2026 **o usuário posta sozinho** (a postagem automática pelo navegador acabou; os scripts dela foram retirados em 24/11/2026).
+- `../../videos-prontos/akylla/SLUG.mp4` (só a versão grande) e `SLUG.txt` no modelo `../producao/modelo-postagem-akylla.txt`
+  (YouTube e TikTok; sem Facebook). Confira com `node ../scripts/conferir-txt.mjs ../../videos-prontos/akylla/SLUG.txt`.
+- Horário sugerido: `node ../scripts/fila.mjs horario` (9h, 13h, 18h e 21h, divididos com o Tamanho de Tudo).
 
 ## 6. Fechar
 
-```bash
-node ../scripts/fila.mjs marcar SLUG agendado --agendado AAAA-MM-DDTHH:00 --youtube URL --tiktok URL --gancho "..." --cena "..."
-powershell -NoProfile -ExecutionPolicy Bypass -File ../scripts/limpar_video.ps1 -Slug SLUG
-git add -A && git commit -m "Vídeo: SLUG" && git push
-```
-
-- `limpar_video.ps1` manda MP4 e áudios para a Lixeira, não apaga em definitivo. Só roda com as duas redes registradas. O código e o roteiro ficam, para evitar repetição.
-- `../../programas/painel/dados.json`: `etapa: "publicado"`, links nas notas e `arquivos: []`.
-- Feche as abas que abriu e relate links, horário, o que foi conferido, o que só foi medido.
+- Fila: o `.bat` marca `pronto` sozinho; numa sessão manual, `node ../scripts/fila.mjs marcar SLUG pronto`.
+- Painel: `node ../../programas/painel/registrar.mjs SLUG "TÍTULO" revisao "notas" akylla/SLUG.mp4 akylla/SLUG.txt`.
+- Git: commit só dos arquivos do vídeo (nunca `git add -A`: outro canal pode estar produzindo junto) e push.
+- Depois que o usuário posta, o vídeo sai das pastas (`../scripts/limpar_video.ps1 -Slug SLUG` manda MP4 e áudios para a Lixeira).
 
 ## Repor a fila
 

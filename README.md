@@ -31,7 +31,6 @@ pela produção (exceto os Shorts de cortes, pelo `Postar shorts.bat`). Vídeos 
 | `scripts/sons_openverse.py` | Busca e baixa efeitos sonoros reais CC0 da Openverse (sem conta) |
 | `sons/biblioteca/` | Os efeitos CC0 (MP3) e `creditos.json`: autor, licença e origem |
 | `scripts/limpar_video.ps1` | Manda MP4 e áudios de vídeo já postado para a Lixeira |
-| `scripts/servir_arquivo.mjs`, `escolher_arquivo.ps1`, `aba_frente.ps1` | Do tempo em que a produção postava sozinha (não usados hoje) |
 
 ## Akylla Studio e Tamanho de Tudo
 
@@ -42,7 +41,6 @@ pela produção (exceto os Shorts de cortes, pelo `Postar shorts.bat`). Vídeos 
 | `akylla/base/biblioteca/` | Carro, roda e outras peças 3D reaproveitáveis |
 | `akylla/videos/<slug>/` | Código, roteiro, narração, fontes e sons de cada vídeo |
 | `akylla/videos/catalisador-historia/` | **Modelo do formato novo** (copie dele) |
-| `akylla/modelo/` | Vídeo do motor, modelo antigo (antes do formato história) |
 | `akylla/estudos/` | Estudos antigos de nicho, estratégia visual e plano (contexto) |
 | `tamanho/` | Projeto do Tamanho de Tudo (usa o `node_modules` e a base do Akylla), trilhas em `trilhas/` |
 

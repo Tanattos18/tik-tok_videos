@@ -108,27 +108,13 @@ Composição `CapaEpN` em `src/marca/`: personagens grandes, ação do episódio
 frase de curiosidade curta em Baloo (ex.: "A torre vai cair!", "Olha o que nasceu!"). Nenhum personagem atrás de
 objeto. Confira também em 240 px de largura. Salve em `videos-prontos/lumi/capa-epNN.jpg`.
 
-## 7. Envio e agendamento no YouTube Studio (Chrome do usuário)
+## 7. Entrega (o usuário posta)
 
-1. Abra `https://studio.youtube.com/channel/UCNsf7THopI-HizZFYgaw4aQ/videos/upload` e confira o canal ativo
-   (`ytcfg.get('CHANNEL_ID')`).
-2. Arquivo: o Studio não abre a janela "Abrir" por clique automatizado. Em segundo plano,
-   `node canais/scripts/servir_arquivo.mjs videos-prontos/lumi/ARQUIVO.mp4 60`, leia a URL e, na página de envio:
-   `fetch(URL)` → `blob` → `File` → `DataTransfer` → `input[type=file]` → evento `change`. A capa vai pelo
-   mesmo caminho no `#file-loader`. Encerre o servidor depois.
-   - Durante o envio a página trava por 1 a 2 minutos: espere "Envio concluído" antes de preencher.
-   - Se a tela parar de desenhar (sem `requestAnimationFrame`), o Chrome está minimizado ou o computador bloqueado:
-     peça ao usuário para deixar a aba visível. Não recarregue nem saia da página (o envio se perde).
-3. Detalhes: título, descrição com capítulos (tempos tirados de `linha.json`), capa.
-   - Público: **é conteúdo para crianças**. Sem promoção paga. Uso de IA: **Sim** (músicas geradas por IA).
-   - Mostrar mais: conceitos automáticos desligados; 14 tags do episódio; idioma do vídeo e do título português
-     (Brasil); licença padrão; remix **somente do áudio**; categoria **Filme e animação**.
-   - O idioma do título só aparece depois, na página de edição do vídeo: ajuste e salve lá.
-   - Comentários e notificações desativados é o normal para conteúdo infantil.
-4. Visibilidade: **Programar** no próximo horário livre entre os 4 fixos do dia: **06:00, 10:00, 14:00 e 18:00**
-   (fuso GMT-03:00, horário local). Só clique em programar depois de conferir todos os campos. Guarde o link.
-5. Atualize `programas/painel/dados.json` (etapa `aprovado` quando agendado, com o link).
-6. Playlist "Historinhas da Lumi": ainda não existe; só criar com autorização do usuário.
+Desde 13/11/2026 **o usuário posta sozinho** pelo `.txt` de postagem (`../producao/modelo-postagem-lumi.txt`); a postagem
+automática pelo navegador acabou e os scripts dela saíram em 24/11/2026. Entregue em `videos-prontos/lumi/`: o MP4 grande,
+`capa-epNN.jpg` e o `.txt` (confira com `node canais/scripts/conferir-txt.mjs`). Configuração do YouTube no próprio `.txt`
+(conteúdo para crianças, IA sim, português, Filme e animação, conceitos automáticos desligados, remix só do áudio).
+Depois de postado, o vídeo sai das pastas.
 
 ## 8. Armadilhas já vistas
 
