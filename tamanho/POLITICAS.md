@@ -21,6 +21,8 @@ Se uma regra nova contradiz uma antiga, a nova vale. Passo a passo técnico: `PR
   **Dois vídeos seguidos nunca com o mesmo tipo nem o mesmo cenário** (a fila já vem intercalada).
 
 ## 3. Roteiro e voz
+- **Desde 24/11/2026, também no formato "história com gente"** (`canais/producao/FORMATO-HISTORIA.md`): a comparação vira uma
+  história com alguém (o boneco do kit andando os passos, uma pessoa real, um caso verdadeiro), comparações brasileiras e cena nova a cada 1 a 3 s.
 - 45 a 75 s. Estrutura: 0-3 s gancho; 3-15 s referência; 15-45 s degraus; 45-60 s revelação; últimos 3-5 s loop.
 - Tom: **exagerado na pergunta, exato na resposta**. Frases curtas, uma ideia por frase, com reação ("isso mesmo",
   "e não para por aí"). Nada de medo, raiva, promessa falsa ou "hoje vamos ver".
@@ -38,6 +40,7 @@ Se uma regra nova contradiz uma antiga, a nova vale. Passo a passo técnico: `PR
 - Dinheiro é curiosidade, nunca recomendação financeira. Nada de aposta ou loteria.
 
 ## 5. Visual e ferramentas
+- Gente e cenários do kit do Akylla (`../akylla/base/kit/boneco3d.ts`): boneco reagindo à escala, multidão, quadros com a conta.
 - 9:16 (1080x1920), 30 fps. Identidade Akylla durante o teste: `#8b3dff → #3b6bff → #12d6ff`, Space Grotesk + Inter.
 - Tela limpa: no máximo 1 informação por vez além da legenda; número grande só quando é o assunto, sozinho, no terço de cima.
   Texto entre y=168 e y=1330, nada abaixo de 28 px, legenda baixa e discreta.
@@ -81,6 +84,7 @@ Se uma regra nova contradiz uma antiga, a nova vale. Passo a passo técnico: `PR
 - Áudio final: -14 LUFS, pico até -1 dBTP, voz acima de tudo.
 
 ## 7. Legendas animadas (nível profissional, pedido do usuário, 14/11/2026)
+- **Desde 24/11/2026: legenda grande no centro (y ~1130), 1 a 2 palavras por vez**, como no modelo `akylla/videos/catalisador-historia` (vale acima das linhas de posição abaixo).
 - Palavra a palavra, sincronizadas pelo `transcript.json` da voz (tempo de cada palavra), em blocos de 2 a 4 palavras.
 - A palavra falada acende (cor de destaque do canal) e entra com mola curta (escala 0,9 → 1,0 com leve passagem do ponto);
   as outras do bloco ficam brancas. Blocos trocam com fade + leve subida, nunca cortando seco.
@@ -114,3 +118,4 @@ Se uma regra nova contradiz uma antiga, a nova vale. Passo a passo técnico: `PR
 - 14/11/2026: música de fundo sutil obrigatória (seção 6), legendas animadas em nível profissional (seção 7) e arte
   refinada e polida (seção 5), pedidos do usuário.
 - 18/11/2026: não é mais teste, é produção (sem `limite_teste`); com 5 temas ou menos na fila, entram mais 25 sozinhos.
+- 24/11/2026: formato "história com gente" vira o padrão também aqui (FORMATO-HISTORIA.md): história com gente, cenas a cada 1-3 s, legenda grande no centro, chicote nos cortes. Seções 3, 5 e 7.

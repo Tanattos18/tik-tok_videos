@@ -59,7 +59,7 @@ function Verificar {
   if ($Canal -eq 'tamanho' -and (Test-Path 'canais\akylla\node_modules') -and -not (Test-Path 'canais\tamanho\node_modules')) { cmd /c mklink /J "canais\tamanho\node_modules" "canais\akylla\node_modules" | Out-Null }
   if (-not (Test-Path "canais\$Canal\node_modules")) { $falta += "pacotes do Node em canais\$Canal (rode .\instalar.ps1)" }
   if (-not (Test-Path 'canais\producao\config.json')) { $falta += 'canais\producao\config.json' }
-  if ($Canal -in 'lumi', 'tamanho') {   # Lumi canta e o Tamanho tem trilha de fundo: os dois usam o ACE-Step
+  if ($Canal -in 'lumi', 'tamanho', 'akylla') {   # Lumi canta; Tamanho e Akylla (formato história, 24/11/2026) têm trilha própria: todos usam o ACE-Step
     if (-not (Test-Path "$ace\build\ace-synth.exe")) { $falta += "ACE-Step em $ace\build (rode .\instalar.ps1 -Musica)" }
     foreach ($m in 'acestep-v15-turbo-Q8_0.gguf', 'Qwen3-Embedding-0.6B-Q8_0.gguf', 'vae-BF16.gguf') { if (-not (Test-Path "$ace\models\$m")) { $falta += "modelo de música $m (rode .\instalar.ps1 -Musica)" } }
     # O ACE-Step não abre caminho com acento: os modelos ganham um atalho (junção) numa pasta só com letras simples
@@ -101,7 +101,7 @@ function DecidirAkylla($cfg) {
   $s = $tema.slug
   if (Test-Path "canais\akylla\videos\$s") { $continuar = "ATENÇÃO: canais/akylla/videos/$s já existe (produção interrompida): continue de onde parou, sem refazer o que já está bom." }
   $slot = ProximoSlotAkylla $cfg
-  $pedido = (Ler 'canais\producao\pedido-akylla.md').Replace('{{SLUG}}', $s).Replace('{{TITULO}}', $tema.titulo).Replace('{{ANGULO}}', $tema.angulo).Replace('{{CONTINUAR}}', $continuar).Replace('{{QUANDO}}', (Quando $slot))
+  $pedido = (Ler 'canais\producao\pedido-akylla.md').Replace('{{SLUG}}', $s).Replace('{{TITULO}}', $tema.titulo).Replace('{{ANGULO}}', $tema.angulo).Replace('{{CONTINUAR}}', $continuar).Replace('{{QUANDO}}', (Quando $slot)).Replace('{{ACE_MODELOS}}', $aceModelos).Replace('{{ACE}}', $ace)
   return @{ nome = "Akylla: $s - $($tema.titulo), para $(Quando $slot)" + $(if ($continuar) { ' (retomando)' } else { '' }); pedido = $pedido
     pronto = { (Test-Path "$pastaVideos\$s.mp4") -and [bool]((cmd /c "node canais\scripts\conferir-txt.mjs `"$pastaVideos\$s.txt`" 2>&1") -match '^ok') }.GetNewClosure()
     inicio = { cmd /c "cd canais && node scripts\fila.mjs marcar $s produzindo 2>&1" | Out-Null }.GetNewClosure()

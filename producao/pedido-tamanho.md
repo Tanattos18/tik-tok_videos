@@ -4,6 +4,12 @@ e siga as políticas, menos a parte de publicar: quem posta é o usuário. Leia 
 Visual 3D: use a skill canal-por-dentro só como referência técnica (base 3D do Akylla), não o processo dela.
 
 Produza o vídeo do tema "{{SLUG}}" ({{TITULO}}). Tipo de comparação: {{TIPO}}. Ideia de cena: {{ANGULO}}.
+FORMATO NOVO (padrão desde 24/11/2026, aprovado pelo usuário; vale acima do que a skill ou vídeos antigos fizerem):
+leia canais/producao/FORMATO-HISTORIA.md e copie o modelo canais/akylla/videos/catalisador-historia (src/Root.tsx, src/tempo.ts,
+src/camera.ts, src/mundo.ts, sons/trilha.py, sons/efeitos.py). História verdadeira com gente e conflito no 1º segundo, cena nova a
+cada 1 a 3 s, kit canais/akylla/base/kit/boneco3d.ts, legenda grande no centro, chicote nos cortes, trilha própria do ACE-Step
+(programa {{ACE}}\build\ace-synth.exe, modelos em {{ACE_MODELOS}}; rode em segundo plano), fatos com duas fontes em fontes.md.
+
 {{CONTINUAR}}
 Marque o tema como "produzindo" logo no começo (a partir de canais/: node scripts/fila.mjs --tamanho marcar {{SLUG}} produzindo).
 NÚMEROS PRIMEIRO: pesquise cada número em duas fontes confiáveis e salve canais/tamanho/videos/{{SLUG}}/fontes.md antes do roteiro.

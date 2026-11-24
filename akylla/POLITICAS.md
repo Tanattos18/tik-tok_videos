@@ -11,29 +11,29 @@ Detalhes técnicos de cada etapa: `PROCESSO.md`. Estudos: `ESTUDO-NICHO.md`, `NI
 - Ordem: a da fila (`node scripts/fila.mjs proximo`). Tema pedido pelo usuário entra com `fila.mjs adicionar` e vai primeiro.
 - Cada vídeo com gancho, câmera, estrutura e cenário diferentes dos já feitos (ver `jaUsados`).
 
-## 2. Roteiro e voz
-- 60 a 90 s. O resultado no 1º segundo (frase-pergunta ou número), nada de "hoje vamos ver".
-- Frases curtas, uma ideia por frase, voz conversada. Final que volta ao começo (loop).
-- Conferir cada fato técnico; se algo for incerto, dizer no vídeo. Sem raiva, medo ou promessa falsa.
-- Voz: Antônio do Edge (`falar_natural.py --voz antonio --velocidade +8%`), sem pontos finais nas linhas.
+## 2. Roteiro e voz (formato "história com gente", padrão desde 24/11/2026)
+- **Siga `canais/producao/FORMATO-HISTORIA.md`** (aprovado pelo usuário no piloto `videos/catalisador-historia`, que é o modelo).
+- Conflito com pessoa e consequência no 1º segundo (é o título); contexto em 1 frase (ano, lugar, quem); tensão; o "por dentro"
+  como solução/reviravolta; número com comparação brasileira; final que volta ao começo. Nada de "hoje vamos ver" nem aula.
+- Só histórias verdadeiras, cada fato com duas fontes em `fontes.md`. Se algo for incerto, dizer no vídeo. Sem raiva, medo ou promessa falsa.
+- 60 a 90 s. Voz: Antônio do Edge (`falar_natural.py --voz antonio --velocidade +10%`), sem pontos finais nas linhas.
 
 ## 3. Visual 3D
+- Um mundo, não uma peça no vazio: cena nova a cada 1 a 3 s, vários lugares, **gente** (kit `base/kit/boneco3d.ts`: boneco
+  próprio do canal, multidão e quadros), números como objetos. O close "por dentro" continua com o capricho de antes.
 - Sempre `aplicarVisual3d` + `compositor3d` + `focar` (base/visual3d.ts): sombra real, oclusão, brilho, desfoque de fundo.
-- Iluminação de estúdio (principal quente, contraluz fria), fundo em degradê, nunca cor lisa chapada.
-- Materiais por tipo: metal brilhante, borracha fosca, plástico meio brilho, vidro transparente, pintura com verniz.
-- Modelos refinados e detalhados; usar e ampliar a biblioteca `base/biblioteca/` (carro, motor, roda, casa) em vez de começar do zero.
-- Cena com vida: câmera sempre em movimento lento; partículas, vibração, peças girando; raio-X ou corte em vez de trocar de cena; a peça citada acende.
-- 9:16; peça comprida em pé ou vista de três quartos (nunca cortada sem querer); o assunto ocupa pelo menos 1/3 da tela.
+- Materiais por tipo; usar e ampliar a biblioteca `base/biblioteca/` (carro, motor, roda, casa) e o kit; mais claro e colorido.
+- 9:16; o assunto da cena ocupa pelo menos 1/3 da tela; câmera nunca dentro de parede ou prédio (tela bege).
 
 ## 4. Informação na tela
-- No máximo **1 informação por vez** além da legenda.
-- Etiqueta curta (1 a 3 palavras) presa à peça, entra com a palavra falada e sai em 2 a 3 s.
-- Número grande só quando é o assunto, sozinho, no terço de cima.
-- Legenda curta (2 a 4 palavras), embaixo, discreta. Texto entre y=168 e y=1330, nada abaixo de 28 px.
-- Gancho só no começo; o 1º quadro é a capa (título visível em t=0).
+- Gancho em 2 linhas grandes no 1º quadro (é a capa), some em ~3,5 s.
+- **Legenda grande no centro** (y ~1130): 1 a 2 palavras por vez, a palavra falada em amarelo (componente do modelo).
+- No máximo **1 informação por vez** no topo (chip); número grande só quando é o assunto, sozinho, no terço de cima.
+- "Chicote" (borrão + linhas de velocidade) em cada corte. Texto entre y=168 e y=1330.
 - Identidade: cores `#8b3dff → #3b6bff → #12d6ff`, fontes Space Grotesk + Inter.
 
 ## 5. Som
+- Trilha própria do ACE-Step em todo vídeo (baixa, ~0,16) e efeito em cada corte e ação (`sons/efeitos.py`); ver FORMATO-HISTORIA.md.
 - Efeitos reais CC0 da Openverse (skill `sons-openverse`) junto dos sintetizados; trilha leve só com licença registrada.
 - Áudio final: -14 LUFS, pico até -1 dBTP, voz acima de tudo.
 
@@ -43,6 +43,7 @@ Detalhes técnicos de cada etapa: `PROCESSO.md`. Estudos: `ESTUDO-NICHO.md`, `NI
 - Depois do render: duração, LUFS e alguns quadros do MP4.
 
 ## 7. Publicação
+- Com o formato novo, prefira 1 vídeo melhor por dia a vários (24/11/2026).
 - Akylla publica sem pedir aprovação (exceção autorizada pelo usuário em 06/11/2026); conferir que o canal ativo é Akylla Studio.
 - 4 vídeos por dia, 9h, 13h, 18h e 21h (Brasília), mesmo horário no YouTube e no TikTok, com o agendamento da própria rede.
 - TikTok: o envio precisa do clique do usuário em "Selecionar vídeo"; juntar os vídeos e pedir de uma vez.
@@ -67,3 +68,4 @@ Detalhes técnicos de cada etapa: `PROCESSO.md`. Estudos: `ESTUDO-NICHO.md`, `NI
 - 09/11/2026: Facebook: Página 'Akylla Studio' (https://www.facebook.com/profile.php?id=61596215889143, criada em 09/11/2026, categoria Criador de conteúdo digital). Só o Akylla vai para o Facebook, só vídeos 9:16, como Reels, no mesmo horário do YouTube e do TikTok (agendar pelo Meta Business Suite/Planner da Página). Postar como a Página, nunca pelo perfil pessoal. O envio do arquivo precisa do clique do usuário (o Facebook bloqueia o envio automático, igual ao TikTok) → seção 7
 - 13/11/2026: Desde 13/11/2026 o usuário posta sozinho: a produção (Fazer video Akylla.bat) só cria o MP4 e o .txt completo (modelo em producao/modelo-postagem-akylla.txt) em videos-prontos/akylla; o Claude não publica nem agenda → seção 7
 - 16/11/2026: Facebook: não posta mais (16/11/2026). Só YouTube e TikTok. → seção 7
+- 24/11/2026: formato "história com gente" vira o padrão (piloto catalisador-historia aprovado): conflito com pessoa, história verdadeira, cenas a cada 1-3 s, gente (kit boneco3d), legenda grande no centro, chicote nos cortes, trilha própria. Seções 2, 3, 4, 5 e 7.
