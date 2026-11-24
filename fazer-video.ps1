@@ -292,8 +292,20 @@ try {
       $log = "logs\{0}-{1}.txt" -f (Get-Date -Format 'yyyy-MM-dd-HHmm'), $Canal
       Passo ("Produzindo (tentativa {0}). Leva de 30 min a 2 h. Log: {1}" -f $t, $log)
       $inicio = Get-Date
-      & claude -p $pedido --model $cfg.modelo --allowedTools 'Bash,PowerShell,Read,Write,Edit,Glob,Grep,Skill,WebSearch,WebFetch' --output-format text 2>&1 |
-        ForEach-Object { $_; Add-Content -Path $log -Value $_ -Encoding UTF8 }
+      # 24/11/2026: no modo "text" o Claude só escreve no fim; uma sessão que caiu depois de 19 min deixou o log vazio e
+      # ninguém soube o motivo. Agora o log é criado já no começo e recebe cada passo (stream-json); na tela aparece só o texto.
+      [IO.File]::WriteAllText((Join-Path $raiz $log), "# inicio $(Get-Date -Format s) | canal $Canal | tentativa $t | $($d.nome)`r`n", (New-Object Text.UTF8Encoding $false))
+      & claude -p $pedido --model $cfg.modelo --allowedTools 'Bash,PowerShell,Read,Write,Edit,Glob,Grep,Skill,WebSearch,WebFetch' --output-format stream-json --verbose 2>&1 |
+        ForEach-Object {
+          $linha = "$_"
+          Add-Content -Path $log -Value $linha -Encoding UTF8
+          try {
+            $j = $linha | ConvertFrom-Json -ErrorAction Stop
+            if ($j.type -eq 'assistant') { foreach ($c in @($j.message.content)) { if ($c.type -eq 'text' -and $c.text) { Write-Host ("   " + ($c.text -replace '\s+', ' ').Substring(0, [Math]::Min(220, ($c.text -replace '\s+', ' ').Length))) } } }
+            elseif ($j.type -eq 'result') { Write-Host "`n$($j.result)" }
+          } catch { if ($linha.Trim()) { Write-Host "   $linha" } }
+        }
+      Add-Content -Path $log -Value "# fim $(Get-Date -Format s) | saida do claude: $LASTEXITCODE" -Encoding UTF8
       $min = [int]((Get-Date) - $inicio).TotalMinutes
       if (& $d.pronto) { break }
       if ($d.descartado -and (& $d.descartado)) { break }
@@ -307,10 +319,20 @@ try {
       Erro "A sessão terminou em $min min sem o vídeo pronto. Parei para não gastar o plano à toa."
       # MP4 feito mas .txt fora do padrão: diz o motivo (rodando de novo, a sessão retoma e refaz só o que falta)
       Get-ChildItem $pastaVideos -Filter *.txt | Where-Object { $_.LastWriteTime -gt $inicio } | ForEach-Object { cmd /c "node canais\scripts\conferir-txt.mjs `"$($_.FullName)`" 2>&1" } | Where-Object { $_ -notmatch '^ok' } | ForEach-Object { Write-Host "   $_" -ForegroundColor Yellow }
-      Write-Host "   Últimas linhas do log ($log):" -ForegroundColor Yellow
-      if (Test-Path $log) { Get-Content $log -Encoding UTF8 -Tail 15 | ForEach-Object { Write-Host "   $_" } }
-      # --output-format text só escreve no fim: log vazio = o Claude fechou no meio (24/11/2026: falta de memória)
-      else { Write-Host "   (vazio) O Claude fechou no meio do trabalho, sem resposta. Causa comum: falta de memória (música + render juntos). Rode de novo: ele retoma de onde parou." }
+      # O motivo, legível: o resultado final (se houve), o último texto do Claude e a última ferramenta usada
+      Write-Host "   O que aconteceu (log completo em $log):" -ForegroundColor Yellow
+      $linhas = @(if (Test-Path $log) { Get-Content $log -Encoding UTF8 })
+      $res = $null; $textos = @(); $ferr = $null
+      foreach ($l in $linhas) {
+        try { $j = $l | ConvertFrom-Json -ErrorAction Stop } catch { continue }
+        if ($j.type -eq 'result') { $res = $j }
+        elseif ($j.type -eq 'assistant') { foreach ($c in @($j.message.content)) { if ($c.type -eq 'text' -and $c.text) { $textos += ($c.text -replace '\s+', ' ') } elseif ($c.type -eq 'tool_use') { $ferr = "$($c.name): $((($c.input | ConvertTo-Json -Compress -Depth 3) -replace '\s+', ' '))" } } }
+      }
+      if ($res) { Write-Host "   Resultado: $($res.subtype) $(if ($res.is_error) { '(erro)' }) | $(([string]$res.result).Substring(0, [Math]::Min(600, ([string]$res.result).Length)))" }
+      else { Write-Host '   A sessão terminou sem resultado final: o Claude fechou no meio do trabalho. Causa comum: falta de memória (música + render juntos, 24/11/2026). Rode de novo: ele retoma de onde parou.' -ForegroundColor Yellow }
+      $textos | Select-Object -Last 3 | ForEach-Object { Write-Host "   Claude: $($_.Substring(0, [Math]::Min(300, $_.Length)))" }
+      if ($ferr) { Write-Host "   Última ferramenta: $($ferr.Substring(0, [Math]::Min(300, $ferr.Length)))" }
+      $linhas | Where-Object { $_ -notmatch '^\s*\{' } | Select-Object -Last 8 | ForEach-Object { Write-Host "   $_" }
       exit 1
     }
     # Tamanho de Tudo: número sem graça ou incerto = tema descartado (regra das políticas); o próximo da fila entra no lugar
