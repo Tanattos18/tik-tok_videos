@@ -4,8 +4,9 @@ import { AbsoluteFill, Composition, staticFile, useCurrentFrame, useVideoConfig 
 import { Audio } from "@remotion/media";
 import { ThreeCanvas } from "@remotion/three";
 import { useFrame, useThree } from "@react-three/fiber";
-import { RoomEnvironment } from "three/examples/jsm/environments/RoomEnvironment.js";
 import { compositor3d, focar } from "../../../base/visual3d";
+import { criarCeu, usarHdri } from "../../../base/ceu";
+import { Texturas, useTexturas } from "../../../base/texturas";
 import { janela, liso } from "../../../base/mat";
 import { INTER, SPACE } from "../../../base/tela";
 import { CORTES, distanciaFoco, posicionarCamera } from "./camera";
@@ -18,26 +19,35 @@ import { CENAS, DURACAO, L, PALAVRAS, cenaEm } from "./tempo";
 
 const CEU = ["#0d1424", "#c9a27a", "#c09a74", "#c9a27a", "#d9cdb8", "#3a2a1a", "#d9cdb8", "#b9c9d8", "#e8dcc0", "#9aa6b4", "#120e22", "#1a1230", "#0d1424", "#9cc6f5", "#0d1424"];
 
-const Cena3D: React.FC<{ t: number }> = ({ t }) => {
+// Céu físico só na rua de Los Angeles (cena 1): enevoado pela fumaça dos anos 50
+const CEU_LA = { elevacao: 25, azimute: 200, turbidez: 10, rayleigh: 1.2, mie: 0.01 };
+const Cena3D: React.FC<{ t: number; tx: Texturas }> = ({ t, tx }) => {
   const { gl, scene, camera, size } = useThree();
   const w = useMemo(() => construirMundo(), []);
+  const ceu = useMemo(() => criarCeu(CEU_LA, 700), []); // camera.far = 400: a caixa do céu (metade 350) cabe
   const composer = useMemo(() => {
-    const pm = new THREE.PMREMGenerator(gl);
-    scene.environment = pm.fromScene(new RoomEnvironment(), 0.04).texture;
+    usarHdri(gl, scene, tx.hdr!); // luz ambiente e reflexos do céu nublado (antes: RoomEnvironment)
     gl.toneMapping = THREE.ACESFilmicToneMapping;
     return compositor3d(gl, scene, camera, size, 0.3);
   }, [gl, scene, camera, size]);
   const k = cenaEm(t);
-  scene.background = new THREE.Color(CEU[k]);
+  scene.background = k === 1 ? null : new THREE.Color(CEU[k]);
+  ceu.ceu.visible = k === 1;
+  ceu.acompanhar(camera);
   const smog = k >= 1 && k <= 3;
   scene.fog = smog ? new THREE.FogExp2(new THREE.Color("#b08a64"), 0.009) : k === 0 || k === 14 || k === 12 ? new THREE.FogExp2(new THREE.Color("#0d1424"), 0.03) : null;
   scene.environmentIntensity = k === 10 ? 0.35 : k === 11 ? 0.9 : 0.5;
-  gl.toneMappingExposure = k === 0 || k === 14 || k === 12 ? 1.05 : k === 10 ? 0.78 : 0.95;
+  gl.toneMappingExposure = k === 0 || k === 14 || k === 12 ? 1.05 : k === 10 ? 0.78 : k === 1 ? 0.7 : 0.95;
   posicionarCamera(camera as THREE.PerspectiveCamera, t);
   w.atualizar(t, camera);
   focar(composer, distanciaFoco);
   useFrame(() => composer.render(), 1);
-  return <primitive object={w.raiz} />;
+  return (
+    <>
+      <primitive object={w.raiz} />
+      <primitive object={ceu.ceu} />
+    </>
+  );
 };
 
 // ---------- Tela ----------
@@ -161,12 +171,15 @@ const Video: React.FC = () => {
   const { fps, width, height } = useVideoConfig();
   const t = frame / fps;
   const v = chicote(t);
+  const tx = useTexturas();
   return (
     <AbsoluteFill style={{ background: "#0b0d12" }}>
       <AbsoluteFill style={{ filter: v > 0.01 ? `blur(${v * 14}px)` : undefined, transform: `translateX(${v * -60}px) scale(${1 + v * 0.06})` }}>
-        <ThreeCanvas width={width} height={height} style={{ position: "absolute" }} shadows gl={{ antialias: true }}>
-          <Cena3D t={t} />
-        </ThreeCanvas>
+        {tx && (
+          <ThreeCanvas width={width} height={height} style={{ position: "absolute" }} shadows gl={{ antialias: true }}>
+            <Cena3D t={t} tx={tx} />
+          </ThreeCanvas>
+        )}
       </AbsoluteFill>
       <AbsoluteFill style={{ background: "radial-gradient(ellipse at center, rgba(0,0,0,0) 58%, rgba(0,0,0,.35) 100%)" }} />
       <Linhas v={v} />
