@@ -59,6 +59,11 @@ function Verificar {
   if ($Canal -eq 'tamanho' -and (Test-Path 'canais\akylla\node_modules') -and -not (Test-Path 'canais\tamanho\node_modules')) { cmd /c mklink /J "canais\tamanho\node_modules" "canais\akylla\node_modules" | Out-Null }
   if (-not (Test-Path "canais\$Canal\node_modules")) { $falta += "pacotes do Node em canais\$Canal (rode .\instalar.ps1)" }
   if (-not (Test-Path 'canais\producao\config.json')) { $falta += 'canais\producao\config.json' }
+  # Visual novo (25/11/2026): peças de céu/água/terreno, texturas e a regra do .hdr no remotion.config.ts (sem ela o bundle quebra)
+  if ($Canal -in 'akylla', 'tamanho') {
+    foreach ($p in 'ceu.ts', 'agua.ts', 'terreno.ts', 'texturas.ts', 'texturas\kloofendal_overcast_puresky_2k.hdr', 'texturas\waternormals.jpg') { if (-not (Test-Path "canais\akylla\base\$p")) { $falta += "peça do visual novo canais\akylla\base\$p (rode Atualizar estudio.bat)" } }
+    if (-not (Select-String -Path "canais\$Canal\remotion.config.ts" -Pattern 'overrideBundlerConfig' -Quiet)) { $falta += "regra do .hdr em canais\$Canal\remotion.config.ts (rode Atualizar estudio.bat)" }
+  }
   if ($Canal -in 'lumi', 'tamanho', 'akylla') {   # Lumi canta; Tamanho e Akylla (formato história, 24/11/2026) têm trilha própria: todos usam o ACE-Step
     if (-not (Test-Path "$ace\build\ace-synth.exe")) { $falta += "ACE-Step em $ace\build (rode .\instalar.ps1 -Musica)" }
     foreach ($m in 'acestep-v15-turbo-Q8_0.gguf', 'Qwen3-Embedding-0.6B-Q8_0.gguf', 'vae-BF16.gguf') { if (-not (Test-Path "$ace\models\$m")) { $falta += "modelo de música $m (rode .\instalar.ps1 -Musica)" } }

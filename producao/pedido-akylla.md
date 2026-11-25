@@ -8,6 +8,7 @@ src/camera.ts, src/mundo.ts, sons/trilha.py, sons/efeitos.py). História verdade
 cada 1 a 3 s, kit canais/akylla/base/kit/boneco3d.ts, legenda grande no centro, chicote nos cortes, trilha própria do ACE-Step
 (programa {{ACE}}\build\ace-synth.exe, modelos em {{ACE_MODELOS}}; gere a trilha logo no começo e, enquanto ela roda, só escreva código: nada de render, remotion still ou Whisper junto, o notebook tem 8 GB), fatos com duas fontes em fontes.md.
 O título do tema na fila é só o assunto: ache a história verdadeira com conflito por trás dele (quem inventou, um acidente, um recorde).
+VISUAL NOVO (25/11/2026, já no modelo): luz e reflexo pelo HDRI (base/ceu.ts usarHdri, nunca o RoomEnvironment), texturas por useTexturas() com o <ThreeCanvas> montado depois; cena de exterior com criarCeu(); fora da cidade terreno e floresta (base/terreno.ts); água (base/agua.ts) só se a cena tiver mar/rio e só nela (FORMATO-HISTORIA.md, seção 2).
 {{CONTINUAR}}
 Marque o tema como "produzindo" na fila logo no começo (a partir de canais/: node scripts/fila.mjs marcar {{SLUG}} produzindo).
 Siga canais/akylla/PROCESSO.md até o render e a conferência (folha de quadros, duração, -14 LUFS). Pule as partes de agendar e postar.
