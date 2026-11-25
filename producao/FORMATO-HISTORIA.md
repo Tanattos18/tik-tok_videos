@@ -32,6 +32,18 @@ Tiger" (BruuunoBC Clips). Aprender o ritmo e a estrutura; **nunca copiar persona
 - Mais claro e colorido; noite só quando a história pede. Nada de fundo azul-escuro chapado o vídeo inteiro.
 - Cuidados vistos no piloto: câmera dentro de prédio/parede deixa a tela bege; névoa forte apaga a cena (smog 0,009);
   carcaça metálica grande perto da câmera estoura em branco; prédios na frente da câmera tapam tudo (deixe só a fileira do fundo).
+- **Céu, luz, água e terreno** (peças da base desde 25/11/2026, testadas na demo Tacoma):
+  - **HDRI sempre**: `base/ceu.ts` → `usarHdri()` no lugar do RoomEnvironment (luz ambiente e reflexo de céu nublado de verdade).
+  - **Céu físico em cena de exterior**: `criarCeu(CEU_DIA | CEU_POR_DO_SOL | {...})` (Sky.js com sol). Em cena de ventania,
+    `usarHdri(..., { fundo: true })` (o céu nublado vira o fundo).
+  - **Água só com mar/rio, e só naquela cena**: `base/agua.ts` → `criarAgua()` + `atualizarAgua(t, ventania, solDir)`;
+    `agua.visible = false` nas outras cenas (ela desenha a cena de novo para o reflexo).
+  - **Terreno e floresta fora da cidade**: `base/terreno.ts` → `criarTerreno()` (cor por vértice) e `criarFloresta()` (instanciada).
+  - Armadilhas da demo: (1) carregue as texturas com `useTexturas()` (`base/texturas.ts`) e monte o `<ThreeCanvas>` só depois
+    (`{tx && <ThreeCanvas>...}`), senão sai quadro vazio; (2) adicione Water e Sky **depois** do `aplicarVisual3d`; (3) a caixa
+    do Sky tem que caber no `camera.far` (escala 2400 = metade 1200; com far 400 use escala 700); (4) com Sky: exposição ~0,5,
+    rayleigh ~2,4, turbidity ~2,5, mie 0,003 e névoa ~0,0007 (senão estoura de branco); (5) custo: na demo de 60 s a água com
+    reflexo + céu + floresta subiram o render só ~10%, mas a água pode chegar perto de 2x em cena pesada; HDRI ~10% por quadro.
 
 ## 3. Tela (copie de `catalisador-historia/src/Root.tsx`)
 - **Gancho** em 2 linhas grandes no 1º quadro (é a capa), some em ~3,5 s.

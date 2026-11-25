@@ -39,6 +39,8 @@ pela produção (exceto os Shorts de cortes, pelo `Postar shorts.bat`). Vídeos 
 | `akylla/base/` | Peças comuns: `visual3d.ts`, câmera, interface, `sons.py` (sons sintetizados + amostras reais) |
 | `akylla/base/kit/boneco3d.ts` | **Kit de cena** do formato história: boneco próprio do canal, multidão, quadros (planta, lousa, calendário) |
 | `akylla/base/biblioteca/` | Carro, roda e outras peças 3D reaproveitáveis |
+| `akylla/base/ceu.ts`, `agua.ts`, `terreno.ts`, `texturas.ts` | Céu e luz (HDRI + Sky.js), água com reflexo (Water.js), terreno e floresta, e o `useTexturas()` que carrega tudo antes do `<ThreeCanvas>`. Quando usar: `producao/FORMATO-HISTORIA.md`, seção 2 |
+| `akylla/base/texturas/` | HDRI de céu nublado (Poly Haven, CC0) e ondas da água (three.js, MIT), com `CREDITOS.md`; entram por `import` (o `.hdr` precisa da regra no `remotion.config.ts`, já posta no Akylla e no Tamanho) |
 | `akylla/videos/<slug>/` | Código, roteiro, narração, fontes e sons de cada vídeo |
 | `akylla/videos/catalisador-historia/` | **Modelo do formato novo** (copie dele) |
 | `akylla/estudos/` | Estudos antigos de nicho, estratégia visual e plano (contexto) |

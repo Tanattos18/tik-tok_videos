@@ -4,6 +4,7 @@ e siga as políticas, menos a parte de publicar: quem posta é o usuário. Leia 
 Visual 3D: use a skill canal-por-dentro só como referência técnica (base 3D do Akylla), não o processo dela.
 
 Produza o vídeo do tema "{{SLUG}}" ({{TITULO}}). Tipo de comparação: {{TIPO}}. Ideia de cena: {{ANGULO}}.
+Nas comparações ao ar livre use as peças da base: céu (ceu.ts: HDRI sempre, criarCeu no exterior), terreno e floresta (terreno.ts); água só se a cena tiver mar/rio (FORMATO-HISTORIA.md, seção 2).
 FORMATO NOVO (padrão desde 24/11/2026, aprovado pelo usuário; vale acima do que a skill ou vídeos antigos fizerem):
 leia canais/producao/FORMATO-HISTORIA.md e copie o modelo canais/akylla/videos/catalisador-historia (src/Root.tsx, src/tempo.ts,
 src/camera.ts, src/mundo.ts, sons/trilha.py, sons/efeitos.py). História verdadeira com gente e conflito no 1º segundo, cena nova a
