@@ -1,0 +1,1004 @@
+[
+ {
+  "id": "w0",
+  "text": "Você",
+  "start": 0.2,
+  "end": 0.478
+ },
+ {
+  "id": "w1",
+  "text": "pegou",
+  "start": 0.489,
+  "end": 0.767
+ },
+ {
+  "id": "w2",
+  "text": "um",
+  "start": 0.779,
+  "end": 0.894
+ },
+ {
+  "id": "w3",
+  "text": "grão",
+  "start": 0.906,
+  "end": 1.138
+ },
+ {
+  "id": "w4",
+  "text": "de",
+  "start": 1.149,
+  "end": 1.219
+ },
+ {
+  "id": "w5",
+  "text": "areia",
+  "start": 1.23,
+  "end": 1.519
+ },
+ {
+  "id": "w6",
+  "text": "na",
+  "start": 1.531,
+  "end": 1.658
+ },
+ {
+  "id": "w7",
+  "text": "praia",
+  "start": 1.67,
+  "end": 2.052
+ },
+ {
+  "id": "w8",
+  "text": "Meio",
+  "start": 2.582,
+  "end": 2.871
+ },
+ {
+  "id": "w9",
+  "text": "milímetro",
+  "start": 2.883,
+  "end": 3.404
+ },
+ {
+  "id": "w10",
+  "text": "quase",
+  "start": 3.6,
+  "end": 3.948
+ },
+ {
+  "id": "w11",
+  "text": "nada",
+  "start": 3.959,
+  "end": 4.295
+ },
+ {
+  "id": "w12",
+  "text": "Agora",
+  "start": 4.825,
+  "end": 5.184
+ },
+ {
+  "id": "w13",
+  "text": "a",
+  "start": 5.195,
+  "end": 5.23
+ },
+ {
+  "id": "w14",
+  "text": "câmera",
+  "start": 5.242,
+  "end": 5.623
+ },
+ {
+  "id": "w15",
+  "text": "vai",
+  "start": 5.635,
+  "end": 5.786
+ },
+ {
+  "id": "w16",
+  "text": "se",
+  "start": 5.797,
+  "end": 5.89
+ },
+ {
+  "id": "w17",
+  "text": "afastar",
+  "start": 5.901,
+  "end": 6.399
+ },
+ {
+  "id": "w18",
+  "text": "bem",
+  "start": 6.596,
+  "end": 6.862
+ },
+ {
+  "id": "w19",
+  "text": "rápido",
+  "start": 6.873,
+  "end": 7.336
+ },
+ {
+  "id": "w20",
+  "text": "Primeiro",
+  "start": 7.866,
+  "end": 8.306
+ },
+ {
+  "id": "w21",
+  "text": "a",
+  "start": 8.503,
+  "end": 8.561
+ },
+ {
+  "id": "w22",
+  "text": "sua",
+  "start": 8.573,
+  "end": 8.827
+ },
+ {
+  "id": "w23",
+  "text": "mão",
+  "start": 8.839,
+  "end": 9.116
+ },
+ {
+  "id": "w24",
+  "text": "o",
+  "start": 9.383,
+  "end": 9.452
+ },
+ {
+  "id": "w25",
+  "text": "grão",
+  "start": 9.464,
+  "end": 9.718
+ },
+ {
+  "id": "w26",
+  "text": "virou",
+  "start": 9.73,
+  "end": 9.927
+ },
+ {
+  "id": "w27",
+  "text": "um",
+  "start": 9.938,
+  "end": 10.031
+ },
+ {
+  "id": "w28",
+  "text": "pontinho",
+  "start": 10.042,
+  "end": 10.586
+ },
+ {
+  "id": "w29",
+  "text": "Mais",
+  "start": 11.116,
+  "end": 11.406
+ },
+ {
+  "id": "w30",
+  "text": "longe",
+  "start": 11.417,
+  "end": 11.846
+ },
+ {
+  "id": "w31",
+  "text": "e",
+  "start": 12.065,
+  "end": 12.135
+ },
+ {
+  "id": "w32",
+  "text": "a",
+  "start": 12.146,
+  "end": 12.227
+ },
+ {
+  "id": "w33",
+  "text": "praia",
+  "start": 12.239,
+  "end": 12.459
+ },
+ {
+  "id": "w34",
+  "text": "inteira",
+  "start": 12.471,
+  "end": 12.818
+ },
+ {
+  "id": "w35",
+  "text": "aparece",
+  "start": 12.829,
+  "end": 13.315
+ },
+ {
+  "id": "w36",
+  "text": "Tem",
+  "start": 13.846,
+  "end": 13.984
+ },
+ {
+  "id": "w37",
+  "text": "bilhões",
+  "start": 13.996,
+  "end": 14.424
+ },
+ {
+  "id": "w38",
+  "text": "de",
+  "start": 14.436,
+  "end": 14.517
+ },
+ {
+  "id": "w39",
+  "text": "grãos",
+  "start": 14.528,
+  "end": 14.748
+ },
+ {
+  "id": "w40",
+  "text": "iguais",
+  "start": 14.76,
+  "end": 15.096
+ },
+ {
+  "id": "w41",
+  "text": "a",
+  "start": 15.107,
+  "end": 15.269
+ },
+ {
+  "id": "w42",
+  "text": "esse",
+  "start": 15.281,
+  "end": 15.628
+ },
+ {
+  "id": "w43",
+  "text": "Sobe",
+  "start": 16.158,
+  "end": 16.551
+ },
+ {
+  "id": "w44",
+  "text": "mais",
+  "start": 16.563,
+  "end": 16.945
+ },
+ {
+  "id": "w45",
+  "text": "e",
+  "start": 17.188,
+  "end": 17.246
+ },
+ {
+  "id": "w46",
+  "text": "o",
+  "start": 17.257,
+  "end": 17.292
+ },
+ {
+  "id": "w47",
+  "text": "Brasil",
+  "start": 17.304,
+  "end": 17.732
+ },
+ {
+  "id": "w48",
+  "text": "cabe",
+  "start": 17.744,
+  "end": 18.044
+ },
+ {
+  "id": "w49",
+  "text": "na",
+  "start": 18.056,
+  "end": 18.172
+ },
+ {
+  "id": "w50",
+  "text": "tela",
+  "start": 18.183,
+  "end": 18.519
+ },
+ {
+  "id": "w51",
+  "text": "Oito",
+  "start": 19.049,
+  "end": 19.35
+ },
+ {
+  "id": "w52",
+  "text": "milhões",
+  "start": 19.362,
+  "end": 19.709
+ },
+ {
+  "id": "w53",
+  "text": "e",
+  "start": 19.72,
+  "end": 19.848
+ },
+ {
+  "id": "w54",
+  "text": "meio",
+  "start": 19.859,
+  "end": 20.172
+ },
+ {
+  "id": "w55",
+  "text": "de",
+  "start": 20.183,
+  "end": 20.276
+ },
+ {
+  "id": "w56",
+  "text": "quilômetros",
+  "start": 20.287,
+  "end": 20.843
+ },
+ {
+  "id": "w57",
+  "text": "quadrados",
+  "start": 20.855,
+  "end": 21.514
+ },
+ {
+  "id": "w58",
+  "text": "Mais",
+  "start": 22.044,
+  "end": 22.287
+ },
+ {
+  "id": "w59",
+  "text": "um",
+  "start": 22.299,
+  "end": 22.449
+ },
+ {
+  "id": "w60",
+  "text": "salto",
+  "start": 22.461,
+  "end": 22.843
+ },
+ {
+  "id": "w61",
+  "text": "a",
+  "start": 23.017,
+  "end": 23.121
+ },
+ {
+  "id": "w62",
+  "text": "Terra",
+  "start": 23.132,
+  "end": 23.479
+ },
+ {
+  "id": "w63",
+  "text": "com",
+  "start": 23.711,
+  "end": 23.896
+ },
+ {
+  "id": "w64",
+  "text": "doze",
+  "start": 23.908,
+  "end": 24.232
+ },
+ {
+  "id": "w65",
+  "text": "mil",
+  "start": 24.243,
+  "end": 24.394
+ },
+ {
+  "id": "w66",
+  "text": "e",
+  "start": 24.405,
+  "end": 24.452
+ },
+ {
+  "id": "w67",
+  "text": "setecentos",
+  "start": 24.463,
+  "end": 25.065
+ },
+ {
+  "id": "w68",
+  "text": "quilômetros",
+  "start": 25.077,
+  "end": 25.586
+ },
+ {
+  "id": "w69",
+  "text": "de",
+  "start": 25.598,
+  "end": 25.702
+ },
+ {
+  "id": "w70",
+  "text": "ponta",
+  "start": 25.713,
+  "end": 26.014
+ },
+ {
+  "id": "w71",
+  "text": "a",
+  "start": 26.026,
+  "end": 26.072
+ },
+ {
+  "id": "w72",
+  "text": "ponta",
+  "start": 26.084,
+  "end": 26.454
+ },
+ {
+  "id": "w73",
+  "text": "E",
+  "start": 26.984,
+  "end": 27.111
+ },
+ {
+  "id": "w74",
+  "text": "o",
+  "start": 27.123,
+  "end": 27.158
+ },
+ {
+  "id": "w75",
+  "text": "seu",
+  "start": 27.169,
+  "end": 27.378
+ },
+ {
+  "id": "w76",
+  "text": "grão",
+  "start": 27.389,
+  "end": 27.713
+ },
+ {
+  "id": "w77",
+  "text": "Sumiu",
+  "start": 28.508,
+  "end": 28.936
+ },
+ {
+  "id": "w78",
+  "text": "faz",
+  "start": 28.948,
+  "end": 29.203
+ },
+ {
+  "id": "w79",
+  "text": "tempo",
+  "start": 29.214,
+  "end": 29.561
+ },
+ {
+  "id": "w80",
+  "text": "A",
+  "start": 30.091,
+  "end": 30.219
+ },
+ {
+  "id": "w81",
+  "text": "Terra",
+  "start": 30.23,
+  "end": 30.601
+ },
+ {
+  "id": "w82",
+  "text": "vira",
+  "start": 30.612,
+  "end": 30.821
+ },
+ {
+  "id": "w83",
+  "text": "uma",
+  "start": 30.832,
+  "end": 30.959
+ },
+ {
+  "id": "w84",
+  "text": "bolinha",
+  "start": 30.971,
+  "end": 31.411
+ },
+ {
+  "id": "w85",
+  "text": "a",
+  "start": 31.654,
+  "end": 31.712
+ },
+ {
+  "id": "w86",
+  "text": "cento",
+  "start": 31.723,
+  "end": 32.094
+ },
+ {
+  "id": "w87",
+  "text": "e",
+  "start": 32.105,
+  "end": 32.128
+ },
+ {
+  "id": "w88",
+  "text": "cinquenta",
+  "start": 32.14,
+  "end": 32.522
+ },
+ {
+  "id": "w89",
+  "text": "milhões",
+  "start": 32.533,
+  "end": 32.892
+ },
+ {
+  "id": "w90",
+  "text": "de",
+  "start": 32.904,
+  "end": 32.985
+ },
+ {
+  "id": "w91",
+  "text": "quilômetros",
+  "start": 32.996,
+  "end": 33.529
+ },
+ {
+  "id": "w92",
+  "text": "do",
+  "start": 33.54,
+  "end": 33.656
+ },
+ {
+  "id": "w93",
+  "text": "Sol",
+  "start": 33.668,
+  "end": 33.98
+ },
+ {
+  "id": "w94",
+  "text": "Agora",
+  "start": 34.51,
+  "end": 34.881
+ },
+ {
+  "id": "w95",
+  "text": "o",
+  "start": 34.892,
+  "end": 34.915
+ },
+ {
+  "id": "w96",
+  "text": "Sistema",
+  "start": 34.927,
+  "end": 35.32
+ },
+ {
+  "id": "w97",
+  "text": "Solar",
+  "start": 35.332,
+  "end": 35.621
+ },
+ {
+  "id": "w98",
+  "text": "inteiro",
+  "start": 35.633,
+  "end": 36.073
+ },
+ {
+  "id": "w99",
+  "text": "até",
+  "start": 36.293,
+  "end": 36.547
+ },
+ {
+  "id": "w100",
+  "text": "onde",
+  "start": 36.559,
+  "end": 36.779
+ },
+ {
+  "id": "w101",
+  "text": "a",
+  "start": 36.79,
+  "end": 36.825
+ },
+ {
+  "id": "w102",
+  "text": "nave",
+  "start": 36.837,
+  "end": 37.103
+ },
+ {
+  "id": "w103",
+  "text": "Voyager",
+  "start": 37.114,
+  "end": 37.531
+ },
+ {
+  "id": "w104",
+  "text": "chegou",
+  "start": 37.543,
+  "end": 37.959
+ },
+ {
+  "id": "w105",
+  "text": "Trinta",
+  "start": 38.489,
+  "end": 38.755
+ },
+ {
+  "id": "w106",
+  "text": "e",
+  "start": 38.767,
+  "end": 38.802
+ },
+ {
+  "id": "w107",
+  "text": "cinco",
+  "start": 38.813,
+  "end": 39.126
+ },
+ {
+  "id": "w108",
+  "text": "anos",
+  "start": 39.137,
+  "end": 39.404
+ },
+ {
+  "id": "w109",
+  "text": "de",
+  "start": 39.415,
+  "end": 39.485
+ },
+ {
+  "id": "w110",
+  "text": "viagem",
+  "start": 39.496,
+  "end": 39.948
+ },
+ {
+  "id": "w111",
+  "text": "e",
+  "start": 40.202,
+  "end": 40.26
+ },
+ {
+  "id": "w112",
+  "text": "ela",
+  "start": 40.272,
+  "end": 40.445
+ },
+ {
+  "id": "w113",
+  "text": "mal",
+  "start": 40.457,
+  "end": 40.654
+ },
+ {
+  "id": "w114",
+  "text": "saiu",
+  "start": 40.665,
+  "end": 40.978
+ },
+ {
+  "id": "w115",
+  "text": "de",
+  "start": 40.989,
+  "end": 41.093
+ },
+ {
+  "id": "w116",
+  "text": "casa",
+  "start": 41.105,
+  "end": 41.475
+ },
+ {
+  "id": "w117",
+  "text": "E",
+  "start": 42.005,
+  "end": 42.11
+ },
+ {
+  "id": "w118",
+  "text": "nosso",
+  "start": 42.121,
+  "end": 42.445
+ },
+ {
+  "id": "w119",
+  "text": "Sistema",
+  "start": 42.457,
+  "end": 42.85
+ },
+ {
+  "id": "w120",
+  "text": "Solar",
+  "start": 42.862,
+  "end": 43.232
+ },
+ {
+  "id": "w121",
+  "text": "é",
+  "start": 43.244,
+  "end": 43.279
+ },
+ {
+  "id": "w122",
+  "text": "só",
+  "start": 43.29,
+  "end": 43.487
+ },
+ {
+  "id": "w123",
+  "text": "um",
+  "start": 43.498,
+  "end": 43.603
+ },
+ {
+  "id": "w124",
+  "text": "pontinho",
+  "start": 43.614,
+  "end": 44.031
+ },
+ {
+  "id": "w125",
+  "text": "numa",
+  "start": 44.042,
+  "end": 44.228
+ },
+ {
+  "id": "w126",
+  "text": "galáxia",
+  "start": 44.239,
+  "end": 44.795
+ },
+ {
+  "id": "w127",
+  "text": "A",
+  "start": 45.325,
+  "end": 45.452
+ },
+ {
+  "id": "w128",
+  "text": "Via",
+  "start": 45.464,
+  "end": 45.672
+ },
+ {
+  "id": "w129",
+  "text": "Láctea",
+  "start": 45.684,
+  "end": 46.089
+ },
+ {
+  "id": "w130",
+  "text": "tem",
+  "start": 46.1,
+  "end": 46.228
+ },
+ {
+  "id": "w131",
+  "text": "cem",
+  "start": 46.239,
+  "end": 46.517
+ },
+ {
+  "id": "w132",
+  "text": "mil",
+  "start": 46.528,
+  "end": 46.772
+ },
+ {
+  "id": "w133",
+  "text": "anos-luz",
+  "start": 46.783,
+  "end": 47.258
+ },
+ {
+  "id": "w134",
+  "text": "de",
+  "start": 47.269,
+  "end": 47.35
+ },
+ {
+  "id": "w135",
+  "text": "lado",
+  "start": 47.362,
+  "end": 47.709
+ },
+ {
+  "id": "w136",
+  "text": "E",
+  "start": 48.239,
+  "end": 48.32
+ },
+ {
+  "id": "w137",
+  "text": "de",
+  "start": 48.332,
+  "end": 48.47
+ },
+ {
+  "id": "w138",
+  "text": "cem",
+  "start": 48.482,
+  "end": 48.771
+ },
+ {
+  "id": "w139",
+  "text": "a",
+  "start": 48.783,
+  "end": 48.852
+ },
+ {
+  "id": "w140",
+  "text": "quatrocentos",
+  "start": 48.864,
+  "end": 49.535
+ },
+ {
+  "id": "w141",
+  "text": "bilhões",
+  "start": 49.547,
+  "end": 50.01
+ },
+ {
+  "id": "w142",
+  "text": "de",
+  "start": 50.021,
+  "end": 50.091
+ },
+ {
+  "id": "w143",
+  "text": "estrelas",
+  "start": 50.102,
+  "end": 50.693
+ },
+ {
+  "id": "w144",
+  "text": "Aquele",
+  "start": 51.223,
+  "end": 51.558
+ },
+ {
+  "id": "w145",
+  "text": "grão",
+  "start": 51.57,
+  "end": 51.79
+ },
+ {
+  "id": "w146",
+  "text": "ficou",
+  "start": 51.801,
+  "end": 52.091
+ },
+ {
+  "id": "w147",
+  "text": "quase",
+  "start": 52.102,
+  "end": 52.496
+ },
+ {
+  "id": "w148",
+  "text": "dois",
+  "start": 52.507,
+  "end": 52.82
+ },
+ {
+  "id": "w149",
+  "text": "trilhões",
+  "start": 52.832,
+  "end": 53.271
+ },
+ {
+  "id": "w150",
+  "text": "de",
+  "start": 53.283,
+  "end": 53.376
+ },
+ {
+  "id": "w151",
+  "text": "trilhões",
+  "start": 53.387,
+  "end": 53.827
+ },
+ {
+  "id": "w152",
+  "text": "de",
+  "start": 53.838,
+  "end": 53.931
+ },
+ {
+  "id": "w153",
+  "text": "vezes",
+  "start": 53.943,
+  "end": 54.267
+ },
+ {
+  "id": "w154",
+  "text": "menor",
+  "start": 54.278,
+  "end": 54.625
+ },
+ {
+  "id": "w155",
+  "text": "Agora",
+  "start": 55.155,
+  "end": 55.561
+ },
+ {
+  "id": "w156",
+  "text": "volta",
+  "start": 55.572,
+  "end": 55.885
+ },
+ {
+  "id": "w157",
+  "text": "pra",
+  "start": 55.896,
+  "end": 56.035
+ },
+ {
+  "id": "w158",
+  "text": "praia",
+  "start": 56.047,
+  "end": 56.405
+ },
+ {
+  "id": "w159",
+  "text": "e",
+  "start": 56.417,
+  "end": 56.51
+ },
+ {
+  "id": "w160",
+  "text": "olha",
+  "start": 56.521,
+  "end": 56.764
+ },
+ {
+  "id": "w161",
+  "text": "de",
+  "start": 56.776,
+  "end": 56.868
+ },
+ {
+  "id": "w162",
+  "text": "novo",
+  "start": 56.88,
+  "end": 57.216
+ },
+ {
+  "id": "w163",
+  "text": "esse",
+  "start": 57.227,
+  "end": 57.412
+ },
+ {
+  "id": "w164",
+  "text": "grão",
+  "start": 57.424,
+  "end": 57.656
+ },
+ {
+  "id": "w165",
+  "text": "de",
+  "start": 57.667,
+  "end": 57.737
+ },
+ {
+  "id": "w166",
+  "text": "areia",
+  "start": 57.748,
+  "end": 58.095
+ }
+]
