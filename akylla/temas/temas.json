@@ -35,7 +35,7 @@
 {"slug":"motor-moto","titulo":"Como funciona o motor de uma moto","categoria":"carro","angulo":"Monocilíndrico, corrente e câmbio sequencial.","status":"pronto","n":33},
 {"slug":"disjuntor","titulo":"Como o disjuntor desarma e salva a casa","categoria":"casa","angulo":"A lâmina que entorta com o calor e o ímã do curto.","status":"pronto","n":34},
 {"slug":"radar-velocidade","titulo":"Como o radar de velocidade te pega","categoria":"carro","angulo":"Laços no asfalto e câmera: o tempo entre dois sensores.","status":"pronto","n":35},
-{"slug":"bateria-carro","titulo":"Como a bateria do carro dá partida","categoria":"carro","angulo":"Placas de chumbo e ácido entregando 300 ampères ao motor de partida.","status":"pendente","n":36},
+{"slug":"bateria-carro","titulo":"Como a bateria do carro dá partida","categoria":"carro","angulo":"Placas de chumbo e ácido entregando 300 ampères ao motor de partida.","status":"produzindo","n":36},
 {"slug":"lampada-led","titulo":"Como a lâmpada LED acende sem esquentar","categoria":"casa","angulo":"O chip que transforma corrente em luz; comparação com a de filamento.","status":"pendente","n":37},
 {"slug":"cinto-seguranca","titulo":"Como o cinto de segurança trava no tranco","categoria":"carro","angulo":"A esfera e a catraca que travam numa freada.","status":"pendente","n":38},
 {"slug":"cafeteira-expresso","titulo":"Como a máquina de café expresso funciona","categoria":"casa","angulo":"Água a 9 bar atravessando o pó.","status":"pendente","n":39},
