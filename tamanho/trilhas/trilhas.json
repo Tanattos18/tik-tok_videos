@@ -51,5 +51,17 @@
   "usada_em": [
    "gastar-bilhao-mil-por-dia"
   ]
+ },
+ {
+  "arquivo": "../videos/chuveiro-agua-vida/sons/trilha.mp3",
+  "nome": "Gotas 1",
+  "clima": "curiosidade leve, marimba e piano, pulso de gotas",
+  "bpm": 104,
+  "duracao_s": 60,
+  "gerada": "ACE-Step 1.5 (local), semente 133, 25/11/2026",
+  "script": "../videos/chuveiro-agua-vida/sons/trilha.py",
+  "usada_em": [
+   "chuveiro-agua-vida"
+  ]
  }
 ]

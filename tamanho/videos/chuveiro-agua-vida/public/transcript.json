@@ -1,0 +1,854 @@
+[
+ {
+  "id": "w0",
+  "text": "Dona",
+  "start": 0.2,
+  "end": 0.495
+ },
+ {
+  "id": "w1",
+  "text": "Cida",
+  "start": 0.507,
+  "end": 0.802
+ },
+ {
+  "id": "w2",
+  "text": "toma",
+  "start": 0.814,
+  "end": 1.041
+ },
+ {
+  "id": "w3",
+  "text": "um",
+  "start": 1.052,
+  "end": 1.155
+ },
+ {
+  "id": "w4",
+  "text": "banho",
+  "start": 1.166,
+  "end": 1.484
+ },
+ {
+  "id": "w5",
+  "text": "por",
+  "start": 1.495,
+  "end": 1.677
+ },
+ {
+  "id": "w6",
+  "text": "dia",
+  "start": 1.689,
+  "end": 2.007
+ },
+ {
+  "id": "w7",
+  "text": "Quinze",
+  "start": 2.537,
+  "end": 2.878
+ },
+ {
+  "id": "w8",
+  "text": "minutinhos",
+  "start": 2.889,
+  "end": 3.514
+ },
+ {
+  "id": "w9",
+  "text": "nada",
+  "start": 3.639,
+  "end": 3.957
+ },
+ {
+  "id": "w10",
+  "text": "demais",
+  "start": 3.969,
+  "end": 4.435
+ },
+ {
+  "id": "w11",
+  "text": "ela",
+  "start": 4.616,
+  "end": 4.832
+ },
+ {
+  "id": "w12",
+  "text": "jura",
+  "start": 4.844,
+  "end": 5.207
+ },
+ {
+  "id": "w13",
+  "text": "Mas",
+  "start": 5.737,
+  "end": 5.908
+ },
+ {
+  "id": "w14",
+  "text": "um",
+  "start": 5.919,
+  "end": 6.112
+ },
+ {
+  "id": "w15",
+  "text": "banho",
+  "start": 6.124,
+  "end": 6.442
+ },
+ {
+  "id": "w16",
+  "text": "assim",
+  "start": 6.453,
+  "end": 6.726
+ },
+ {
+  "id": "w17",
+  "text": "gasta",
+  "start": 6.737,
+  "end": 7.078
+ },
+ {
+  "id": "w18",
+  "text": "uns",
+  "start": 7.089,
+  "end": 7.237
+ },
+ {
+  "id": "w19",
+  "text": "cento",
+  "start": 7.249,
+  "end": 7.487
+ },
+ {
+  "id": "w20",
+  "text": "e",
+  "start": 7.499,
+  "end": 7.544
+ },
+ {
+  "id": "w21",
+  "text": "trinta",
+  "start": 7.555,
+  "end": 7.749
+ },
+ {
+  "id": "w22",
+  "text": "e",
+  "start": 7.76,
+  "end": 7.794
+ },
+ {
+  "id": "w23",
+  "text": "cinco",
+  "start": 7.805,
+  "end": 8.044
+ },
+ {
+  "id": "w24",
+  "text": "litros",
+  "start": 8.055,
+  "end": 8.533
+ },
+ {
+  "id": "w25",
+  "text": "Uma",
+  "start": 9.063,
+  "end": 9.29
+ },
+ {
+  "id": "w26",
+  "text": "caixa",
+  "start": 9.301,
+  "end": 9.597
+ },
+ {
+  "id": "w27",
+  "text": "d'água",
+  "start": 9.608,
+  "end": 9.881
+ },
+ {
+  "id": "w28",
+  "text": "de",
+  "start": 9.892,
+  "end": 9.983
+ },
+ {
+  "id": "w29",
+  "text": "mil",
+  "start": 9.995,
+  "end": 10.12
+ },
+ {
+  "id": "w30",
+  "text": "litros",
+  "start": 10.131,
+  "end": 10.517
+ },
+ {
+  "id": "w31",
+  "text": "dura",
+  "start": 10.529,
+  "end": 10.801
+ },
+ {
+  "id": "w32",
+  "text": "só",
+  "start": 10.813,
+  "end": 10.972
+ },
+ {
+  "id": "w33",
+  "text": "sete",
+  "start": 10.983,
+  "end": 11.335
+ },
+ {
+  "id": "w34",
+  "text": "banhos",
+  "start": 11.347,
+  "end": 11.79
+ },
+ {
+  "id": "w35",
+  "text": "Em",
+  "start": 12.32,
+  "end": 12.445
+ },
+ {
+  "id": "w36",
+  "text": "um",
+  "start": 12.456,
+  "end": 12.593
+ },
+ {
+  "id": "w37",
+  "text": "ano",
+  "start": 12.604,
+  "end": 12.831
+ },
+ {
+  "id": "w38",
+  "text": "quase",
+  "start": 13.036,
+  "end": 13.343
+ },
+ {
+  "id": "w39",
+  "text": "cinquenta",
+  "start": 13.354,
+  "end": 13.82
+ },
+ {
+  "id": "w40",
+  "text": "caixas",
+  "start": 13.831,
+  "end": 14.354
+ },
+ {
+  "id": "w41",
+  "text": "Em",
+  "start": 14.884,
+  "end": 15.02
+ },
+ {
+  "id": "w42",
+  "text": "dez",
+  "start": 15.032,
+  "end": 15.236
+ },
+ {
+  "id": "w43",
+  "text": "anos",
+  "start": 15.248,
+  "end": 15.645
+ },
+ {
+  "id": "w44",
+  "text": "quase",
+  "start": 15.907,
+  "end": 16.248
+ },
+ {
+  "id": "w45",
+  "text": "quinhentas",
+  "start": 16.259,
+  "end": 16.952
+ },
+ {
+  "id": "w46",
+  "text": "Quando",
+  "start": 17.482,
+  "end": 17.721
+ },
+ {
+  "id": "w47",
+  "text": "ela",
+  "start": 17.732,
+  "end": 17.891
+ },
+ {
+  "id": "w48",
+  "text": "faz",
+  "start": 17.903,
+  "end": 18.084
+ },
+ {
+  "id": "w49",
+  "text": "quarenta",
+  "start": 18.096,
+  "end": 18.505
+ },
+ {
+  "id": "w50",
+  "text": "anos",
+  "start": 18.516,
+  "end": 18.869
+ },
+ {
+  "id": "w51",
+  "text": "já",
+  "start": 19.039,
+  "end": 19.198
+ },
+ {
+  "id": "w52",
+  "text": "são",
+  "start": 19.209,
+  "end": 19.403
+ },
+ {
+  "id": "w53",
+  "text": "duas",
+  "start": 19.414,
+  "end": 19.778
+ },
+ {
+  "id": "w54",
+  "text": "mil",
+  "start": 19.789,
+  "end": 19.982
+ },
+ {
+  "id": "w55",
+  "text": "caixas",
+  "start": 19.994,
+  "end": 20.369
+ },
+ {
+  "id": "w56",
+  "text": "d'água",
+  "start": 20.38,
+  "end": 20.744
+ },
+ {
+  "id": "w57",
+  "text": "E",
+  "start": 21.274,
+  "end": 21.387
+ },
+ {
+  "id": "w58",
+  "text": "a",
+  "start": 21.399,
+  "end": 21.478
+ },
+ {
+  "id": "w59",
+  "text": "conta",
+  "start": 21.489,
+  "end": 21.83
+ },
+ {
+  "id": "w60",
+  "text": "não",
+  "start": 21.842,
+  "end": 22.046
+ },
+ {
+  "id": "w61",
+  "text": "para",
+  "start": 22.058,
+  "end": 22.387
+ },
+ {
+  "id": "w62",
+  "text": "Aos",
+  "start": 22.917,
+  "end": 23.122
+ },
+ {
+  "id": "w63",
+  "text": "setenta",
+  "start": 23.133,
+  "end": 23.463
+ },
+ {
+  "id": "w64",
+  "text": "e",
+  "start": 23.474,
+  "end": 23.508
+ },
+ {
+  "id": "w65",
+  "text": "cinco",
+  "start": 23.519,
+  "end": 23.803
+ },
+ {
+  "id": "w66",
+  "text": "anos",
+  "start": 23.815,
+  "end": 24.031
+ },
+ {
+  "id": "w67",
+  "text": "de",
+  "start": 24.042,
+  "end": 24.122
+ },
+ {
+  "id": "w68",
+  "text": "banho",
+  "start": 24.133,
+  "end": 24.451
+ },
+ {
+  "id": "w69",
+  "text": "são",
+  "start": 24.747,
+  "end": 24.94
+ },
+ {
+  "id": "w70",
+  "text": "três",
+  "start": 24.951,
+  "end": 25.247
+ },
+ {
+  "id": "w71",
+  "text": "milhões",
+  "start": 25.258,
+  "end": 25.622
+ },
+ {
+  "id": "w72",
+  "text": "e",
+  "start": 25.633,
+  "end": 25.735
+ },
+ {
+  "id": "w73",
+  "text": "setecentos",
+  "start": 25.747,
+  "end": 26.383
+ },
+ {
+  "id": "w74",
+  "text": "mil",
+  "start": 26.394,
+  "end": 26.531
+ },
+ {
+  "id": "w75",
+  "text": "litros",
+  "start": 26.542,
+  "end": 27.019
+ },
+ {
+  "id": "w76",
+  "text": "Uma",
+  "start": 27.549,
+  "end": 27.743
+ },
+ {
+  "id": "w77",
+  "text": "piscina",
+  "start": 27.754,
+  "end": 28.084
+ },
+ {
+  "id": "w78",
+  "text": "olímpica",
+  "start": 28.095,
+  "end": 28.515
+ },
+ {
+  "id": "w79",
+  "text": "tem",
+  "start": 28.527,
+  "end": 28.686
+ },
+ {
+  "id": "w80",
+  "text": "dois",
+  "start": 28.697,
+  "end": 28.97
+ },
+ {
+  "id": "w81",
+  "text": "milhões",
+  "start": 28.981,
+  "end": 29.345
+ },
+ {
+  "id": "w82",
+  "text": "e",
+  "start": 29.356,
+  "end": 29.459
+ },
+ {
+  "id": "w83",
+  "text": "meio",
+  "start": 29.47,
+  "end": 29.799
+ },
+ {
+  "id": "w84",
+  "text": "Dona",
+  "start": 30.329,
+  "end": 30.648
+ },
+ {
+  "id": "w85",
+  "text": "Cida",
+  "start": 30.659,
+  "end": 30.92
+ },
+ {
+  "id": "w86",
+  "text": "enche",
+  "start": 30.932,
+  "end": 31.182
+ },
+ {
+  "id": "w87",
+  "text": "uma",
+  "start": 31.193,
+  "end": 31.307
+ },
+ {
+  "id": "w88",
+  "text": "piscina",
+  "start": 31.318,
+  "end": 31.648
+ },
+ {
+  "id": "w89",
+  "text": "olímpica",
+  "start": 31.659,
+  "end": 32.057
+ },
+ {
+  "id": "w90",
+  "text": "e",
+  "start": 32.068,
+  "end": 32.102
+ },
+ {
+  "id": "w91",
+  "text": "mais",
+  "start": 32.114,
+  "end": 32.318
+ },
+ {
+  "id": "w92",
+  "text": "metade",
+  "start": 32.329,
+  "end": 32.761
+ },
+ {
+  "id": "w93",
+  "text": "de",
+  "start": 32.773,
+  "end": 32.898
+ },
+ {
+  "id": "w94",
+  "text": "outra",
+  "start": 32.909,
+  "end": 33.239
+ },
+ {
+  "id": "w95",
+  "text": "Só",
+  "start": 33.769,
+  "end": 34.019
+ },
+ {
+  "id": "w96",
+  "text": "na",
+  "start": 34.03,
+  "end": 34.132
+ },
+ {
+  "id": "w97",
+  "text": "imaginação",
+  "start": 34.144,
+  "end": 34.825
+ },
+ {
+  "id": "w98",
+  "text": "claro",
+  "start": 34.996,
+  "end": 35.348
+ },
+ {
+  "id": "w99",
+  "text": "Chuveiro",
+  "start": 35.878,
+  "end": 36.389
+ },
+ {
+  "id": "w100",
+  "text": "fraco",
+  "start": 36.401,
+  "end": 36.73
+ },
+ {
+  "id": "w101",
+  "text": "gasta",
+  "start": 36.742,
+  "end": 37.06
+ },
+ {
+  "id": "w102",
+  "text": "menos",
+  "start": 37.071,
+  "end": 37.412
+ },
+ {
+  "id": "w103",
+  "text": "e",
+  "start": 37.651,
+  "end": 37.719
+ },
+ {
+  "id": "w104",
+  "text": "as",
+  "start": 37.73,
+  "end": 37.798
+ },
+ {
+  "id": "w105",
+  "text": "estimativas",
+  "start": 37.81,
+  "end": 38.537
+ },
+ {
+  "id": "w106",
+  "text": "variam",
+  "start": 38.549,
+  "end": 39.003
+ },
+ {
+  "id": "w107",
+  "text": "Mas",
+  "start": 39.533,
+  "end": 39.829
+ },
+ {
+  "id": "w108",
+  "text": "se",
+  "start": 39.84,
+  "end": 39.942
+ },
+ {
+  "id": "w109",
+  "text": "ela",
+  "start": 39.954,
+  "end": 40.135
+ },
+ {
+  "id": "w110",
+  "text": "fechar",
+  "start": 40.147,
+  "end": 40.488
+ },
+ {
+  "id": "w111",
+  "text": "o",
+  "start": 40.499,
+  "end": 40.522
+ },
+ {
+  "id": "w112",
+  "text": "registro",
+  "start": 40.533,
+  "end": 41.022
+ },
+ {
+  "id": "w113",
+  "text": "e",
+  "start": 41.033,
+  "end": 41.056
+ },
+ {
+  "id": "w114",
+  "text": "fizer",
+  "start": 41.067,
+  "end": 41.397
+ },
+ {
+  "id": "w115",
+  "text": "banho",
+  "start": 41.408,
+  "end": 41.715
+ },
+ {
+  "id": "w116",
+  "text": "de",
+  "start": 41.726,
+  "end": 41.84
+ },
+ {
+  "id": "w117",
+  "text": "cinco",
+  "start": 41.851,
+  "end": 42.204
+ },
+ {
+  "id": "w118",
+  "text": "minutos",
+  "start": 42.215,
+  "end": 42.726
+ },
+ {
+  "id": "w119",
+  "text": "Cai",
+  "start": 43.256,
+  "end": 43.472
+ },
+ {
+  "id": "w120",
+  "text": "para",
+  "start": 43.484,
+  "end": 43.665
+ },
+ {
+  "id": "w121",
+  "text": "meia",
+  "start": 43.677,
+  "end": 43.927
+ },
+ {
+  "id": "w122",
+  "text": "piscina",
+  "start": 43.938,
+  "end": 44.427
+ },
+ {
+  "id": "w123",
+  "text": "Quanta",
+  "start": 44.957,
+  "end": 45.241
+ },
+ {
+  "id": "w124",
+  "text": "água",
+  "start": 45.252,
+  "end": 45.536
+ },
+ {
+  "id": "w125",
+  "text": "cabe",
+  "start": 45.548,
+  "end": 45.798
+ },
+ {
+  "id": "w126",
+  "text": "numa",
+  "start": 45.809,
+  "end": 45.991
+ },
+ {
+  "id": "w127",
+  "text": "vida",
+  "start": 46.002,
+  "end": 46.241
+ },
+ {
+  "id": "w128",
+  "text": "de",
+  "start": 46.252,
+  "end": 46.343
+ },
+ {
+  "id": "w129",
+  "text": "banhos",
+  "start": 46.354,
+  "end": 46.798
+ },
+ {
+  "id": "w130",
+  "text": "Uma",
+  "start": 47.328,
+  "end": 47.544
+ },
+ {
+  "id": "w131",
+  "text": "piscina",
+  "start": 47.555,
+  "end": 47.975
+ },
+ {
+  "id": "w132",
+  "text": "e",
+  "start": 47.987,
+  "end": 48.032
+ },
+ {
+  "id": "w133",
+  "text": "meia",
+  "start": 48.044,
+  "end": 48.407
+ },
+ {
+  "id": "w134",
+  "text": "E",
+  "start": 48.937,
+  "end": 49.074
+ },
+ {
+  "id": "w135",
+  "text": "o",
+  "start": 49.085,
+  "end": 49.142
+ },
+ {
+  "id": "w136",
+  "text": "banho",
+  "start": 49.153,
+  "end": 49.449
+ },
+ {
+  "id": "w137",
+  "text": "de",
+  "start": 49.46,
+  "end": 49.596
+ },
+ {
+  "id": "w138",
+  "text": "hoje",
+  "start": 49.608,
+  "end": 49.937
+ },
+ {
+  "id": "w139",
+  "text": "quanto",
+  "start": 50.142,
+  "end": 50.426
+ },
+ {
+  "id": "w140",
+  "text": "vai",
+  "start": 50.437,
+  "end": 50.585
+ },
+ {
+  "id": "w141",
+  "text": "ser",
+  "start": 50.596,
+  "end": 50.858
+ }
+]
