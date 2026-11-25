@@ -63,5 +63,17 @@
   "usada_em": [
    "chuveiro-agua-vida"
   ]
+ },
+ {
+  "arquivo": "../videos/lesma-oiapoque-chui/sons/trilha.mp3",
+  "nome": "Jornada 1",
+  "clima": "jornada lenta e divertida, violão e marimba",
+  "bpm": 92,
+  "duracao_s": 70,
+  "gerada": "ACE-Step 1.5 (local), semente 157, 25/11/2026",
+  "script": "../videos/lesma-oiapoque-chui/sons/trilha.py",
+  "usada_em": [
+   "lesma-oiapoque-chui"
+  ]
  }
 ]
