@@ -75,5 +75,17 @@
   "usada_em": [
    "lesma-oiapoque-chui"
   ]
+ },
+ {
+  "arquivo": "../videos/geladeiras-empilhadas-ano/sons/trilha.mp3",
+  "nome": "Subida 1",
+  "clima": "subida curiosa, cordas, piano e glockenspiel",
+  "bpm": 104,
+  "duracao_s": 62,
+  "gerada": "ACE-Step 1.5 (local), semente 241, 25/11/2026",
+  "script": "../videos/geladeiras-empilhadas-ano/sons/trilha.py",
+  "usada_em": [
+   "geladeiras-empilhadas-ano"
+  ]
  }
 ]
