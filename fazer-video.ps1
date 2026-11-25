@@ -185,7 +185,7 @@ Não faça commit: o .bat envia ao git.
 "@
   [IO.File]::WriteAllText((Join-Path $raiz $arq), $txt, (New-Object Text.UTF8Encoding $false))
   $log = "logs\{0}-lumi-repor.txt" -f (Get-Date -Format 'yyyy-MM-dd-HHmm')
-  & claude -p "Leia o arquivo $($arq.Replace('\', '/')) inteiro e faça exatamente o que ele pede." --model $cfg.modelo --allowedTools 'Bash,PowerShell,Read,Write,Edit,Glob,Grep' --output-format text 2>&1 |
+  & claude -p "Leia o arquivo $($arq.Replace('\', '/')) inteiro e faça exatamente o que ele pede." --model $cfg.modelo --settings canais/producao/claude-producao.json --allowedTools 'Bash,PowerShell,Read,Write,Edit,Glob,Grep' --output-format text 2>&1 |
     ForEach-Object { Add-Content -Path $log -Value $_ -Encoding UTF8 }
   cmd /c "node canais\scripts\historias.mjs validar 2>&1" | ForEach-Object { Write-Host "   $_" }
   $novo = [int](cmd /c "node canais\scripts\historias.mjs pendentes 2>&1")
@@ -232,7 +232,7 @@ Se ele recusar algum por ser repetido, troque esse tema e rode de novo até dar 
 "@
   [IO.File]::WriteAllText((Join-Path $raiz $arq), $txt, (New-Object Text.UTF8Encoding $false))
   $log = "logs\{0}-$Canal-repor.txt" -f (Get-Date -Format 'yyyy-MM-dd-HHmm')
-  & claude -p "Leia o arquivo $($arq.Replace('\', '/')) inteiro e faça exatamente o que ele pede." --model $cfg.modelo --allowedTools 'Bash,PowerShell,Read,Write,Edit,Glob,Grep,WebSearch' --output-format text 2>&1 |
+  & claude -p "Leia o arquivo $($arq.Replace('\', '/')) inteiro e faça exatamente o que ele pede." --model $cfg.modelo --settings canais/producao/claude-producao.json --allowedTools 'Bash,PowerShell,Read,Write,Edit,Glob,Grep,WebSearch' --output-format text 2>&1 |
     ForEach-Object { Add-Content -Path $log -Value $_ -Encoding UTF8 }
   $novo = [int](cmd /c "cd canais && node -e ""console.log(JSON.parse(require('fs').readFileSync('$Canal/temas/temas.json','utf8')).filter(t=>t.status==='pendente').length)"" 2>&1")
   if ($novo -le $pend) { Write-Host "   Aviso: a fila não cresceu (veja $log). Peça ao Claude: 'acrescente 25 temas na fila do $Canal'." -ForegroundColor Yellow; return }
@@ -295,7 +295,7 @@ try {
       # 24/11/2026: no modo "text" o Claude só escreve no fim; uma sessão que caiu depois de 19 min deixou o log vazio e
       # ninguém soube o motivo. Agora o log é criado já no começo e recebe cada passo (stream-json); na tela aparece só o texto.
       [IO.File]::WriteAllText((Join-Path $raiz $log), "# inicio $(Get-Date -Format s) | canal $Canal | tentativa $t | $($d.nome)`r`n", (New-Object Text.UTF8Encoding $false))
-      & claude -p $pedido --model $cfg.modelo --allowedTools 'Bash,PowerShell,Read,Write,Edit,Glob,Grep,Skill,WebSearch,WebFetch' --output-format stream-json --verbose 2>&1 |
+      & claude -p $pedido --model $cfg.modelo --settings canais/producao/claude-producao.json --allowedTools 'Bash,PowerShell,Read,Write,Edit,Glob,Grep,Skill,WebSearch,WebFetch' --output-format stream-json --verbose 2>&1 |
         ForEach-Object {
           $linha = "$_"
           Add-Content -Path $log -Value $linha -Encoding UTF8

@@ -1,0 +1,8 @@
+{
+  "_leia": "Usado pelo fazer-video.ps1 (claude -p --settings). Desliga plugins e ganchos da conta que encurtam leituras e saídas (25/11/2026: a sessão não conseguiu ler as políticas inteiras).",
+  "enabledPlugins": {
+    "context-mode@context-mode": false,
+    "ponytail@ponytail": false
+  },
+  "disableAllHooks": true
+}
