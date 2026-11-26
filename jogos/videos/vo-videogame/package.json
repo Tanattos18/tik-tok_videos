@@ -1,0 +1,7 @@
+{
+  "name": "jogos-vo-videogame",
+  "private": true,
+  "scripts": {
+    "dev": "remotion studio src/index.ts"
+  }
+}

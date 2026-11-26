@@ -1,0 +1,940 @@
+{
+ "duracao": 59.126,
+ "falas": [
+  {
+   "i": 0,
+   "quem": "narr",
+   "texto": "E se sua vó começasse a jogar videogame?",
+   "ini": 0.25,
+   "fim": 2.411,
+   "palavras": [
+    {
+     "text": "E",
+     "start": 0.25,
+     "end": 0.32
+    },
+    {
+     "text": "se",
+     "start": 0.331,
+     "end": 0.453
+    },
+    {
+     "text": "sua",
+     "start": 0.465,
+     "end": 0.688
+    },
+    {
+     "text": "vó",
+     "start": 0.699,
+     "end": 0.844
+    },
+    {
+     "text": "começasse",
+     "start": 0.855,
+     "end": 1.436
+    },
+    {
+     "text": "a",
+     "start": 1.447,
+     "end": 1.469
+    },
+    {
+     "text": "jogar",
+     "start": 1.48,
+     "end": 1.782
+    },
+    {
+     "text": "videogame",
+     "start": 1.793,
+     "end": 2.328
+    }
+   ]
+  },
+  {
+   "i": 1,
+   "quem": "vo",
+   "texto": "Que joguinho é esse? Me dá aqui.",
+   "ini": 2.661,
+   "fim": 4.844,
+   "palavras": [
+    {
+     "text": "Que",
+     "start": 2.661,
+     "end": 2.707
+    },
+    {
+     "text": "joguinho",
+     "start": 2.72,
+     "end": 3.194
+    },
+    {
+     "text": "é",
+     "start": 3.207,
+     "end": 3.307
+    },
+    {
+     "text": "esse",
+     "start": 3.32,
+     "end": 3.745
+    },
+    {
+     "text": "Me",
+     "start": 4.007,
+     "end": 4.144
+    },
+    {
+     "text": "dá",
+     "start": 4.157,
+     "end": 4.344
+    },
+    {
+     "text": "aqui",
+     "start": 4.357,
+     "end": 4.757
+    }
+   ]
+  },
+  {
+   "i": 2,
+   "quem": "narr",
+   "texto": "Aposta aí: ela passa do primeiro dia?",
+   "ini": 5.044,
+   "fim": 7.355,
+   "palavras": [
+    {
+     "text": "Aposta",
+     "start": 5.044,
+     "end": 5.525
+    },
+    {
+     "text": "aí",
+     "start": 5.536,
+     "end": 5.76
+    },
+    {
+     "text": "ela",
+     "start": 6.016,
+     "end": 6.228
+    },
+    {
+     "text": "passa",
+     "start": 6.24,
+     "end": 6.485
+    },
+    {
+     "text": "do",
+     "start": 6.496,
+     "end": 6.597
+    },
+    {
+     "text": "primeiro",
+     "start": 6.608,
+     "end": 6.943
+    },
+    {
+     "text": "dia",
+     "start": 6.954,
+     "end": 7.289
+    }
+   ]
+  },
+  {
+   "i": 3,
+   "quem": "narr",
+   "texto": "Dia um. Ela segura o controle de cabeça pra baixo.",
+   "ini": 8.255,
+   "fim": 11.701,
+   "palavras": [
+    {
+     "text": "Dia",
+     "start": 8.255,
+     "end": 8.508
+    },
+    {
+     "text": "um",
+     "start": 8.519,
+     "end": 8.742
+    },
+    {
+     "text": "Ela",
+     "start": 9.507,
+     "end": 9.719
+    },
+    {
+     "text": "segura",
+     "start": 9.73,
+     "end": 10.11
+    },
+    {
+     "text": "o",
+     "start": 10.121,
+     "end": 10.143
+    },
+    {
+     "text": "controle",
+     "start": 10.154,
+     "end": 10.534
+    },
+    {
+     "text": "de",
+     "start": 10.545,
+     "end": 10.623
+    },
+    {
+     "text": "cabeça",
+     "start": 10.634,
+     "end": 11.081
+    },
+    {
+     "text": "pra",
+     "start": 11.092,
+     "end": 11.215
+    },
+    {
+     "text": "baixo",
+     "start": 11.226,
+     "end": 11.628
+    }
+   ]
+  },
+  {
+   "i": 4,
+   "quem": "vo",
+   "texto": "Esse botão liga a televisão?",
+   "ini": 11.851,
+   "fim": 13.571,
+   "palavras": [
+    {
+     "text": "Esse",
+     "start": 11.851,
+     "end": 12.055
+    },
+    {
+     "text": "botão",
+     "start": 12.068,
+     "end": 12.443
+    },
+    {
+     "text": "liga",
+     "start": 12.455,
+     "end": 12.73
+    },
+    {
+     "text": "a",
+     "start": 12.743,
+     "end": 12.78
+    },
+    {
+     "text": "televisão",
+     "start": 12.793,
+     "end": 13.48
+    }
+   ]
+  },
+  {
+   "i": 5,
+   "quem": "narr",
+   "texto": "E mesmo assim passa de fase.",
+   "ini": 13.721,
+   "fim": 15.252,
+   "palavras": [
+    {
+     "text": "E",
+     "start": 13.721,
+     "end": 13.772
+    },
+    {
+     "text": "mesmo",
+     "start": 13.783,
+     "end": 14.074
+    },
+    {
+     "text": "assim",
+     "start": 14.085,
+     "end": 14.353
+    },
+    {
+     "text": "passa",
+     "start": 14.364,
+     "end": 14.676
+    },
+    {
+     "text": "de",
+     "start": 14.688,
+     "end": 14.777
+    },
+    {
+     "text": "fase",
+     "start": 14.788,
+     "end": 15.179
+    }
+   ]
+  },
+  {
+   "i": 6,
+   "quem": "narr",
+   "texto": "Quem apostou que não, errou feio.",
+   "ini": 15.652,
+   "fim": 17.625,
+   "palavras": [
+    {
+     "text": "Quem",
+     "start": 15.652,
+     "end": 15.77
+    },
+    {
+     "text": "apostou",
+     "start": 15.781,
+     "end": 16.261
+    },
+    {
+     "text": "que",
+     "start": 16.272,
+     "end": 16.395
+    },
+    {
+     "text": "não",
+     "start": 16.406,
+     "end": 16.663
+    },
+    {
+     "text": "errou",
+     "start": 16.897,
+     "end": 17.165
+    },
+    {
+     "text": "feio",
+     "start": 17.176,
+     "end": 17.567
+    }
+   ]
+  },
+  {
+   "i": 7,
+   "quem": "narr",
+   "texto": "Dia dois. Ela zera a fase mais difícil fazendo crochê.",
+   "ini": 18.025,
+   "fim": 21.81,
+   "palavras": [
+    {
+     "text": "Dia",
+     "start": 18.025,
+     "end": 18.286
+    },
+    {
+     "text": "dois",
+     "start": 18.297,
+     "end": 18.721
+    },
+    {
+     "text": "Ela",
+     "start": 19.486,
+     "end": 19.709
+    },
+    {
+     "text": "zera",
+     "start": 19.72,
+     "end": 19.91
+    },
+    {
+     "text": "a",
+     "start": 19.921,
+     "end": 19.954
+    },
+    {
+     "text": "fase",
+     "start": 19.966,
+     "end": 20.267
+    },
+    {
+     "text": "mais",
+     "start": 20.278,
+     "end": 20.501
+    },
+    {
+     "text": "difícil",
+     "start": 20.512,
+     "end": 20.925
+    },
+    {
+     "text": "fazendo",
+     "start": 20.937,
+     "end": 21.294
+    },
+    {
+     "text": "crochê",
+     "start": 21.305,
+     "end": 21.729
+    }
+   ]
+  },
+  {
+   "i": 8,
+   "quem": "narr",
+   "texto": "Rápido! Acha o gato escondido.",
+   "ini": 22.01,
+   "fim": 24.459,
+   "palavras": [
+    {
+     "text": "Rápido",
+     "start": 22.01,
+     "end": 22.507
+    },
+    {
+     "text": "Acha",
+     "start": 23.271,
+     "end": 23.528
+    },
+    {
+     "text": "o",
+     "start": 23.539,
+     "end": 23.573
+    },
+    {
+     "text": "gato",
+     "start": 23.584,
+     "end": 23.841
+    },
+    {
+     "text": "escondido",
+     "start": 23.852,
+     "end": 24.376
+    }
+   ]
+  },
+  {
+   "i": 9,
+   "quem": "narr",
+   "texto": "Três.",
+   "ini": 24.809,
+   "fim": 25.273,
+   "palavras": [
+    {
+     "text": "Três",
+     "start": 24.809,
+     "end": 25.206
+    }
+   ]
+  },
+  {
+   "i": 10,
+   "quem": "narr",
+   "texto": "Dois.",
+   "ini": 25.723,
+   "fim": 26.266,
+   "palavras": [
+    {
+     "text": "Dois",
+     "start": 25.723,
+     "end": 26.2
+    }
+   ]
+  },
+  {
+   "i": 11,
+   "quem": "narr",
+   "texto": "Um.",
+   "ini": 26.716,
+   "fim": 27.004,
+   "palavras": [
+    {
+     "text": "Um",
+     "start": 26.716,
+     "end": 26.95
+    }
+   ]
+  },
+  {
+   "i": 12,
+   "quem": "narr",
+   "texto": "Tava no novelo!",
+   "ini": 27.454,
+   "fim": 28.35,
+   "palavras": [
+    {
+     "text": "Tava",
+     "start": 27.454,
+     "end": 27.662
+    },
+    {
+     "text": "no",
+     "start": 27.673,
+     "end": 27.751
+    },
+    {
+     "text": "novelo",
+     "start": 27.762,
+     "end": 28.275
+    }
+   ]
+  },
+  {
+   "i": 13,
+   "quem": "narr",
+   "texto": "Se achou antes, você é fera.",
+   "ini": 28.5,
+   "fim": 30.426,
+   "palavras": [
+    {
+     "text": "Se",
+     "start": 28.5,
+     "end": 28.628
+    },
+    {
+     "text": "achou",
+     "start": 28.639,
+     "end": 28.985
+    },
+    {
+     "text": "antes",
+     "start": 28.996,
+     "end": 29.387
+    },
+    {
+     "text": "você",
+     "start": 29.554,
+     "end": 29.867
+    },
+    {
+     "text": "é",
+     "start": 29.878,
+     "end": 29.956
+    },
+    {
+     "text": "fera",
+     "start": 29.967,
+     "end": 30.347
+    }
+   ]
+  },
+  {
+   "i": 14,
+   "quem": "narr",
+   "texto": "Dia três. O chefão aparece. Ela olha por cima dos óculos.",
+   "ini": 30.826,
+   "fim": 36.001,
+   "palavras": [
+    {
+     "text": "Dia",
+     "start": 30.826,
+     "end": 31.081
+    },
+    {
+     "text": "três",
+     "start": 31.092,
+     "end": 31.516
+    },
+    {
+     "text": "O",
+     "start": 32.281,
+     "end": 32.381
+    },
+    {
+     "text": "chefão",
+     "start": 32.393,
+     "end": 32.895
+    },
+    {
+     "text": "aparece",
+     "start": 32.906,
+     "end": 33.431
+    },
+    {
+     "text": "Ela",
+     "start": 34.201,
+     "end": 34.469
+    },
+    {
+     "text": "olha",
+     "start": 34.48,
+     "end": 34.77
+    },
+    {
+     "text": "por",
+     "start": 34.781,
+     "end": 34.937
+    },
+    {
+     "text": "cima",
+     "start": 34.948,
+     "end": 35.25
+    },
+    {
+     "text": "dos",
+     "start": 35.261,
+     "end": 35.361
+    },
+    {
+     "text": "óculos",
+     "start": 35.373,
+     "end": 35.908
+    }
+   ]
+  },
+  {
+   "i": 15,
+   "quem": "vo",
+   "texto": "Menino, você já almoçou?",
+   "ini": 36.151,
+   "fim": 37.958,
+   "palavras": [
+    {
+     "text": "Menino",
+     "start": 36.151,
+     "end": 36.601
+    },
+    {
+     "text": "você",
+     "start": 36.876,
+     "end": 37.139
+    },
+    {
+     "text": "já",
+     "start": 37.151,
+     "end": 37.276
+    },
+    {
+     "text": "almoçou",
+     "start": 37.289,
+     "end": 37.864
+    }
+   ]
+  },
+  {
+   "i": 16,
+   "quem": "chefao",
+   "texto": "Ainda não, senhora.",
+   "ini": 38.158,
+   "fim": 39.937,
+   "palavras": [
+    {
+     "text": "Ainda",
+     "start": 38.158,
+     "end": 38.567
+    },
+    {
+     "text": "não",
+     "start": 38.582,
+     "end": 38.937
+    },
+    {
+     "text": "senhora",
+     "start": 39.221,
+     "end": 39.832
+    }
+   ]
+  },
+  {
+   "i": 17,
+   "quem": "narr",
+   "texto": "Agora o chefão é o melhor amigo dela.",
+   "ini": 40.137,
+   "fim": 42.022,
+   "palavras": [
+    {
+     "text": "Agora",
+     "start": 40.137,
+     "end": 40.413
+    },
+    {
+     "text": "o",
+     "start": 40.425,
+     "end": 40.436
+    },
+    {
+     "text": "chefão",
+     "start": 40.447,
+     "end": 40.871
+    },
+    {
+     "text": "é",
+     "start": 40.882,
+     "end": 40.949
+    },
+    {
+     "text": "o",
+     "start": 40.96,
+     "end": 40.994
+    },
+    {
+     "text": "melhor",
+     "start": 41.005,
+     "end": 41.284
+    },
+    {
+     "text": "amigo",
+     "start": 41.295,
+     "end": 41.608
+    },
+    {
+     "text": "dela",
+     "start": 41.619,
+     "end": 41.931
+    }
+   ]
+  },
+  {
+   "i": 18,
+   "quem": "narr",
+   "texto": "Dia quatro. Ela vira a número um do servidor.",
+   "ini": 42.422,
+   "fim": 45.717,
+   "palavras": [
+    {
+     "text": "Dia",
+     "start": 42.422,
+     "end": 42.674
+    },
+    {
+     "text": "quatro",
+     "start": 42.685,
+     "end": 43.087
+    },
+    {
+     "text": "Ela",
+     "start": 43.852,
+     "end": 44.131
+    },
+    {
+     "text": "vira",
+     "start": 44.142,
+     "end": 44.376
+    },
+    {
+     "text": "a",
+     "start": 44.387,
+     "end": 44.41
+    },
+    {
+     "text": "número",
+     "start": 44.421,
+     "end": 44.744
+    },
+    {
+     "text": "um",
+     "start": 44.756,
+     "end": 44.923
+    },
+    {
+     "text": "do",
+     "start": 44.934,
+     "end": 45.046
+    },
+    {
+     "text": "servidor",
+     "start": 45.057,
+     "end": 45.582
+    }
+   ]
+  },
+  {
+   "i": 19,
+   "quem": "galera",
+   "texto": "Bença, vó!",
+   "ini": 45.817,
+   "fim": 46.901,
+   "palavras": [
+    {
+     "text": "Bença",
+     "start": 45.817,
+     "end": 46.203
+    },
+    {
+     "text": "vó",
+     "start": 46.362,
+     "end": 46.737
+    }
+   ]
+  },
+  {
+   "i": 20,
+   "quem": "narr",
+   "texto": "Dia cinco. Três da manhã.",
+   "ini": 47.301,
+   "fim": 49.553,
+   "palavras": [
+    {
+     "text": "Dia",
+     "start": 47.301,
+     "end": 47.537
+    },
+    {
+     "text": "cinco",
+     "start": 47.549,
+     "end": 47.95
+    },
+    {
+     "text": "Três",
+     "start": 48.715,
+     "end": 49.005
+    },
+    {
+     "text": "da",
+     "start": 49.016,
+     "end": 49.106
+    },
+    {
+     "text": "manhã",
+     "start": 49.117,
+     "end": 49.452
+    }
+   ]
+  },
+  {
+   "i": 21,
+   "quem": "neto",
+   "texto": "Vó, vai dormir!",
+   "ini": 49.703,
+   "fim": 51.066,
+   "palavras": [
+    {
+     "text": "Vó",
+     "start": 49.703,
+     "end": 49.994
+    },
+    {
+     "text": "vai",
+     "start": 50.265,
+     "end": 50.501
+    },
+    {
+     "text": "dormir",
+     "start": 50.513,
+     "end": 50.937
+    }
+   ]
+  },
+  {
+   "i": 22,
+   "quem": "vo",
+   "texto": "Só mais uma partidinha, meu filho.",
+   "ini": 51.216,
+   "fim": 53.191,
+   "palavras": [
+    {
+     "text": "Só",
+     "start": 51.216,
+     "end": 51.431
+    },
+    {
+     "text": "mais",
+     "start": 51.444,
+     "end": 51.631
+    },
+    {
+     "text": "uma",
+     "start": 51.644,
+     "end": 51.856
+    },
+    {
+     "text": "partidinha",
+     "start": 51.869,
+     "end": 52.506
+    },
+    {
+     "text": "meu",
+     "start": 52.531,
+     "end": 52.669
+    },
+    {
+     "text": "filho",
+     "start": 52.681,
+     "end": 53.094
+    }
+   ]
+  },
+  {
+   "i": 23,
+   "quem": "narr",
+   "texto": "E quem ficou de castigo foi o neto.",
+   "ini": 53.541,
+   "fim": 55.396,
+   "palavras": [
+    {
+     "text": "E",
+     "start": 53.541,
+     "end": 53.61
+    },
+    {
+     "text": "quem",
+     "start": 53.621,
+     "end": 53.811
+    },
+    {
+     "text": "ficou",
+     "start": 53.822,
+     "end": 54.123
+    },
+    {
+     "text": "de",
+     "start": 54.134,
+     "end": 54.212
+    },
+    {
+     "text": "castigo",
+     "start": 54.224,
+     "end": 54.726
+    },
+    {
+     "text": "foi",
+     "start": 54.737,
+     "end": 54.893
+    },
+    {
+     "text": "o",
+     "start": 54.904,
+     "end": 54.938
+    },
+    {
+     "text": "neto",
+     "start": 54.949,
+     "end": 55.295
+    }
+   ]
+  },
+  {
+   "i": 24,
+   "quem": "narr",
+   "texto": "Comenta VÓ e ganha a bênção dela.",
+   "ini": 55.796,
+   "fim": 57.626,
+   "palavras": [
+    {
+     "text": "Comenta",
+     "start": 55.796,
+     "end": 56.227
+    },
+    {
+     "text": "VÓ",
+     "start": 56.238,
+     "end": 56.383
+    },
+    {
+     "text": "e",
+     "start": 56.395,
+     "end": 56.462
+    },
+    {
+     "text": "ganha",
+     "start": 56.473,
+     "end": 56.718
+    },
+    {
+     "text": "a",
+     "start": 56.729,
+     "end": 56.752
+    },
+    {
+     "text": "bênção",
+     "start": 56.763,
+     "end": 57.198
+    },
+    {
+     "text": "dela",
+     "start": 57.209,
+     "end": 57.544
+    }
+   ]
+  }
+ ]
+}

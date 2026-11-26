@@ -1,0 +1,165 @@
+{
+  "_sobre": "Piloto do canal de jogos: 'E se sua vó começasse a jogar videogame?'. Estrutura: pergunta = título = 1ª frase, 5 dias que escalam, virada, pedido de comentário de 1 palavra, último quadro emenda no primeiro. História, personagens e jogo originais.",
+  "vozes": {
+    "narr": {
+      "edge": "antonio",
+      "velocidade": "+12%",
+      "afinacao": 1.0
+    },
+    "vo": {
+      "edge": "francisca",
+      "velocidade": "+0%",
+      "afinacao": 0.94
+    },
+    "neto": {
+      "edge": "antonio",
+      "velocidade": "+6%",
+      "afinacao": 1.22
+    },
+    "chefao": {
+      "edge": "antonio",
+      "velocidade": "-12%",
+      "afinacao": 0.78
+    },
+    "galera": {
+      "edge": [
+        "thalita",
+        "antonio",
+        "francisca"
+      ],
+      "velocidade": "+10%",
+      "afinacao": [
+        1.18,
+        1.24,
+        1.12
+      ]
+    }
+  },
+  "falas": [
+    {
+      "quem": "narr",
+      "texto": "E se sua vó começasse a jogar videogame?",
+      "depois": 0.25
+    },
+    {
+      "quem": "vo",
+      "texto": "Que joguinho é esse? Me dá aqui.",
+      "depois": 0.2
+    },
+    {
+      "quem": "narr",
+      "texto": "Aposta aí: ela passa do primeiro dia?",
+      "depois": 0.9
+    },
+    {
+      "quem": "narr",
+      "texto": "Dia um. Ela segura o controle de cabeça pra baixo.",
+      "depois": 0.15
+    },
+    {
+      "quem": "vo",
+      "texto": "Esse botão liga a televisão?",
+      "depois": 0.15
+    },
+    {
+      "quem": "narr",
+      "texto": "E mesmo assim passa de fase.",
+      "depois": 0.4
+    },
+    {
+      "quem": "narr",
+      "texto": "Quem apostou que não, errou feio.",
+      "depois": 0.4
+    },
+    {
+      "quem": "narr",
+      "texto": "Dia dois. Ela zera a fase mais difícil fazendo crochê.",
+      "depois": 0.2
+    },
+    {
+      "quem": "narr",
+      "texto": "Rápido! Acha o gato escondido.",
+      "depois": 0.35
+    },
+    {
+      "quem": "narr",
+      "texto": "Três.",
+      "depois": 0.45
+    },
+    {
+      "quem": "narr",
+      "texto": "Dois.",
+      "depois": 0.45
+    },
+    {
+      "quem": "narr",
+      "texto": "Um.",
+      "depois": 0.45
+    },
+    {
+      "quem": "narr",
+      "texto": "Tava no novelo!",
+      "depois": 0.15
+    },
+    {
+      "quem": "narr",
+      "texto": "Se achou antes, você é fera.",
+      "depois": 0.4
+    },
+    {
+      "quem": "narr",
+      "texto": "Dia três. O chefão aparece. Ela olha por cima dos óculos.",
+      "depois": 0.15
+    },
+    {
+      "quem": "vo",
+      "texto": "Menino, você já almoçou?",
+      "depois": 0.2
+    },
+    {
+      "quem": "chefao",
+      "texto": "Ainda não, senhora.",
+      "depois": 0.2
+    },
+    {
+      "quem": "narr",
+      "texto": "Agora o chefão é o melhor amigo dela.",
+      "depois": 0.4
+    },
+    {
+      "quem": "narr",
+      "texto": "Dia quatro. Ela vira a número um do servidor.",
+      "depois": 0.1
+    },
+    {
+      "quem": "galera",
+      "texto": "Bença, vó!",
+      "depois": 0.4
+    },
+    {
+      "quem": "narr",
+      "texto": "Dia cinco. Três da manhã.",
+      "depois": 0.15
+    },
+    {
+      "quem": "neto",
+      "texto": "Vó, vai dormir!",
+      "depois": 0.15
+    },
+    {
+      "quem": "vo",
+      "texto": "Só mais uma partidinha, meu filho.",
+      "depois": 0.35
+    },
+    {
+      "quem": "narr",
+      "texto": "E quem ficou de castigo foi o neto.",
+      "depois": 0.4
+    },
+    {
+      "quem": "narr",
+      "texto": "Comenta VÓ e ganha a bênção dela.",
+      "depois": 1.3
+    }
+  ]
+}
