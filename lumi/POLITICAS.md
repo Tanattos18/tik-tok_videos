@@ -52,6 +52,7 @@ Detalhes técnicos: `lumi/PROCESSO.md` (seção 10, série bíblica). Fila de hi
 
 - Acabamento novo (26/11/2026, em src/turma/visual3d.ts, vale para todo episódio): detalhe de superfície procedural e tratamento de cor (mais contraste e saturação). A Lumi NÃO usa o céu físico (Sky.js), o HDRI, a água nem o terreno da base do Akylla: ela tem céu próprio (noite, deserto, aurora) e o teste deixou as cores lavadas. (26/11/2026)
 - Enquadramento (26/11/2026, pedido do usuário): personagens sempre no centro da tela, mesmo com as mudanças de câmera (src/turma/enquadrar.ts, centralizar(); modelo no EP 18). Sem personagem em cena, vale a mira do plano. (26/11/2026)
+- Kit de cenário (26/11/2026, src/kit/, vitrine na composição KitLumi): quintal vivo (enfeites, nuvens, passarinhos, borboletas, cachorro), cenário bíblico pronto, figurantes e multidão em toda cena bíblica, bichos, efeitos de momento-chave, água de blocos e lugares da vida real (sala, quarto, igrejinha). Episódio novo monta a cena com o kit. (26/11/2026)
 
 ## 6. Capa
 - **A turma inteira (Lumi, Eloá e Miguel) aparece na capa**, de roupa de turista, no cenário do momento épico da história
@@ -84,3 +85,4 @@ Detalhes técnicos: `lumi/PROCESSO.md` (seção 10, série bíblica). Fila de hi
 - 16/11/2026: Voz da Lumi: francisca +2% com afinação 1.10 (escolha do usuário em 16/11/2026). Não usar a thalita: ela é Multilingual e escorrega para o espanhol com tom de robô → seção 3
 - 26/11/2026: Acabamento novo (26/11/2026, em src/turma/visual3d.ts, vale para todo episódio): detalhe de superfície procedural e tratamento de cor (mais contraste e saturação). A Lumi NÃO usa o céu físico (Sky.js), o HDRI, a água nem o terreno da base do Akylla: ela tem céu próprio (noite, deserto, aurora) e o teste deixou as cores lavadas. → seção 5
 - 26/11/2026: Enquadramento (26/11/2026, pedido do usuário): personagens sempre no centro da tela, mesmo com as mudanças de câmera (src/turma/enquadrar.ts, centralizar(); modelo no EP 18). Sem personagem em cena, vale a mira do plano. → seção 5
+- 26/11/2026: Kit de cenário (26/11/2026, src/kit/, vitrine na composição KitLumi): quintal vivo (enfeites, nuvens, passarinhos, borboletas, cachorro), cenário bíblico pronto, figurantes e multidão em toda cena bíblica, bichos, efeitos de momento-chave, água de blocos e lugares da vida real (sala, quarto, igrejinha). Episódio novo monta a cena com o kit. → seção 5

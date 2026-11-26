@@ -1,6 +1,7 @@
 import * as THREE from "three";
 import { LAGO, altura } from "../tempo";
 import { liso } from "../mat";
+import { bloco as kb } from "../kit/pecas";
 void liso;
 
 // Gerador simples e repetível
@@ -39,7 +40,8 @@ export const gradienteRadial = (a: string, b: string) => {
 type Bl = { x: number; y: number; z: number; c?: number; s?: number; sy?: number };
 const CHUNK = 40;
 
-export const construirCenario = (opcoes: { livre?: [number, number, number, number][] } = {}) => {
+export const construirCenario = (opcoes: { livre?: [number, number, number, number][]; enfeites?: boolean } = {}) => {
+  const tomQ = (c: number, k: number) => new THREE.Color(c).multiplyScalar(0.85 + rnd(k * 3.7) * 0.25).getHex();
   const livre = (x: number, z: number) => (opcoes.livre ?? []).some(([x0, x1, z0, z1]) => x >= x0 && x <= x1 && z >= z0 && z <= z1);
   const raiz = new THREE.Group();
   const cena = { hemi: new THREE.HemisphereLight(0xffffff, 0x9ab89a, 2.2), lua: new THREE.DirectionalLight(0xfff2d6, 2) };
@@ -192,6 +194,65 @@ export const construirCenario = (opcoes: { livre?: [number, number, number, numb
     por("tabua", x0, y0 + 1.5, z0 + 3, 0xcc8855);
     for (let n = 0; n < 5; n++) for (let dx = -5 - 0 + n; dx <= 5 - n; dx++) for (let dz = -4; dz <= 4; dz++) por("telhado", x0 + dx, y0 + 5.5 + n, z0 + dz, new THREE.Color(0xff7a9a).multiplyScalar(0.85 + rnd(dx + dz * 3 + n * 5) * 0.25).getHex());
     for (let y = 0; y < 3; y++) por("pedra", x0 + 3, y0 + 8.5 + y, z0 - 1);
+  }
+  // ---------- Quintal vivo (26/11/2026, opção enfeites: true; episódios antigos não mudam) ----------
+  // Nada entra nas áreas livres do episódio (onde a turma atua): só nas bordas, atrás e do lado da casa.
+  if (opcoes.enfeites) {
+    const enf = new THREE.Group();
+    raiz.add(enf);
+    const y = (x: number, z: number) => altura(Math.round(x), Math.round(z));
+    // caminho de pedras da porta da casa até a frente
+    for (let k = 0; k < 15; k++) { const z = -5 + k, x = -9 + Math.sin(k * 0.6) * 0.6; if (!livre(x, z)) kb(enf, tomQ(0xb8b0c8, k), 1.1, 0.16, 0.9, x, y(x, z) + 0.08, z); }
+    // cerca baixa branca no fundo e do lado esquerdo
+    const cerca = (x0: number, z0: number, x1: number, z1: number) => {
+      const n = Math.round(Math.hypot(x1 - x0, z1 - z0));
+      for (let k = 0; k <= n; k++) {
+        const x = x0 + ((x1 - x0) * k) / n, z = z0 + ((z1 - z0) * k) / n;
+        if (livre(x, z)) continue;
+        const h = y(x, z);
+        kb(enf, 0xf8f2e6, 0.25, 1.5, 0.25, x, h + 0.75, z);
+        if (k < n) for (const yy of [0.5, 1.1]) { const r = kb(enf, 0xefe6d6, 1, 0.15, 0.12, x + (x1 - x0) / n / 2, h + yy, z + (z1 - z0) / n / 2); r.rotation.y = -Math.atan2(z1 - z0, x1 - x0); }
+      }
+    };
+    cerca(-36, -21, 14, -21);
+    cerca(-36, -21, -36, 12);
+    // balanço de madeira
+    { const x0 = -25, z0 = -6, h = y(x0, z0);
+      for (const s of [-1, 1]) { const p = kb(enf, 0x8a5a2a, 0.35, 4.6, 0.35, x0 + s * 2.2, h + 2.2, z0 - 0.6); p.rotation.x = 0.15; const q = kb(enf, 0x8a5a2a, 0.35, 4.6, 0.35, x0 + s * 2.2, h + 2.2, z0 + 0.6); q.rotation.x = -0.15; }
+      kb(enf, 0x7a4a22, 4.9, 0.35, 0.35, x0, h + 4.4, z0);
+      for (const s of [-1, 1]) kb(enf, 0xd8c8a8, 0.08, 2.9, 0.08, x0 + s * 0.6, h + 2.9, z0);
+      kb(enf, 0xff6b4a, 1.6, 0.18, 0.6, x0, h + 1.4, z0); }
+    // caixa de correio
+    { const x0 = -13, z0 = 8, h = y(x0, z0); kb(enf, 0x8a5a2a, 0.25, 1.4, 0.25, x0, h + 0.7, z0); kb(enf, 0x3f7fd9, 0.9, 0.6, 0.6, x0, h + 1.6, z0); kb(enf, 0xd93a3a, 0.08, 0.5, 0.15, x0 + 0.5, h + 1.9, z0 + 0.1); }
+    // varal com roupinhas coloridas
+    { const z0 = -15, xa = -33, xb = -21, h = y(-27, z0);
+      for (const x of [xa, xb]) kb(enf, 0x8a5a2a, 0.3, 3.4, 0.3, x, h + 1.7, z0);
+      kb(enf, 0xd8d8e0, xb - xa, 0.06, 0.06, (xa + xb) / 2, h + 3.2, z0);
+      [0xff74c6, 0xffd23f, 0x46c6e6, 0x7ad96a, 0xff6b4a].forEach((c, k) => { kb(enf, c, 1.3, 1.5, 0.08, xa + 1.6 + k * 2.2, h + 2.4, z0); kb(enf, 0xffffff, 0.12, 0.2, 0.1, xa + 1.2 + k * 2.2, h + 3.15, z0); });
+    }
+    // banquinho e canteiros de flores atrás da área da turma
+    { const x0 = -19, z0 = 4, h = y(x0, z0); kb(enf, 0xa8784a, 3, 0.25, 1, x0, h + 0.9, z0); for (const s of [-1, 1]) kb(enf, 0x7a5030, 0.3, 0.8, 0.9, x0 + s * 1.2, h + 0.4, z0); }
+    const coresFlor = [0xff74c6, 0xffd23f, 0xff6b4a, 0xb27bff, 0xffffff, 0x46c6e6];
+    for (let i = 0; i < 160; i++) {
+      const x = Math.round(-6 + rnd(i * 2.7 + 5) * 46), z = Math.round(-20 + rnd(i * 4.3 + 1) * 3);
+      if (livre(x, z)) continue;
+      const h = y(x, z);
+      kb(enf, 0x2fa86a, 0.15, 0.6, 0.15, x, h + 0.3, z);
+      kb(enf, coresFlor[i % coresFlor.length], 0.4, 0.3, 0.4, x, h + 0.7, z);
+    }
+    // tufos de grama pelo quintal (baixinhos: podem ficar na área livre sem atrapalhar)
+    for (let i = 0; i < 260; i++) {
+      const x = Math.round(-34 + rnd(i * 6.1 + 3) * 80), z = Math.round(-19 + rnd(i * 2.9 + 8) * 30);
+      if ((x > -16 && x < 6 && z > -15 && z < -3) || Math.abs(x + 9) < 1.2) continue; // casa e caminho
+      const h = y(x, z), cor2 = tomQ(0x46c98a, i);
+      for (let k = 0; k < 3; k++) kb(enf, cor2, 0.12, 0.35 + rnd(i + k) * 0.3, 0.12, x + (k - 1) * 0.18, h + 0.2, z + rnd(i * 3 + k) * 0.3);
+    }
+    // mais duas camadas de montanhas (perto e verde-azulada; longe e clara): dá profundidade ao fundo
+    for (let i = 0; i < 30; i++) {
+      const x = -120 + i * 14 + rnd(i * 2) * 8, h = 10 + rnd(i * 4) * 16;
+      por("longe", x, h / 2, -95 - rnd(i * 6) * 20, new THREE.Color(0.45, 0.85, 0.75).multiplyScalar(0.9 + rnd(i * 8) * 0.2).getHex(), 18 + rnd(i * 3) * 16, h);
+      por("longe", x + 7, (h * 1.6) / 2, -260 - rnd(i * 5) * 40, new THREE.Color(1.6, 1.7, 1.9).multiplyScalar(0.9 + rnd(i * 9) * 0.15).getHex(), 30 + rnd(i * 7) * 20, h * 1.6);
+    }
   }
   // Chão que continua até o horizonte, para o mundo não acabar no vazio
   const chaoLonge = new THREE.Mesh(new THREE.PlaneGeometry(1600, 1600), new THREE.MeshLambertMaterial({ color: 0x4fbf9a }));

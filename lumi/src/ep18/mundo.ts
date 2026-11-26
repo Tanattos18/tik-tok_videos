@@ -4,6 +4,10 @@ import { construirCenario, gradienteRadial, rnd } from "../ep2/cenario";
 import { altura } from "../tempo";
 import { ELOA, LUMI, MIGUEL, criarPessoa, type Visual } from "../turma/pessoa";
 import { aplicarVisual3d } from "../turma/visual3d";
+import { criarBorboletas, criarNuvens, criarPassaros } from "../kit/vida";
+import { criarCachorro } from "../kit/bichos";
+import { criarFigurante, pose } from "../kit/figurantes";
+import { criarCidadeAntiga, criarTocha, criarVaso } from "../kit/biblico";
 import {
   BASE, C, CASA_D, CX, DX, DY, F, FA, MESA, MF, TEMPOS, TRONO, YB, ajoelha, anel, anjo, batidaDe, boca, coragemMiguel, desce, emMusica, encanto,
   falando, gestos, lendo, leoesPerto, leoesQuietos, luzLanterna, medoMiguel, medoTurma, musicaEm, naBiblia, naHistoria, noite, orando, pedra, pf, pos, reiDeUm, reiTriste, reverencia, andando, type Q,
@@ -14,9 +18,16 @@ import {
 
 export const construirMundo = () => {
   const tudo = new THREE.Group();
-  const { raiz: quintal, cena, geo } = construirCenario({ livre: [[-8, 44, -16, 9]] });
+  const { raiz: quintal, cena, geo } = construirCenario({ livre: [[-8, 44, -16, 9]], enfeites: true });
   tudo.add(quintal);
   const { pa, co } = TEMPOS;
+
+  // ---------- Kit (26/11/2026): quintal vivo e palácio com gente e objetos; vivos[] anima tudo a cada quadro ----------
+  const vivos: ((t: number) => void)[] = [];
+  const nuvens = criarNuvens(); quintal.add(nuvens.raiz); vivos.push(nuvens.atualizar);
+  const passaros = criarPassaros({ centro: [10, 34, -70] }); quintal.add(passaros.raiz); vivos.push(passaros.atualizar);
+  const borbo = criarBorboletas({ centro: [-19, altura(-19, 4) + 1.2, 4], raio: 6 }); quintal.add(borbo.raiz); vivos.push(borbo.atualizar);
+  const cachorro = criarCachorro(); cachorro.raiz.position.set(-14, altura(-14, 2), 2); cachorro.raiz.rotation.y = 0.5; quintal.add(cachorro.raiz); vivos.push((t) => cachorro.atualizar(t));
 
   // ---------- Céu (um só, com dia, noite e amanhecer) ----------
   const ceu = new THREE.Group();
@@ -130,6 +141,12 @@ export const construirMundo = () => {
     bloco(pal, 0x5a4a3a, 1.8, 1.8, 1.8, x, 0.9, -33);
     chamas.push(bloco(pal, new THREE.MeshBasicMaterial({ color: 0xff8a2a }), 1.1, 1.1, 1.1, x, 2.2, -33));
   }
+  // Kit: guardas dos dois lados do trono, tochas entre as colunas, vasos e casas de tijolo nas laterais da praça
+  const guardas = [-1, 1].map((s, k) => { const g = criarFigurante("soldado", 11 + k); g.raiz.position.set(s * 12.5, 0, -40); pal.add(g.raiz); return g; });
+  vivos.push((t) => guardas.forEach((g, k) => g.aplicar(pose(t, { fase: k, olhaX: Math.sin(t * 0.4 + k) * 0.3 }))));
+  for (const x of [-31.5, -22.5, -4.5, 4.5, 22.5, 31.5]) { const tc = criarTocha(); tc.raiz.position.set(x, 0, -46.5); tc.raiz.scale.setScalar(2.2); pal.add(tc.raiz); vivos.push(tc.atualizar); }
+  [-36, -18, 18, 36].forEach((x, k) => { const v = criarVaso({ cor: [0xc0683a, 0x3a6aa8][k % 2] }); v.position.set(x, 0, -45); v.scale.setScalar(1.8); pal.add(v); });
+  for (const s2 of [-1, 1]) { const cid = criarCidadeAntiga({ largura: 50, profundidade: 40, casas: 8, semente: 20 + s2 }); cid.position.set(s2 * 75, 0, 6); cid.rotation.y = Math.PI / 2; pal.add(cid); }
   // Palmeiras
   const palmeira = (pai: THREE.Object3D, x: number, z: number, s: number) => {
     const g = new THREE.Group();
@@ -315,6 +332,7 @@ export const construirMundo = () => {
   const mirar = (x: number, z: number, tx: number, tz: number) => Math.atan2(tx - x, tz - z);
 
   const atualizar = (t: number, camera: THREE.Camera) => {
+    vivos.forEach((f) => f(t));
     ceu.position.copy(camera.position);
     const bib = naBiblia(t);
     quintal.visible = !bib;
@@ -531,6 +549,6 @@ export const construirMundo = () => {
     if (fagulhas.instanceColor) fagulhas.instanceColor.needsUpdate = true;
   };
   // quem a câmera mantém no centro (turma/enquadrar.ts)
-  const personagens = [daniel.raiz, dario.raiz, ...Object.values(casaT).map((p) => p.raiz), ...Object.values(turT).map((p) => p.raiz)];
+  const personagens = [...guardas.map((g) => g.raiz), daniel.raiz, dario.raiz, ...Object.values(casaT).map((p) => p.raiz), ...Object.values(turT).map((p) => p.raiz)];
   return { raiz: tudo, atualizar, personagens };
 };

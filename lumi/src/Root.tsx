@@ -56,6 +56,7 @@ import { VAQUINHA } from "./clipe/vaquinha";
 import { BANHO } from "./clipe/banho";
 import { NOVOS } from "./clipe/novos";
 import { CAPAS_NOVAS } from "./clipe/capasNovas";
+import { Vitrine, VITRINE_ESTACOES } from "./kit/Vitrine";
 
 const CLIPES = [["Bloquinho", BLOQUINHO], ["Vaquinha", VAQUINHA], ["Banho", BANHO], ...NOVOS] as const;
 
@@ -114,6 +115,7 @@ export const Root = () => (
     <Composition id="LumiEp17" component={VideoEp17} width={1920} height={1080} fps={FPS} durationInFrames={Math.ceil(DURACAO_EP17 * FPS)} />
     <Composition id="CapaEp17" component={CapaEp17} width={1920} height={1080} fps={FPS} durationInFrames={1} />
     <Composition id="LumiEp18" component={VideoEp18} width={1920} height={1080} fps={FPS} durationInFrames={Math.ceil(DURACAO_EP18 * FPS)} />
+    <Composition id="KitLumi" component={Vitrine} width={1920} height={1080} fps={FPS} durationInFrames={VITRINE_ESTACOES * 2 * FPS} />
     <Composition id="CapaEp18" component={CapaEp18} width={1920} height={1080} fps={FPS} durationInFrames={1} />
     <Composition id="LumiEp11" component={VideoEp11} width={1920} height={1080} fps={FPS} durationInFrames={Math.ceil(DURACAO_EP11 * FPS)} />
     <Composition id="CapaEp11" component={CapaEp11} width={1920} height={1080} fps={FPS} durationInFrames={1} />
