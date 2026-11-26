@@ -10,11 +10,13 @@ cada 1 a 3 s, kit canais/akylla/base/kit/boneco3d.ts, legenda grande no centro, 
 O título do tema na fila é só o assunto: ache a história verdadeira com conflito por trás dele (quem inventou, um acidente, um recorde).
 VISUAL NOVO (25/11/2026, já no modelo): luz e reflexo pelo HDRI (base/ceu.ts usarHdri, nunca o RoomEnvironment), texturas por useTexturas() com o <ThreeCanvas> montado depois; cena de exterior com criarCeu(); fora da cidade terreno e floresta (base/terreno.ts); água (base/agua.ts) só se a cena tiver mar/rio e só nela (FORMATO-HISTORIA.md, seção 2). Céu: use CEU_DIA ou CEU_POR_DO_SOL da base sem trocar os números (valores próprios deixaram o céu branco).
 RECEITA DE RETENÇÃO (26/11/2026, obrigatória, vale acima do resto): leia a seção 0 do FORMATO-HISTORIA.md. Vídeo de 45 a 60 s
-(máximo 65), 13+ mudanças na tela a cada 10 s (corte a cada ~1,5 s + soco de câmera no meio dos planos, canais/akylla/base/ritmo.ts),
+(máximo 65), um corte a cada 1,5 a 2,5 s que mostra uma coisa NOVA e bem enquadrada (nada de zoom brusco, flash branco, tremida
+ou close que não dá para entender: o usuário reprovou em 26/11/2026), legenda em MAIÚSCULAS ~104 px com contorno,
 rosto do boneco em close boa parte do tempo e no 1º quadro, trilha com volumeTrilha() (sem buracos entre as frases), fim com
 pedido de comentário de UMA palavra ligado ao tema e último quadro emendando no primeiro; nunca pedido de inscrição.
 Antes de dar como pronto rode python -I canais/scripts/medir_video.py <o MP4> --conferir --max-dur 65: tem que terminar em "ok"
-(o .bat confere de novo e só aceita assim). Se falhar, corrija e renderize de novo. Ponha o resultado do medidor nas notas do painel.
+(o .bat confere de novo e só aceita assim). Se falhar, corrija com cortes e luz (nunca zoom ou flash) e renderize de novo; depois
+olhe a folha de contato de 1 quadro por segundo e confira que cada quadro mostra claramente o que a fala diz. Ponha o resultado do medidor nas notas do painel.
 {{CONTINUAR}}
 Marque o tema como "produzindo" na fila logo no começo (a partir de canais/: node scripts/fila.mjs marcar {{SLUG}} produzindo).
 Siga canais/akylla/PROCESSO.md até o render e a conferência (folha de quadros, duração, -14 LUFS). Pule as partes de agendar e postar.

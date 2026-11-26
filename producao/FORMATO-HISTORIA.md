@@ -11,15 +11,21 @@ O Akylla travou no mesmo teto (1,2 a 1,8 mil views por vídeo; 59% continuam ass
 nos vídeos do formato história: **3,5 a 4,4 mudanças na tela a cada 10 s** (os Shorts que estouram têm 13), trechos parados de até
 18 s e **11 a 13 buracos de som** entre as frases. Regras (receita estudada no vídeo de referência e testada no piloto da vó, canais/jogos):
 1. **Até 60 s** (máximo 65). Roteiro mais enxuto: corte frase de contexto, nunca o conflito nem a reviravolta.
-2. **13+ mudanças a cada 10 s**: corte a cada ~1,5 s **e** "soco" de câmera no meio dos planos (`base/ritmo.ts`: `soco()` e
-   `socosNoMeio()`), troca de expressão do boneco, chip ou número que entra. Nenhum plano parado mais de 2,5 s.
+2. **Ritmo que dá para entender** (corrigido em 26/11/2026: o usuário reprovou o zoom brusco e o flash do 1º teste, "não dá pra
+   entender nada"): a cada 1,5 a 2,5 s um **corte que mostra uma coisa nova** (outra pessoa, outro lugar, o objeto que a fala
+   cita, o número). Cada plano mostra UMA coisa, bem enquadrada, por pelo menos 1,5 s; dentro do plano a câmera fica parada ou
+   se aproxima devagar. **Proibido:** zoom de repente, flash branco nos cortes, tremida, close tão perto que não se sabe o que é,
+   câmera contra o céu (estoura de branco). Mudanças extras vêm da história: expressão do boneco, chip, número contando.
 3. **Rosto em close boa parte do tempo**: o boneco do kit com a cabeça ocupando ~40% da tela reagindo (surpreso, bravo, tosse).
    O **1º quadro** tem rosto grande + o gancho escrito.
 4. **Som sem buracos**: trilha com `volumeTrilha()` (`base/ritmo.ts`: sobe nas pausas, desce embaixo da voz) + efeito em cada pausa.
 5. **Final**: pedido de **comentário de uma palavra** ligado ao tema ("Comenta FREIO se já passou por isso") e o último quadro
    emendando no primeiro (loop). Nunca pedido de inscrição.
 6. **Conferência obrigatória** antes de dar o vídeo como pronto: `python -I canais/scripts/medir_video.py VIDEO.mp4 --conferir --max-dur 65`
-   tem que terminar em `ok` (o .bat confere de novo e só aceita assim). Se falhar, corrija o ritmo/som e renderize de novo.
+   tem que terminar em `ok` (o .bat confere de novo e só aceita assim): ritmo, trecho parado, buracos de som, duração e **tela
+   clara demais** (flash ou cena estourada). Se falhar, corrija **com cortes e luz**, nunca com zoom ou flash, e renderize de novo.
+   Depois do medidor, olhe a folha de contato (1 quadro por segundo): cada quadro tem que dizer o que está acontecendo.
+8. **Legenda** em MAIÚSCULAS, ~104 px, com contorno escuro (`WebkitTextStroke`), legível em fundo claro.
 7. Depois de postar, em 48 h: "Continuaram assistindo" (meta 80%+), a curva de retenção (ache o segundo do degrau) e os comentários.
    Vídeo impulsionado (pago) não entra na comparação.
 
@@ -36,7 +42,7 @@ nos vídeos do formato história: **3,5 a 4,4 mudanças na tela a cada 10 s** (o
 - **45 a 60 s** (seção 0); frases curtas, tom de quem conta um caso, humor leve quando couber. Voz Antônio do Edge, `--velocidade +10%`.
 
 ## 2. Visual: um mundo, não uma peça no vazio
-- **Cena nova a cada 1 a 2 s** (com soco de câmera no meio: seção 0) e **vários lugares** (rua, cidade, oficina, fábrica, o carro na estrada, o close por dentro).
+- **Plano novo a cada 1,5 a 2,5 s**, cada um mostrando uma coisa (seção 0; sem zoom brusco nem flash) e **vários lugares** (rua, cidade, oficina, fábrica, o carro na estrada, o close por dentro).
   O piloto tem 15 cenas em 79 s. Cada cena é um grupo longe dos outros (x = 400·k) e só a da vez fica visível.
 - **Gente**: o kit `canais/akylla/base/kit/boneco3d.ts`:
   - `criarBoneco(look)`: boneco próprio do canal (corpo de brinquedo, cabeça grande, olhos que piscam, emoções
@@ -66,7 +72,7 @@ nos vídeos do formato história: **3,5 a 4,4 mudanças na tela a cada 10 s** (o
 - **Gancho** em 2 linhas grandes no 1º quadro (é a capa), some em ~3,5 s.
 - **Legenda grande no centro** (y ~1130): 1 a 2 palavras por vez, Space Grotesk 92 px com contorno, a palavra falada em amarelo.
 - **1 informação por vez** no topo (chip): lugar e ano, nome do personagem, o fato da cena, a conversão química, o número.
-- **Chicote em cada corte**: borrão + linhas de velocidade por ~0,2 s (`chicote()` e `Linhas`).
+- **Chicote leve nos cortes** de cena (borrão de ~4 px e linhas fracas por ~0,2 s); nada de flash branco.
 - Número grande sozinho no terço de cima quando ele é o assunto (o "16×").
 
 ## 4. Som
@@ -75,6 +81,7 @@ nos vídeos do formato história: **3,5 a 4,4 mudanças na tela a cada 10 s** (o
 - Efeito em cada corte (whoosh) e em cada ação (serra, tosse, plim da ideia, carimbo, moedas, máquina): `sons/efeitos.py`
   com `Mix` de `base/sons.py` (não chame o arquivo de `sons.py`: conflita com o módulo). Efeitos reais CC0 são bem-vindos.
 - Final: -14 LUFS (`loudnorm`), pico até -1,5 dBTP. Sem buracos: confira com o medidor (seção 0).
+  Cadeia que dá o pico certo: `-af "loudnorm=I=-14.3:TP=-3:LRA=11,aresample=192000,alimiter=limit=0.66:attack=2:release=40:level=false,aresample=48000" -c:a aac -b:a 192k`.
 
 ## 5. Ritmo de postagem e conferência
 - Qualidade acima de quantidade: com esse formato, prefira **1 vídeo melhor por dia** por canal.

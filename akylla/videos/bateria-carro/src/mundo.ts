@@ -118,7 +118,7 @@ export const construirMundo = () => {
   const janela3 = criarQuadro(2.6, 3.2, (g, W, H) => { const gr = g.createLinearGradient(0, 0, 0, H); gr.addColorStop(0, "#9ac4ea"); gr.addColorStop(1, "#e8f0f8"); g.fillStyle = gr; g.fillRect(0, 0, W, H); g.fillStyle = "#fff"; g.fillRect(W / 2 - 6, 0, 12, H); g.fillRect(0, H / 2 - 6, W, 12); }, "#5a3a22");
   janela3.raiz.position.set(2.5, 3.2, -4.8); g3.add(janela3.raiz);
   const c3 = carter(); g3.add(c3.raiz);
-  const luzJanela = new THREE.PointLight("#cfe4ff", 30, 20, 1.5); luzJanela.position.set(2.5, 3.5, -2); g3.add(luzJanela);
+  const luzJanela = new THREE.PointLight("#cfe4ff", 12, 20, 1.5); luzJanela.position.set(2.5, 3.5, -2); g3.add(luzJanela);
 
   // ---------- 4: escritório do Leland ----------
   const g4 = cenas[4];
@@ -179,7 +179,7 @@ export const construirMundo = () => {
   caixa(g8, mat("#1a1e2a", { roughness: 0.5 }), 40, 0.2, 40, 0, -0.1, 0);
   const fundo8 = new THREE.Mesh(new THREE.SphereGeometry(40, 20, 14), new THREE.MeshBasicMaterial({ color: "#1d2a46", side: THREE.BackSide })); g8.add(fundo8);
   const int8 = criarInterior(g8);
-  const luz8 = new THREE.PointLight("#bfe0ff", 60, 22, 1.4); luz8.position.set(0, 5, 5); g8.add(luz8);
+  const luz8 = new THREE.PointLight("#bfe0ff", 22, 22, 1.4); luz8.position.set(0, 5, 5); g8.add(luz8);
 
   // ---------- 9: reação, elétrons ----------
   const g9 = cenas[9];
@@ -292,7 +292,7 @@ export const construirMundo = () => {
       c3.raiz.position.set(0, 0.95, 0.2); c3.raiz.rotation.set(0, 0, -Math.PI / 2 + 0.05); // deitado, cabeça à esquerda
       c3.raiz.rotation.y = 0;
       c3.aplicar({ t, emocao: "triste", boca: 0, olharY: 0.3, bracoE: 0.3, bracoD: 0.3 });
-      luzJanela.intensity = 30 + Math.sin(t * 1.3) * 4;
+      luzJanela.intensity = 12 + Math.sin(t * 1.3) * 2; // mais baixa: a cama branca estourava
     }
     if (k === 4) {
       const ideia = liso(u, 3.0, 3.25);

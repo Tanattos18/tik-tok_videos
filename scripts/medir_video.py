@@ -2,10 +2,13 @@
     python -I canais/scripts/medir_video.py VIDEO.mp4 [--limiar 6] [--conferir] [--max-dur 65]
 
 Com --conferir, a última linha é "ok" (passou) ou "FALHOU: motivo" e o código de saída é 0/1: o fazer-video.ps1 usa isso
-para só aceitar o vídeo do Akylla e do Tamanho que passar (margem: 12 mudanças/10 s, trecho parado até 3,5 s, até 2 buracos).
+para só aceitar o vídeo do Akylla e do Tamanho que passar (4,5+ cortes/10 s, trecho parado até 3,5 s, até 2 buracos de som,
+até 1 s de tela quase branca, pico até -1 dBTP).
 
 Mede o que a referência "receita dos Shorts que estouram" (26/11/2026) apontou como diferença entre vídeo que trava e que viraliza:
-- mudanças na tela a cada 10 s (cortes, zooms de repente, trocas grandes). Alvo: 13 ou mais;
+- mudanças na tela a cada 10 s (cortes, trocas grandes). Alvo nos canais 3D: um corte a cada 1,5-2,5 s mostrando algo novo;
+  zoom brusco e flash foram reprovados (26/11/2026), então o número vem de cortes de verdade;
+- tela clara demais (flash branco ou cena estourada): no máximo 1 s quase branca;
 - buracos no som entre as falas (queda do volume momentâneo). Alvo: nenhuma queda de mais de 10 dB;
 - volume integrado (-14 LUFS) e pico (até -1,5 dBTP).
 O rosto grande no 1º quadro e o tempo de close não são medidos aqui: confira na folha de contato."""
@@ -22,7 +25,7 @@ def rodar(args):
 def main():
     a = argparse.ArgumentParser()
     a.add_argument("video")
-    a.add_argument("--limiar", type=float, default=6.0, help="sensibilidade da troca de cena (scdet), menor = conta mais")
+    a.add_argument("--limiar", type=float, default=4.0, help="sensibilidade da troca de cena (scdet), menor = conta mais")
     a.add_argument("--conferir", action="store_true", help="termina com ok/FALHOU e código de saída")
     a.add_argument("--max-dur", type=float, default=0, help="duração máxima aceita no --conferir (0 = sem limite)")
     o = a.parse_args()
@@ -35,10 +38,18 @@ def main():
     for t in trocas:
         janelas[int(t // 10)] += 1
     print(f"Duração: {dur:.1f} s")
-    print(f"Mudanças na tela: {len(trocas)} no total = {len(trocas) / dur * 10:.1f} a cada 10 s (alvo: 13+)")
+    print(f"Mudanças na tela: {len(trocas)} no total = {len(trocas) / dur * 10:.1f} a cada 10 s (alvo: 4,5+, um corte com algo novo a cada 1,5-2,5 s)")
     print("  por janela de 10 s: " + "  ".join(f"{i * 10}-{i * 10 + 10}s: {n}" for i, n in enumerate(janelas) if i * 10 < dur - 0.5))
     maior = max([b - a for a, b in zip([0] + trocas, trocas + [dur])])
     print(f"  maior trecho sem mudança: {maior:.1f} s")
+
+    # 1b) tela clara demais (flash branco ou cena estourada): brilho médio de cada quadro
+    log = rodar(["ffmpeg", "-hide_banner", "-i", o.video, "-vf", "scale=108:-2,signalstats,metadata=print:key=lavfi.signalstats.YAVG", "-an", "-f", "null", "-"])
+    ys = [float(y) for y in re.findall(r"YAVG=([\d.]+)", log)]
+    fps_q = len(ys) / dur if dur else 30
+    branco = sum(1 for y in ys if y > 200) / fps_q
+    claro = sum(1 for y in ys if y > 180) / fps_q
+    print(f"Tela clara demais: {branco:.1f} s quase branca, {claro:.1f} s muito clara (máximo 1 s quase branca)")
 
     # 2) som: volume momentâneo a cada 0,1 s
     log = rodar(["ffmpeg", "-hide_banner", "-i", o.video, "-vn", "-af", "ebur128=peak=true", "-f", "null", "-"])
@@ -70,12 +81,14 @@ def main():
     if o.conferir:
         ritmo = len(trocas) / dur * 10
         motivos = []
-        if ritmo < 12:
-            motivos.append(f"ritmo {ritmo:.1f} mudancas/10 s (minimo 12, alvo 13+)")
+        if ritmo < 4.5:
+            motivos.append(f"ritmo {ritmo:.1f} cortes/10 s (minimo 4,5: um corte com algo novo a cada 1,5-2,5 s; nunca zoom ou flash)")
         if maior > 3.5:
             motivos.append(f"trecho parado de {maior:.1f} s (maximo 3,5)")
         if len(buracos) > 2:
             motivos.append(f"{len(buracos)} buracos de som (maximo 2, alvo 0)")
+        if branco > 1.0:
+            motivos.append(f"{branco:.1f} s de tela quase branca (maximo 1; tire flash e baixe a luz)")
         if o.max_dur and dur > o.max_dur:
             motivos.append(f"duracao {dur:.0f} s (maximo {o.max_dur:.0f})")
         if pico and float(pico[-1]) > -1.0:

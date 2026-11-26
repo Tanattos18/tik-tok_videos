@@ -1,4 +1,4 @@
-// Ritmo e som sem buracos (receita de retenção de 26/11/2026, ver producao/FORMATO-HISTORIA.md, seção 0).
+// Som sem buracos (receita de retenção de 26/11/2026, ver producao/FORMATO-HISTORIA.md, seção 0).
 // Confira sempre com: python -I canais/scripts/medir_video.py VIDEO.mp4 --conferir --max-dur 65
 
 type Palavra = { start: number; end: number };
@@ -16,19 +16,5 @@ export const volumeTrilha = (t: number, palavras: Palavra[], baixo = 0.18, alto 
   return baixo + (alto - baixo) * k;
 };
 
-/** "Soco" de câmera: zoom de repente (12%) que entra em ~3 quadros e fica até o próximo corte. Conta como mudança na tela.
- *  cortes = inícios dos planos; socos = momentos extras dentro dos planos (use socosNoMeio).
- *  Multiplique o zoom da câmera (ou divida o FOV) por 1 + soco(t, cortes, socos). */
-export const soco = (t: number, cortes: number[], socos: number[], forca = 0.12) => {
-  const inicio = cortes.filter((c) => c <= t).pop() ?? 0;
-  let s = 0;
-  for (const m of socos) if (m > inicio && m <= t) s += forca * Math.min(1, (t - m) / 0.1);
-  return s;
-};
-
-/** Momentos de soco automáticos: um no meio de cada plano com mais de 1,6 s (dois se passar de 3 s). */
-export const socosNoMeio = (cortes: number[], fim: number) =>
-  cortes.flatMap((c, i) => {
-    const d = (i + 1 < cortes.length ? cortes[i + 1] : fim) - c;
-    return d > 3 ? [c + d / 3, c + (2 * d) / 3] : d > 1.6 ? [c + d / 2] : [];
-  });
+// "Soco" de câmera (zoom de repente no meio do plano) e flash nos cortes foram REPROVADOS pelo usuário em 26/11/2026
+// ("não dá pra entender nada"). O ritmo vem de cortes que mostram uma coisa nova; dentro do plano, só aproximação lenta.

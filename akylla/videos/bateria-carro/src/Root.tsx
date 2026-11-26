@@ -38,7 +38,7 @@ const Cena3D: React.FC<{ t: number; tx: Texturas }> = ({ t, tx }) => {
   ceu.acompanhar(camera);
   scene.fog = RUA(k) ? new THREE.FogExp2(new THREE.Color("#d8c9a8"), 0.004) : null;
   scene.environmentIntensity = k === 8 || k === 9 ? 0.4 : 0.6;
-  gl.toneMappingExposure = k === 8 || k === 9 ? 0.95 : RUA(k) ? 0.7 : 0.95;
+  gl.toneMappingExposure = k === 3 || k === 8 ? 0.72 : k === 9 ? 0.95 : RUA(k) ? 0.7 : 0.95; // cama e placas estouravam de branco
   posicionarCamera(camera as THREE.PerspectiveCamera, t);
   w.atualizar(t, camera);
   focar(composer, distanciaFoco);
@@ -124,7 +124,7 @@ const Legenda: React.FC<{ t: number }> = ({ t }) => {
   return (
     <div style={{ position: "absolute", top: 1130, left: 40, right: 40, display: "flex", justifyContent: "center", flexWrap: "wrap", columnGap: 26, transform: `scale(${pop})` }}>
       {b.ps.map((p, i) => (
-        <span key={i} style={{ fontFamily: SPACE, fontWeight: 700, fontSize: 92, color: t >= p.start ? "#ffd23f" : "#ffffff", textShadow: contorno, textTransform: "lowercase" }}>{p.text.replace(/[,.:!?]$/, "")}</span>
+        <span key={i} style={{ fontFamily: SPACE, fontWeight: 700, fontSize: 104, color: t >= p.start ? "#ffd23f" : "#ffffff", textShadow: contorno, WebkitTextStroke: "3px #0b0d12", textTransform: "uppercase" }}>{p.text.replace(/[,.:!?]$/, "")}</span>
       ))}
     </div>
   );
@@ -161,7 +161,7 @@ const Video: React.FC = () => {
   const tx = useTexturas();
   return (
     <AbsoluteFill style={{ background: "#0b0d12" }}>
-      <AbsoluteFill style={{ filter: v > 0.01 ? `blur(${v * 14}px)` : undefined, transform: `translateX(${v * -60}px) scale(${1 + v * 0.06})` }}>
+      <AbsoluteFill style={{ filter: v > 0.01 ? `blur(${v * 4}px)` : undefined, transform: `translateX(${v * -18}px)` }}>
         {tx && (
           <ThreeCanvas width={width} height={height} style={{ position: "absolute" }} shadows gl={{ antialias: true }}>
             <Cena3D t={t} tx={tx} />
@@ -169,8 +169,7 @@ const Video: React.FC = () => {
         )}
       </AbsoluteFill>
       <AbsoluteFill style={{ background: "radial-gradient(ellipse at center, rgba(0,0,0,0) 58%, rgba(0,0,0,.35) 100%)" }} />
-      <Linhas v={v} />
-      <AbsoluteFill style={{ background: "#dff3ff", opacity: CORTES.reduce((m, c) => (t >= c && t < c + 0.13 && c > 0.1 ? Math.max(m, 1 - (t - c) / 0.13) : m), 0) * 0.6 }} />
+      <Linhas v={v * 0.35} />
       <Gancho t={t} />
       <Chips t={t} />
       <Trezentos t={t} />

@@ -5,7 +5,8 @@ Receita estudada em 26/11/2026 (vídeo de referência sobre canal de Shorts de j
 
 1. A pergunta é o título e a primeira frase ("E se sua vó começasse a jogar videogame?"); rosto grande no 1º quadro.
 2. Escalada em 5 dias, cada um mais absurdo, e uma virada no fim.
-3. Ritmo: 13+ mudanças na tela a cada 10 s (corte, zoom de repente, troca de expressão); rosto em close boa parte do tempo.
+3. Ritmo: um corte a cada 1,5-2,5 s mostrando algo novo, trocas de expressão e interface; rosto em close boa parte do tempo.
+   Nada de zoom de repente nem flash branco (reprovados pelo usuário em 26/11/2026: "não dá pra entender nada").
 4. Som sem buracos entre as falas (trilha + efeito em cada ação).
 5. Interação: aposta/enquete, desafio com contagem ("ache o gato"), barra dos dias, e no fim **um comentário de uma palavra**.
 6. Nada de pedido de inscrição no meio. O último quadro emenda no primeiro (loop).
