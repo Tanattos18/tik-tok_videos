@@ -55,6 +55,8 @@ Detalhes técnicos de cada etapa: `PROCESSO.md`. Estudos antigos (contexto): `es
 
 - Facebook: não posta mais (16/11/2026). Só YouTube e TikTok. (16/11/2026)
 
+- TikTok: a legenda aceita até 4.000 caracteres (não 150). Use 400 a 900: 1ª linha com o gancho + 1 emoji (só ela aparece no feed), 2 a 4 frases com a história e as palavras que alguém buscaria, o número-surpresa com comparação brasileira, uma pergunta para comentar e 3 a 6 hashtags. Modelo: producao/modelo-postagem-*.txt (26/11/2026) (26/11/2026)
+
 ## 8. Custo zero e limites
 - Nada pago, sem conta ou chave de API. Modelos/texturas/sons só CC0 ou licença livre, com crédito registrado.
 - Rodar no máximo 1 render pesado por vez (a máquina trava o Chrome se houver 3 processos pesados).
@@ -69,3 +71,4 @@ Detalhes técnicos de cada etapa: `PROCESSO.md`. Estudos antigos (contexto): `es
 - 13/11/2026: Desde 13/11/2026 o usuário posta sozinho: a produção (Fazer video Akylla.bat) só cria o MP4 e o .txt completo (modelo em producao/modelo-postagem-akylla.txt) em videos-prontos/akylla; o Claude não publica nem agenda → seção 7
 - 16/11/2026: Facebook: não posta mais (16/11/2026). Só YouTube e TikTok. → seção 7
 - 24/11/2026: formato "história com gente" vira o padrão (piloto catalisador-historia aprovado): conflito com pessoa, história verdadeira, cenas a cada 1-3 s, gente (kit boneco3d), legenda grande no centro, chicote nos cortes, trilha própria. Seções 2, 3, 4, 5 e 7.
+- 26/11/2026: TikTok: a legenda aceita até 4.000 caracteres (não 150). Use 400 a 900: 1ª linha com o gancho + 1 emoji (só ela aparece no feed), 2 a 4 frases com a história e as palavras que alguém buscaria, o número-surpresa com comparação brasileira, uma pergunta para comentar e 3 a 6 hashtags. Modelo: producao/modelo-postagem-*.txt (26/11/2026) → seção 7

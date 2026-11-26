@@ -39,9 +39,12 @@ CONFIGURAÇÃO:
 - Comentário fixado (opcional): <pergunta curta que puxa resposta do público>
 
 == 4. TIKTOK ===================================================================
-LEGENDA (até 150 caracteres antes das hashtags):
-<pergunta do gancho> <1 emoji> Entre e veja o que acontece lá dentro.
-#comofunciona #pordentro #animacao3d #<tema> #<categoria>
+LEGENDA (o TikTok aceita até 4.000 caracteres; use 400 a 900. Só a 1ª linha aparece no feed antes do "mais"):
+<1ª linha: o conflito/pergunta do gancho + 1 emoji>
+<2 a 4 frases contando a história com as palavras que alguém buscaria no TikTok (o nome da peça, da máquina, do inventor, do lugar), sem entregar o final>
+<1 frase com o número-surpresa e a comparação brasileira>
+<pergunta que puxa comentário + 👇>
+#comofunciona #pordentro #curiosidades #<tema> #<categoria>  (3 a 6 hashtags)
 
 CONFIGURAÇÃO:
 - Quem pode ver: Todos  |  Rótulo de conteúdo de IA: desligado

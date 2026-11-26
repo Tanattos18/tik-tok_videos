@@ -49,9 +49,13 @@ CONFIGURAÇÃO:
 - Comentário fixado: <pergunta que puxe o próximo tema, ex.: "qual coisa gigante você quer ver comparada?">
 
 == 5. TIKTOK ===================================================================
-LEGENDA (até 150 caracteres antes das hashtags):
-<a pergunta do gancho> <1 emoji>
-#escala #comparacao #curiosidades #<tema>
+LEGENDA (o TikTok aceita até 4.000 caracteres; use 400 a 900. Só a 1ª linha aparece no feed antes do "mais"):
+<1ª linha: a pergunta do gancho + 1 emoji>
+<2 a 4 frases com os degraus da comparação e as palavras que alguém buscaria no TikTok, sem entregar a revelação>
+<1 frase com a revelação (o número final e a comparação brasileira) e a ressalva, se houver ("só na imaginação")>
+<pergunta que puxa comentário + 👇>
+Fontes: <nomes das fontes, sem links>
+#escala #comparacao #curiosidades #<tema>  (3 a 6 hashtags)
 
 CONFIGURAÇÃO:
 - Quem pode ver: Todos  |  Rótulo de conteúdo de IA: desligado

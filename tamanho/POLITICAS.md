@@ -108,6 +108,8 @@ Se uma regra nova contradiz uma antiga, a nova vale. Passo a passo técnico: `PR
 - Comentário fixado: uma pergunta que puxe o próximo tema ("qual coisa gigante você quer ver comparada?").
 - Comentários pedindo temas ("faz o Sol agora") entram na fila com `fila.mjs --tamanho adicionar`.
 
+- TikTok: a legenda aceita até 4.000 caracteres (não 150). Use 400 a 900: 1ª linha com o gancho + 1 emoji (só ela aparece no feed), 2 a 4 frases com a história e as palavras que alguém buscaria, o número-surpresa com comparação brasileira, uma pergunta para comentar e 3 a 6 hashtags. Modelo: producao/modelo-postagem-*.txt (26/11/2026) Tamanho: com a linha Fontes (só nomes) antes das hashtags. (26/11/2026)
+
 ## 10. Custo zero e limites
 - Nada pago, sem conta ou chave de API. Modelos, texturas e sons só CC0 ou licença livre, com crédito registrado.
 - Um render pesado por vez. Excluir só para a Lixeira. Se um render travar ou a CPU zerar sem gerar arquivo, encerre e refaça.
@@ -119,3 +121,4 @@ Se uma regra nova contradiz uma antiga, a nova vale. Passo a passo técnico: `PR
   refinada e polida (seção 5), pedidos do usuário.
 - 18/11/2026: não é mais teste, é produção (sem `limite_teste`); com 5 temas ou menos na fila, entram mais 25 sozinhos.
 - 24/11/2026: formato "história com gente" vira o padrão também aqui (FORMATO-HISTORIA.md): história com gente, cenas a cada 1-3 s, legenda grande no centro, chicote nos cortes. Seções 3, 5 e 7.
+- 26/11/2026: TikTok: a legenda aceita até 4.000 caracteres (não 150). Use 400 a 900: 1ª linha com o gancho + 1 emoji (só ela aparece no feed), 2 a 4 frases com a história e as palavras que alguém buscaria, o número-surpresa com comparação brasileira, uma pergunta para comentar e 3 a 6 hashtags. Modelo: producao/modelo-postagem-*.txt (26/11/2026) Tamanho: com a linha Fontes (só nomes) antes das hashtags. → seção 9
