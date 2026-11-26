@@ -323,6 +323,15 @@ def efeito(tipo):
     if tipo.startswith("som:"):
         partes = tipo.split(":")
         return amostra(partes[1], float(partes[2]) if len(partes) > 2 else None)
+    if tipo == "trombeta":
+        # Trombeta de chifre de carneiro (shofar), sintetizada: nota grave que sobe um pouco, com harmônicos e vibrato leve
+        k = int(2.8 * SR)
+        t = np.arange(k) / SR
+        f = 196 * (1 + 0.06 * (1 - np.exp(-t * 6))) * (1 + 0.006 * np.sin(2 * np.pi * 5.5 * t))
+        ph = 2 * np.pi * np.cumsum(f) / SR
+        y = sum(np.sin(h * ph) / h ** 0.8 for h in range(1, 9))
+        env = (1 - np.exp(-t * 18)) * np.exp(-np.maximum(0, t - 2.0) * 3)
+        return y * env * 0.22
     if tipo == "pisca":
         return sino(midi(96), 0.7) * 0.5 + sino(midi(103), 0.7) * 0.3
     if tipo == "queda":
