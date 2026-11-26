@@ -23,7 +23,7 @@ Se uma regra nova contradiz uma antiga, a nova vale. Passo a passo técnico: `PR
 ## 3. Roteiro e voz
 - **Desde 24/11/2026, também no formato "história com gente"** (`canais/producao/FORMATO-HISTORIA.md`): a comparação vira uma
   história com alguém (o boneco do kit andando os passos, uma pessoa real, um caso verdadeiro), comparações brasileiras e cena nova a cada 1 a 3 s.
-- 45 a 75 s. Estrutura: 0-3 s gancho; 3-15 s referência; 15-45 s degraus; 45-60 s revelação; últimos 3-5 s loop.
+- 45 a 60 s (máximo 65; receita de retenção de 26/11/2026, FORMATO-HISTORIA.md seção 0). Estrutura: 0-3 s gancho; 3-12 s referência; 12-42 s degraus; 42-55 s revelação; últimos 3-5 s comentário de uma palavra e loop.
 - Tom: **exagerado na pergunta, exato na resposta**. Frases curtas, uma ideia por frase, com reação ("isso mesmo",
   "e não para por aí"). Nada de medo, raiva, promessa falsa ou "hoje vamos ver".
 - `roteiro.txt` (com indicações de cena) e `narracao.txt` (só o falado, sem ponto final nas linhas). ~150 palavras/min.

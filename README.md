@@ -9,8 +9,8 @@ pela produção (exceto os Shorts de cortes, pelo `Postar shorts.bat`). Vídeos 
 
 | Canal | Formato | Pasta | Regras | Passo a passo | Fila |
 | --- | --- | --- | --- | --- | --- |
-| **Akylla Studio** ("como funciona por dentro") | 9:16, 60-90 s, YouTube + TikTok, formato "história com gente" | `akylla/` | `akylla/POLITICAS.md` | `akylla/PROCESSO.md` | `akylla/temas/temas.json` |
-| **Tamanho de Tudo** (postado no Akylla) | 9:16, 45-75 s, comparação de escala, formato "história com gente" | `tamanho/` | `tamanho/POLITICAS.md` | `tamanho/PROCESSO.md` | `tamanho/temas/temas.json` |
+| **Akylla Studio** ("como funciona por dentro") | 9:16, 45-60 s, YouTube + TikTok, formato "história com gente" | `akylla/` | `akylla/POLITICAS.md` | `akylla/PROCESSO.md` | `akylla/temas/temas.json` |
+| **Tamanho de Tudo** (postado no Akylla) | 9:16, 45-60 s, comparação de escala, formato "história com gente" | `tamanho/` | `tamanho/POLITICAS.md` | `tamanho/PROCESSO.md` | `tamanho/temas/temas.json` |
 | **Lumi Bloquinhos**, série "Lumi na Bíblia" (infantil evangélico) | 16:9, 6-8 min, YouTube | `lumi/` | `lumi/POLITICAS.md` | `lumi/PROCESSO.md` (seção 10) | `lumi/temas/historias.json` |
 | **Cortes** de lives de games (DKS GAMES) | 9:16, Shorts | `cortes/` | `cortes/POLITICAS.md` | `cortes/CANAL.md` | `cortes/lives.json` |
 
@@ -27,6 +27,7 @@ pela produção (exceto os Shorts de cortes, pelo `Postar shorts.bat`). Vídeos 
 | `scripts/fila.mjs` | Fila do Akylla e do Tamanho (`--tamanho`): status pendente → produzindo → **pronto** → agendado/publicado (ou descartado) |
 | `scripts/historias.mjs` | Fila da Lumi: próxima história, marcar feito, validar |
 | `scripts/politicas.mjs` | Ler políticas e registrar regras novas (`--lumi`, `--tamanho`) |
+| `scripts/medir_video.py` | Mede ritmo (mudanças/10 s), trechos parados e buracos de som; `--conferir` dá ok/FALHOU (o `.bat` exige ok no Akylla e no Tamanho) |
 | `scripts/conferir-txt.mjs` | Confere se o `.txt` de postagem está no modelo inteiro (o `.bat` só aceita assim) |
 | `scripts/sons_openverse.py` | Busca e baixa efeitos sonoros reais CC0 da Openverse (sem conta) |
 | `sons/biblioteca/` | Os efeitos CC0 (MP3) e `creditos.json`: autor, licença e origem |
@@ -37,6 +38,7 @@ pela produção (exceto os Shorts de cortes, pelo `Postar shorts.bat`). Vídeos 
 | Pasta | O que tem |
 | --- | --- |
 | `akylla/base/` | Peças comuns: `visual3d.ts`, câmera, interface, `sons.py` (sons sintetizados + amostras reais) |
+| `akylla/base/ritmo.ts` | `volumeTrilha()` (trilha sobe nas pausas: som sem buracos) e `soco()`/`socosNoMeio()` (zoom de repente no meio dos planos) |
 | `akylla/base/kit/boneco3d.ts` | **Kit de cena** do formato história: boneco próprio do canal, multidão, quadros (planta, lousa, calendário) |
 | `akylla/base/biblioteca/` | Carro, roda e outras peças 3D reaproveitáveis |
 | `akylla/base/ceu.ts`, `agua.ts`, `terreno.ts`, `texturas.ts` | Céu e luz (HDRI + Sky.js), água com reflexo (Water.js), terreno e floresta, e o `useTexturas()` que carrega tudo antes do `<ThreeCanvas>`. Quando usar: `producao/FORMATO-HISTORIA.md`, seção 2 |

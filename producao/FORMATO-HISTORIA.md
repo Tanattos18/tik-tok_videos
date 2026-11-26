@@ -6,6 +6,23 @@ antigos (peça girando no fundo escuro) seguravam quem assistia (75% de visualiz
 Referências estudadas: "Riram dele por fazer o esgoto 2x maior" (FugaDasClt) e "Um velho trator imobilizou um tanque
 Tiger" (BruuunoBC Clips). Aprender o ritmo e a estrutura; **nunca copiar personagens, desenho ou texto** deles.
 
+## 0. Receita de retenção (26/11/2026, vale acima do resto deste arquivo)
+O Akylla travou no mesmo teto (1,2 a 1,8 mil views por vídeo; 59% continuam assistindo, a meta é 80%). O medidor mostrou o porquê
+nos vídeos do formato história: **3,5 a 4,4 mudanças na tela a cada 10 s** (os Shorts que estouram têm 13), trechos parados de até
+18 s e **11 a 13 buracos de som** entre as frases. Regras (receita estudada no vídeo de referência e testada no piloto da vó, canais/jogos):
+1. **Até 60 s** (máximo 65). Roteiro mais enxuto: corte frase de contexto, nunca o conflito nem a reviravolta.
+2. **13+ mudanças a cada 10 s**: corte a cada ~1,5 s **e** "soco" de câmera no meio dos planos (`base/ritmo.ts`: `soco()` e
+   `socosNoMeio()`), troca de expressão do boneco, chip ou número que entra. Nenhum plano parado mais de 2,5 s.
+3. **Rosto em close boa parte do tempo**: o boneco do kit com a cabeça ocupando ~40% da tela reagindo (surpreso, bravo, tosse).
+   O **1º quadro** tem rosto grande + o gancho escrito.
+4. **Som sem buracos**: trilha com `volumeTrilha()` (`base/ritmo.ts`: sobe nas pausas, desce embaixo da voz) + efeito em cada pausa.
+5. **Final**: pedido de **comentário de uma palavra** ligado ao tema ("Comenta FREIO se já passou por isso") e o último quadro
+   emendando no primeiro (loop). Nunca pedido de inscrição.
+6. **Conferência obrigatória** antes de dar o vídeo como pronto: `python -I canais/scripts/medir_video.py VIDEO.mp4 --conferir --max-dur 65`
+   tem que terminar em `ok` (o .bat confere de novo e só aceita assim). Se falhar, corrija o ritmo/som e renderize de novo.
+7. Depois de postar, em 48 h: "Continuaram assistindo" (meta 80%+), a curva de retenção (ache o segundo do degrau) e os comentários.
+   Vídeo impulsionado (pago) não entra na comparação.
+
 ## 1. Roteiro: uma história, e o "por dentro" é a reviravolta
 1. **Conflito em 1 segundo, com pessoa e consequência** (não "como funciona X"): "Ladrões roubam essa peça em 2 minutos",
    "Riram dele por...", "Esse prédio quase caiu porque...". O título do vídeo é esse conflito.
@@ -13,13 +30,13 @@ Tiger" (BruuunoBC Clips). Aprender o ritmo e a estrutura; **nunca copiar persona
 3. **Tensão**: o problema, o desafio, o que deu errado, a dúvida.
 4. **O mecanismo como solução** (a parte 3D "por dentro" que o canal faz bem), curta e clara.
 5. **O número da surpresa** com **comparação brasileira** (Maracanã, Brasília, a frota de São Paulo, o Rio inteiro).
-6. **Final que fecha**: volta ao começo (loop) ou frase engraçada; nada de "se inscreva".
+6. **Final que fecha**: pedido de comentário de uma palavra e volta ao começo (loop); nada de "se inscreva".
 - **Só histórias verdadeiras**, cada fato com **duas fontes** em `fontes.md` (WebSearch/WebFetch liberados). Ficção, se um dia
   houver, só marcada como "história ficcional" na tela.
-- 60 a 90 s; frases curtas, tom de quem conta um caso, humor leve quando couber. Voz Antônio do Edge, `--velocidade +10%`.
+- **45 a 60 s** (seção 0); frases curtas, tom de quem conta um caso, humor leve quando couber. Voz Antônio do Edge, `--velocidade +10%`.
 
 ## 2. Visual: um mundo, não uma peça no vazio
-- **Cena nova a cada 1 a 3 s** e **vários lugares** (rua, cidade, oficina, fábrica, o carro na estrada, o close por dentro).
+- **Cena nova a cada 1 a 2 s** (com soco de câmera no meio: seção 0) e **vários lugares** (rua, cidade, oficina, fábrica, o carro na estrada, o close por dentro).
   O piloto tem 15 cenas em 79 s. Cada cena é um grupo longe dos outros (x = 400·k) e só a da vez fica visível.
 - **Gente**: o kit `canais/akylla/base/kit/boneco3d.ts`:
   - `criarBoneco(look)`: boneco próprio do canal (corpo de brinquedo, cabeça grande, olhos que piscam, emoções
@@ -53,11 +70,11 @@ Tiger" (BruuunoBC Clips). Aprender o ritmo e a estrutura; **nunca copiar persona
 - Número grande sozinho no terço de cima quando ele é o assunto (o "16×").
 
 ## 4. Som
-- Trilha o tempo todo, baixa (~0,16): uma instrumental própria do ACE-Step por vídeo (`sons/trilha.py`, ~15 min). Gere logo no começo e, enquanto roda, só escreva código: **um processo pesado por vez**
+- Trilha o tempo todo, com `volumeTrilha()` (0,18 embaixo da voz, 0,45 nas pausas; seção 0): uma instrumental própria do ACE-Step por vídeo (`sons/trilha.py`, ~15 min). Gere logo no começo e, enquanto roda, só escreva código: **um processo pesado por vez**
   (ACE-Step usa até 7 GB; junto com render, still ou Whisper o notebook de 8 GB derruba a sessão, como em 24/11/2026).
 - Efeito em cada corte (whoosh) e em cada ação (serra, tosse, plim da ideia, carimbo, moedas, máquina): `sons/efeitos.py`
   com `Mix` de `base/sons.py` (não chame o arquivo de `sons.py`: conflita com o módulo). Efeitos reais CC0 são bem-vindos.
-- Final: -14 LUFS (`loudnorm`), pico até -1,5 dBTP.
+- Final: -14 LUFS (`loudnorm`), pico até -1,5 dBTP. Sem buracos: confira com o medidor (seção 0).
 
 ## 5. Ritmo de postagem e conferência
 - Qualidade acima de quantidade: com esse formato, prefira **1 vídeo melhor por dia** por canal.

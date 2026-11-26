@@ -16,7 +16,7 @@ Detalhes técnicos de cada etapa: `PROCESSO.md`. Estudos antigos (contexto): `es
 - Conflito com pessoa e consequência no 1º segundo (é o título); contexto em 1 frase (ano, lugar, quem); tensão; o "por dentro"
   como solução/reviravolta; número com comparação brasileira; final que volta ao começo. Nada de "hoje vamos ver" nem aula.
 - Só histórias verdadeiras, cada fato com duas fontes em `fontes.md`. Se algo for incerto, dizer no vídeo. Sem raiva, medo ou promessa falsa.
-- 60 a 90 s. Voz: Antônio do Edge (`falar_natural.py --voz antonio --velocidade +10%`), sem pontos finais nas linhas.
+- 45 a 60 s (máximo 65; receita de retenção de 26/11/2026, FORMATO-HISTORIA.md seção 0: 13+ mudanças/10 s, rosto em close, som sem buracos, comentário de uma palavra e loop, medidor obrigatório). Voz: Antônio do Edge (`falar_natural.py --voz antonio --velocidade +10%`), sem pontos finais nas linhas.
 
 ## 3. Visual 3D
 - Um mundo, não uma peça no vazio: cena nova a cada 1 a 3 s, vários lugares, **gente** (kit `base/kit/boneco3d.ts`: boneco

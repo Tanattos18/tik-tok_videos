@@ -1,0 +1,89 @@
+"""Mede o ritmo e o som de um vídeo antes de entregar (tudo local, só ffmpeg). Uso:
+    python -I canais/scripts/medir_video.py VIDEO.mp4 [--limiar 6] [--conferir] [--max-dur 65]
+
+Com --conferir, a última linha é "ok" (passou) ou "FALHOU: motivo" e o código de saída é 0/1: o fazer-video.ps1 usa isso
+para só aceitar o vídeo do Akylla e do Tamanho que passar (margem: 12 mudanças/10 s, trecho parado até 3,5 s, até 2 buracos).
+
+Mede o que a referência "receita dos Shorts que estouram" (26/11/2026) apontou como diferença entre vídeo que trava e que viraliza:
+- mudanças na tela a cada 10 s (cortes, zooms de repente, trocas grandes). Alvo: 13 ou mais;
+- buracos no som entre as falas (queda do volume momentâneo). Alvo: nenhuma queda de mais de 10 dB;
+- volume integrado (-14 LUFS) e pico (até -1,5 dBTP).
+O rosto grande no 1º quadro e o tempo de close não são medidos aqui: confira na folha de contato."""
+import argparse
+import re
+import subprocess
+import sys
+
+
+def rodar(args):
+    return subprocess.run(args, capture_output=True, text=True, encoding="utf-8", errors="replace").stderr
+
+
+def main():
+    a = argparse.ArgumentParser()
+    a.add_argument("video")
+    a.add_argument("--limiar", type=float, default=6.0, help="sensibilidade da troca de cena (scdet), menor = conta mais")
+    a.add_argument("--conferir", action="store_true", help="termina com ok/FALHOU e código de saída")
+    a.add_argument("--max-dur", type=float, default=0, help="duração máxima aceita no --conferir (0 = sem limite)")
+    o = a.parse_args()
+
+    dur = float(subprocess.run(["ffprobe", "-v", "error", "-show_entries", "format=duration", "-of", "csv=p=0", o.video], capture_output=True, text=True).stdout)
+    # 1) mudanças na tela
+    log = rodar(["ffmpeg", "-hide_banner", "-i", o.video, "-vf", f"scale=270:-2,scdet=threshold={o.limiar}", "-an", "-f", "null", "-"])
+    trocas = [float(x) for x in re.findall(r"lavfi\.scd\.time:\s*([\d.]+)", log)]
+    janelas = [0] * (int(dur // 10) + 1)
+    for t in trocas:
+        janelas[int(t // 10)] += 1
+    print(f"Duração: {dur:.1f} s")
+    print(f"Mudanças na tela: {len(trocas)} no total = {len(trocas) / dur * 10:.1f} a cada 10 s (alvo: 13+)")
+    print("  por janela de 10 s: " + "  ".join(f"{i * 10}-{i * 10 + 10}s: {n}" for i, n in enumerate(janelas) if i * 10 < dur - 0.5))
+    maior = max([b - a for a, b in zip([0] + trocas, trocas + [dur])])
+    print(f"  maior trecho sem mudança: {maior:.1f} s")
+
+    # 2) som: volume momentâneo a cada 0,1 s
+    log = rodar(["ffmpeg", "-hide_banner", "-i", o.video, "-vn", "-af", "ebur128=peak=true", "-f", "null", "-"])
+    m = [(float(t), float(v)) for t, v in re.findall(r"t:\s*([\d.]+)\s+TARGET.*?M:\s*(-?[\d.]+)", log)]
+    if not m:
+        print("Sem áudio.")
+        if o.conferir:
+            print("FALHOU: sem audio")
+        return 1 if o.conferir else 0
+    vals = sorted(v for _, v in m if v > -70)
+    mediana = vals[len(vals) // 2]
+    buracos, dentro = [], None
+    for t, v in m:
+        if t < 0.5 or t > dur - 0.6:
+            continue
+        if v < mediana - 10:
+            dentro = dentro or t
+        elif dentro:
+            if t - dentro >= 0.2:
+                buracos.append((dentro, t))
+            dentro = None
+    integ = re.findall(r"I:\s*(-?[\d.]+) LUFS", log)
+    pico = re.findall(r"Peak:\s*(-?[\d.]+) dBFS", log)
+    print(f"Som: volume mediano {mediana:.1f} LUFS momentâneo; integrado {integ[-1] if integ else '?'} LUFS (alvo -14); pico {pico[-1] if pico else '?'} dBTP (até -1,5)")
+    if buracos:
+        print(f"  {len(buracos)} buraco(s) de mais de 10 dB: " + ", ".join(f"{a:.1f}-{b:.1f}s" for a, b in buracos[:12]))
+    else:
+        print("  sem buracos de som (nenhuma queda de 10 dB entre as falas)")
+    if o.conferir:
+        ritmo = len(trocas) / dur * 10
+        motivos = []
+        if ritmo < 12:
+            motivos.append(f"ritmo {ritmo:.1f} mudancas/10 s (minimo 12, alvo 13+)")
+        if maior > 3.5:
+            motivos.append(f"trecho parado de {maior:.1f} s (maximo 3,5)")
+        if len(buracos) > 2:
+            motivos.append(f"{len(buracos)} buracos de som (maximo 2, alvo 0)")
+        if o.max_dur and dur > o.max_dur:
+            motivos.append(f"duracao {dur:.0f} s (maximo {o.max_dur:.0f})")
+        if pico and float(pico[-1]) > -1.0:
+            motivos.append(f"pico {pico[-1]} dBTP (maximo -1,0)")
+        print("ok" if not motivos else "FALHOU: " + "; ".join(motivos))
+        return 1 if motivos else 0
+    return 0
+
+
+if __name__ == "__main__":
+    sys.exit(main())

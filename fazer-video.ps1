@@ -108,10 +108,18 @@ function DecidirAkylla($cfg) {
   $slot = ProximoSlotAkylla $cfg
   $pedido = (Ler 'canais\producao\pedido-akylla.md').Replace('{{SLUG}}', $s).Replace('{{TITULO}}', $tema.titulo).Replace('{{ANGULO}}', $tema.angulo).Replace('{{CONTINUAR}}', $continuar).Replace('{{QUANDO}}', (Quando $slot)).Replace('{{ACE_MODELOS}}', $aceModelos).Replace('{{ACE}}', $ace)
   return @{ nome = "Akylla: $s - $($tema.titulo), para $(Quando $slot)" + $(if ($continuar) { ' (retomando)' } else { '' }); pedido = $pedido
-    pronto = { (Test-Path "$pastaVideos\$s.mp4") -and [bool]((cmd /c "node canais\scripts\conferir-txt.mjs `"$pastaVideos\$s.txt`" 2>&1") -match '^ok') }.GetNewClosure()
+    pronto = { (Test-Path "$pastaVideos\$s.mp4") -and [bool]((cmd /c "node canais\scripts\conferir-txt.mjs `"$pastaVideos\$s.txt`" 2>&1") -match '^ok') -and (MedidorOk "$pastaVideos\$s.mp4") }.GetNewClosure()
     inicio = { cmd /c "cd canais && node scripts\fila.mjs marcar $s produzindo 2>&1" | Out-Null }.GetNewClosure()
     concluir = { cmd /c "cd canais && node scripts\fila.mjs marcar $s pronto 2>&1" | Out-Null; Write-Host "   tema $s marcado como pronto" }.GetNewClosure()
     msgGit = "Akylla: $s pronto (marcado na fila)" }
+}
+
+# Receita de retenção (26/11/2026): Akylla e Tamanho só ficam prontos se o medidor der ok (ritmo, trecho parado, buracos de som, duração)
+function MedidorOk($mp4) {
+  $py = Join-Path $raiz 'programas\voz\.venv\Scripts\python.exe'
+  if (-not (Test-Path $py)) { $py = 'python' }
+  $saida = @(& $py -I (Join-Path $raiz 'canais\scripts\medir_video.py') $mp4 --conferir --max-dur 65 2>&1)
+  return ($LASTEXITCODE -eq 0) -and ([string]$saida[-1]).Trim() -eq 'ok'
 }
 
 function DecidirLumi($cfg) {
@@ -213,7 +221,7 @@ function DecidirTamanho($cfg) {
   $slot = ProximoSlotAkylla $cfg
   $pedido = (Ler 'canais\producao\pedido-tamanho.md').Replace('{{SLUG}}', $s).Replace('{{TITULO}}', $tema.titulo).Replace('{{TIPO}}', $tema.tipo).Replace('{{ANGULO}}', $tema.angulo).Replace('{{CONTINUAR}}', $continuar).Replace('{{QUANDO}}', (Quando $slot)).Replace('{{ACE_MODELOS}}', $aceModelos).Replace('{{ACE}}', $ace)
   return @{ nome = "Tamanho de Tudo: $s - $($tema.titulo) ($($tema.tipo)), para $(Quando $slot) no Akylla" + $(if ($continuar) { ' (retomando)' } else { '' }); pedido = $pedido
-    pronto = { (Test-Path "$pastaVideos\$s.mp4") -and [bool]((cmd /c "node canais\scripts\conferir-txt.mjs `"$pastaVideos\$s.txt`" 2>&1") -match '^ok') }.GetNewClosure()
+    pronto = { (Test-Path "$pastaVideos\$s.mp4") -and [bool]((cmd /c "node canais\scripts\conferir-txt.mjs `"$pastaVideos\$s.txt`" 2>&1") -match '^ok') -and (MedidorOk "$pastaVideos\$s.mp4") }.GetNewClosure()
     descartado = { ((Get-Content canais\tamanho\temas\temas.json -Raw -Encoding UTF8 | ConvertFrom-Json) | Where-Object { $_.slug -eq $s }).status -eq 'descartado' }.GetNewClosure()
     inicio = { cmd /c "cd canais && node scripts\fila.mjs --tamanho marcar $s produzindo 2>&1" | Out-Null }.GetNewClosure()
     concluir = { cmd /c "cd canais && node scripts\fila.mjs --tamanho marcar $s pronto 2>&1" | Out-Null; Write-Host "   tema $s marcado como pronto" }.GetNewClosure()
@@ -324,6 +332,13 @@ try {
       Erro "A sessão terminou em $min min sem o vídeo pronto. Parei para não gastar o plano à toa."
       # MP4 feito mas .txt fora do padrão: diz o motivo (rodando de novo, a sessão retoma e refaz só o que falta)
       Get-ChildItem $pastaVideos -Filter *.txt | Where-Object { $_.LastWriteTime -gt $inicio } | ForEach-Object { cmd /c "node canais\scripts\conferir-txt.mjs `"$($_.FullName)`" 2>&1" } | Where-Object { $_ -notmatch '^ok' } | ForEach-Object { Write-Host "   $_" -ForegroundColor Yellow }
+      # MP4 feito mas reprovado no medidor (ritmo/som/duração): mostra o motivo
+      if ($Canal -ne 'lumi') {
+        $py = Join-Path $raiz 'programas\voz\.venv\Scripts\python.exe'; if (-not (Test-Path $py)) { $py = 'python' }
+        Get-ChildItem $pastaVideos -Filter *.mp4 | Where-Object { $_.LastWriteTime -gt $inicio } | ForEach-Object {
+          $v = @(& $py -I (Join-Path $raiz 'canais\scripts\medir_video.py') $_.FullName --conferir --max-dur 65 2>&1)[-1]
+          if ("$v".Trim() -ne 'ok') { Write-Host "   Medidor ($($_.Name)): $v" -ForegroundColor Yellow } }
+      }
       # O motivo, legível: o resultado final (se houve), o último texto do Claude e a última ferramenta usada
       Write-Host "   O que aconteceu (log completo em $log):" -ForegroundColor Yellow
       $linhas = @(if (Test-Path $log) { Get-Content $log -Encoding UTF8 })
