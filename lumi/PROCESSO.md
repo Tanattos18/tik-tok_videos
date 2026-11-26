@@ -95,7 +95,7 @@ O serviço de voz às vezes falha à toa: repita até 3 vezes antes de investiga
 - Registre a composição em `src/Root.tsx`.
 - Conferência: `COMP=Id REBUILD=1 bash folha.sh NOME seg1 seg2 ...` (na pasta do projeto) e olhe a folha.
   Procure: personagem cortado ou de costas, objeto na frente, sol por cima das coisas, legenda tapada, cena escura.
-- Render: `npx remotion render BUNDLE Id ../../videos-prontos/lumi/lumi-epNN-slug.mp4 --codec=h264 --crf=20 --gl=angle --audio-bitrate=192k`
+- Render (26/11/2026, SEMPRE em partes): `node render-partes.mjs LumiEpNN ../../videos-prontos/lumi/lumi-epNN-slug.mp4 public/epNN.wav` (partes de 90 s, cada uma com navegador novo; num render contínuo a Intel UHD perde as texturas e a pele/folhas escurecem no meio, como no EP 19). Não use `npx remotion render` no episódio inteiro.
   com `--concurrency=8` no visual antigo e `--concurrency=4` no visual 3D (com 8 o Chrome fica sem memória).
   Neste notebook (4 núcleos, 8 GB de RAM) use no máximo `--concurrency=4`: o Remotion recusa valor acima dos núcleos
 e, se o Chrome estourar memória, caia para `2` (testado no injecao-eletronica: com 4 estourou no frame 1098).
