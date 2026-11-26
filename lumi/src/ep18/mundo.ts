@@ -530,5 +530,7 @@ export const construirMundo = () => {
     fagulhas.instanceMatrix.needsUpdate = true;
     if (fagulhas.instanceColor) fagulhas.instanceColor.needsUpdate = true;
   };
-  return { raiz: tudo, atualizar };
+  // quem a câmera mantém no centro (turma/enquadrar.ts)
+  const personagens = [daniel.raiz, dario.raiz, ...Object.values(casaT).map((p) => p.raiz), ...Object.values(turT).map((p) => p.raiz)];
+  return { raiz: tudo, atualizar, personagens };
 };

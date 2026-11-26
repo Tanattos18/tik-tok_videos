@@ -5,6 +5,7 @@ import { ThreeCanvas } from "@remotion/three";
 import { useFrame, useThree } from "@react-three/fiber";
 import { distanciaFoco, posicionarCamera } from "./camera";
 import { compositor3d, focar } from "../turma/visual3d";
+import { centralizar } from "../turma/enquadrar";
 import { construirMundo } from "./mundo";
 import { DUR, naBiblia, noite } from "./tempo";
 import { Interface } from "./ui";
@@ -28,8 +29,10 @@ const Mundo = () => {
     else { f.color.setRGB(0.5, 0.68, 0.98); f.density = 0.0045; }
   }
   posicionarCamera(camera as THREE.PerspectiveCamera, t);
-  focar(composer, distanciaFoco);
   w.atualizar(t, camera);
+  // personagens sempre no centro da tela; o desfoque foca neles
+  const d = centralizar(camera as THREE.PerspectiveCamera, w.personagens, distanciaFoco);
+  focar(composer, d ?? distanciaFoco);
   useFrame(() => composer.render(), 1);
   return <primitive object={w.raiz} />;
 };

@@ -11,6 +11,7 @@ capa com a turma inteira (Lumi, Eloá e Miguel) de turista no momento épico. De
 MÚSICA: o ACE-Step já está instalado e conferido pelo .bat antes desta sessão: programa em {{ACE}}\build\ace-synth.exe,
 modelos em {{ACE_MODELOS}}. Use canais/lumi/audio/ace/musica.py; não reinstale, não compile e não baixe nada.
 O audio/gerar.py já corta o silêncio no fim das músicas (a turma não pode dançar sem som): confira isso na folha de contato.
+ENQUADRAMENTO (26/11/2026, pedido do usuário): personagens sempre no centro da tela. Copie do EP 18: o mundo devolve `personagens` (turma + personagens bíblicos) e o Video.tsx chama centralizar(camera, w.personagens, distanciaFoco) de src/turma/enquadrar.ts depois de posicionarCamera() e w.atualizar(), passando a distância ao focar().
 Confira os quadros (folha de contato) e corrija antes de renderizar. Renderize em videos-prontos/lumi/lumi-ep{{NN}}-SLUG.mp4 com -14 LUFS
 e a capa em videos-prontos/lumi/capa-ep{{NN}}.jpg. O episódio só está pronto quando o MP4 existir e for conferido.
 
