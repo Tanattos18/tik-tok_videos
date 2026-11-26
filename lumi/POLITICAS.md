@@ -50,6 +50,8 @@ Detalhes técnicos: `lumi/PROCESSO.md` (seção 10, série bíblica). Fila de hi
 - Sem legenda das falas no vídeo (pedido do usuário em 16/11/2026); só a letra do louvor aparece na tela, no karaokê (16/11/2026)
 - Enquadramento: nenhum personagem cortado no meio. Ou a turma inteira aparece de corpo inteiro, ou o personagem do close aparece sozinho, com os outros totalmente fora do quadro. A câmera do modelo (src/ep14/camera.ts) recua sozinha quando alguém fica cortado na borda; na folha de contato, confira um quadro de CADA plano procurando gente cortada (crítica do usuário ao EP 14) (16/11/2026)
 
+- Acabamento novo (26/11/2026, em src/turma/visual3d.ts, vale para todo episódio): detalhe de superfície procedural e tratamento de cor (mais contraste e saturação). A Lumi NÃO usa o céu físico (Sky.js), o HDRI, a água nem o terreno da base do Akylla: ela tem céu próprio (noite, deserto, aurora) e o teste deixou as cores lavadas. (26/11/2026)
+
 ## 6. Capa
 - **A turma inteira (Lumi, Eloá e Miguel) aparece na capa**, de roupa de turista, no cenário do momento épico da história
   (pedido do usuário em 16/11/2026: a Eloá ficou de fora na 1ª capa do EP 14).
@@ -79,3 +81,4 @@ Detalhes técnicos: `lumi/PROCESSO.md` (seção 10, série bíblica). Fila de hi
 - 16/11/2026: Sem legenda das falas no vídeo (pedido do usuário em 16/11/2026); só a letra do louvor aparece na tela, no karaokê → seção 5
 - 16/11/2026: Enquadramento: nenhum personagem cortado no meio. Ou a turma inteira aparece de corpo inteiro, ou o personagem do close aparece sozinho, com os outros totalmente fora do quadro. A câmera do modelo (src/ep14/camera.ts) recua sozinha quando alguém fica cortado na borda; na folha de contato, confira um quadro de CADA plano procurando gente cortada (crítica do usuário ao EP 14) → seção 5
 - 16/11/2026: Voz da Lumi: francisca +2% com afinação 1.10 (escolha do usuário em 16/11/2026). Não usar a thalita: ela é Multilingual e escorrega para o espanhol com tom de robô → seção 3
+- 26/11/2026: Acabamento novo (26/11/2026, em src/turma/visual3d.ts, vale para todo episódio): detalhe de superfície procedural e tratamento de cor (mais contraste e saturação). A Lumi NÃO usa o céu físico (Sky.js), o HDRI, a água nem o terreno da base do Akylla: ela tem céu próprio (noite, deserto, aurora) e o teste deixou as cores lavadas. → seção 5
