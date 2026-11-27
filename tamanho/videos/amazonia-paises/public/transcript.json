@@ -1,0 +1,704 @@
+[
+ {
+  "id": "w0",
+  "text": "Quantos",
+  "start": 0.2,
+  "end": 0.559
+ },
+ {
+  "id": "w1",
+  "text": "países",
+  "start": 0.57,
+  "end": 1.056
+ },
+ {
+  "id": "w2",
+  "text": "cabem",
+  "start": 1.068,
+  "end": 1.404
+ },
+ {
+  "id": "w3",
+  "text": "dentro",
+  "start": 1.415,
+  "end": 1.739
+ },
+ {
+  "id": "w4",
+  "text": "da",
+  "start": 1.751,
+  "end": 1.82
+ },
+ {
+  "id": "w5",
+  "text": "Amazônia",
+  "start": 1.832,
+  "end": 2.376
+ },
+ {
+  "id": "w6",
+  "text": "Esse",
+  "start": 2.906,
+  "end": 3.23
+ },
+ {
+  "id": "w7",
+  "text": "é",
+  "start": 3.242,
+  "end": 3.288
+ },
+ {
+  "id": "w8",
+  "text": "o",
+  "start": 3.3,
+  "end": 3.392
+ },
+ {
+  "id": "w9",
+  "text": "Teo",
+  "start": 3.404,
+  "end": 3.705
+ },
+ {
+  "id": "w10",
+  "text": "e",
+  "start": 3.925,
+  "end": 4.006
+ },
+ {
+  "id": "w11",
+  "text": "ele",
+  "start": 4.017,
+  "end": 4.168
+ },
+ {
+  "id": "w12",
+  "text": "chutou",
+  "start": 4.179,
+  "end": 4.654
+ },
+ {
+  "id": "w13",
+  "text": "três",
+  "start": 4.862,
+  "end": 5.302
+ },
+ {
+  "id": "w14",
+  "text": "Vamos",
+  "start": 5.832,
+  "end": 6.144
+ },
+ {
+  "id": "w15",
+  "text": "testar",
+  "start": 6.156,
+  "end": 6.549
+ },
+ {
+  "id": "w16",
+  "text": "começando",
+  "start": 6.769,
+  "end": 7.313
+ },
+ {
+  "id": "w17",
+  "text": "por",
+  "start": 7.325,
+  "end": 7.464
+ },
+ {
+  "id": "w18",
+  "text": "Portugal",
+  "start": 7.475,
+  "end": 8.043
+ },
+ {
+  "id": "w19",
+  "text": "Portugal",
+  "start": 8.573,
+  "end": 9.105
+ },
+ {
+  "id": "w20",
+  "text": "entrou",
+  "start": 9.117,
+  "end": 9.475
+ },
+ {
+  "id": "w21",
+  "text": "e",
+  "start": 9.718,
+  "end": 9.753
+ },
+ {
+  "id": "w22",
+  "text": "sobrou",
+  "start": 9.765,
+  "end": 10.1
+ },
+ {
+  "id": "w23",
+  "text": "floresta",
+  "start": 10.112,
+  "end": 10.54
+ },
+ {
+  "id": "w24",
+  "text": "de",
+  "start": 10.552,
+  "end": 10.644
+ },
+ {
+  "id": "w25",
+  "text": "monte",
+  "start": 10.656,
+  "end": 11.038
+ },
+ {
+  "id": "w26",
+  "text": "Agora",
+  "start": 11.568,
+  "end": 11.961
+ },
+ {
+  "id": "w27",
+  "text": "o",
+  "start": 11.973,
+  "end": 11.996
+ },
+ {
+  "id": "w28",
+  "text": "Reino",
+  "start": 12.008,
+  "end": 12.262
+ },
+ {
+  "id": "w29",
+  "text": "Unido",
+  "start": 12.274,
+  "end": 12.61
+ },
+ {
+  "id": "w30",
+  "text": "Depois",
+  "start": 13.14,
+  "end": 13.498
+ },
+ {
+  "id": "w31",
+  "text": "a",
+  "start": 13.51,
+  "end": 13.602
+ },
+ {
+  "id": "w32",
+  "text": "Itália",
+  "start": 13.614,
+  "end": 14.008
+ },
+ {
+  "id": "w33",
+  "text": "a",
+  "start": 14.123,
+  "end": 14.193
+ },
+ {
+  "id": "w34",
+  "text": "Alemanha",
+  "start": 14.204,
+  "end": 14.702
+ },
+ {
+  "id": "w35",
+  "text": "e",
+  "start": 14.714,
+  "end": 14.76
+ },
+ {
+  "id": "w36",
+  "text": "a",
+  "start": 14.772,
+  "end": 14.818
+ },
+ {
+  "id": "w37",
+  "text": "Espanha",
+  "start": 14.829,
+  "end": 15.292
+ },
+ {
+  "id": "w38",
+  "text": "Já",
+  "start": 15.822,
+  "end": 16.007
+ },
+ {
+  "id": "w39",
+  "text": "deve",
+  "start": 16.019,
+  "end": 16.239
+ },
+ {
+  "id": "w40",
+  "text": "estar",
+  "start": 16.251,
+  "end": 16.482
+ },
+ {
+  "id": "w41",
+  "text": "cheio",
+  "start": 16.494,
+  "end": 16.841
+ },
+ {
+  "id": "w42",
+  "text": "né",
+  "start": 17.061,
+  "end": 17.327
+ },
+ {
+  "id": "w43",
+  "text": "Nem",
+  "start": 18.122,
+  "end": 18.342
+ },
+ {
+  "id": "w44",
+  "text": "de",
+  "start": 18.353,
+  "end": 18.458
+ },
+ {
+  "id": "w45",
+  "text": "longe",
+  "start": 18.469,
+  "end": 18.92
+ },
+ {
+  "id": "w46",
+  "text": "Entra",
+  "start": 19.45,
+  "end": 19.74
+ },
+ {
+  "id": "w47",
+  "text": "a",
+  "start": 19.751,
+  "end": 19.786
+ },
+ {
+  "id": "w48",
+  "text": "França",
+  "start": 19.798,
+  "end": 20.168
+ },
+ {
+  "id": "w49",
+  "text": "inteira",
+  "start": 20.18,
+  "end": 20.643
+ },
+ {
+  "id": "w50",
+  "text": "Seis",
+  "start": 21.173,
+  "end": 21.508
+ },
+ {
+  "id": "w51",
+  "text": "países",
+  "start": 21.52,
+  "end": 22.064
+ },
+ {
+  "id": "w52",
+  "text": "e",
+  "start": 22.365,
+  "end": 22.423
+ },
+ {
+  "id": "w53",
+  "text": "só",
+  "start": 22.434,
+  "end": 22.619
+ },
+ {
+  "id": "w54",
+  "text": "encheram",
+  "start": 22.631,
+  "end": 23.036
+ },
+ {
+  "id": "w55",
+  "text": "um",
+  "start": 23.048,
+  "end": 23.14
+ },
+ {
+  "id": "w56",
+  "text": "terço",
+  "start": 23.152,
+  "end": 23.534
+ },
+ {
+  "id": "w57",
+  "text": "Então",
+  "start": 24.064,
+  "end": 24.515
+ },
+ {
+  "id": "w58",
+  "text": "vem",
+  "start": 24.527,
+  "end": 24.712
+ },
+ {
+  "id": "w59",
+  "text": "a",
+  "start": 24.723,
+  "end": 24.828
+ },
+ {
+  "id": "w60",
+  "text": "União",
+  "start": 24.839,
+  "end": 25.175
+ },
+ {
+  "id": "w61",
+  "text": "Europeia",
+  "start": 25.186,
+  "end": 25.649
+ },
+ {
+  "id": "w62",
+  "text": "toda",
+  "start": 25.661,
+  "end": 26.008
+ },
+ {
+  "id": "w63",
+  "text": "Vinte",
+  "start": 26.538,
+  "end": 26.804
+ },
+ {
+  "id": "w64",
+  "text": "e",
+  "start": 26.816,
+  "end": 26.839
+ },
+ {
+  "id": "w65",
+  "text": "sete",
+  "start": 26.851,
+  "end": 27.128
+ },
+ {
+  "id": "w66",
+  "text": "países",
+  "start": 27.14,
+  "end": 27.672
+ },
+ {
+  "id": "w67",
+  "text": "mais",
+  "start": 27.892,
+  "end": 28.147
+ },
+ {
+  "id": "w68",
+  "text": "de",
+  "start": 28.159,
+  "end": 28.274
+ },
+ {
+  "id": "w69",
+  "text": "quatro",
+  "start": 28.286,
+  "end": 28.633
+ },
+ {
+  "id": "w70",
+  "text": "milhões",
+  "start": 28.645,
+  "end": 29.003
+ },
+ {
+  "id": "w71",
+  "text": "de",
+  "start": 29.015,
+  "end": 29.096
+ },
+ {
+  "id": "w72",
+  "text": "quilômetros",
+  "start": 29.108,
+  "end": 29.64
+ },
+ {
+  "id": "w73",
+  "text": "quadrados",
+  "start": 29.652,
+  "end": 30.311
+ },
+ {
+  "id": "w74",
+  "text": "Tudo",
+  "start": 30.841,
+  "end": 31.131
+ },
+ {
+  "id": "w75",
+  "text": "isso",
+  "start": 31.142,
+  "end": 31.385
+ },
+ {
+  "id": "w76",
+  "text": "cabe",
+  "start": 31.397,
+  "end": 31.663
+ },
+ {
+  "id": "w77",
+  "text": "dentro",
+  "start": 31.675,
+  "end": 31.987
+ },
+ {
+  "id": "w78",
+  "text": "da",
+  "start": 31.999,
+  "end": 32.057
+ },
+ {
+  "id": "w79",
+  "text": "Amazônia",
+  "start": 32.068,
+  "end": 32.635
+ },
+ {
+  "id": "w80",
+  "text": "E",
+  "start": 33.165,
+  "end": 33.281
+ },
+ {
+  "id": "w81",
+  "text": "ainda",
+  "start": 33.293,
+  "end": 33.605
+ },
+ {
+  "id": "w82",
+  "text": "sobram",
+  "start": 33.617,
+  "end": 34.01
+ },
+ {
+  "id": "w83",
+  "text": "quase",
+  "start": 34.022,
+  "end": 34.392
+ },
+ {
+  "id": "w84",
+  "text": "dois",
+  "start": 34.404,
+  "end": 34.762
+ },
+ {
+  "id": "w85",
+  "text": "milhões",
+  "start": 34.774,
+  "end": 35.387
+ },
+ {
+  "id": "w86",
+  "text": "Só",
+  "start": 35.917,
+  "end": 36.195
+ },
+ {
+  "id": "w87",
+  "text": "a",
+  "start": 36.207,
+  "end": 36.265
+ },
+ {
+  "id": "w88",
+  "text": "parte",
+  "start": 36.276,
+  "end": 36.589
+ },
+ {
+  "id": "w89",
+  "text": "brasileira",
+  "start": 36.6,
+  "end": 37.075
+ },
+ {
+  "id": "w90",
+  "text": "ocupa",
+  "start": 37.086,
+  "end": 37.399
+ },
+ {
+  "id": "w91",
+  "text": "quase",
+  "start": 37.411,
+  "end": 37.781
+ },
+ {
+  "id": "w92",
+  "text": "metade",
+  "start": 37.792,
+  "end": 38.198
+ },
+ {
+  "id": "w93",
+  "text": "do",
+  "start": 38.209,
+  "end": 38.302
+ },
+ {
+  "id": "w94",
+  "text": "Brasil",
+  "start": 38.313,
+  "end": 38.753
+ },
+ {
+  "id": "w95",
+  "text": "No",
+  "start": 39.283,
+  "end": 39.457
+ },
+ {
+  "id": "w96",
+  "text": "total",
+  "start": 39.468,
+  "end": 39.873
+ },
+ {
+  "id": "w97",
+  "text": "são",
+  "start": 40.209,
+  "end": 40.383
+ },
+ {
+  "id": "w98",
+  "text": "cerca",
+  "start": 40.394,
+  "end": 40.753
+ },
+ {
+  "id": "w99",
+  "text": "de",
+  "start": 40.765,
+  "end": 40.857
+ },
+ {
+  "id": "w100",
+  "text": "seis",
+  "start": 40.869,
+  "end": 41.181
+ },
+ {
+  "id": "w101",
+  "text": "milhões",
+  "start": 41.193,
+  "end": 41.621
+ },
+ {
+  "id": "w102",
+  "text": "de",
+  "start": 41.633,
+  "end": 41.714
+ },
+ {
+  "id": "w103",
+  "text": "quilômetros",
+  "start": 41.725,
+  "end": 42.258
+ },
+ {
+  "id": "w104",
+  "text": "quadrados",
+  "start": 42.269,
+  "end": 42.941
+ },
+ {
+  "id": "w105",
+  "text": "Comenta",
+  "start": 43.471,
+  "end": 43.864
+ },
+ {
+  "id": "w106",
+  "text": "FLORESTA",
+  "start": 43.876,
+  "end": 44.327
+ },
+ {
+  "id": "w107",
+  "text": "se",
+  "start": 44.339,
+  "end": 44.443
+ },
+ {
+  "id": "w108",
+  "text": "você",
+  "start": 44.454,
+  "end": 44.721
+ },
+ {
+  "id": "w109",
+  "text": "não",
+  "start": 44.732,
+  "end": 44.94
+ },
+ {
+  "id": "w110",
+  "text": "imaginava",
+  "start": 44.952,
+  "end": 45.589
+ },
+ {
+  "id": "w111",
+  "text": "Quantos",
+  "start": 46.119,
+  "end": 46.477
+ },
+ {
+  "id": "w112",
+  "text": "países",
+  "start": 46.489,
+  "end": 46.975
+ },
+ {
+  "id": "w113",
+  "text": "cabem",
+  "start": 46.987,
+  "end": 47.322
+ },
+ {
+  "id": "w114",
+  "text": "dentro",
+  "start": 47.334,
+  "end": 47.658
+ },
+ {
+  "id": "w115",
+  "text": "da",
+  "start": 47.67,
+  "end": 47.739
+ },
+ {
+  "id": "w116",
+  "text": "Amazônia",
+  "start": 47.751,
+  "end": 48.295
+ }
+]
