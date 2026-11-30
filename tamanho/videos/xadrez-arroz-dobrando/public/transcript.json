@@ -1,0 +1,812 @@
+[
+ {
+  "id": "w0",
+  "text": "Diz",
+  "start": 0.2,
+  "end": 0.397
+ },
+ {
+  "id": "w1",
+  "text": "a",
+  "start": 0.408,
+  "end": 0.524
+ },
+ {
+  "id": "w2",
+  "text": "lenda",
+  "start": 0.536,
+  "end": 0.906
+ },
+ {
+  "id": "w3",
+  "text": "que",
+  "start": 0.918,
+  "end": 1.022
+ },
+ {
+  "id": "w4",
+  "text": "o",
+  "start": 1.033,
+  "end": 1.068
+ },
+ {
+  "id": "w5",
+  "text": "rei",
+  "start": 1.08,
+  "end": 1.288
+ },
+ {
+  "id": "w6",
+  "text": "riu",
+  "start": 1.3,
+  "end": 1.566
+ },
+ {
+  "id": "w7",
+  "text": "do",
+  "start": 1.577,
+  "end": 1.67
+ },
+ {
+  "id": "w8",
+  "text": "pedido",
+  "start": 1.681,
+  "end": 2.121
+ },
+ {
+  "id": "w9",
+  "text": "O",
+  "start": 2.651,
+  "end": 2.732
+ },
+ {
+  "id": "w10",
+  "text": "inventor",
+  "start": 2.744,
+  "end": 3.288
+ },
+ {
+  "id": "w11",
+  "text": "do",
+  "start": 3.3,
+  "end": 3.381
+ },
+ {
+  "id": "w12",
+  "text": "xadrez",
+  "start": 3.392,
+  "end": 3.809
+ },
+ {
+  "id": "w13",
+  "text": "queria",
+  "start": 3.82,
+  "end": 4.179
+ },
+ {
+  "id": "w14",
+  "text": "só",
+  "start": 4.191,
+  "end": 4.411
+ },
+ {
+  "id": "w15",
+  "text": "arroz",
+  "start": 4.422,
+  "end": 4.874
+ },
+ {
+  "id": "w16",
+  "text": "Um",
+  "start": 5.404,
+  "end": 5.566
+ },
+ {
+  "id": "w17",
+  "text": "grão",
+  "start": 5.577,
+  "end": 5.797
+ },
+ {
+  "id": "w18",
+  "text": "na",
+  "start": 5.809,
+  "end": 5.924
+ },
+ {
+  "id": "w19",
+  "text": "primeira",
+  "start": 5.936,
+  "end": 6.26
+ },
+ {
+  "id": "w20",
+  "text": "casa",
+  "start": 6.272,
+  "end": 6.654
+ },
+ {
+  "id": "w21",
+  "text": "Dois",
+  "start": 7.184,
+  "end": 7.496
+ },
+ {
+  "id": "w22",
+  "text": "na",
+  "start": 7.508,
+  "end": 7.6
+ },
+ {
+  "id": "w23",
+  "text": "segunda",
+  "start": 7.612,
+  "end": 8.075
+ },
+ {
+  "id": "w24",
+  "text": "quatro",
+  "start": 8.295,
+  "end": 8.642
+ },
+ {
+  "id": "w25",
+  "text": "na",
+  "start": 8.654,
+  "end": 8.758
+ },
+ {
+  "id": "w26",
+  "text": "terceira",
+  "start": 8.769,
+  "end": 9.279
+ },
+ {
+  "id": "w27",
+  "text": "Sempre",
+  "start": 9.809,
+  "end": 10.248
+ },
+ {
+  "id": "w28",
+  "text": "dobrando",
+  "start": 10.26,
+  "end": 10.758
+ },
+ {
+  "id": "w29",
+  "text": "até",
+  "start": 10.908,
+  "end": 11.221
+ },
+ {
+  "id": "w30",
+  "text": "a",
+  "start": 11.232,
+  "end": 11.29
+ },
+ {
+  "id": "w31",
+  "text": "casa",
+  "start": 11.302,
+  "end": 11.637
+ },
+ {
+  "id": "w32",
+  "text": "sessenta",
+  "start": 11.649,
+  "end": 12.077
+ },
+ {
+  "id": "w33",
+  "text": "e",
+  "start": 12.089,
+  "end": 12.123
+ },
+ {
+  "id": "w34",
+  "text": "quatro",
+  "start": 12.135,
+  "end": 12.505
+ },
+ {
+  "id": "w35",
+  "text": "Na",
+  "start": 13.035,
+  "end": 13.22
+ },
+ {
+  "id": "w36",
+  "text": "casa",
+  "start": 13.232,
+  "end": 13.556
+ },
+ {
+  "id": "w37",
+  "text": "vinte",
+  "start": 13.568,
+  "end": 13.915
+ },
+ {
+  "id": "w38",
+  "text": "treze",
+  "start": 14.065,
+  "end": 14.436
+ },
+ {
+  "id": "w39",
+  "text": "quilos",
+  "start": 14.447,
+  "end": 14.899
+ },
+ {
+  "id": "w40",
+  "text": "Na",
+  "start": 15.429,
+  "end": 15.614
+ },
+ {
+  "id": "w41",
+  "text": "casa",
+  "start": 15.625,
+  "end": 15.961
+ },
+ {
+  "id": "w42",
+  "text": "trinta",
+  "start": 15.973,
+  "end": 16.355
+ },
+ {
+  "id": "w43",
+  "text": "treze",
+  "start": 16.575,
+  "end": 16.922
+ },
+ {
+  "id": "w44",
+  "text": "toneladas",
+  "start": 16.933,
+  "end": 17.57
+ },
+ {
+  "id": "w45",
+  "text": "um",
+  "start": 17.813,
+  "end": 17.952
+ },
+ {
+  "id": "w46",
+  "text": "caminhão",
+  "start": 17.963,
+  "end": 18.45
+ },
+ {
+  "id": "w47",
+  "text": "Na",
+  "start": 18.98,
+  "end": 19.165
+ },
+ {
+  "id": "w48",
+  "text": "casa",
+  "start": 19.176,
+  "end": 19.512
+ },
+ {
+  "id": "w49",
+  "text": "quarenta",
+  "start": 19.524,
+  "end": 20.021
+ },
+ {
+  "id": "w50",
+  "text": "treze",
+  "start": 20.206,
+  "end": 20.53
+ },
+ {
+  "id": "w51",
+  "text": "mil",
+  "start": 20.542,
+  "end": 20.704
+ },
+ {
+  "id": "w52",
+  "text": "toneladas",
+  "start": 20.716,
+  "end": 21.341
+ },
+ {
+  "id": "w53",
+  "text": "um",
+  "start": 21.607,
+  "end": 21.711
+ },
+ {
+  "id": "w54",
+  "text": "navio",
+  "start": 21.723,
+  "end": 22.058
+ },
+ {
+  "id": "w55",
+  "text": "inteiro",
+  "start": 22.07,
+  "end": 22.51
+ },
+ {
+  "id": "w56",
+  "text": "Na",
+  "start": 23.04,
+  "end": 23.225
+ },
+ {
+  "id": "w57",
+  "text": "casa",
+  "start": 23.236,
+  "end": 23.549
+ },
+ {
+  "id": "w58",
+  "text": "cinquenta",
+  "start": 23.561,
+  "end": 24.116
+ },
+ {
+  "id": "w59",
+  "text": "catorze",
+  "start": 24.301,
+  "end": 24.799
+ },
+ {
+  "id": "w60",
+  "text": "milhões",
+  "start": 24.811,
+  "end": 25.181
+ },
+ {
+  "id": "w61",
+  "text": "de",
+  "start": 25.192,
+  "end": 25.285
+ },
+ {
+  "id": "w62",
+  "text": "toneladas",
+  "start": 25.297,
+  "end": 25.98
+ },
+ {
+  "id": "w63",
+  "text": "Mais",
+  "start": 26.51,
+  "end": 26.845
+ },
+ {
+  "id": "w64",
+  "text": "que",
+  "start": 26.857,
+  "end": 26.926
+ },
+ {
+  "id": "w65",
+  "text": "o",
+  "start": 26.938,
+  "end": 26.961
+ },
+ {
+  "id": "w66",
+  "text": "Brasil",
+  "start": 26.973,
+  "end": 27.366
+ },
+ {
+  "id": "w67",
+  "text": "colhe",
+  "start": 27.378,
+  "end": 27.678
+ },
+ {
+  "id": "w68",
+  "text": "de",
+  "start": 27.69,
+  "end": 27.76
+ },
+ {
+  "id": "w69",
+  "text": "arroz",
+  "start": 27.771,
+  "end": 28.153
+ },
+ {
+  "id": "w70",
+  "text": "num",
+  "start": 28.165,
+  "end": 28.361
+ },
+ {
+  "id": "w71",
+  "text": "ano",
+  "start": 28.373,
+  "end": 28.616
+ },
+ {
+  "id": "w72",
+  "text": "Na",
+  "start": 29.146,
+  "end": 29.331
+ },
+ {
+  "id": "w73",
+  "text": "última",
+  "start": 29.343,
+  "end": 29.69
+ },
+ {
+  "id": "w74",
+  "text": "casa",
+  "start": 29.702,
+  "end": 30.072
+ },
+ {
+  "id": "w75",
+  "text": "duzentos",
+  "start": 30.269,
+  "end": 30.79
+ },
+ {
+  "id": "w76",
+  "text": "e",
+  "start": 30.801,
+  "end": 30.928
+ },
+ {
+  "id": "w77",
+  "text": "trinta",
+  "start": 30.94,
+  "end": 31.183
+ },
+ {
+  "id": "w78",
+  "text": "bilhões",
+  "start": 31.195,
+  "end": 31.82
+ },
+ {
+  "id": "w79",
+  "text": "No",
+  "start": 32.35,
+  "end": 32.523
+ },
+ {
+  "id": "w80",
+  "text": "tabuleiro",
+  "start": 32.535,
+  "end": 33.009
+ },
+ {
+  "id": "w81",
+  "text": "todo",
+  "start": 33.021,
+  "end": 33.357
+ },
+ {
+  "id": "w82",
+  "text": "quase",
+  "start": 33.565,
+  "end": 33.935
+ },
+ {
+  "id": "w83",
+  "text": "quinhentos",
+  "start": 33.947,
+  "end": 34.537
+ },
+ {
+  "id": "w84",
+  "text": "bilhões",
+  "start": 34.549,
+  "end": 35.0
+ },
+ {
+  "id": "w85",
+  "text": "de",
+  "start": 35.012,
+  "end": 35.104
+ },
+ {
+  "id": "w86",
+  "text": "toneladas",
+  "start": 35.116,
+  "end": 35.799
+ },
+ {
+  "id": "w87",
+  "text": "Mais",
+  "start": 36.329,
+  "end": 36.641
+ },
+ {
+  "id": "w88",
+  "text": "de",
+  "start": 36.653,
+  "end": 36.757
+ },
+ {
+  "id": "w89",
+  "text": "seiscentos",
+  "start": 36.769,
+  "end": 37.313
+ },
+ {
+  "id": "w90",
+  "text": "anos",
+  "start": 37.324,
+  "end": 37.648
+ },
+ {
+  "id": "w91",
+  "text": "de",
+  "start": 37.66,
+  "end": 37.776
+ },
+ {
+  "id": "w92",
+  "text": "toda",
+  "start": 37.787,
+  "end": 38.03
+ },
+ {
+  "id": "w93",
+  "text": "a",
+  "start": 38.042,
+  "end": 38.065
+ },
+ {
+  "id": "w94",
+  "text": "colheita",
+  "start": 38.076,
+  "end": 38.47
+ },
+ {
+  "id": "w95",
+  "text": "do",
+  "start": 38.482,
+  "end": 38.574
+ },
+ {
+  "id": "w96",
+  "text": "planeta",
+  "start": 38.586,
+  "end": 39.083
+ },
+ {
+  "id": "w97",
+  "text": "Dava",
+  "start": 39.613,
+  "end": 39.949
+ },
+ {
+  "id": "w98",
+  "text": "para",
+  "start": 39.961,
+  "end": 40.146
+ },
+ {
+  "id": "w99",
+  "text": "cobrir",
+  "start": 40.157,
+  "end": 40.493
+ },
+ {
+  "id": "w100",
+  "text": "o",
+  "start": 40.505,
+  "end": 40.528
+ },
+ {
+  "id": "w101",
+  "text": "Brasil",
+  "start": 40.539,
+  "end": 40.898
+ },
+ {
+  "id": "w102",
+  "text": "inteiro",
+  "start": 40.91,
+  "end": 41.315
+ },
+ {
+  "id": "w103",
+  "text": "com",
+  "start": 41.326,
+  "end": 41.512
+ },
+ {
+  "id": "w104",
+  "text": "cinco",
+  "start": 41.523,
+  "end": 41.87
+ },
+ {
+  "id": "w105",
+  "text": "centímetros",
+  "start": 41.882,
+  "end": 42.542
+ },
+ {
+  "id": "w106",
+  "text": "de",
+  "start": 42.553,
+  "end": 42.623
+ },
+ {
+  "id": "w107",
+  "text": "arroz",
+  "start": 42.634,
+  "end": 43.086
+ },
+ {
+  "id": "w108",
+  "text": "Só",
+  "start": 43.616,
+  "end": 43.87
+ },
+ {
+  "id": "w109",
+  "text": "na",
+  "start": 43.882,
+  "end": 43.986
+ },
+ {
+  "id": "w110",
+  "text": "imaginação",
+  "start": 43.998,
+  "end": 44.727
+ },
+ {
+  "id": "w111",
+  "text": "claro",
+  "start": 44.912,
+  "end": 45.271
+ },
+ {
+  "id": "w112",
+  "text": "nenhum",
+  "start": 45.514,
+  "end": 45.838
+ },
+ {
+  "id": "w113",
+  "text": "reino",
+  "start": 45.849,
+  "end": 46.116
+ },
+ {
+  "id": "w114",
+  "text": "teria",
+  "start": 46.127,
+  "end": 46.417
+ },
+ {
+  "id": "w115",
+  "text": "tanto",
+  "start": 46.428,
+  "end": 46.799
+ },
+ {
+  "id": "w116",
+  "text": "O",
+  "start": 47.329,
+  "end": 47.433
+ },
+ {
+  "id": "w117",
+  "text": "rei",
+  "start": 47.444,
+  "end": 47.629
+ },
+ {
+  "id": "w118",
+  "text": "devia",
+  "start": 47.641,
+  "end": 47.954
+ },
+ {
+  "id": "w119",
+  "text": "ter",
+  "start": 47.965,
+  "end": 48.116
+ },
+ {
+  "id": "w120",
+  "text": "pagado",
+  "start": 48.127,
+  "end": 48.579
+ },
+ {
+  "id": "w121",
+  "text": "ou",
+  "start": 48.59,
+  "end": 48.694
+ },
+ {
+  "id": "w122",
+  "text": "não",
+  "start": 48.706,
+  "end": 48.984
+ },
+ {
+  "id": "w123",
+  "text": "Comenta",
+  "start": 49.514,
+  "end": 49.93
+ },
+ {
+  "id": "w124",
+  "text": "ARROZ",
+  "start": 49.942,
+  "end": 50.243
+ },
+ {
+  "id": "w125",
+  "text": "se",
+  "start": 50.254,
+  "end": 50.347
+ },
+ {
+  "id": "w126",
+  "text": "você",
+  "start": 50.359,
+  "end": 50.602
+ },
+ {
+  "id": "w127",
+  "text": "teria",
+  "start": 50.613,
+  "end": 50.856
+ },
+ {
+  "id": "w128",
+  "text": "aceitado",
+  "start": 50.868,
+  "end": 51.423
+ },
+ {
+  "id": "w129",
+  "text": "E",
+  "start": 51.953,
+  "end": 52.081
+ },
+ {
+  "id": "w130",
+  "text": "tudo",
+  "start": 52.092,
+  "end": 52.37
+ },
+ {
+  "id": "w131",
+  "text": "começou",
+  "start": 52.382,
+  "end": 52.833
+ },
+ {
+  "id": "w132",
+  "text": "com",
+  "start": 52.845,
+  "end": 52.995
+ },
+ {
+  "id": "w133",
+  "text": "um",
+  "start": 53.007,
+  "end": 53.088
+ },
+ {
+  "id": "w134",
+  "text": "grão",
+  "start": 53.099,
+  "end": 53.389
+ }
+]
