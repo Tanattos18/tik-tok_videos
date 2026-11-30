@@ -38,7 +38,7 @@
 {"slug":"bateria-carro","titulo":"Como a bateria do carro dá partida","categoria":"carro","angulo":"Placas de chumbo e ácido entregando 300 ampères ao motor de partida.","status":"pronto","n":36},
 {"slug":"lampada-led","titulo":"Como a lâmpada LED acende sem esquentar","categoria":"casa","angulo":"O chip que transforma corrente em luz; comparação com a de filamento.","status":"pronto","n":37},
 {"slug":"cinto-seguranca","titulo":"Como o cinto de segurança trava no tranco","categoria":"carro","angulo":"A esfera e a catraca que travam numa freada.","status":"pronto","n":38},
-{"slug":"cafeteira-expresso","titulo":"Como a máquina de café expresso funciona","categoria":"casa","angulo":"Água a 9 bar atravessando o pó.","status":"pendente","n":39},
+{"slug":"cafeteira-expresso","titulo":"Como a máquina de café expresso funciona","categoria":"casa","angulo":"Água a 9 bar atravessando o pó.","status":"pronto","n":39},
 {"n":40,"slug":"tatuzao-metro","titulo":"Como um tatuzão cava o túnel do metrô","categoria":"construcao","angulo":"A máquina que cava e monta as paredes do túnel ao mesmo tempo.","status":"pendente"},
 {"n":41,"slug":"relogio-mecanico","titulo":"Como funciona um relógio mecânico por dentro","categoria":"maquina","angulo":"A mola, o escape e o balanço contando o tempo sem bateria.","status":"pendente"},
 {"n":42,"slug":"vulcao","titulo":"O que acontece dentro de um vulcão","categoria":"natureza","angulo":"Viagem da câmara de magma até a erupção.","status":"pendente"},
