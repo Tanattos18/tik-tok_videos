@@ -12,7 +12,7 @@ VISUAL NOVO (25/11/2026, já no modelo): luz e reflexo pelo HDRI (base/ceu.ts us
 RECEITA DE RETENÇÃO (26/11/2026, obrigatória, vale acima do resto): leia a seção 0 do FORMATO-HISTORIA.md. Vídeo de 45 a 60 s
 (máximo 65), um corte a cada 1,5 a 2,5 s que mostra uma coisa NOVA e bem enquadrada (nada de zoom brusco, flash branco, tremida
 ou close que não dá para entender: o usuário reprovou em 26/11/2026), legenda em MAIÚSCULAS ~104 px com contorno,
-rosto do boneco em close boa parte do tempo e no 1º quadro, trilha com volumeTrilha() (sem buracos entre as frases), fim com
+rosto do boneco em close boa parte do tempo e no 1º quadro, VOZ SEMPRE NA FRENTE: trilha calma nivelada 20 dB abaixo da voz (canais/scripts/nivelar_trilha.py) e tocada com volumeTrilha(t, PALAVRAS) sem números (a música atrapalhava as falas, 30/11/2026), fim com
 pedido de comentário de UMA palavra ligado ao tema e último quadro emendando no primeiro; nunca pedido de inscrição.
 Antes de dar como pronto rode python -I canais/scripts/medir_video.py <o MP4> --conferir --max-dur 65: tem que terminar em "ok"
 (o .bat confere de novo e só aceita assim). Se falhar, corrija com cortes e luz (nunca zoom ou flash) e renderize de novo; depois

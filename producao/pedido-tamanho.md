@@ -14,7 +14,7 @@ cada 1 a 3 s, kit canais/akylla/base/kit/boneco3d.ts, legenda grande no centro, 
 RECEITA DE RETENÇÃO (26/11/2026, obrigatória, vale acima do resto): leia a seção 0 do FORMATO-HISTORIA.md. Vídeo de 45 a 60 s
 (máximo 65), um corte a cada 1,5 a 2,5 s que mostra uma coisa NOVA e bem enquadrada (nada de zoom brusco, flash branco, tremida
 ou close que não dá para entender: o usuário reprovou em 26/11/2026), legenda em MAIÚSCULAS ~104 px com contorno,
-rosto do boneco em close boa parte do tempo e no 1º quadro, trilha com volumeTrilha() (sem buracos entre as frases), fim com
+rosto do boneco em close boa parte do tempo e no 1º quadro, VOZ SEMPRE NA FRENTE: trilha calma nivelada 20 dB abaixo da voz (canais/scripts/nivelar_trilha.py) e tocada com volumeTrilha(t, PALAVRAS) sem números (a música atrapalhava as falas, 30/11/2026), fim com
 pedido de comentário de UMA palavra ligado ao tema e último quadro emendando no primeiro; nunca pedido de inscrição.
 Antes de dar como pronto rode python -I canais/scripts/medir_video.py <o MP4> --conferir --max-dur 65: tem que terminar em "ok"
 (o .bat confere de novo e só aceita assim). Se falhar, corrija com cortes e luz (nunca zoom ou flash) e renderize de novo; depois
@@ -31,7 +31,7 @@ PADRÃO DE QUALIDADE (pedidos do usuário, valem acima da pressa):
 - Legendas animadas profissionais palavra a palavra (políticas, seção 7), sincronizadas pelo transcript.json da voz.
 - Música de fundo sutil obrigatória (políticas, seção 6): use uma de canais/tamanho/trilhas/ (veja trilhas.json) que não tenha
   sido usada no vídeo anterior; se nenhuma servir, gere uma instrumental no ACE-Step (programa {{ACE}}\build\ace-synth.exe,
-  modelos em {{ACE_MODELOS}}; não instale nem baixe nada) e registre em trilhas.json. Volume pela volumeTrilha() (baixa embaixo da voz, sobe nas pausas).
+  modelos em {{ACE_MODELOS}}; não instale nem baixe nada) e registre em trilhas.json. Nivele com canais/scripts/nivelar_trilha.py (20 dB abaixo da voz) e toque com volumeTrilha(t, PALAVRAS) sem números.
 O vídeo só está pronto quando videos-prontos/tamanho/{{SLUG}}.mp4 existir e for conferido.
 
 ARQUIVO DE POSTAGEM (obrigatório, é o que o usuário usa para postar):

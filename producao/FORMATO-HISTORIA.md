@@ -18,7 +18,10 @@ nos vídeos do formato história: **3,5 a 4,4 mudanças na tela a cada 10 s** (o
    câmera contra o céu (estoura de branco). Mudanças extras vêm da história: expressão do boneco, chip, número contando.
 3. **Rosto em close boa parte do tempo**: o boneco do kit com a cabeça ocupando ~40% da tela reagindo (surpreso, bravo, tosse).
    O **1º quadro** tem rosto grande + o gancho escrito.
-4. **Som sem buracos**: trilha com `volumeTrilha()` (`base/ritmo.ts`: sobe nas pausas, desce embaixo da voz) + efeito em cada pausa.
+4. **Voz sempre na frente** (corrigido em 30/11/2026: o usuário reclamou que a música atrapalhava as falas): trilha calma,
+   sem vocal e sem melodia forte; **nivelada 20 dB abaixo da voz** com `python -I canais/scripts/nivelar_trilha.py public/narracao.wav
+   public/trilha.mp3` e tocada com `volumeTrilha(t, PALAVRAS)` **sem números** (sobe só até -13 dB nas pausas). Efeito sonoro
+   nunca em cima de uma palavra importante. Ouça 10 s do começo antes de entregar: se a música compete com a voz, baixe.
 5. **Final**: pedido de **comentário de uma palavra** ligado ao tema ("Comenta FREIO se já passou por isso") e o último quadro
    emendando no primeiro (loop). Nunca pedido de inscrição.
 6. **Conferência obrigatória** antes de dar o vídeo como pronto: `python -I canais/scripts/medir_video.py VIDEO.mp4 --conferir --max-dur 65`
@@ -76,7 +79,7 @@ nos vídeos do formato história: **3,5 a 4,4 mudanças na tela a cada 10 s** (o
 - Número grande sozinho no terço de cima quando ele é o assunto (o "16×").
 
 ## 4. Som
-- Trilha o tempo todo, com `volumeTrilha()` (0,18 embaixo da voz, 0,45 nas pausas; seção 0): uma instrumental própria do ACE-Step por vídeo (`sons/trilha.py`, ~15 min). Gere logo no começo e, enquanto roda, só escreva código: **um processo pesado por vez**
+- Trilha o tempo todo, **20 dB abaixo da voz** (`nivelar_trilha.py` + `volumeTrilha(t, PALAVRAS)` sem números; seção 0): uma instrumental própria do ACE-Step por vídeo (`sons/trilha.py`, ~15 min). Gere logo no começo e, enquanto roda, só escreva código: **um processo pesado por vez**
   (ACE-Step usa até 7 GB; junto com render, still ou Whisper o notebook de 8 GB derruba a sessão, como em 24/11/2026).
 - Efeito em cada corte (whoosh) e em cada ação (serra, tosse, plim da ideia, carimbo, moedas, máquina): `sons/efeitos.py`
   com `Mix` de `base/sons.py` (não chame o arquivo de `sons.py`: conflita com o módulo). Efeitos reais CC0 são bem-vindos.

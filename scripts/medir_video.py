@@ -2,14 +2,14 @@
     python -I canais/scripts/medir_video.py VIDEO.mp4 [--limiar 6] [--conferir] [--max-dur 65]
 
 Com --conferir, a última linha é "ok" (passou) ou "FALHOU: motivo" e o código de saída é 0/1: o fazer-video.ps1 usa isso
-para só aceitar o vídeo do Akylla e do Tamanho que passar (4,5+ cortes/10 s, trecho parado até 3,5 s, até 2 buracos de som,
+para só aceitar o vídeo do Akylla e do Tamanho que passar (4,5+ cortes/10 s, trecho parado até 3,5 s, até 2 silêncios mortos,
 até 1 s de tela quase branca, pico até -1 dBTP).
 
 Mede o que a referência "receita dos Shorts que estouram" (26/11/2026) apontou como diferença entre vídeo que trava e que viraliza:
 - mudanças na tela a cada 10 s (cortes, trocas grandes). Alvo nos canais 3D: um corte a cada 1,5-2,5 s mostrando algo novo;
   zoom brusco e flash foram reprovados (26/11/2026), então o número vem de cortes de verdade;
 - tela clara demais (flash branco ou cena estourada): no máximo 1 s quase branca;
-- buracos no som entre as falas (queda do volume momentâneo). Alvo: nenhuma queda de mais de 10 dB;
+- silêncio morto entre as falas (queda de mais de 20 dB, sem trilha nenhuma). Pausa com a trilha baixa é normal: a voz vem na frente;
 - volume integrado (-14 LUFS) e pico (até -1,5 dBTP).
 O rosto grande no 1º quadro e o tempo de close não são medidos aqui: confira na folha de contato."""
 import argparse
@@ -65,7 +65,7 @@ def main():
     for t, v in m:
         if t < 0.5 or t > dur - 0.6:
             continue
-        if v < mediana - 10:
+        if v < mediana - 20:
             dentro = dentro or t
         elif dentro:
             if t - dentro >= 0.2:
@@ -75,9 +75,9 @@ def main():
     pico = re.findall(r"Peak:\s*(-?[\d.]+) dBFS", log)
     print(f"Som: volume mediano {mediana:.1f} LUFS momentâneo; integrado {integ[-1] if integ else '?'} LUFS (alvo -14); pico {pico[-1] if pico else '?'} dBTP (até -1,5)")
     if buracos:
-        print(f"  {len(buracos)} buraco(s) de mais de 10 dB: " + ", ".join(f"{a:.1f}-{b:.1f}s" for a, b in buracos[:12]))
+        print(f"  {len(buracos)} silêncio(s) morto(s) (queda de mais de 20 dB): " + ", ".join(f"{a:.1f}-{b:.1f}s" for a, b in buracos[:12]))
     else:
-        print("  sem buracos de som (nenhuma queda de 10 dB entre as falas)")
+        print("  sem silêncio morto entre as falas")
     if o.conferir:
         ritmo = len(trocas) / dur * 10
         motivos = []
@@ -86,7 +86,7 @@ def main():
         if maior > 3.5:
             motivos.append(f"trecho parado de {maior:.1f} s (maximo 3,5)")
         if len(buracos) > 2:
-            motivos.append(f"{len(buracos)} buracos de som (maximo 2, alvo 0)")
+            motivos.append(f"{len(buracos)} silencios mortos (maximo 2): falta a trilha baixa nas pausas")
         if branco > 1.0:
             motivos.append(f"{branco:.1f} s de tela quase branca (maximo 1; tire flash e baixe a luz)")
         if o.max_dur and dur > o.max_dur:
