@@ -52,6 +52,8 @@
           "sab"
         ]
       }
-    ]
+    ],
+    "postar_youtube": true,
+    "_postar_youtube": "Depois de produzir, envia ao YouTube do Akylla (API oficial) os vídeos prontos com data futura no .txt e confere os enviados. Desligue com false. Passo a passo: canais/producao/POSTAGEM-YOUTUBE.md"
   }
 }

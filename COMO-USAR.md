@@ -5,7 +5,7 @@ Na pasta do estúdio (`Vide_Macker`), dê dois cliques em:
 - **`Fazer video Akylla.bat`**: vídeos do Akylla Studio (9:16), o próximo tema da fila.
 - **`Fazer video Lumi.bat`**: episódios da Lumi Bloquinhos, série "Lumi na Bíblia" (16:9), a próxima história da fila.
 - **`Fazer video Tamanho.bat`**: vídeos do Tamanho de Tudo (9:16, postados no Akylla), o próximo tema da fila.
-- **`Agente diario.bat`**: o agente que faz tudo sozinho toda noite (A = agendar, R = rodar agora, V = ver o plano, S = status, D = desligar). O plano (canais, quantos, dias, hora) fica em `canais\producao\config.json`, campo `agente`; o relatório sai em `logsgente-DATA.txt` e abre sozinho de manhã.
+- **`Agente diario.bat`**: o agente que faz tudo sozinho toda noite (A = agendar, R = rodar agora, V = ver o plano, S = status, D = desligar). O plano (canais, quantos, dias, hora) fica em `canais\producao\config.json`, campo `agente`; o relatório sai em `logs\agente-DATA.txt` e abre sozinho de manhã. Ele também posta no **YouTube do Akylla** na data do `.txt` (Y = autorizar uma vez, T = testar; configuração em `canais\producao\POSTAGEM-YOUTUBE.md`). TikTok continua com você.
 - **`Atualizar estudio.bat`**: deixa a pasta igual ao GitHub (rode antes de produzir em outro notebook).
 
 Akylla e Tamanho seguem o formato "história com gente" (`canais\producao\FORMATO-HISTORIA.md`).
