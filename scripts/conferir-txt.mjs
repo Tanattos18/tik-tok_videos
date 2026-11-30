@@ -11,6 +11,8 @@ if (!t.startsWith("####")) erros.push("não começa com o cabeçalho ##### do mo
 for (const s of ["Postar em:", "== 1. ARQUIVOS", "== 2.", "== 3.", "TÍTULO", "DESCRIÇÃO", "CONFIGURAÇÃO"]) if (!t.includes(s)) erros.push(`falta "${s}"`);
 const sobra = t.match(/<[^<>\n]{1,80}>/g);
 if (sobra) erros.push(`campos do modelo não preenchidos: ${sobra.slice(0, 5).join(" ")}`);
+// caminho com barra invertida escrito por Python vira caractere de controle (a barra + "a" de "akylla" vira BEL)
+if (/[\x07\x08\x0b\x0c]/.test(t)) erros.push("caractere de controle no texto (caminho com barra invertida estragado): escreva os caminhos com / ou com a barra dobrada");
 if (t.length < 1500) erros.push(`curto demais (${t.length} caracteres): deve ser o modelo inteiro preenchido, não só a narração`);
 if (erros.length) { console.error(`.txt fora do padrão (${arq}):\n- ` + erros.join("\n- ")); process.exit(1); }
 console.log(`ok: ${arq}`);
