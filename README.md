@@ -1,10 +1,10 @@
-# Canais de vídeo (Akylla Studio, Lumi Bloquinhos e cortes)
+# Canais de vídeo (Akylla Studio, com o Tamanho de Tudo, e Lumi Bloquinhos)
 
 Sistemas que transformam um tema em vídeo pronto para postar, sem custo: tudo roda localmente
 (Remotion + Three.js, voz do Edge, música no ACE-Step, legendas com faster-whisper).
 Repositório privado `Tanattos18/tik-tok_videos`. Roda dentro do estúdio (`estudio-video`), na pasta `canais/`, e usa
 as venvs de `../programas/voz/.venv` e `../programas/legendas/.venv`. **O usuário posta**: nada é publicado ou agendado
-pela produção (exceto os Shorts de cortes, pelo `Postar shorts.bat`). Vídeos e `.txt` de postagem ficam em
+pela produção. Vídeos e `.txt` de postagem ficam em
 `../videos-prontos/CANAL/`, fora deste repositório; vídeo já postado sai das pastas.
 
 | Canal | Formato | Pasta | Regras | Passo a passo | Fila |
@@ -12,7 +12,6 @@ pela produção (exceto os Shorts de cortes, pelo `Postar shorts.bat`). Vídeos 
 | **Akylla Studio** ("como funciona por dentro") | 9:16, 45-60 s, YouTube + TikTok, formato "história com gente" | `akylla/` | `akylla/POLITICAS.md` | `akylla/PROCESSO.md` | `akylla/temas/temas.json` |
 | **Tamanho de Tudo** (postado no Akylla) | 9:16, 45-60 s, comparação de escala, formato "história com gente" | `tamanho/` | `tamanho/POLITICAS.md` | `tamanho/PROCESSO.md` | `tamanho/temas/temas.json` |
 | **Lumi Bloquinhos**, série "Lumi na Bíblia" (infantil evangélico) | 16:9, 6-8 min, YouTube | `lumi/` | `lumi/POLITICAS.md` | `lumi/PROCESSO.md` (seção 10) | `lumi/temas/historias.json` |
-| **Cortes** de lives de games (DKS GAMES) | 9:16, Shorts | `cortes/` | `cortes/POLITICAS.md` | `cortes/CANAL.md` | `cortes/lives.json` |
 
 ## Produção (os `.bat` da raiz do estúdio chamam `fazer-video.ps1`)
 
@@ -66,3 +65,8 @@ A turma **Lumi, Eloá (7) e Miguel (9)** visita as histórias da Bíblia como tu
 Pelo estúdio: `instalar.ps1` (e `Atualizar estudio.bat` para deixar a pasta igual ao GitHub). Vídeos, áudios mixados e
 renders não entram no git (refazem-se pelo código). Entram: louvores da Lumi, vozes dos personagens, trilhas do Tamanho
 e os efeitos CC0 da biblioteca.
+
+## Encerrados (só arquivo)
+
+- `cortes/` (DKS GAMES, cortes de lives de GTA 6): encerrado pelo usuário em 30/11/2026; o código trava na entrada e nada é postado.
+- `jogos/` (piloto "E se sua vó jogasse videogame?", 26/11/2026): em espera; o foco é só Akylla e Lumi.

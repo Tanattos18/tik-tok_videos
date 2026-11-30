@@ -1,5 +1,7 @@
 # Políticas dos cortes de lives (canal @dksgames6851)
 
+> **ENCERRADO em 30/11/2026** pelo usuário: o canal DKS GAMES não recebe mais cortes nem postagens. Arquivo de referência.
+
 Lidas pelo `Fazer cortes.bat` antes de cada live e enviadas ao Claude junto com o pedido. Mude aqui e faça commit.
 
 ## 1. O que entra

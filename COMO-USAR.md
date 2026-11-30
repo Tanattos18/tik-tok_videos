@@ -5,7 +5,6 @@ Na pasta do estúdio (`Vide_Macker`), dê dois cliques em:
 - **`Fazer video Akylla.bat`**: vídeos do Akylla Studio (9:16), o próximo tema da fila.
 - **`Fazer video Lumi.bat`**: episódios da Lumi Bloquinhos, série "Lumi na Bíblia" (16:9), a próxima história da fila.
 - **`Fazer video Tamanho.bat`**: vídeos do Tamanho de Tudo (9:16, postados no Akylla), o próximo tema da fila.
-- **`Fazer cortes.bat`** / **`Postar shorts.bat`**: cortes de lives de games e postagem dos Shorts (DKS GAMES).
 - **`Atualizar estudio.bat`**: deixa a pasta igual ao GitHub (rode antes de produzir em outro notebook).
 
 Akylla e Tamanho seguem o formato "história com gente" (`canais\producao\FORMATO-HISTORIA.md`).

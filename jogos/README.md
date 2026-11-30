@@ -1,4 +1,4 @@
-# Canal de jogos (piloto, nome ainda não escolhido)
+# Canal de jogos (piloto, nome ainda não escolhido) — EM ESPERA desde 30/11/2026 (foco só no Akylla e na Lumi)
 
 Formato "E se...?" com humor de família, 9:16, 60 s, desenho 2D em código (Remotion), sem IA paga.
 Receita estudada em 26/11/2026 (vídeo de referência sobre canal de Shorts de jogos): copiar a **estrutura**, nunca o vídeo.

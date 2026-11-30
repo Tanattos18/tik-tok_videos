@@ -360,6 +360,7 @@ def processar(cfg, lives, live):
 
 # ---------------------------------------------------------------- principal
 def main():
+    sys.exit("Canal de cortes (DKS GAMES) encerrado pelo usuário em 30/11/2026: nada é cortado nem postado. O código fica só de arquivo.")
     a = argparse.ArgumentParser()
     a.add_argument("--quantidade", type=int, default=1)
     a.add_argument("--so-decidir", action="store_true")
