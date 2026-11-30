@@ -373,4 +373,4 @@ try {
 }
 Passo "Fim. Nada foi publicado. Vídeos e .txt de postagem em: $pastaVideos"
 $feitos | ForEach-Object { Write-Host "   - $_" }
-if ($feitos) { Start-Process explorer.exe "`"$pastaVideos`"" }
+if ($feitos -and -not $env:ESTUDIO_AGENTE) { Start-Process explorer.exe "`"$pastaVideos`"" }  # o agente noturno não abre janelas
