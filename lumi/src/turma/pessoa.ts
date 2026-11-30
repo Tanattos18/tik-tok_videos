@@ -8,7 +8,7 @@ export type Visual = {
   estiloCabelo: "coques" | "cachos" | "bone"; acessorio?: number; roupaTipo: "moletom" | "vestido" | "camiseta";
   estampa: "estrela" | "coracao" | "dino"; corEstampa: number; mochila?: number; lanterna?: boolean; escala?: number;
   // 16/11/2026 (série bíblica): chapéu de turista, binóculo no pescoço, barba, véu/manto de cabeça e cajado
-  chapeu?: number; binoculo?: boolean; barba?: number; veu?: number; cajado?: boolean; semEstampa?: boolean;
+  chapeu?: number; touca?: number; cachecol?: number; binoculo?: boolean; barba?: number; veu?: number; cajado?: boolean; semEstampa?: boolean;
   // 18/11/2026 (EP 15): máscara e pé de pato de mergulho
   mascara?: boolean; nadadeiras?: boolean;
 };
@@ -162,6 +162,18 @@ export const criarPessoa = (v: Visual) => {
     caixa(1.2, 0.08, 0.6, new THREE.Color(cor).multiplyScalar(0.8).getHex(), 0, 1.2, 0.86, cabeca);
     caixa(0.16, 0.08, 0.16, 0xffffff, 0, 1.56, -0.02, cabeca);
     caixa(0.5, 0.22, 0.04, 0xffffff, 0, 1.38, 0.7, cabeca);
+  }
+  // Touca com pompom e cachecol (EP 20, noite fria de Belém)
+  if (v.touca !== undefined) {
+    const topo = v.estiloCabelo === "cachos" ? 1.56 : v.estiloCabelo === "coques" ? 1.5 : 1.6;
+    caixa(1.62, 0.5, 1.5, v.touca, 0, topo + 0.1, 0, cabeca);
+    caixa(1.68, 0.2, 1.56, 0xffffff, 0, topo - 0.14, 0, cabeca);
+    caixa(0.36, 0.3, 0.36, 0xffffff, 0, topo + 0.5, 0, cabeca);
+  }
+  if (v.cachecol !== undefined) {
+    caixa(1.16, 0.24, 0.8, v.cachecol, 0, 1.0, 0, tronco);
+    caixa(0.3, 0.8, 0.1, v.cachecol, 0.3, 0.62, 0.38, tronco);
+    caixa(0.3, 0.12, 0.12, 0xffffff, 0.3, 0.26, 0.38, tronco);
   }
   // Acessórios da série bíblica (opcionais)
   if (v.chapeu !== undefined) {

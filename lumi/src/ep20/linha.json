@@ -1,0 +1,4486 @@
+{
+"duracao": 362.21569160997745,
+"cenas": [
+{
+"id": "musica_abertura",
+"de": 0.0,
+"ate": 40.0,
+"musica": "abertura",
+"abre": 0.0,
+"periodo": 0.518,
+"fase": 0.02,
+"palavras": [
+{
+"text": "Ei",
+"start": 0.0,
+"end": 0.3,
+"nota": 60,
+"novaLinha": true
+},
+{
+"text": "turminha",
+"start": 5.14,
+"end": 5.44,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "Vem",
+"start": 6.84,
+"end": 7.44,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "cantar",
+"start": 8.7,
+"end": 9.0,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "Hoje",
+"start": 9.3,
+"end": 9.68,
+"nota": 60,
+"novaLinha": true
+},
+{
+"text": "vos",
+"start": 9.68,
+"end": 10.06,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "nasceu",
+"start": 10.06,
+"end": 10.62,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "o",
+"start": 10.62,
+"end": 10.74,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "Salvador",
+"start": 10.74,
+"end": 10.86,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "Salvador",
+"start": 10.86,
+"end": 11.5,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "Salvador",
+"start": 11.9,
+"end": 12.58,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "Mão",
+"start": 12.85,
+"end": 13.075,
+"nota": 60,
+"novaLinha": true
+},
+{
+"text": "pra",
+"start": 13.1,
+"end": 13.34,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "cima",
+"start": 13.34,
+"end": 13.74,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "glória",
+"start": 14.0,
+"end": 14.3,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "a",
+"start": 14.3,
+"end": 14.54,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "Deus",
+"start": 14.54,
+"end": 14.74,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "Uô",
+"start": 14.935,
+"end": 15.291,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "uô",
+"start": 15.331,
+"end": 16.231,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "Brilha",
+"start": 16.78,
+"end": 17.48,
+"nota": 60,
+"novaLinha": true
+},
+{
+"text": "a",
+"start": 17.48,
+"end": 17.58,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "estrela",
+"start": 17.58,
+"end": 18.04,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "em",
+"start": 18.04,
+"end": 18.42,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "Belém",
+"start": 18.42,
+"end": 18.94,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "Bate",
+"start": 19.08,
+"end": 19.54,
+"nota": 60,
+"novaLinha": true
+},
+{
+"text": "palma",
+"start": 19.54,
+"end": 20.1,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "bate",
+"start": 20.28,
+"end": 20.54,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "o",
+"start": 20.54,
+"end": 20.68,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "pé",
+"start": 20.68,
+"end": 21.0,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "Aleluia",
+"start": 28.32,
+"end": 28.62,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "Os",
+"start": 28.92,
+"end": 29.74,
+"nota": 60,
+"novaLinha": true
+},
+{
+"text": "pastores",
+"start": 29.74,
+"end": 30.4,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "de",
+"start": 30.4,
+"end": 30.7,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "noite",
+"start": 30.7,
+"end": 31.04,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "vigiavam",
+"start": 31.04,
+"end": 32.06,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "o",
+"start": 32.06,
+"end": 32.38,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "rebanho",
+"start": 32.38,
+"end": 33.12,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "Um",
+"start": 33.12,
+"end": 33.72,
+"nota": 60,
+"novaLinha": true
+},
+{
+"text": "anjo",
+"start": 33.72,
+"end": 34.02,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "apareceu",
+"start": 34.02,
+"end": 34.94,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "e",
+"start": 34.94,
+"end": 35.5,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "a",
+"start": 35.5,
+"end": 35.7,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "luz",
+"start": 35.7,
+"end": 35.94,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "brilhou",
+"start": 35.94,
+"end": 36.46,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "no",
+"start": 36.46,
+"end": 36.68,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "campo",
+"start": 36.68,
+"end": 37.14,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "Não",
+"start": 37.14,
+"end": 38.0,
+"nota": 60,
+"novaLinha": true
+},
+{
+"text": "temais",
+"start": 38.24,
+"end": 38.58,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "nasceu",
+"start": 38.58,
+"end": 39.04,
+"nota": 60,
+"novaLinha": false
+}
+]
+},
+{
+"id": "casa",
+"de": 40.3,
+"ate": 98.9994557823129,
+"falas": [
+{
+"quem": "N",
+"texto": "Naquela tarde fria de dezembro, a turma estava no quintal, de touca e cachecol, enfeitando tudo para o Natal.",
+"de": 41.0,
+"ate": 47.8,
+"palavras": [
+{
+"text": "Naquela",
+"start": 41.05,
+"end": 41.493
+},
+{
+"text": "tarde",
+"start": 41.506,
+"end": 41.896
+},
+{
+"text": "fria",
+"start": 41.909,
+"end": 42.222
+},
+{
+"text": "de",
+"start": 42.235,
+"end": 42.313
+},
+{
+"text": "dezembro",
+"start": 42.326,
+"end": 42.964
+},
+{
+"text": "a",
+"start": 43.029,
+"end": 43.12
+},
+{
+"text": "turma",
+"start": 43.159,
+"end": 43.498
+},
+{
+"text": "estava",
+"start": 43.511,
+"end": 43.876
+},
+{
+"text": "no",
+"start": 43.889,
+"end": 43.993
+},
+{
+"text": "quintal",
+"start": 44.006,
+"end": 44.527
+},
+{
+"text": "de",
+"start": 44.683,
+"end": 44.839
+},
+{
+"text": "touca",
+"start": 44.865,
+"end": 45.217
+},
+{
+"text": "e",
+"start": 45.23,
+"end": 45.282
+},
+{
+"text": "cachecol",
+"start": 45.295,
+"end": 45.894
+},
+{
+"text": "enfeitando",
+"start": 46.024,
+"end": 46.597
+},
+{
+"text": "tudo",
+"start": 46.623,
+"end": 46.909
+},
+{
+"text": "para",
+"start": 46.922,
+"end": 47.079
+},
+{
+"text": "o",
+"start": 47.092,
+"end": 47.118
+},
+{
+"text": "Natal",
+"start": 47.131,
+"end": 47.599
+}
+]
+},
+{
+"quem": "E",
+"texto": "Eu já escrevi a minha cartinha! Quero uma boneca, um patinete e um castelo de blocos gigante!",
+"de": 48.35,
+"ate": 53.79,
+"palavras": [
+{
+"text": "Eu",
+"start": 48.4,
+"end": 48.508
+},
+{
+"text": "já",
+"start": 48.52,
+"end": 48.652
+},
+{
+"text": "escrevi",
+"start": 48.664,
+"end": 49.085
+},
+{
+"text": "a",
+"start": 49.097,
+"end": 49.169
+},
+{
+"text": "minha",
+"start": 49.181,
+"end": 49.361
+},
+{
+"text": "cartinha",
+"start": 49.373,
+"end": 49.962
+},
+{
+"text": "Quero",
+"start": 50.212,
+"end": 50.405
+},
+{
+"text": "uma",
+"start": 50.417,
+"end": 50.549
+},
+{
+"text": "boneca",
+"start": 50.561,
+"end": 51.09
+},
+{
+"text": "um",
+"start": 51.138,
+"end": 51.222
+},
+{
+"text": "patinete",
+"start": 51.234,
+"end": 51.847
+},
+{
+"text": "e",
+"start": 51.859,
+"end": 51.895
+},
+{
+"text": "um",
+"start": 51.907,
+"end": 51.979
+},
+{
+"text": "castelo",
+"start": 51.991,
+"end": 52.46
+},
+{
+"text": "de",
+"start": 52.472,
+"end": 52.568
+},
+{
+"text": "blocos",
+"start": 52.58,
+"end": 52.989
+},
+{
+"text": "gigante",
+"start": 53.001,
+"end": 53.59
+}
+]
+},
+{
+"quem": "M",
+"texto": "Eloá, o Natal não é só ganhar presente.",
+"de": 54.21,
+"ate": 57.082,
+"palavras": [
+{
+"text": "Eloá",
+"start": 54.26,
+"end": 54.701
+},
+{
+"text": "o",
+"start": 54.983,
+"end": 55.032
+},
+{
+"text": "Natal",
+"start": 55.044,
+"end": 55.473
+},
+{
+"text": "não",
+"start": 55.485,
+"end": 55.645
+},
+{
+"text": "é",
+"start": 55.657,
+"end": 55.706
+},
+{
+"text": "só",
+"start": 55.718,
+"end": 55.927
+},
+{
+"text": "ganhar",
+"start": 55.939,
+"end": 56.294
+},
+{
+"text": "presente",
+"start": 56.306,
+"end": 56.882
+}
+]
+},
+{
+"quem": "E",
+"texto": "Mas os presentes são a melhor parte!",
+"de": 57.502,
+"ate": 59.82,
+"palavras": [
+{
+"text": "Mas",
+"start": 57.552,
+"end": 57.697
+},
+{
+"text": "os",
+"start": 57.709,
+"end": 57.877
+},
+{
+"text": "presentes",
+"start": 57.889,
+"end": 58.454
+},
+{
+"text": "são",
+"start": 58.466,
+"end": 58.646
+},
+{
+"text": "a",
+"start": 58.658,
+"end": 58.694
+},
+{
+"text": "melhor",
+"start": 58.706,
+"end": 59.055
+},
+{
+"text": "parte",
+"start": 59.091,
+"end": 59.62
+}
+]
+},
+{
+"quem": "L",
+"texto": "Será? Hoje eu vou te mostrar o maior presente de Natal de todos.",
+"de": 60.24,
+"ate": 64.435,
+"palavras": [
+{
+"text": "Será",
+"start": 60.29,
+"end": 60.804
+},
+{
+"text": "Hoje",
+"start": 61.073,
+"end": 61.355
+},
+{
+"text": "eu",
+"start": 61.367,
+"end": 61.416
+},
+{
+"text": "vou",
+"start": 61.428,
+"end": 61.576
+},
+{
+"text": "te",
+"start": 61.588,
+"end": 61.686
+},
+{
+"text": "mostrar",
+"start": 61.698,
+"end": 62.127
+},
+{
+"text": "o",
+"start": 62.139,
+"end": 62.176
+},
+{
+"text": "maior",
+"start": 62.188,
+"end": 62.617
+},
+{
+"text": "presente",
+"start": 62.642,
+"end": 63.132
+},
+{
+"text": "de",
+"start": 63.144,
+"end": 63.242
+},
+{
+"text": "Natal",
+"start": 63.254,
+"end": 63.61
+},
+{
+"text": "de",
+"start": 63.622,
+"end": 63.757
+},
+{
+"text": "todos",
+"start": 63.769,
+"end": 64.235
+}
+]
+},
+{
+"quem": "E",
+"texto": "Maior que um castelo de blocos gigante?",
+"de": 64.855,
+"ate": 67.328,
+"palavras": [
+{
+"text": "Maior",
+"start": 64.905,
+"end": 65.35
+},
+{
+"text": "que",
+"start": 65.362,
+"end": 65.47
+},
+{
+"text": "um",
+"start": 65.482,
+"end": 65.554
+},
+{
+"text": "castelo",
+"start": 65.566,
+"end": 66.035
+},
+{
+"text": "de",
+"start": 66.047,
+"end": 66.131
+},
+{
+"text": "blocos",
+"start": 66.143,
+"end": 66.527
+},
+{
+"text": "gigante",
+"start": 66.539,
+"end": 67.128
+}
+]
+},
+{
+"quem": "L",
+"texto": "Muito maior! Fica com a sua touca e o seu cachecol, que a noite lá é fria.",
+"de": 67.748,
+"ate": 72.274,
+"palavras": [
+{
+"text": "Muito",
+"start": 67.798,
+"end": 68.154
+},
+{
+"text": "maior",
+"start": 68.166,
+"end": 68.558
+},
+{
+"text": "Fica",
+"start": 68.815,
+"end": 69.121
+},
+{
+"text": "com",
+"start": 69.133,
+"end": 69.244
+},
+{
+"text": "a",
+"start": 69.256,
+"end": 69.305
+},
+{
+"text": "sua",
+"start": 69.317,
+"end": 69.55
+},
+{
+"text": "touca",
+"start": 69.587,
+"end": 69.979
+},
+{
+"text": "e",
+"start": 69.991,
+"end": 70.052
+},
+{
+"text": "o",
+"start": 70.065,
+"end": 70.114
+},
+{
+"text": "seu",
+"start": 70.126,
+"end": 70.297
+},
+{
+"text": "cachecol",
+"start": 70.31,
+"end": 70.861
+},
+{
+"text": "que",
+"start": 70.898,
+"end": 71.008
+},
+{
+"text": "a",
+"start": 71.02,
+"end": 71.082
+},
+{
+"text": "noite",
+"start": 71.094,
+"end": 71.425
+},
+{
+"text": "lá",
+"start": 71.437,
+"end": 71.56
+},
+{
+"text": "é",
+"start": 71.572,
+"end": 71.633
+},
+{
+"text": "fria",
+"start": 71.645,
+"end": 72.074
+}
+]
+},
+{
+"quem": "M",
+"texto": "Lá onde, Lumi?",
+"de": 72.694,
+"ate": 74.17,
+"palavras": [
+{
+"text": "Lá",
+"start": 72.744,
+"end": 72.941
+},
+{
+"text": "onde",
+"start": 72.953,
+"end": 73.333
+},
+{
+"text": "Lumi",
+"start": 73.566,
+"end": 73.97
+}
+]
+},
+{
+"quem": "L",
+"texto": "Em Belém, na noite em que Jesus nasceu!",
+"de": 74.59,
+"ate": 76.874,
+"palavras": [
+{
+"text": "Em",
+"start": 74.64,
+"end": 74.75
+},
+{
+"text": "Belém",
+"start": 74.763,
+"end": 75.142
+},
+{
+"text": "na",
+"start": 75.167,
+"end": 75.289
+},
+{
+"text": "noite",
+"start": 75.302,
+"end": 75.657
+},
+{
+"text": "em",
+"start": 75.669,
+"end": 75.718
+},
+{
+"text": "que",
+"start": 75.731,
+"end": 75.816
+},
+{
+"text": "Jesus",
+"start": 75.829,
+"end": 76.196
+},
+{
+"text": "nasceu",
+"start": 76.209,
+"end": 76.674
+}
+]
+},
+{
+"quem": "E",
+"texto": "Uau! Eu vou ver o bebê Jesus?",
+"de": 77.294,
+"ate": 79.646,
+"palavras": [
+{
+"text": "Uau",
+"start": 77.344,
+"end": 77.741
+},
+{
+"text": "Eu",
+"start": 78.003,
+"end": 78.112
+},
+{
+"text": "vou",
+"start": 78.124,
+"end": 78.28
+},
+{
+"text": "ver",
+"start": 78.292,
+"end": 78.484
+},
+{
+"text": "o",
+"start": 78.496,
+"end": 78.544
+},
+{
+"text": "bebê",
+"start": 78.556,
+"end": 78.845
+},
+{
+"text": "Jesus",
+"start": 78.857,
+"end": 79.446
+}
+]
+},
+{
+"quem": "N",
+"texto": "A Lumi abriu a Bíblia no livro de Lucas, capítulo dois, e acendeu a sua lanterna em cima da página.",
+"de": 80.066,
+"ate": 86.37,
+"palavras": [
+{
+"text": "A",
+"start": 80.116,
+"end": 80.207
+},
+{
+"text": "Lumi",
+"start": 80.22,
+"end": 80.467
+},
+{
+"text": "abriu",
+"start": 80.48,
+"end": 80.819
+},
+{
+"text": "a",
+"start": 80.832,
+"end": 80.91
+},
+{
+"text": "Bíblia",
+"start": 80.923,
+"end": 81.301
+},
+{
+"text": "no",
+"start": 81.314,
+"end": 81.418
+},
+{
+"text": "livro",
+"start": 81.431,
+"end": 81.769
+},
+{
+"text": "de",
+"start": 81.782,
+"end": 81.887
+},
+{
+"text": "Lucas",
+"start": 81.9,
+"end": 82.355
+},
+{
+"text": "capítulo",
+"start": 82.381,
+"end": 82.941
+},
+{
+"text": "dois",
+"start": 82.954,
+"end": 83.345
+},
+{
+"text": "e",
+"start": 83.644,
+"end": 83.723
+},
+{
+"text": "acendeu",
+"start": 83.736,
+"end": 84.204
+},
+{
+"text": "a",
+"start": 84.217,
+"end": 84.269
+},
+{
+"text": "sua",
+"start": 84.282,
+"end": 84.491
+},
+{
+"text": "lanterna",
+"start": 84.504,
+"end": 85.051
+},
+{
+"text": "em",
+"start": 85.064,
+"end": 85.155
+},
+{
+"text": "cima",
+"start": 85.168,
+"end": 85.454
+},
+{
+"text": "da",
+"start": 85.467,
+"end": 85.585
+},
+{
+"text": "página",
+"start": 85.598,
+"end": 86.17
+}
+]
+},
+{
+"quem": "L",
+"texto": "A Bíblia diz: lâmpada para os meus pés é a tua palavra. Segura firme, turma!",
+"de": 86.92,
+"ate": 92.218,
+"palavras": [
+{
+"text": "A",
+"start": 86.97,
+"end": 87.081
+},
+{
+"text": "Bíblia",
+"start": 87.093,
+"end": 87.473
+},
+{
+"text": "diz",
+"start": 87.485,
+"end": 87.853
+},
+{
+"text": "lâmpada",
+"start": 88.073,
+"end": 88.539
+},
+{
+"text": "para",
+"start": 88.551,
+"end": 88.723
+},
+{
+"text": "os",
+"start": 88.735,
+"end": 88.845
+},
+{
+"text": "meus",
+"start": 88.858,
+"end": 89.091
+},
+{
+"text": "pés",
+"start": 89.103,
+"end": 89.336
+},
+{
+"text": "é",
+"start": 89.348,
+"end": 89.495
+},
+{
+"text": "a",
+"start": 89.507,
+"end": 89.593
+},
+{
+"text": "tua",
+"start": 89.618,
+"end": 89.826
+},
+{
+"text": "palavra",
+"start": 89.838,
+"end": 90.39
+},
+{
+"text": "Segura",
+"start": 90.646,
+"end": 91.136
+},
+{
+"text": "firme",
+"start": 91.148,
+"end": 91.553
+},
+{
+"text": "turma",
+"start": 91.59,
+"end": 92.018
+}
+]
+},
+{
+"quem": "N",
+"texto": "A luz ficou forte, cada vez mais forte... e a turma foi parar dentro da história!",
+"de": 92.638,
+"ate": 97.849,
+"palavras": [
+{
+"text": "A",
+"start": 92.688,
+"end": 92.793
+},
+{
+"text": "luz",
+"start": 92.806,
+"end": 93.027
+},
+{
+"text": "ficou",
+"start": 93.04,
+"end": 93.314
+},
+{
+"text": "forte",
+"start": 93.327,
+"end": 93.873
+},
+{
+"text": "cada",
+"start": 93.938,
+"end": 94.238
+},
+{
+"text": "vez",
+"start": 94.251,
+"end": 94.498
+},
+{
+"text": "mais",
+"start": 94.511,
+"end": 94.746
+},
+{
+"text": "forte",
+"start": 94.759,
+"end": 95.267
+},
+{
+"text": "e",
+"start": 95.514,
+"end": 95.592
+},
+{
+"text": "a",
+"start": 95.605,
+"end": 95.696
+},
+{
+"text": "turma",
+"start": 95.709,
+"end": 96.074
+},
+{
+"text": "foi",
+"start": 96.087,
+"end": 96.217
+},
+{
+"text": "parar",
+"start": 96.23,
+"end": 96.582
+},
+{
+"text": "dentro",
+"start": 96.595,
+"end": 96.985
+},
+{
+"text": "da",
+"start": 96.998,
+"end": 97.103
+},
+{
+"text": "história",
+"start": 97.116,
+"end": 97.649
+}
+]
+}
+]
+},
+{
+"id": "campo",
+"de": 98.9994557823129,
+"ate": 182.72027210884357,
+"falas": [
+{
+"quem": "E",
+"texto": "Brrr! Que frio! Ainda bem que a gente trouxe touca e cachecol!",
+"de": 99.699,
+"ate": 104.659,
+"palavras": [
+{
+"text": "Brrr",
+"start": 99.749,
+"end": 100.855
+},
+{
+"text": "Que",
+"start": 101.106,
+"end": 101.238
+},
+{
+"text": "frio",
+"start": 101.25,
+"end": 101.707
+},
+{
+"text": "Ainda",
+"start": 101.959,
+"end": 102.308
+},
+{
+"text": "bem",
+"start": 102.32,
+"end": 102.584
+},
+{
+"text": "que",
+"start": 102.596,
+"end": 102.68
+},
+{
+"text": "a",
+"start": 102.692,
+"end": 102.728
+},
+{
+"text": "gente",
+"start": 102.74,
+"end": 103.041
+},
+{
+"text": "trouxe",
+"start": 103.053,
+"end": 103.425
+},
+{
+"text": "touca",
+"start": 103.461,
+"end": 103.798
+},
+{
+"text": "e",
+"start": 103.81,
+"end": 103.858
+},
+{
+"text": "cachecol",
+"start": 103.87,
+"end": 104.459
+}
+]
+},
+{
+"quem": "M",
+"texto": "Olha quantas ovelhas! E aqueles homens em volta da fogueira!",
+"de": 105.079,
+"ate": 109.666,
+"palavras": [
+{
+"text": "Olha",
+"start": 105.129,
+"end": 105.448
+},
+{
+"text": "quantas",
+"start": 105.46,
+"end": 105.779
+},
+{
+"text": "ovelhas",
+"start": 105.791,
+"end": 106.502
+},
+{
+"text": "E",
+"start": 107.346,
+"end": 107.469
+},
+{
+"text": "aqueles",
+"start": 107.481,
+"end": 107.836
+},
+{
+"text": "homens",
+"start": 107.849,
+"end": 108.229
+},
+{
+"text": "em",
+"start": 108.241,
+"end": 108.412
+},
+{
+"text": "volta",
+"start": 108.425,
+"end": 108.78
+},
+{
+"text": "da",
+"start": 108.792,
+"end": 108.915
+},
+{
+"text": "fogueira",
+"start": 108.927,
+"end": 109.466
+}
+]
+},
+{
+"quem": "N",
+"texto": "Era a noite em que Jesus nasceu, perto da cidade de Belém. Havia ali pastores que guardavam o seu rebanho, vigiando de noite.",
+"de": 110.086,
+"ate": 117.799,
+"palavras": [
+{
+"text": "Era",
+"start": 110.136,
+"end": 110.332
+},
+{
+"text": "a",
+"start": 110.345,
+"end": 110.384
+},
+{
+"text": "noite",
+"start": 110.397,
+"end": 110.787
+},
+{
+"text": "em",
+"start": 110.8,
+"end": 110.852
+},
+{
+"text": "que",
+"start": 110.865,
+"end": 110.957
+},
+{
+"text": "Jesus",
+"start": 110.97,
+"end": 111.399
+},
+{
+"text": "nasceu",
+"start": 111.412,
+"end": 111.868
+},
+{
+"text": "perto",
+"start": 111.959,
+"end": 112.298
+},
+{
+"text": "da",
+"start": 112.311,
+"end": 112.415
+},
+{
+"text": "cidade",
+"start": 112.428,
+"end": 112.897
+},
+{
+"text": "de",
+"start": 112.91,
+"end": 113.001
+},
+{
+"text": "Belém",
+"start": 113.014,
+"end": 113.457
+},
+{
+"text": "Havia",
+"start": 113.732,
+"end": 114.071
+},
+{
+"text": "ali",
+"start": 114.084,
+"end": 114.253
+},
+{
+"text": "pastores",
+"start": 114.266,
+"end": 114.852
+},
+{
+"text": "que",
+"start": 114.865,
+"end": 114.982
+},
+{
+"text": "guardavam",
+"start": 114.995,
+"end": 115.594
+},
+{
+"text": "o",
+"start": 115.607,
+"end": 115.659
+},
+{
+"text": "seu",
+"start": 115.672,
+"end": 115.868
+},
+{
+"text": "rebanho",
+"start": 115.881,
+"end": 116.375
+},
+{
+"text": "vigiando",
+"start": 116.493,
+"end": 116.961
+},
+{
+"text": "de",
+"start": 116.974,
+"end": 117.079
+},
+{
+"text": "noite",
+"start": 117.092,
+"end": 117.599
+}
+]
+},
+{
+"quem": "L",
+"texto": "Psiu! Vamos só observar, turma.",
+"de": 118.349,
+"ate": 120.951,
+"palavras": [
+{
+"text": "Psiu",
+"start": 118.399,
+"end": 118.792
+},
+{
+"text": "Vamos",
+"start": 119.06,
+"end": 119.379
+},
+{
+"text": "só",
+"start": 119.391,
+"end": 119.538
+},
+{
+"text": "observar",
+"start": 119.55,
+"end": 120.237
+},
+{
+"text": "turma",
+"start": 120.322,
+"end": 120.751
+}
+]
+},
+{
+"quem": "N",
+"texto": "De repente, um anjo do Senhor apareceu diante deles, e a glória do Senhor os cercou de luz. E eles tiveram grande temor.",
+"de": 121.371,
+"ate": 128.824,
+"palavras": [
+{
+"text": "De",
+"start": 121.421,
+"end": 121.552
+},
+{
+"text": "repente",
+"start": 121.565,
+"end": 122.111
+},
+{
+"text": "um",
+"start": 122.138,
+"end": 122.268
+},
+{
+"text": "anjo",
+"start": 122.281,
+"end": 122.541
+},
+{
+"text": "do",
+"start": 122.554,
+"end": 122.645
+},
+{
+"text": "Senhor",
+"start": 122.658,
+"end": 122.997
+},
+{
+"text": "apareceu",
+"start": 123.01,
+"end": 123.518
+},
+{
+"text": "diante",
+"start": 123.531,
+"end": 123.895
+},
+{
+"text": "deles",
+"start": 123.908,
+"end": 124.351
+},
+{
+"text": "e",
+"start": 124.585,
+"end": 124.664
+},
+{
+"text": "a",
+"start": 124.677,
+"end": 124.768
+},
+{
+"text": "glória",
+"start": 124.781,
+"end": 125.132
+},
+{
+"text": "do",
+"start": 125.145,
+"end": 125.249
+},
+{
+"text": "Senhor",
+"start": 125.263,
+"end": 125.653
+},
+{
+"text": "os",
+"start": 125.666,
+"end": 125.744
+},
+{
+"text": "cercou",
+"start": 125.757,
+"end": 126.135
+},
+{
+"text": "de",
+"start": 126.148,
+"end": 126.239
+},
+{
+"text": "luz",
+"start": 126.252,
+"end": 126.682
+},
+{
+"text": "E",
+"start": 126.957,
+"end": 127.114
+},
+{
+"text": "eles",
+"start": 127.127,
+"end": 127.4
+},
+{
+"text": "tiveram",
+"start": 127.413,
+"end": 127.843
+},
+{
+"text": "grande",
+"start": 127.856,
+"end": 128.207
+},
+{
+"text": "temor",
+"start": 128.22,
+"end": 128.624
+}
+]
+},
+{
+"quem": "E",
+"texto": "Que luz linda! Os pastores estão com medo!",
+"de": 130.374,
+"ate": 133.218,
+"palavras": [
+{
+"text": "Que",
+"start": 130.424,
+"end": 130.544
+},
+{
+"text": "luz",
+"start": 130.556,
+"end": 130.797
+},
+{
+"text": "linda",
+"start": 130.809,
+"end": 131.241
+},
+{
+"text": "Os",
+"start": 131.492,
+"end": 131.612
+},
+{
+"text": "pastores",
+"start": 131.624,
+"end": 132.093
+},
+{
+"text": "estão",
+"start": 132.105,
+"end": 132.441
+},
+{
+"text": "com",
+"start": 132.453,
+"end": 132.61
+},
+{
+"text": "medo",
+"start": 132.622,
+"end": 133.018
+}
+]
+},
+{
+"quem": "A",
+"texto": "Não temais, porque eis aqui vos trago novas de grande alegria, que serão para todo o povo.",
+"de": 133.638,
+"ate": 139.22,
+"palavras": [
+{
+"text": "Não",
+"start": 133.688,
+"end": 133.969
+},
+{
+"text": "temais",
+"start": 133.982,
+"end": 134.454
+},
+{
+"text": "porque",
+"start": 134.696,
+"end": 135.04
+},
+{
+"text": "eis",
+"start": 135.053,
+"end": 135.206
+},
+{
+"text": "aqui",
+"start": 135.219,
+"end": 135.538
+},
+{
+"text": "vos",
+"start": 135.55,
+"end": 135.729
+},
+{
+"text": "trago",
+"start": 135.742,
+"end": 136.048
+},
+{
+"text": "novas",
+"start": 136.061,
+"end": 136.405
+},
+{
+"text": "de",
+"start": 136.418,
+"end": 136.507
+},
+{
+"text": "grande",
+"start": 136.52,
+"end": 136.851
+},
+{
+"text": "alegria",
+"start": 136.864,
+"end": 137.323
+},
+{
+"text": "que",
+"start": 137.54,
+"end": 137.681
+},
+{
+"text": "serão",
+"start": 137.693,
+"end": 138.025
+},
+{
+"text": "para",
+"start": 138.038,
+"end": 138.267
+},
+{
+"text": "todo",
+"start": 138.28,
+"end": 138.573
+},
+{
+"text": "o",
+"start": 138.586,
+"end": 138.624
+},
+{
+"text": "povo",
+"start": 138.637,
+"end": 139.02
+}
+]
+},
+{
+"quem": "A",
+"texto": "Pois hoje vos nasceu, na cidade de Davi, o Salvador, que é Cristo, o Senhor.",
+"de": 139.64,
+"ate": 145.094,
+"palavras": [
+{
+"text": "Pois",
+"start": 139.69,
+"end": 139.894
+},
+{
+"text": "hoje",
+"start": 139.907,
+"end": 140.315
+},
+{
+"text": "vos",
+"start": 140.328,
+"end": 140.468
+},
+{
+"text": "nasceu",
+"start": 140.481,
+"end": 140.914
+},
+{
+"text": "na",
+"start": 141.144,
+"end": 141.271
+},
+{
+"text": "cidade",
+"start": 141.284,
+"end": 141.756
+},
+{
+"text": "de",
+"start": 141.769,
+"end": 141.858
+},
+{
+"text": "Davi",
+"start": 141.871,
+"end": 142.266
+},
+{
+"text": "o",
+"start": 142.534,
+"end": 142.585
+},
+{
+"text": "Salvador",
+"start": 142.598,
+"end": 143.172
+},
+{
+"text": "que",
+"start": 143.414,
+"end": 143.516
+},
+{
+"text": "é",
+"start": 143.529,
+"end": 143.631
+},
+{
+"text": "Cristo",
+"start": 143.644,
+"end": 144.141
+},
+{
+"text": "o",
+"start": 144.371,
+"end": 144.448
+},
+{
+"text": "Senhor",
+"start": 144.46,
+"end": 144.894
+}
+]
+},
+{
+"quem": "A",
+"texto": "E isto vos será por sinal: achareis o menino envolto em panos e deitado numa manjedoura.",
+"de": 145.514,
+"ate": 150.624,
+"palavras": [
+{
+"text": "E",
+"start": 145.564,
+"end": 145.717
+},
+{
+"text": "isto",
+"start": 145.73,
+"end": 146.036
+},
+{
+"text": "vos",
+"start": 146.049,
+"end": 146.202
+},
+{
+"text": "será",
+"start": 146.214,
+"end": 146.393
+},
+{
+"text": "por",
+"start": 146.406,
+"end": 146.559
+},
+{
+"text": "sinal",
+"start": 146.572,
+"end": 147.031
+},
+{
+"text": "achareis",
+"start": 147.299,
+"end": 147.694
+},
+{
+"text": "o",
+"start": 147.707,
+"end": 147.809
+},
+{
+"text": "menino",
+"start": 147.822,
+"end": 148.14
+},
+{
+"text": "envolto",
+"start": 148.153,
+"end": 148.549
+},
+{
+"text": "em",
+"start": 148.561,
+"end": 148.663
+},
+{
+"text": "panos",
+"start": 148.676,
+"end": 148.982
+},
+{
+"text": "e",
+"start": 148.995,
+"end": 149.097
+},
+{
+"text": "deitado",
+"start": 149.11,
+"end": 149.569
+},
+{
+"text": "numa",
+"start": 149.582,
+"end": 149.76
+},
+{
+"text": "manjedoura",
+"start": 149.773,
+"end": 150.424
+}
+]
+},
+{
+"quem": "N",
+"texto": "E, de repente, apareceu com o anjo uma multidão do exército celestial, louvando a Deus e dizendo:",
+"de": 151.844,
+"ate": 157.849,
+"palavras": [
+{
+"text": "E",
+"start": 151.894,
+"end": 151.946
+},
+{
+"text": "de",
+"start": 151.972,
+"end": 152.089
+},
+{
+"text": "repente",
+"start": 152.102,
+"end": 152.623
+},
+{
+"text": "apareceu",
+"start": 152.649,
+"end": 153.235
+},
+{
+"text": "com",
+"start": 153.248,
+"end": 153.443
+},
+{
+"text": "o",
+"start": 153.456,
+"end": 153.495
+},
+{
+"text": "anjo",
+"start": 153.508,
+"end": 153.808
+},
+{
+"text": "uma",
+"start": 153.821,
+"end": 153.951
+},
+{
+"text": "multidão",
+"start": 153.964,
+"end": 154.511
+},
+{
+"text": "do",
+"start": 154.524,
+"end": 154.641
+},
+{
+"text": "exército",
+"start": 154.654,
+"end": 155.24
+},
+{
+"text": "celestial",
+"start": 155.253,
+"end": 155.904
+},
+{
+"text": "louvando",
+"start": 156.151,
+"end": 156.581
+},
+{
+"text": "a",
+"start": 156.594,
+"end": 156.672
+},
+{
+"text": "Deus",
+"start": 156.685,
+"end": 156.92
+},
+{
+"text": "e",
+"start": 156.933,
+"end": 157.063
+},
+{
+"text": "dizendo",
+"start": 157.076,
+"end": 157.649
+}
+]
+},
+{
+"quem": "A",
+"texto": "Glória a Deus nas alturas, paz na terra, boa vontade para com os homens!",
+"de": 158.399,
+"ate": 163.368,
+"palavras": [
+{
+"text": "Glória",
+"start": 158.449,
+"end": 158.819
+},
+{
+"text": "a",
+"start": 158.832,
+"end": 158.87
+},
+{
+"text": "Deus",
+"start": 158.883,
+"end": 159.138
+},
+{
+"text": "nas",
+"start": 159.15,
+"end": 159.227
+},
+{
+"text": "alturas",
+"start": 159.24,
+"end": 159.916
+},
+{
+"text": "paz",
+"start": 160.209,
+"end": 160.464
+},
+{
+"text": "na",
+"start": 160.477,
+"end": 160.63
+},
+{
+"text": "terra",
+"start": 160.643,
+"end": 161.013
+},
+{
+"text": "boa",
+"start": 161.268,
+"end": 161.561
+},
+{
+"text": "vontade",
+"start": 161.574,
+"end": 162.135
+},
+{
+"text": "para",
+"start": 162.148,
+"end": 162.326
+},
+{
+"text": "com",
+"start": 162.339,
+"end": 162.531
+},
+{
+"text": "os",
+"start": 162.543,
+"end": 162.582
+},
+{
+"text": "homens",
+"start": 162.594,
+"end": 163.168
+}
+]
+},
+{
+"quem": "M",
+"texto": "Uau! O céu inteiro está cantando!",
+"de": 166.188,
+"ate": 169.415,
+"palavras": [
+{
+"text": "Uau",
+"start": 166.238,
+"end": 166.667
+},
+{
+"text": "O",
+"start": 167.512,
+"end": 167.634
+},
+{
+"text": "céu",
+"start": 167.647,
+"end": 167.953
+},
+{
+"text": "inteiro",
+"start": 167.965,
+"end": 168.321
+},
+{
+"text": "está",
+"start": 168.333,
+"end": 168.553
+},
+{
+"text": "cantando",
+"start": 168.566,
+"end": 169.215
+}
+]
+},
+{
+"quem": "E",
+"texto": "Eu nunca vi tanta luz!",
+"de": 169.835,
+"ate": 171.467,
+"palavras": [
+{
+"text": "Eu",
+"start": 169.885,
+"end": 170.005
+},
+{
+"text": "nunca",
+"start": 170.017,
+"end": 170.33
+},
+{
+"text": "vi",
+"start": 170.342,
+"end": 170.51
+},
+{
+"text": "tanta",
+"start": 170.534,
+"end": 170.823
+},
+{
+"text": "luz",
+"start": 170.835,
+"end": 171.267
+}
+]
+},
+{
+"quem": "N",
+"texto": "Quando os anjos foram para o céu, os pastores disseram uns aos outros: vamos até Belém, e vejamos isto que aconteceu.",
+"de": 171.887,
+"ate": 179.299,
+"palavras": [
+{
+"text": "Quando",
+"start": 171.937,
+"end": 172.172
+},
+{
+"text": "os",
+"start": 172.185,
+"end": 172.224
+},
+{
+"text": "anjos",
+"start": 172.237,
+"end": 172.68
+},
+{
+"text": "foram",
+"start": 172.693,
+"end": 172.992
+},
+{
+"text": "para",
+"start": 173.005,
+"end": 173.174
+},
+{
+"text": "o",
+"start": 173.187,
+"end": 173.226
+},
+{
+"text": "céu",
+"start": 173.239,
+"end": 173.63
+},
+{
+"text": "os",
+"start": 173.891,
+"end": 173.982
+},
+{
+"text": "pastores",
+"start": 173.995,
+"end": 174.529
+},
+{
+"text": "disseram",
+"start": 174.542,
+"end": 175.062
+},
+{
+"text": "uns",
+"start": 175.075,
+"end": 175.141
+},
+{
+"text": "aos",
+"start": 175.154,
+"end": 175.362
+},
+{
+"text": "outros",
+"start": 175.375,
+"end": 175.909
+},
+{
+"text": "vamos",
+"start": 176.13,
+"end": 176.417
+},
+{
+"text": "até",
+"start": 176.43,
+"end": 176.703
+},
+{
+"text": "Belém",
+"start": 176.716,
+"end": 177.159
+},
+{
+"text": "e",
+"start": 177.406,
+"end": 177.471
+},
+{
+"text": "vejamos",
+"start": 177.484,
+"end": 177.914
+},
+{
+"text": "isto",
+"start": 177.927,
+"end": 178.318
+},
+{
+"text": "que",
+"start": 178.331,
+"end": 178.409
+},
+{
+"text": "aconteceu",
+"start": 178.422,
+"end": 179.099
+}
+]
+},
+{
+"quem": "N",
+"texto": "E foram apressadamente.",
+"de": 179.849,
+"ate": 181.57,
+"palavras": [
+{
+"text": "E",
+"start": 179.899,
+"end": 179.99
+},
+{
+"text": "foram",
+"start": 180.003,
+"end": 180.355
+},
+{
+"text": "apressadamente",
+"start": 180.368,
+"end": 181.37
+}
+]
+}
+]
+},
+{
+"id": "estabulo",
+"de": 182.72027210884357,
+"ate": 228.71115646258505,
+"falas": [
+{
+"quem": "N",
+"texto": "E acharam Maria, José, e o menino deitado numa manjedoura.",
+"de": 183.42,
+"ate": 187.186,
+"palavras": [
+{
+"text": "E",
+"start": 183.47,
+"end": 183.587
+},
+{
+"text": "acharam",
+"start": 183.6,
+"end": 183.978
+},
+{
+"text": "Maria",
+"start": 183.991,
+"end": 184.408
+},
+{
+"text": "José",
+"start": 184.434,
+"end": 184.877
+},
+{
+"text": "e",
+"start": 185.02,
+"end": 185.111
+},
+{
+"text": "o",
+"start": 185.124,
+"end": 185.163
+},
+{
+"text": "menino",
+"start": 185.176,
+"end": 185.567
+},
+{
+"text": "deitado",
+"start": 185.58,
+"end": 186.074
+},
+{
+"text": "numa",
+"start": 186.087,
+"end": 186.27
+},
+{
+"text": "manjedoura",
+"start": 186.283,
+"end": 186.986
+}
+]
+},
+{
+"quem": "E",
+"texto": "Olha, Lumi... é o bebê Jesus! Ele é tão pequenininho!",
+"de": 188.536,
+"ate": 192.173,
+"palavras": [
+{
+"text": "Olha",
+"start": 188.586,
+"end": 188.874
+},
+{
+"text": "Lumi",
+"start": 188.898,
+"end": 189.259
+},
+{
+"text": "é",
+"start": 189.463,
+"end": 189.547
+},
+{
+"text": "o",
+"start": 189.559,
+"end": 189.608
+},
+{
+"text": "bebê",
+"start": 189.62,
+"end": 189.92
+},
+{
+"text": "Jesus",
+"start": 189.932,
+"end": 190.521
+},
+{
+"text": "Ele",
+"start": 190.771,
+"end": 190.94
+},
+{
+"text": "é",
+"start": 190.952,
+"end": 191.012
+},
+{
+"text": "tão",
+"start": 191.096,
+"end": 191.264
+},
+{
+"text": "pequenininho",
+"start": 191.276,
+"end": 191.973
+}
+]
+},
+{
+"quem": "L",
+"texto": "Esse é o maior presente de Natal de todos: Deus enviou o seu Filho para nos salvar.",
+"de": 192.593,
+"ate": 197.414,
+"palavras": [
+{
+"text": "Esse",
+"start": 192.643,
+"end": 192.938
+},
+{
+"text": "é",
+"start": 192.95,
+"end": 192.987
+},
+{
+"text": "o",
+"start": 192.999,
+"end": 193.036
+},
+{
+"text": "maior",
+"start": 193.048,
+"end": 193.428
+},
+{
+"text": "presente",
+"start": 193.452,
+"end": 193.955
+},
+{
+"text": "de",
+"start": 193.967,
+"end": 194.065
+},
+{
+"text": "Natal",
+"start": 194.077,
+"end": 194.408
+},
+{
+"text": "de",
+"start": 194.42,
+"end": 194.555
+},
+{
+"text": "todos",
+"start": 194.567,
+"end": 195.009
+},
+{
+"text": "Deus",
+"start": 195.192,
+"end": 195.401
+},
+{
+"text": "enviou",
+"start": 195.413,
+"end": 195.817
+},
+{
+"text": "o",
+"start": 195.83,
+"end": 195.879
+},
+{
+"text": "seu",
+"start": 195.891,
+"end": 196.087
+},
+{
+"text": "Filho",
+"start": 196.099,
+"end": 196.43
+},
+{
+"text": "para",
+"start": 196.442,
+"end": 196.614
+},
+{
+"text": "nos",
+"start": 196.626,
+"end": 196.773
+},
+{
+"text": "salvar",
+"start": 196.786,
+"end": 197.214
+}
+]
+},
+{
+"quem": "M",
+"texto": "E ele não nasceu num palácio. Nasceu num estábulo, com os bichinhos!",
+"de": 197.834,
+"ate": 202.802,
+"palavras": [
+{
+"text": "E",
+"start": 197.884,
+"end": 197.97
+},
+{
+"text": "ele",
+"start": 197.983,
+"end": 198.13
+},
+{
+"text": "não",
+"start": 198.142,
+"end": 198.313
+},
+{
+"text": "nasceu",
+"start": 198.326,
+"end": 198.693
+},
+{
+"text": "num",
+"start": 198.706,
+"end": 198.853
+},
+{
+"text": "palácio",
+"start": 198.865,
+"end": 199.355
+},
+{
+"text": "Nasceu",
+"start": 200.2,
+"end": 200.665
+},
+{
+"text": "num",
+"start": 200.678,
+"end": 200.812
+},
+{
+"text": "estábulo",
+"start": 200.825,
+"end": 201.352
+},
+{
+"text": "com",
+"start": 201.634,
+"end": 201.781
+},
+{
+"text": "os",
+"start": 201.793,
+"end": 201.891
+},
+{
+"text": "bichinhos",
+"start": 201.903,
+"end": 202.602
+}
+]
+},
+{
+"quem": "N",
+"texto": "Os pastores contaram o que tinham ouvido sobre aquele menino, e todos os que ouviam se maravilhavam.",
+"de": 203.222,
+"ate": 209.11,
+"palavras": [
+{
+"text": "Os",
+"start": 203.272,
+"end": 203.402
+},
+{
+"text": "pastores",
+"start": 203.415,
+"end": 203.975
+},
+{
+"text": "contaram",
+"start": 203.988,
+"end": 204.535
+},
+{
+"text": "o",
+"start": 204.548,
+"end": 204.6
+},
+{
+"text": "que",
+"start": 204.613,
+"end": 204.73
+},
+{
+"text": "tinham",
+"start": 204.743,
+"end": 205.056
+},
+{
+"text": "ouvido",
+"start": 205.069,
+"end": 205.459
+},
+{
+"text": "sobre",
+"start": 205.472,
+"end": 205.733
+},
+{
+"text": "aquele",
+"start": 205.746,
+"end": 206.019
+},
+{
+"text": "menino",
+"start": 206.032,
+"end": 206.475
+},
+{
+"text": "e",
+"start": 206.735,
+"end": 206.852
+},
+{
+"text": "todos",
+"start": 206.891,
+"end": 207.217
+},
+{
+"text": "os",
+"start": 207.23,
+"end": 207.399
+},
+{
+"text": "que",
+"start": 207.412,
+"end": 207.516
+},
+{
+"text": "ouviam",
+"start": 207.53,
+"end": 207.933
+},
+{
+"text": "se",
+"start": 207.946,
+"end": 208.076
+},
+{
+"text": "maravilhavam",
+"start": 208.089,
+"end": 208.91
+}
+]
+},
+{
+"quem": "N",
+"texto": "Maria guardava todas estas coisas, conferindo-as em seu coração.",
+"de": 209.66,
+"ate": 213.751,
+"palavras": [
+{
+"text": "Maria",
+"start": 209.71,
+"end": 210.087
+},
+{
+"text": "guardava",
+"start": 210.1,
+"end": 210.621
+},
+{
+"text": "todas",
+"start": 210.647,
+"end": 210.947
+},
+{
+"text": "estas",
+"start": 210.96,
+"end": 211.363
+},
+{
+"text": "coisas",
+"start": 211.376,
+"end": 211.832
+},
+{
+"text": "conferindo-as",
+"start": 211.858,
+"end": 212.587
+},
+{
+"text": "em",
+"start": 212.6,
+"end": 212.783
+},
+{
+"text": "seu",
+"start": 212.796,
+"end": 212.952
+},
+{
+"text": "coração",
+"start": 212.965,
+"end": 213.551
+}
+]
+},
+{
+"quem": "N",
+"texto": "E os pastores voltaram, glorificando e louvando a Deus por tudo o que tinham ouvido e visto.",
+"de": 214.301,
+"ate": 219.603,
+"palavras": [
+{
+"text": "E",
+"start": 214.351,
+"end": 214.442
+},
+{
+"text": "os",
+"start": 214.455,
+"end": 214.546
+},
+{
+"text": "pastores",
+"start": 214.559,
+"end": 215.106
+},
+{
+"text": "voltaram",
+"start": 215.119,
+"end": 215.679
+},
+{
+"text": "glorificando",
+"start": 215.757,
+"end": 216.551
+},
+{
+"text": "e",
+"start": 216.564,
+"end": 216.591
+},
+{
+"text": "louvando",
+"start": 216.604,
+"end": 217.059
+},
+{
+"text": "a",
+"start": 217.072,
+"end": 217.137
+},
+{
+"text": "Deus",
+"start": 217.15,
+"end": 217.437
+},
+{
+"text": "por",
+"start": 217.45,
+"end": 217.619
+},
+{
+"text": "tudo",
+"start": 217.736,
+"end": 217.971
+},
+{
+"text": "o",
+"start": 217.984,
+"end": 218.01
+},
+{
+"text": "que",
+"start": 218.023,
+"end": 218.153
+},
+{
+"text": "tinham",
+"start": 218.166,
+"end": 218.479
+},
+{
+"text": "ouvido",
+"start": 218.492,
+"end": 218.869
+},
+{
+"text": "e",
+"start": 218.882,
+"end": 218.934
+},
+{
+"text": "visto",
+"start": 218.947,
+"end": 219.403
+}
+]
+},
+{
+"quem": "E",
+"texto": "Eu pensei que o melhor do Natal eram os presentes... mas é o Jesus!",
+"de": 220.153,
+"ate": 224.081,
+"palavras": [
+{
+"text": "Eu",
+"start": 220.203,
+"end": 220.299
+},
+{
+"text": "pensei",
+"start": 220.311,
+"end": 220.708
+},
+{
+"text": "que",
+"start": 220.72,
+"end": 220.804
+},
+{
+"text": "o",
+"start": 220.816,
+"end": 220.84
+},
+{
+"text": "melhor",
+"start": 220.852,
+"end": 221.249
+},
+{
+"text": "do",
+"start": 221.261,
+"end": 221.369
+},
+{
+"text": "Natal",
+"start": 221.381,
+"end": 221.778
+},
+{
+"text": "eram",
+"start": 221.79,
+"end": 221.97
+},
+{
+"text": "os",
+"start": 221.982,
+"end": 222.078
+},
+{
+"text": "presentes",
+"start": 222.09,
+"end": 222.763
+},
+{
+"text": "mas",
+"start": 222.919,
+"end": 223.064
+},
+{
+"text": "é",
+"start": 223.076,
+"end": 223.256
+},
+{
+"text": "o",
+"start": 223.268,
+"end": 223.292
+},
+{
+"text": "Jesus",
+"start": 223.304,
+"end": 223.881
+}
+]
+},
+{
+"quem": "L",
+"texto": "Turma, segura firme! Hora de voltar para casa!",
+"de": 224.501,
+"ate": 227.691,
+"palavras": [
+{
+"text": "Turma",
+"start": 224.551,
+"end": 224.919
+},
+{
+"text": "segura",
+"start": 224.943,
+"end": 225.397
+},
+{
+"text": "firme",
+"start": 225.409,
+"end": 225.862
+},
+{
+"text": "Hora",
+"start": 226.119,
+"end": 226.351
+},
+{
+"text": "de",
+"start": 226.364,
+"end": 226.449
+},
+{
+"text": "voltar",
+"start": 226.462,
+"end": 226.805
+},
+{
+"text": "para",
+"start": 226.817,
+"end": 227.025
+},
+{
+"text": "casa",
+"start": 227.038,
+"end": 227.491
+}
+]
+}
+]
+},
+{
+"id": "volta",
+"de": 228.71115646258505,
+"ate": 271.8809523809524,
+"falas": [
+{
+"quem": "N",
+"texto": "E a luz da lanterna trouxe a turma de volta para o quintal.",
+"de": 229.411,
+"ate": 232.929,
+"palavras": [
+{
+"text": "E",
+"start": 229.461,
+"end": 229.565
+},
+{
+"text": "a",
+"start": 229.578,
+"end": 229.656
+},
+{
+"text": "luz",
+"start": 229.669,
+"end": 229.878
+},
+{
+"text": "da",
+"start": 229.891,
+"end": 229.982
+},
+{
+"text": "lanterna",
+"start": 229.995,
+"end": 230.607
+},
+{
+"text": "trouxe",
+"start": 230.62,
+"end": 230.985
+},
+{
+"text": "a",
+"start": 230.998,
+"end": 231.063
+},
+{
+"text": "turma",
+"start": 231.089,
+"end": 231.44
+},
+{
+"text": "de",
+"start": 231.453,
+"end": 231.571
+},
+{
+"text": "volta",
+"start": 231.584,
+"end": 232.0
+},
+{
+"text": "para",
+"start": 232.013,
+"end": 232.169
+},
+{
+"text": "o",
+"start": 232.183,
+"end": 232.209
+},
+{
+"text": "quintal",
+"start": 232.222,
+"end": 232.729
+}
+]
+},
+{
+"quem": "E",
+"texto": "Lumi... eu vou mudar a minha cartinha de Natal.",
+"de": 233.479,
+"ate": 236.193,
+"palavras": [
+{
+"text": "Lumi",
+"start": 233.529,
+"end": 233.902
+},
+{
+"text": "eu",
+"start": 234.166,
+"end": 234.239
+},
+{
+"text": "vou",
+"start": 234.251,
+"end": 234.395
+},
+{
+"text": "mudar",
+"start": 234.407,
+"end": 234.731
+},
+{
+"text": "a",
+"start": 234.743,
+"end": 234.791
+},
+{
+"text": "minha",
+"start": 234.803,
+"end": 234.996
+},
+{
+"text": "cartinha",
+"start": 235.008,
+"end": 235.44
+},
+{
+"text": "de",
+"start": 235.452,
+"end": 235.537
+},
+{
+"text": "Natal",
+"start": 235.549,
+"end": 235.993
+}
+]
+},
+{
+"quem": "L",
+"texto": "Ah, é? E o que você vai pedir agora?",
+"de": 236.613,
+"ate": 239.313,
+"palavras": [
+{
+"text": "Ah",
+"start": 236.663,
+"end": 236.872
+},
+{
+"text": "é",
+"start": 237.043,
+"end": 237.301
+},
+{
+"text": "E",
+"start": 237.557,
+"end": 237.655
+},
+{
+"text": "o",
+"start": 237.667,
+"end": 237.729
+},
+{
+"text": "que",
+"start": 237.741,
+"end": 237.888
+},
+{
+"text": "você",
+"start": 237.9,
+"end": 238.157
+},
+{
+"text": "vai",
+"start": 238.17,
+"end": 238.304
+},
+{
+"text": "pedir",
+"start": 238.317,
+"end": 238.635
+},
+{
+"text": "agora",
+"start": 238.648,
+"end": 239.113
+}
+]
+},
+{
+"quem": "E",
+"texto": "Nada! Eu vou agradecer a Deus por Jesus, e dar um abraço bem forte em vocês!",
+"de": 239.733,
+"ate": 244.837,
+"palavras": [
+{
+"text": "Nada",
+"start": 239.783,
+"end": 240.276
+},
+{
+"text": "Eu",
+"start": 240.527,
+"end": 240.635
+},
+{
+"text": "vou",
+"start": 240.647,
+"end": 240.791
+},
+{
+"text": "agradecer",
+"start": 240.803,
+"end": 241.332
+},
+{
+"text": "a",
+"start": 241.344,
+"end": 241.416
+},
+{
+"text": "Deus",
+"start": 241.428,
+"end": 241.68
+},
+{
+"text": "por",
+"start": 241.692,
+"end": 241.837
+},
+{
+"text": "Jesus",
+"start": 241.849,
+"end": 242.341
+},
+{
+"text": "e",
+"start": 242.57,
+"end": 242.63
+},
+{
+"text": "dar",
+"start": 242.642,
+"end": 242.822
+},
+{
+"text": "um",
+"start": 242.834,
+"end": 242.942
+},
+{
+"text": "abraço",
+"start": 242.955,
+"end": 243.399
+},
+{
+"text": "bem",
+"start": 243.411,
+"end": 243.628
+},
+{
+"text": "forte",
+"start": 243.64,
+"end": 244.012
+},
+{
+"text": "em",
+"start": 244.024,
+"end": 244.072
+},
+{
+"text": "vocês",
+"start": 244.084,
+"end": 244.637
+}
+]
+},
+{
+"quem": "M",
+"texto": "E eu vou dar um presente para quem precisa!",
+"de": 245.257,
+"ate": 247.811,
+"palavras": [
+{
+"text": "E",
+"start": 245.307,
+"end": 245.43
+},
+{
+"text": "eu",
+"start": 245.442,
+"end": 245.577
+},
+{
+"text": "vou",
+"start": 245.589,
+"end": 245.748
+},
+{
+"text": "dar",
+"start": 245.761,
+"end": 245.932
+},
+{
+"text": "um",
+"start": 245.944,
+"end": 246.018
+},
+{
+"text": "presente",
+"start": 246.03,
+"end": 246.569
+},
+{
+"text": "para",
+"start": 246.582,
+"end": 246.766
+},
+{
+"text": "quem",
+"start": 246.778,
+"end": 246.998
+},
+{
+"text": "precisa",
+"start": 247.011,
+"end": 247.611
+}
+]
+},
+{
+"quem": "L",
+"texto": "Esse é o verdadeiro presente de Natal!",
+"de": 248.231,
+"ate": 250.515,
+"palavras": [
+{
+"text": "Esse",
+"start": 248.281,
+"end": 248.563
+},
+{
+"text": "é",
+"start": 248.575,
+"end": 248.624
+},
+{
+"text": "o",
+"start": 248.637,
+"end": 248.661
+},
+{
+"text": "verdadeiro",
+"start": 248.673,
+"end": 249.249
+},
+{
+"text": "presente",
+"start": 249.262,
+"end": 249.74
+},
+{
+"text": "de",
+"start": 249.752,
+"end": 249.85
+},
+{
+"text": "Natal",
+"start": 249.862,
+"end": 250.315
+}
+]
+},
+{
+"quem": "N",
+"texto": "É hora do Versículo da Lumi! Vamos repetir juntos?",
+"de": 250.935,
+"ate": 254.703,
+"palavras": [
+{
+"text": "É",
+"start": 250.985,
+"end": 251.116
+},
+{
+"text": "hora",
+"start": 251.129,
+"end": 251.428
+},
+{
+"text": "do",
+"start": 251.441,
+"end": 251.545
+},
+{
+"text": "Versículo",
+"start": 251.558,
+"end": 252.144
+},
+{
+"text": "da",
+"start": 252.157,
+"end": 252.275
+},
+{
+"text": "Lumi",
+"start": 252.288,
+"end": 252.704
+},
+{
+"text": "Vamos",
+"start": 252.98,
+"end": 253.357
+},
+{
+"text": "repetir",
+"start": 253.37,
+"end": 253.852
+},
+{
+"text": "juntos",
+"start": 253.865,
+"end": 254.503
+}
+]
+},
+{
+"quem": "L",
+"texto": "Hoje vos nasceu o Salvador. Lucas, capítulo dois, versículo onze.",
+"de": 255.253,
+"ate": 259.657,
+"palavras": [
+{
+"text": "Hoje",
+"start": 255.303,
+"end": 255.634
+},
+{
+"text": "vos",
+"start": 255.646,
+"end": 255.806
+},
+{
+"text": "nasceu",
+"start": 255.818,
+"end": 256.173
+},
+{
+"text": "o",
+"start": 256.186,
+"end": 256.235
+},
+{
+"text": "Salvador",
+"start": 256.247,
+"end": 256.847
+},
+{
+"text": "Lucas",
+"start": 257.104,
+"end": 257.496
+},
+{
+"text": "capítulo",
+"start": 257.52,
+"end": 258.047
+},
+{
+"text": "dois",
+"start": 258.06,
+"end": 258.427
+},
+{
+"text": "versículo",
+"start": 258.452,
+"end": 259.052
+},
+{
+"text": "onze",
+"start": 259.065,
+"end": 259.457
+}
+]
+},
+{
+"quem": "E",
+"texto": "Hoje vos nasceu o Salvador!",
+"de": 260.077,
+"ate": 261.829,
+"palavras": [
+{
+"text": "Hoje",
+"start": 260.127,
+"end": 260.439
+},
+{
+"text": "vos",
+"start": 260.451,
+"end": 260.595
+},
+{
+"text": "nasceu",
+"start": 260.607,
+"end": 260.956
+},
+{
+"text": "o",
+"start": 260.968,
+"end": 261.016
+},
+{
+"text": "Salvador",
+"start": 261.028,
+"end": 261.629
+}
+]
+},
+{
+"quem": "M",
+"texto": "Hoje vos nasceu o Salvador!",
+"de": 262.249,
+"ate": 264.104,
+"palavras": [
+{
+"text": "Hoje",
+"start": 262.299,
+"end": 262.654
+},
+{
+"text": "vos",
+"start": 262.667,
+"end": 262.814
+},
+{
+"text": "nasceu",
+"start": 262.826,
+"end": 263.218
+},
+{
+"text": "o",
+"start": 263.23,
+"end": 263.279
+},
+{
+"text": "Salvador",
+"start": 263.292,
+"end": 263.904
+}
+]
+},
+{
+"quem": "N",
+"texto": "Jesus é o maior presente que Deus deu para o mundo inteiro.",
+"de": 264.524,
+"ate": 268.03,
+"palavras": [
+{
+"text": "Jesus",
+"start": 264.574,
+"end": 265.03
+},
+{
+"text": "é",
+"start": 265.043,
+"end": 265.186
+},
+{
+"text": "o",
+"start": 265.199,
+"end": 265.239
+},
+{
+"text": "maior",
+"start": 265.252,
+"end": 265.655
+},
+{
+"text": "presente",
+"start": 265.681,
+"end": 266.241
+},
+{
+"text": "que",
+"start": 266.254,
+"end": 266.345
+},
+{
+"text": "Deus",
+"start": 266.358,
+"end": 266.619
+},
+{
+"text": "deu",
+"start": 266.632,
+"end": 266.84
+},
+{
+"text": "para",
+"start": 266.853,
+"end": 267.022
+},
+{
+"text": "o",
+"start": 267.035,
+"end": 267.061
+},
+{
+"text": "mundo",
+"start": 267.074,
+"end": 267.348
+},
+{
+"text": "inteiro",
+"start": 267.361,
+"end": 267.83
+}
+]
+},
+{
+"quem": "E",
+"texto": "Agora, vamos cantar o louvor de Belém!",
+"de": 268.58,
+"ate": 270.861,
+"palavras": [
+{
+"text": "Agora",
+"start": 268.63,
+"end": 269.062
+},
+{
+"text": "vamos",
+"start": 269.086,
+"end": 269.339
+},
+{
+"text": "cantar",
+"start": 269.351,
+"end": 269.711
+},
+{
+"text": "o",
+"start": 269.723,
+"end": 269.759
+},
+{
+"text": "louvor",
+"start": 269.772,
+"end": 270.132
+},
+{
+"text": "de",
+"start": 270.144,
+"end": 270.24
+},
+{
+"text": "Belém",
+"start": 270.252,
+"end": 270.661
+}
+]
+}
+]
+},
+{
+"id": "musica_final",
+"de": 271.8809523809524,
+"ate": 347.302947845805,
+"musica": "final",
+"abre": 0.0,
+"periodo": 0.518,
+"fase": 0.02,
+"palavras": [
+{
+"text": "Ei",
+"start": 271.881,
+"end": 272.181,
+"nota": 60,
+"novaLinha": true
+},
+{
+"text": "turminha",
+"start": 277.021,
+"end": 277.321,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "Vem",
+"start": 278.721,
+"end": 279.321,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "cantar",
+"start": 280.581,
+"end": 280.881,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "Hoje",
+"start": 281.181,
+"end": 281.561,
+"nota": 60,
+"novaLinha": true
+},
+{
+"text": "vos",
+"start": 281.561,
+"end": 281.941,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "nasceu",
+"start": 281.941,
+"end": 282.501,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "o",
+"start": 282.501,
+"end": 282.621,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "Salvador",
+"start": 282.621,
+"end": 282.741,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "Salvador",
+"start": 282.741,
+"end": 283.381,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "Salvador",
+"start": 283.781,
+"end": 284.461,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "Mão",
+"start": 284.731,
+"end": 284.956,
+"nota": 60,
+"novaLinha": true
+},
+{
+"text": "pra",
+"start": 284.981,
+"end": 285.221,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "cima",
+"start": 285.221,
+"end": 285.621,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "glória",
+"start": 285.881,
+"end": 286.181,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "a",
+"start": 286.181,
+"end": 286.421,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "Deus",
+"start": 286.421,
+"end": 286.621,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "Uô",
+"start": 286.816,
+"end": 287.172,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "uô",
+"start": 287.212,
+"end": 288.112,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "Brilha",
+"start": 288.661,
+"end": 289.361,
+"nota": 60,
+"novaLinha": true
+},
+{
+"text": "a",
+"start": 289.361,
+"end": 289.461,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "estrela",
+"start": 289.461,
+"end": 289.921,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "em",
+"start": 289.921,
+"end": 290.301,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "Belém",
+"start": 290.301,
+"end": 290.821,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "Bate",
+"start": 290.961,
+"end": 291.421,
+"nota": 60,
+"novaLinha": true
+},
+{
+"text": "palma",
+"start": 291.421,
+"end": 291.981,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "bate",
+"start": 292.161,
+"end": 292.421,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "o",
+"start": 292.421,
+"end": 292.561,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "pé",
+"start": 292.561,
+"end": 292.881,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "Aleluia",
+"start": 300.201,
+"end": 300.501,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "Os",
+"start": 300.801,
+"end": 301.621,
+"nota": 60,
+"novaLinha": true
+},
+{
+"text": "pastores",
+"start": 301.621,
+"end": 302.281,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "de",
+"start": 302.281,
+"end": 302.581,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "noite",
+"start": 302.581,
+"end": 302.921,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "vigiavam",
+"start": 302.921,
+"end": 303.941,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "o",
+"start": 303.941,
+"end": 304.261,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "rebanho",
+"start": 304.261,
+"end": 305.001,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "Um",
+"start": 305.001,
+"end": 305.601,
+"nota": 60,
+"novaLinha": true
+},
+{
+"text": "anjo",
+"start": 305.601,
+"end": 305.901,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "apareceu",
+"start": 305.901,
+"end": 306.821,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "e",
+"start": 306.821,
+"end": 307.381,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "a",
+"start": 307.381,
+"end": 307.581,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "luz",
+"start": 307.581,
+"end": 307.821,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "brilhou",
+"start": 307.821,
+"end": 308.341,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "no",
+"start": 308.341,
+"end": 308.561,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "campo",
+"start": 308.561,
+"end": 309.021,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "Não",
+"start": 309.021,
+"end": 309.881,
+"nota": 60,
+"novaLinha": true
+},
+{
+"text": "temais",
+"start": 310.121,
+"end": 310.461,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "nasceu",
+"start": 310.461,
+"end": 310.921,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "Jesus",
+"start": 310.921,
+"end": 311.321,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "o",
+"start": 311.621,
+"end": 311.701,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "presente",
+"start": 311.701,
+"end": 312.201,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "de",
+"start": 312.201,
+"end": 312.941,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "Deus",
+"start": 312.941,
+"end": 313.441,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "Deitadinho",
+"start": 313.441,
+"end": 314.701,
+"nota": 60,
+"novaLinha": true
+},
+{
+"text": "na",
+"start": 314.701,
+"end": 315.121,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "manjedoura",
+"start": 315.121,
+"end": 316.461,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "o",
+"start": 316.681,
+"end": 317.381,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "Salvador",
+"start": 317.381,
+"end": 318.001,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "Hoje",
+"start": 318.001,
+"end": 318.881,
+"nota": 60,
+"novaLinha": true
+},
+{
+"text": "vos",
+"start": 318.881,
+"end": 319.241,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "nasceu",
+"start": 319.241,
+"end": 319.721,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "o",
+"start": 319.721,
+"end": 319.901,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "Salvador",
+"start": 319.901,
+"end": 320.241,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "Salvador",
+"start": 320.301,
+"end": 321.381,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "Salvador",
+"start": 322.689,
+"end": 322.989,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "Mão",
+"start": 323.289,
+"end": 323.74,
+"nota": 60,
+"novaLinha": true
+},
+{
+"text": "pra",
+"start": 323.79,
+"end": 324.24,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "cima",
+"start": 324.291,
+"end": 324.741,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "glória",
+"start": 324.791,
+"end": 325.242,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "a",
+"start": 325.292,
+"end": 325.743,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "Deus",
+"start": 325.793,
+"end": 326.244,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "Uô",
+"start": 326.294,
+"end": 326.745,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "uô",
+"start": 328.031,
+"end": 328.331,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "Brilha",
+"start": 328.631,
+"end": 329.151,
+"nota": 60,
+"novaLinha": true
+},
+{
+"text": "a",
+"start": 329.151,
+"end": 329.331,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "estrela",
+"start": 329.331,
+"end": 329.711,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "em",
+"start": 329.711,
+"end": 330.091,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "Belém",
+"start": 330.091,
+"end": 330.731,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "Bate",
+"start": 332.091,
+"end": 332.691,
+"nota": 60,
+"novaLinha": true
+},
+{
+"text": "palma",
+"start": 332.691,
+"end": 333.311,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "bate",
+"start": 333.731,
+"end": 333.751,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "o",
+"start": 333.751,
+"end": 333.931,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "pé",
+"start": 333.931,
+"end": 334.191,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "Aleluia",
+"start": 337.991,
+"end": 338.291,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "Jesus",
+"start": 338.591,
+"end": 339.131,
+"nota": 60,
+"novaLinha": true
+},
+{
+"text": "é",
+"start": 339.131,
+"end": 339.671,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "o",
+"start": 339.671,
+"end": 339.831,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "presente",
+"start": 341.651,
+"end": 341.951,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "Aleluia",
+"start": 342.251,
+"end": 342.903,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "Êêê",
+"start": 342.903,
+"end": 343.803,
+"nota": 60,
+"novaLinha": false
+}
+]
+},
+{
+"id": "tchau",
+"de": 347.60294784580503,
+"ate": 360.21569160997745,
+"falas": [
+{
+"quem": "L",
+"texto": "Até logo, turminha! Gostou de visitar Belém com a gente?",
+"de": 348.303,
+"ate": 351.959,
+"palavras": [
+{
+"text": "Até",
+"start": 348.353,
+"end": 348.598
+},
+{
+"text": "logo",
+"start": 348.61,
+"end": 348.978
+},
+{
+"text": "turminha",
+"start": 349.002,
+"end": 349.517
+},
+{
+"text": "Gostou",
+"start": 349.774,
+"end": 350.129
+},
+{
+"text": "de",
+"start": 350.141,
+"end": 350.239
+},
+{
+"text": "visitar",
+"start": 350.251,
+"end": 350.705
+},
+{
+"text": "Belém",
+"start": 350.717,
+"end": 351.048
+},
+{
+"text": "com",
+"start": 351.06,
+"end": 351.183
+},
+{
+"text": "a",
+"start": 351.195,
+"end": 351.244
+},
+{
+"text": "gente",
+"start": 351.256,
+"end": 351.759
+}
+]
+},
+{
+"quem": "E",
+"texto": "Feliz Natal!",
+"de": 352.379,
+"ate": 353.566,
+"palavras": [
+{
+"text": "Feliz",
+"start": 352.429,
+"end": 352.886
+},
+{
+"text": "Natal",
+"start": 352.898,
+"end": 353.366
+}
+]
+},
+{
+"quem": "M",
+"texto": "E na próxima história da Bíblia, você vem com a gente!",
+"de": 353.986,
+"ate": 357.288,
+"palavras": [
+{
+"text": "E",
+"start": 354.036,
+"end": 354.147
+},
+{
+"text": "na",
+"start": 354.159,
+"end": 354.294
+},
+{
+"text": "próxima",
+"start": 354.306,
+"end": 354.723
+},
+{
+"text": "história",
+"start": 354.735,
+"end": 355.09
+},
+{
+"text": "da",
+"start": 355.103,
+"end": 355.213
+},
+{
+"text": "Bíblia",
+"start": 355.225,
+"end": 355.593
+},
+{
+"text": "você",
+"start": 355.85,
+"end": 356.132
+},
+{
+"text": "vem",
+"start": 356.144,
+"end": 356.402
+},
+{
+"text": "com",
+"start": 356.414,
+"end": 356.573
+},
+{
+"text": "a",
+"start": 356.585,
+"end": 356.634
+},
+{
+"text": "gente",
+"start": 356.647,
+"end": 357.088
+}
+]
+},
+{
+"quem": "L",
+"texto": "Até a próxima história!",
+"de": 357.708,
+"ate": 359.196,
+"palavras": [
+{
+"text": "Até",
+"start": 357.758,
+"end": 357.991
+},
+{
+"text": "a",
+"start": 358.003,
+"end": 358.064
+},
+{
+"text": "próxima",
+"start": 358.077,
+"end": 358.481
+},
+{
+"text": "história",
+"start": 358.493,
+"end": 358.996
+}
+]
+}
+]
+}
+]
+}
