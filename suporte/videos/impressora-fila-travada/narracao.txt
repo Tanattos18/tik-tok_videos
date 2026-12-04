@@ -1,0 +1,12 @@
+A impressora parou de novo? O documento fica na fila e nada sai
+Por dentro, um único arquivo estragado trava a fila do Windows inteira
+Dá pra destravar sozinho, em três passos
+Passo um: abra a fila e cancele todos os documentos
+Depois desligue a impressora, espere dez segundos e ligue de novo
+Passo dois: aperte Windows mais R, digite services ponto msc e pare o Spooler de Impressão
+Passo três: abra a pasta spool, PRINTERS, e apague só os arquivos de dentro
+Isso tira só os trabalhos presos: seus arquivos originais continuam no computador
+Volte no serviço e clique em Iniciar
+Pronto, a fila voltou a andar
+Não resolveu? A Akylla Studio resolve pra você
+Chama no WhatsApp: seis dois, nove nove um seis cinco, sete seis um nove

@@ -1,0 +1,782 @@
+[
+ {
+  "id": "w0",
+  "text": "A",
+  "start": 0.2,
+  "end": 0.28
+ },
+ {
+  "id": "w1",
+  "text": "impressora",
+  "start": 0.291,
+  "end": 0.825
+ },
+ {
+  "id": "w2",
+  "text": "parou",
+  "start": 0.836,
+  "end": 1.109
+ },
+ {
+  "id": "w3",
+  "text": "de",
+  "start": 1.12,
+  "end": 1.223
+ },
+ {
+  "id": "w4",
+  "text": "novo",
+  "start": 1.234,
+  "end": 1.564
+ },
+ {
+  "id": "w5",
+  "text": "O",
+  "start": 2.343,
+  "end": 2.434
+ },
+ {
+  "id": "w6",
+  "text": "documento",
+  "start": 2.445,
+  "end": 2.991
+ },
+ {
+  "id": "w7",
+  "text": "fica",
+  "start": 3.002,
+  "end": 3.207
+ },
+ {
+  "id": "w8",
+  "text": "na",
+  "start": 3.218,
+  "end": 3.32
+ },
+ {
+  "id": "w9",
+  "text": "fila",
+  "start": 3.332,
+  "end": 3.627
+ },
+ {
+  "id": "w10",
+  "text": "e",
+  "start": 3.639,
+  "end": 3.673
+ },
+ {
+  "id": "w11",
+  "text": "nada",
+  "start": 3.684,
+  "end": 3.968
+ },
+ {
+  "id": "w12",
+  "text": "sai",
+  "start": 3.98,
+  "end": 4.298
+ },
+ {
+  "id": "w13",
+  "text": "Por",
+  "start": 4.828,
+  "end": 4.987
+ },
+ {
+  "id": "w14",
+  "text": "dentro",
+  "start": 4.998,
+  "end": 5.385
+ },
+ {
+  "id": "w15",
+  "text": "um",
+  "start": 5.635,
+  "end": 5.748
+ },
+ {
+  "id": "w16",
+  "text": "único",
+  "start": 5.76,
+  "end": 6.021
+ },
+ {
+  "id": "w17",
+  "text": "arquivo",
+  "start": 6.032,
+  "end": 6.362
+ },
+ {
+  "id": "w18",
+  "text": "estragado",
+  "start": 6.373,
+  "end": 6.862
+ },
+ {
+  "id": "w19",
+  "text": "trava",
+  "start": 6.873,
+  "end": 7.135
+ },
+ {
+  "id": "w20",
+  "text": "a",
+  "start": 7.146,
+  "end": 7.18
+ },
+ {
+  "id": "w21",
+  "text": "fila",
+  "start": 7.191,
+  "end": 7.475
+ },
+ {
+  "id": "w22",
+  "text": "do",
+  "start": 7.487,
+  "end": 7.578
+ },
+ {
+  "id": "w23",
+  "text": "Windows",
+  "start": 7.589,
+  "end": 7.93
+ },
+ {
+  "id": "w24",
+  "text": "inteira",
+  "start": 7.941,
+  "end": 8.43
+ },
+ {
+  "id": "w25",
+  "text": "Dá",
+  "start": 8.96,
+  "end": 9.164
+ },
+ {
+  "id": "w26",
+  "text": "pra",
+  "start": 9.176,
+  "end": 9.324
+ },
+ {
+  "id": "w27",
+  "text": "destravar",
+  "start": 9.335,
+  "end": 9.755
+ },
+ {
+  "id": "w28",
+  "text": "sozinho",
+  "start": 9.767,
+  "end": 10.301
+ },
+ {
+  "id": "w29",
+  "text": "em",
+  "start": 10.494,
+  "end": 10.653
+ },
+ {
+  "id": "w30",
+  "text": "três",
+  "start": 10.665,
+  "end": 10.926
+ },
+ {
+  "id": "w31",
+  "text": "passos",
+  "start": 10.937,
+  "end": 11.437
+ },
+ {
+  "id": "w32",
+  "text": "Passo",
+  "start": 11.967,
+  "end": 12.274
+ },
+ {
+  "id": "w33",
+  "text": "um",
+  "start": 12.285,
+  "end": 12.456
+ },
+ {
+  "id": "w34",
+  "text": "abra",
+  "start": 12.694,
+  "end": 12.899
+ },
+ {
+  "id": "w35",
+  "text": "a",
+  "start": 12.91,
+  "end": 12.944
+ },
+ {
+  "id": "w36",
+  "text": "fila",
+  "start": 12.956,
+  "end": 13.217
+ },
+ {
+  "id": "w37",
+  "text": "e",
+  "start": 13.229,
+  "end": 13.263
+ },
+ {
+  "id": "w38",
+  "text": "cancele",
+  "start": 13.274,
+  "end": 13.74
+ },
+ {
+  "id": "w39",
+  "text": "todos",
+  "start": 13.751,
+  "end": 14.035
+ },
+ {
+  "id": "w40",
+  "text": "os",
+  "start": 14.047,
+  "end": 14.194
+ },
+ {
+  "id": "w41",
+  "text": "documentos",
+  "start": 14.206,
+  "end": 14.899
+ },
+ {
+  "id": "w42",
+  "text": "Depois",
+  "start": 15.429,
+  "end": 15.849
+ },
+ {
+  "id": "w43",
+  "text": "desligue",
+  "start": 15.861,
+  "end": 16.247
+ },
+ {
+  "id": "w44",
+  "text": "a",
+  "start": 16.259,
+  "end": 16.281
+ },
+ {
+  "id": "w45",
+  "text": "impressora",
+  "start": 16.293,
+  "end": 16.849
+ },
+ {
+  "id": "w46",
+  "text": "espere",
+  "start": 17.099,
+  "end": 17.418
+ },
+ {
+  "id": "w47",
+  "text": "dez",
+  "start": 17.429,
+  "end": 17.656
+ },
+ {
+  "id": "w48",
+  "text": "segundos",
+  "start": 17.668,
+  "end": 18.054
+ },
+ {
+  "id": "w49",
+  "text": "e",
+  "start": 18.065,
+  "end": 18.168
+ },
+ {
+  "id": "w50",
+  "text": "ligue",
+  "start": 18.179,
+  "end": 18.418
+ },
+ {
+  "id": "w51",
+  "text": "de",
+  "start": 18.429,
+  "end": 18.531
+ },
+ {
+  "id": "w52",
+  "text": "novo",
+  "start": 18.543,
+  "end": 18.861
+ },
+ {
+  "id": "w53",
+  "text": "Passo",
+  "start": 19.391,
+  "end": 19.709
+ },
+ {
+  "id": "w54",
+  "text": "dois",
+  "start": 19.72,
+  "end": 20.084
+ },
+ {
+  "id": "w55",
+  "text": "aperte",
+  "start": 20.323,
+  "end": 20.743
+ },
+ {
+  "id": "w56",
+  "text": "Windows",
+  "start": 20.754,
+  "end": 21.107
+ },
+ {
+  "id": "w57",
+  "text": "mais",
+  "start": 21.118,
+  "end": 21.3
+ },
+ {
+  "id": "w58",
+  "text": "R",
+  "start": 21.311,
+  "end": 21.618
+ },
+ {
+  "id": "w59",
+  "text": "digite",
+  "start": 21.823,
+  "end": 22.22
+ },
+ {
+  "id": "w60",
+  "text": "services",
+  "start": 22.232,
+  "end": 22.754
+ },
+ {
+  "id": "w61",
+  "text": "ponto",
+  "start": 22.766,
+  "end": 23.061
+ },
+ {
+  "id": "w62",
+  "text": "msc",
+  "start": 23.073,
+  "end": 23.698
+ },
+ {
+  "id": "w63",
+  "text": "e",
+  "start": 23.709,
+  "end": 23.777
+ },
+ {
+  "id": "w64",
+  "text": "pare",
+  "start": 23.788,
+  "end": 23.959
+ },
+ {
+  "id": "w65",
+  "text": "o",
+  "start": 23.97,
+  "end": 23.993
+ },
+ {
+  "id": "w66",
+  "text": "Spooler",
+  "start": 24.004,
+  "end": 24.402
+ },
+ {
+  "id": "w67",
+  "text": "de",
+  "start": 24.413,
+  "end": 24.504
+ },
+ {
+  "id": "w68",
+  "text": "Impressão",
+  "start": 24.516,
+  "end": 25.016
+ },
+ {
+  "id": "w69",
+  "text": "Passo",
+  "start": 25.546,
+  "end": 25.887
+ },
+ {
+  "id": "w70",
+  "text": "três",
+  "start": 25.898,
+  "end": 26.262
+ },
+ {
+  "id": "w71",
+  "text": "abra",
+  "start": 26.489,
+  "end": 26.716
+ },
+ {
+  "id": "w72",
+  "text": "a",
+  "start": 26.728,
+  "end": 26.762
+ },
+ {
+  "id": "w73",
+  "text": "pasta",
+  "start": 26.773,
+  "end": 27.08
+ },
+ {
+  "id": "w74",
+  "text": "spool",
+  "start": 27.091,
+  "end": 27.512
+ },
+ {
+  "id": "w75",
+  "text": "PRINTERS",
+  "start": 27.728,
+  "end": 28.284
+ },
+ {
+  "id": "w76",
+  "text": "e",
+  "start": 28.534,
+  "end": 28.603
+ },
+ {
+  "id": "w77",
+  "text": "apague",
+  "start": 28.614,
+  "end": 28.989
+ },
+ {
+  "id": "w78",
+  "text": "só",
+  "start": 29.0,
+  "end": 29.216
+ },
+ {
+  "id": "w79",
+  "text": "os",
+  "start": 29.228,
+  "end": 29.262
+ },
+ {
+  "id": "w80",
+  "text": "arquivos",
+  "start": 29.273,
+  "end": 29.728
+ },
+ {
+  "id": "w81",
+  "text": "de",
+  "start": 29.739,
+  "end": 29.83
+ },
+ {
+  "id": "w82",
+  "text": "dentro",
+  "start": 29.841,
+  "end": 30.194
+ },
+ {
+  "id": "w83",
+  "text": "Isso",
+  "start": 30.724,
+  "end": 31.019
+ },
+ {
+  "id": "w84",
+  "text": "tira",
+  "start": 31.03,
+  "end": 31.258
+ },
+ {
+  "id": "w85",
+  "text": "só",
+  "start": 31.269,
+  "end": 31.451
+ },
+ {
+  "id": "w86",
+  "text": "os",
+  "start": 31.462,
+  "end": 31.542
+ },
+ {
+  "id": "w87",
+  "text": "trabalhos",
+  "start": 31.553,
+  "end": 31.974
+ },
+ {
+  "id": "w88",
+  "text": "presos",
+  "start": 31.985,
+  "end": 32.451
+ },
+ {
+  "id": "w89",
+  "text": "seus",
+  "start": 32.712,
+  "end": 32.871
+ },
+ {
+  "id": "w90",
+  "text": "arquivos",
+  "start": 32.883,
+  "end": 33.326
+ },
+ {
+  "id": "w91",
+  "text": "originais",
+  "start": 33.337,
+  "end": 33.894
+ },
+ {
+  "id": "w92",
+  "text": "continuam",
+  "start": 33.905,
+  "end": 34.405
+ },
+ {
+  "id": "w93",
+  "text": "no",
+  "start": 34.417,
+  "end": 34.508
+ },
+ {
+  "id": "w94",
+  "text": "computador",
+  "start": 34.519,
+  "end": 35.121
+ },
+ {
+  "id": "w95",
+  "text": "Volte",
+  "start": 35.651,
+  "end": 36.06
+ },
+ {
+  "id": "w96",
+  "text": "no",
+  "start": 36.072,
+  "end": 36.163
+ },
+ {
+  "id": "w97",
+  "text": "serviço",
+  "start": 36.174,
+  "end": 36.685
+ },
+ {
+  "id": "w98",
+  "text": "e",
+  "start": 36.697,
+  "end": 36.742
+ },
+ {
+  "id": "w99",
+  "text": "clique",
+  "start": 36.754,
+  "end": 37.038
+ },
+ {
+  "id": "w100",
+  "text": "em",
+  "start": 37.049,
+  "end": 37.129
+ },
+ {
+  "id": "w101",
+  "text": "Iniciar",
+  "start": 37.14,
+  "end": 37.606
+ },
+ {
+  "id": "w102",
+  "text": "Pronto",
+  "start": 38.136,
+  "end": 38.534
+ },
+ {
+  "id": "w103",
+  "text": "a",
+  "start": 38.772,
+  "end": 38.852
+ },
+ {
+  "id": "w104",
+  "text": "fila",
+  "start": 38.863,
+  "end": 39.124
+ },
+ {
+  "id": "w105",
+  "text": "voltou",
+  "start": 39.136,
+  "end": 39.488
+ },
+ {
+  "id": "w106",
+  "text": "a",
+  "start": 39.499,
+  "end": 39.545
+ },
+ {
+  "id": "w107",
+  "text": "andar",
+  "start": 39.556,
+  "end": 39.886
+ },
+ {
+  "id": "w108",
+  "text": "Não",
+  "start": 40.416,
+  "end": 40.654
+ },
+ {
+  "id": "w109",
+  "text": "resolveu",
+  "start": 40.666,
+  "end": 41.223
+ },
+ {
+  "id": "w110",
+  "text": "A",
+  "start": 42.002,
+  "end": 42.104
+ },
+ {
+  "id": "w111",
+  "text": "Akylla",
+  "start": 42.116,
+  "end": 42.468
+ },
+ {
+  "id": "w112",
+  "text": "Studio",
+  "start": 42.479,
+  "end": 42.854
+ },
+ {
+  "id": "w113",
+  "text": "resolve",
+  "start": 42.866,
+  "end": 43.343
+ },
+ {
+  "id": "w114",
+  "text": "pra",
+  "start": 43.354,
+  "end": 43.502
+ },
+ {
+  "id": "w115",
+  "text": "você",
+  "start": 43.514,
+  "end": 43.923
+ },
+ {
+  "id": "w116",
+  "text": "Chama",
+  "start": 44.453,
+  "end": 44.771
+ },
+ {
+  "id": "w117",
+  "text": "no",
+  "start": 44.782,
+  "end": 44.85
+ },
+ {
+  "id": "w118",
+  "text": "WhatsApp",
+  "start": 44.862,
+  "end": 45.464
+ },
+ {
+  "id": "w119",
+  "text": "seis",
+  "start": 45.737,
+  "end": 46.009
+ },
+ {
+  "id": "w120",
+  "text": "dois",
+  "start": 46.021,
+  "end": 46.396
+ },
+ {
+  "id": "w121",
+  "text": "nove",
+  "start": 46.589,
+  "end": 46.919
+ },
+ {
+  "id": "w122",
+  "text": "nove",
+  "start": 46.93,
+  "end": 47.203
+ },
+ {
+  "id": "w123",
+  "text": "um",
+  "start": 47.214,
+  "end": 47.305
+ },
+ {
+  "id": "w124",
+  "text": "seis",
+  "start": 47.316,
+  "end": 47.589
+ },
+ {
+  "id": "w125",
+  "text": "cinco",
+  "start": 47.6,
+  "end": 47.941
+ },
+ {
+  "id": "w126",
+  "text": "sete",
+  "start": 48.225,
+  "end": 48.532
+ },
+ {
+  "id": "w127",
+  "text": "seis",
+  "start": 48.544,
+  "end": 48.759
+ },
+ {
+  "id": "w128",
+  "text": "um",
+  "start": 48.771,
+  "end": 48.907
+ },
+ {
+  "id": "w129",
+  "text": "nove",
+  "start": 48.919,
+  "end": 49.271
+ }
+]
