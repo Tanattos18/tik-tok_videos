@@ -1,5 +1,5 @@
 [
-{"n":0,"slug":"impressora-fila-travada","titulo":"Impressora não imprime? A fila travou","categoria":"impressora","angulo":"O documento fica 'na fila' e nada sai: mostrar o spooler por dentro e os 3 passos para destravar sem chamar ninguém.","status":"produzindo"},
+{"n":0,"slug":"impressora-fila-travada","titulo":"Impressora não imprime? A fila travou","categoria":"impressora","angulo":"O documento fica 'na fila' e nada sai: mostrar o spooler por dentro e os 3 passos para destravar sem chamar ninguém.","status":"pronto"},
 {"n":1,"slug":"golpe-boleto-falso","titulo":"O golpe do boleto falso que pega empresas","categoria":"seguranca","angulo":"Boleto chega por e-mail com o mesmo valor do fornecedor, mas o código de barras leva o dinheiro para outro banco. Como conferir o beneficiário antes de pagar.","status":"pendente"},
 {"n":2,"slug":"wifi-lento-escritorio","titulo":"Por que o Wi-Fi do escritório fica lento","categoria":"rede","angulo":"O sinal viaja pela sala e bate em paredes, aquário e micro-ondas; onde pôr o roteador e quando usar um segundo ponto de acesso.","status":"pendente"},
 {"n":3,"slug":"pc-lento-inicializacao","titulo":"PC lento ao ligar? Culpa dos programas escondidos","categoria":"computador","angulo":"Dez programas abrindo junto com o Windows disputando a memória; como desligar os que não precisam.","status":"pendente"},
