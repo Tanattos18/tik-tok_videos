@@ -11,9 +11,12 @@ import { dirname, join } from "node:path";
 import { fileURLToPath } from "node:url";
 
 // --tamanho (em qualquer posição): a mesma fila, mas do canal Tamanho de Tudo (tamanho/temas/temas.json)
+// --suporte (04/12/2026): fila do canal Suporte de TI (suporte/temas/temas.json)
 const TAMANHO = process.argv.includes("--tamanho");
 if (TAMANHO) process.argv.splice(process.argv.indexOf("--tamanho"), 1);
-const ARQUIVO = join(dirname(fileURLToPath(import.meta.url)), "..", TAMANHO ? "tamanho" : "akylla", "temas", "temas.json");
+const SUPORTE = process.argv.includes("--suporte");
+if (SUPORTE) process.argv.splice(process.argv.indexOf("--suporte"), 1);
+const ARQUIVO = join(dirname(fileURLToPath(import.meta.url)), "..", TAMANHO ? "tamanho" : SUPORTE ? "suporte" : "akylla", "temas", "temas.json");
 const FALTANDO_PARA_REPOR = 2; // com 100 temas, o aviso aparece ao chegar no tema 98
 const HORAS_PADRAO = [7, 19];
 // Teste do fim de semana de 07-08/11/2026: 4 vídeos por dia. Ver temas/horarios.md.

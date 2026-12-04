@@ -9,6 +9,7 @@
     .\canais\fazer-video.ps1 lumi -SoDecidir         só mostra o que seria feito, sem gastar limite
     .\canais\fazer-video.ps1 lumi -SoVerificar       só confere se os programas estão instalados
     .\canais\fazer-video.ps1 tamanho                1 vídeo do Tamanho de Tudo (posta no Akylla)
+    .\canais\fazer-video.ps1 suporte                1 vídeo do Suporte de TI (Akylla Studio: Instagram, Facebook e Shorts)
 
   Tudo o que define o trabalho fica no git (canais\producao): config.json, regras-comuns.md, pedido-*.md e os
   modelos do .txt de postagem. Antes de cada vídeo ele faz git pull nos dois repositórios.
@@ -19,7 +20,7 @@
   - Não deixa rodar duas produções do mesmo canal ao mesmo tempo.
 #>
 param(
-  [Parameter(Mandatory = $true, Position = 0)][ValidateSet('lumi', 'akylla', 'tamanho')][string]$Canal,
+  [Parameter(Mandatory = $true, Position = 0)][ValidateSet('lumi', 'akylla', 'tamanho', 'suporte')][string]$Canal,
   [int]$Quantidade = 1,
   [string]$Slug = '',
   [int]$Ep = 0,
@@ -55,16 +56,16 @@ function Verificar {
     elseif ($auth -notmatch '"authMethod":\s*"claude.ai"') { $falta += 'o Claude Code está logado por chave de API (cobrada à parte): rode  claude  , /logout e depois /login com "Claude account with subscription"' }
   }
   foreach ($v in 'programas\voz\.venv', 'programas\legendas\.venv') { if (-not (Test-Path "$v\Scripts\python.exe")) { $falta += "Python de $v (rode .\instalar.ps1)" } }
-  # Tamanho de Tudo usa os mesmos pacotes do Akylla (atalho/junção: um React só, e as peças 3D vêm de akylla\base)
-  if ($Canal -eq 'tamanho' -and (Test-Path 'canais\akylla\node_modules') -and -not (Test-Path 'canais\tamanho\node_modules')) { cmd /c mklink /J "canais\tamanho\node_modules" "canais\akylla\node_modules" | Out-Null }
+  # Tamanho de Tudo e Suporte de TI usam os mesmos pacotes do Akylla (atalho/junção: um React só, e as peças 3D vêm de akylla\base)
+  if ($Canal -in 'tamanho', 'suporte' -and (Test-Path 'canais\akylla\node_modules') -and -not (Test-Path "canais\$Canal\node_modules")) { cmd /c mklink /J "canais\$Canal\node_modules" "canais\akylla\node_modules" | Out-Null }
   if (-not (Test-Path "canais\$Canal\node_modules")) { $falta += "pacotes do Node em canais\$Canal (rode .\instalar.ps1)" }
   if (-not (Test-Path 'canais\producao\config.json')) { $falta += 'canais\producao\config.json' }
   # Visual novo (25/11/2026): peças de céu/água/terreno, texturas e a regra do .hdr no remotion.config.ts (sem ela o bundle quebra)
-  if ($Canal -in 'akylla', 'tamanho') {
+  if ($Canal -in 'akylla', 'tamanho', 'suporte') {
     foreach ($p in 'ceu.ts', 'agua.ts', 'terreno.ts', 'texturas.ts', 'texturas\kloofendal_overcast_puresky_2k.hdr', 'texturas\waternormals.jpg') { if (-not (Test-Path "canais\akylla\base\$p")) { $falta += "peça do visual novo canais\akylla\base\$p (rode Atualizar estudio.bat)" } }
     if (-not (Select-String -Path "canais\$Canal\remotion.config.ts" -Pattern 'overrideBundlerConfig' -Quiet)) { $falta += "regra do .hdr em canais\$Canal\remotion.config.ts (rode Atualizar estudio.bat)" }
   }
-  if ($Canal -in 'lumi', 'tamanho', 'akylla') {   # Lumi canta; Tamanho e Akylla (formato história, 24/11/2026) têm trilha própria: todos usam o ACE-Step
+  if ($Canal -in 'lumi', 'tamanho', 'akylla', 'suporte') {   # Lumi canta; Tamanho e Akylla (formato história, 24/11/2026) têm trilha própria: todos usam o ACE-Step
     if (-not (Test-Path "$ace\build\ace-synth.exe")) { $falta += "ACE-Step em $ace\build (rode .\instalar.ps1 -Musica)" }
     foreach ($m in 'acestep-v15-turbo-Q8_0.gguf', 'Qwen3-Embedding-0.6B-Q8_0.gguf', 'vae-BF16.gguf') { if (-not (Test-Path "$ace\models\$m")) { $falta += "modelo de música $m (rode .\instalar.ps1 -Musica)" } }
     # O ACE-Step não abre caminho com acento: os modelos ganham um atalho (junção) numa pasta só com letras simples
@@ -91,6 +92,39 @@ function ProximoSlotAkylla($cfg) {
   for ($dia = $ultimo.Date; ; $dia = $dia.AddDays(1)) {
     foreach ($h in $cfg.akylla.horarios) { $s = $dia.AddHours($h); if ($s -gt $ultimo) { return $s } }
   }
+}
+
+# Suporte de TI (04/12/2026): horários próprios (12h), depois do último já marcado nos .txt e na fila do canal
+function ProximoSlotSuporte($cfg) {
+  $ultimo = (Get-Date).AddHours(1)
+  foreach ($f in Get-ChildItem videos-prontos\suporte -Filter *.txt -ErrorAction SilentlyContinue) {
+    $m = [regex]::Match((Get-Content $f.FullName -Raw -Encoding UTF8), '(\d{2}/\d{2}/\d{4}) às (\d{2})h')
+    if ($m.Success) { $d = [datetime]::ParseExact($m.Groups[1].Value, 'dd/MM/yyyy', $null).AddHours([int]$m.Groups[2].Value); if ($d -gt $ultimo) { $ultimo = $d } }
+  }
+  if (Test-Path 'canais\suporte\temas\temas.json') { foreach ($t in (Get-Content 'canais\suporte\temas\temas.json' -Raw -Encoding UTF8 | ConvertFrom-Json)) { if ($t.agendado) { $d = [datetime]$t.agendado; if ($d -gt $ultimo) { $ultimo = $d } } } }
+  for ($dia = $ultimo.Date; ; $dia = $dia.AddDays(1)) {
+    foreach ($h in $cfg.suporte.horarios) { $s = $dia.AddHours($h); if ($s -gt $ultimo) { return $s } }
+  }
+}
+function DecidirSuporte($cfg) {
+  $json = Get-Content canais\suporte\temas\temas.json -Raw -Encoding UTF8 | ConvertFrom-Json
+  $lista = @($json | ForEach-Object { $_ })   # o PowerShell 5.1 entrega o JSON inteiro como um objeto só
+  $continuar = ''
+  if ($Slug) { $tema = $lista | Where-Object { $_.slug -eq $Slug } | Select-Object -First 1; if (-not $tema) { throw "Tema não encontrado na fila do Suporte de TI: $Slug" } }
+  else {
+    $tema = $lista | Where-Object { $_.status -eq 'produzindo' } | Select-Object -First 1
+    if (-not $tema) { $tema = $lista | Where-Object { $_.status -eq 'pendente' } | Sort-Object n | Select-Object -First 1 }
+  }
+  if (-not $tema) { throw 'A fila do Suporte de TI acabou: acrescente temas com node scripts/fila.mjs --suporte adicionar.' }
+  $s = $tema.slug
+  if (Test-Path "canais\suporte\videos\$s") { $continuar = "ATENÇÃO: canais/suporte/videos/$s já existe (produção interrompida): continue de onde parou, sem refazer o que já está bom." }
+  $slot = ProximoSlotSuporte $cfg
+  $pedido = (Ler 'canais\producao\pedido-suporte.md').Replace('{{SLUG}}', $s).Replace('{{TITULO}}', $tema.titulo).Replace('{{ANGULO}}', $tema.angulo).Replace('{{CONTINUAR}}', $continuar).Replace('{{QUANDO}}', (Quando $slot)).Replace('{{ACE_MODELOS}}', $aceModelos).Replace('{{ACE}}', $ace)
+  return @{ nome = "Suporte de TI: $s - $($tema.titulo), para $(Quando $slot)" + $(if ($continuar) { ' (retomando)' } else { '' }); pedido = $pedido
+    pronto = { (Test-Path "$pastaVideos\$s.mp4") -and [bool]((cmd /c "node canais\scripts\conferir-txt.mjs `"$pastaVideos\$s.txt`" 2>&1") -match '^ok') -and (MedidorOk "$pastaVideos\$s.mp4") }.GetNewClosure()
+    inicio = { cmd /c "cd canais && node scripts\fila.mjs --suporte marcar $s produzindo 2>&1" | Out-Null }.GetNewClosure()
+    concluir = { cmd /c "cd canais && node scripts\fila.mjs --suporte marcar $s pronto 2>&1" | Out-Null; Write-Host "   tema $s marcado como pronto" }.GetNewClosure()
+    msgGit = "Suporte de TI: $s pronto (marcado na fila)" }
 }
 
 function DecidirAkylla($cfg) {
@@ -230,7 +264,7 @@ function DecidirTamanho($cfg) {
 
 # Akylla e Tamanho: quando sobram 5 temas ou menos, o Claude acrescenta mais 25 (rodada curta, só mexe na fila)
 function ReporTemas($cfg) {
-  $op = if ($Canal -eq 'tamanho') { '--tamanho ' } else { '' }
+  $op = if ($Canal -eq 'tamanho') { '--tamanho ' } elseif ($Canal -eq 'suporte') { '--suporte ' } else { '' }
   $pend = [int](cmd /c "cd canais && node -e ""console.log(JSON.parse(require('fs').readFileSync('$Canal/temas/temas.json','utf8')).filter(t=>t.status==='pendente').length)"" 2>&1")
   if ($pend -gt 5) { return }
   Passo "Faltam só $pend temas na fila de $($Canal): pedindo mais 25 ao Claude"
@@ -253,7 +287,7 @@ Se ele recusar algum por ser repetido, troque esse tema e rode de novo até dar 
   EnviarGit "$($Canal): mais $($novo - $pend) temas na fila"
 }
 function ReporFila($cfg) { if ($Canal -eq 'lumi') { ReporHistorias $cfg } else { ReporTemas $cfg } }
-function Decidir($cfg) { switch ($Canal) { 'lumi' { DecidirLumi $cfg } 'tamanho' { DecidirTamanho $cfg } default { DecidirAkylla $cfg } } }
+function Decidir($cfg) { switch ($Canal) { 'lumi' { DecidirLumi $cfg } 'tamanho' { DecidirTamanho $cfg } 'suporte' { DecidirSuporte $cfg } default { DecidirAkylla $cfg } } }
 
 # ---------- 3. Produção ----------
 New-Item -ItemType Directory -Force logs, $pastaVideos | Out-Null

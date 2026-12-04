@@ -9,7 +9,8 @@ import fs from "node:fs";
 // --lumi: políticas do canal Lumi Bloquinhos (lumi/POLITICAS.md)
 // --tamanho: políticas do canal Tamanho de Tudo (tamanho/POLITICAS.md)
 const args = process.argv.slice(2);
-const canal = args[0] === "--lumi" ? "lumi" : args[0] === "--tamanho" ? "tamanho" : "akylla";
+// --suporte: políticas do canal Suporte de TI (suporte/POLITICAS.md)
+const canal = args[0] === "--lumi" ? "lumi" : args[0] === "--tamanho" ? "tamanho" : args[0] === "--suporte" ? "suporte" : "akylla";
 if (canal !== "akylla") args.shift();
 const ARQ = new URL(`../${canal}/POLITICAS.md`, import.meta.url);
 const texto = fs.readFileSync(ARQ, "utf8");

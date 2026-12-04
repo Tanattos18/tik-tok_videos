@@ -46,6 +46,7 @@ pela produção. Vídeos e `.txt` de postagem ficam em
 | `akylla/videos/catalisador-historia/` | **Modelo do formato novo** (copie dele) |
 | `akylla/estudos/` | Estudos antigos de nicho, estratégia visual e plano (contexto) |
 | `tamanho/` | Projeto do Tamanho de Tudo (usa o `node_modules` e a base do Akylla), trilhas em `trilhas/` |
+| `suporte/` | Suporte de TI da Akylla Studio (04/12/2026): dicas para pequenas empresas, mesmo vídeo vertical no Instagram, Facebook e YouTube Shorts; usa o `node_modules` e a base do Akylla; `Fazer video Suporte.bat` |
 
 ## Lumi Bloquinhos ("Lumi na Bíblia")
 

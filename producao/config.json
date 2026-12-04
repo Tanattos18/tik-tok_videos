@@ -30,6 +30,11 @@
     "_leia": "Tamanho de Tudo em produção (sem limite desde 18/11/2026): posta no Akylla Studio, nos mesmos horários (o .bat não repete horário do Akylla).",
     "pasta_videos": "videos-prontos/tamanho"
   },
+  "suporte": {
+    "_leia": "Suporte de TI da Akylla Studio (04/12/2026): dicas para pequenas empresas, mesmo vídeo no Instagram, Facebook e YouTube Shorts. 1 por dia às 12h (almoço do dono), fora dos horários do Akylla.",
+    "horarios": [12],
+    "pasta_videos": "videos-prontos/suporte"
+  },
   "agente": {
     "_leia": "Agente diário (Agente diario.bat / programas\bat\u0007gente.ps1): roda sozinho, na ordem abaixo, um canal por vez (8 GB: nunca dois juntos). dias: 'todos' ou lista com dom, seg, ter, qua, qui, sex, sab. Mude aqui e faça commit: o agente lê do git.",
     "hora": "00:30",

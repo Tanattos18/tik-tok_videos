@@ -1,0 +1,79 @@
+################################################################################
+  AKYLLA STUDIO | SUPORTE DE TI  |  <TÍTULO CURTO DO TEMA>
+  Postar em: <dia da semana> <dd/mm/aaaa> às <HH>h (Brasília), mesmo horário no Instagram, no Facebook e no YouTube
+################################################################################
+
+== 1. ARQUIVOS =================================================================
+Vídeo ........: videos-prontos\suporte\<slug>.mp4
+Duração ......: <m>min<ss>  |  Formato: 9:16, 1080x1920, 30 fps  |  Tamanho: <NN> MB
+Volume .......: <-14,0> LUFS (medido)
+Capa .........: videos-prontos\suporte\<slug>.jpg (1º quadro; o problema já aparece em t=0)
+
+== 2. TEMA =====================================================================
+Tema .........: <título do tema na fila>
+Categoria ....: <rede | seguranca | computador | impressora | dados>   |  Nº na fila: <n>
+Problema (1º s): <a frase do gancho>
+Por dentro ...: <o que o vídeo mostra acontecendo de verdade, em 1 ou 2 linhas>
+Os 3 passos ..: 1) <passo>  2) <passo>  3) <passo>
+Fontes .......: <cada fonte de fontes.md: nome + link>
+Medidor ......: <resultado de medir_video.py --conferir (a linha final "ok" e os números)>
+
+== 3. YOUTUBE (Shorts, canal Akylla Studio) ====================================
+TÍTULO (até 100 caracteres):
+<o problema, em forma de pergunta ou alerta>
+
+DESCRIÇÃO:
+<o problema em 1 frase>
+<os 3 passos em 1 linha cada>
+Não resolveu? A Akylla Studio resolve pra você: WhatsApp (62) 99165-7619
+
+Sons: <créditos CC0 dos efeitos (autores)> + sons sintetizados. Animação 3D própria.
+
+#suportedeti #dicasdeti #pequenasempresas #<tema> #shorts
+
+TAGS (separadas por vírgula, até 500 caracteres):
+<8 a 15 tags>
+
+CONFIGURAÇÃO:
+- Público: NÃO é conteúdo para crianças
+- Conteúdo alterado ou sintético: NÃO (animação 3D, não realista)
+- Categoria: Ciência e tecnologia  |  Idioma do vídeo e do título: Português (Brasil)
+- Visibilidade: Programar para <dd/mm/aaaa> às <HH>:00 (GMT-3) e conferir a hora salva
+- Comentário fixado: <pergunta que puxe o próximo problema, ex.: "qual problema de TI mais atrapalha a sua empresa?">
+
+== 4. INSTAGRAM (Reels) ========================================================
+LEGENDA (até 2.200 caracteres; use 400 a 900; só a 1ª linha aparece antes do "mais"):
+<1ª linha: o problema + 1 emoji>
+<2 a 3 frases: por que acontece, em linguagem de dono de empresa>
+<os 3 passos, um por linha, com 1️⃣ 2️⃣ 3️⃣>
+Não resolveu? A Akylla Studio resolve pra você 👉 WhatsApp (62) 99165-7619
+<pergunta para comentar + 👇>
+#suportedeti #dicasdeti #pequenasempresas #empreendedorismo #tecnologia #<tema>  (5 a 10 hashtags)
+
+CONFIGURAÇÃO:
+- Capa: a capa do vídeo (o problema na tela); conferir o recorte quadrado do perfil
+- Compartilhar também no Feed: SIM
+- Rótulo de IA: NÃO (animação própria)  |  Local: <cidade da empresa, se quiser>
+- Programar: <dd/mm/aaaa> às <HH>:00
+
+== 5. FACEBOOK (Reels, página da Akylla Studio) ================================
+LEGENDA (aceita texto longo; use 300 a 700):
+<1ª linha: o problema + 1 emoji>
+<1 a 2 frases: por que acontece>
+<os 3 passos, um por linha>
+Não resolveu? Chame a Akylla Studio no WhatsApp: (62) 99165-7619
+#suportedeti #pequenasempresas #<tema>  (3 a 5 hashtags)
+
+CONFIGURAÇÃO:
+- Publicar como Reels na página da Akylla Studio (não no perfil pessoal)
+- Botão: "Enviar mensagem pelo WhatsApp", se a página tiver o WhatsApp ligado
+- Programar: <dd/mm/aaaa> às <HH>:00
+
+== 6. CHECKLIST =================================================================
+[ ] YouTube Shorts programado e hora conferida       Link: ______________________
+[ ] Instagram Reels programado (também no Feed)
+[ ] Facebook Reels programado na página
+[ ] Depois de postar: avisar o Claude para marcar "agendado" na fila (--suporte) e "publicado" no painel
+
+== 7. NARRAÇÃO COMPLETA (para conferência) =====================================
+<texto completo da narração, uma frase por linha>
