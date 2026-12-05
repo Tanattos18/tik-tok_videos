@@ -1,0 +1,830 @@
+[
+ {
+  "id": "w0",
+  "text": "Chegou",
+  "start": 0.2,
+  "end": 0.628
+ },
+ {
+  "id": "w1",
+  "text": "o",
+  "start": 0.64,
+  "end": 0.675
+ },
+ {
+  "id": "w2",
+  "text": "boleto",
+  "start": 0.686,
+  "end": 1.114
+ },
+ {
+  "id": "w3",
+  "text": "do",
+  "start": 1.126,
+  "end": 1.195
+ },
+ {
+  "id": "w4",
+  "text": "fornecedor",
+  "start": 1.207,
+  "end": 1.855
+ },
+ {
+  "id": "w5",
+  "text": "com",
+  "start": 2.075,
+  "end": 2.214
+ },
+ {
+  "id": "w6",
+  "text": "o",
+  "start": 2.225,
+  "end": 2.26
+ },
+ {
+  "id": "w7",
+  "text": "valor",
+  "start": 2.272,
+  "end": 2.573
+ },
+ {
+  "id": "w8",
+  "text": "certo",
+  "start": 2.584,
+  "end": 3.012
+ },
+ {
+  "id": "w9",
+  "text": "Pode",
+  "start": 3.807,
+  "end": 4.097
+ },
+ {
+  "id": "w10",
+  "text": "ser",
+  "start": 4.108,
+  "end": 4.305
+ },
+ {
+  "id": "w11",
+  "text": "golpe",
+  "start": 4.317,
+  "end": 4.757
+ },
+ {
+  "id": "w12",
+  "text": "Por",
+  "start": 5.287,
+  "end": 5.46
+ },
+ {
+  "id": "w13",
+  "text": "dentro",
+  "start": 5.472,
+  "end": 5.865
+ },
+ {
+  "id": "w14",
+  "text": "o",
+  "start": 6.155,
+  "end": 6.236
+ },
+ {
+  "id": "w15",
+  "text": "código",
+  "start": 6.247,
+  "end": 6.606
+ },
+ {
+  "id": "w16",
+  "text": "de",
+  "start": 6.618,
+  "end": 6.699
+ },
+ {
+  "id": "w17",
+  "text": "barras",
+  "start": 6.71,
+  "end": 7.069
+ },
+ {
+  "id": "w18",
+  "text": "manda",
+  "start": 7.081,
+  "end": 7.381
+ },
+ {
+  "id": "w19",
+  "text": "o",
+  "start": 7.393,
+  "end": 7.416
+ },
+ {
+  "id": "w20",
+  "text": "seu",
+  "start": 7.428,
+  "end": 7.59
+ },
+ {
+  "id": "w21",
+  "text": "dinheiro",
+  "start": 7.601,
+  "end": 7.972
+ },
+ {
+  "id": "w22",
+  "text": "para",
+  "start": 7.983,
+  "end": 8.122
+ },
+ {
+  "id": "w23",
+  "text": "a",
+  "start": 8.134,
+  "end": 8.168
+ },
+ {
+  "id": "w24",
+  "text": "conta",
+  "start": 8.18,
+  "end": 8.516
+ },
+ {
+  "id": "w25",
+  "text": "de",
+  "start": 8.527,
+  "end": 8.608
+ },
+ {
+  "id": "w26",
+  "text": "um",
+  "start": 8.62,
+  "end": 8.701
+ },
+ {
+  "id": "w27",
+  "text": "golpista",
+  "start": 8.712,
+  "end": 9.28
+ },
+ {
+  "id": "w28",
+  "text": "Dá",
+  "start": 9.81,
+  "end": 10.041
+ },
+ {
+  "id": "w29",
+  "text": "pra",
+  "start": 10.053,
+  "end": 10.191
+ },
+ {
+  "id": "w30",
+  "text": "se",
+  "start": 10.203,
+  "end": 10.319
+ },
+ {
+  "id": "w31",
+  "text": "proteger",
+  "start": 10.33,
+  "end": 10.77
+ },
+ {
+  "id": "w32",
+  "text": "em",
+  "start": 10.782,
+  "end": 10.898
+ },
+ {
+  "id": "w33",
+  "text": "três",
+  "start": 10.909,
+  "end": 11.175
+ },
+ {
+  "id": "w34",
+  "text": "passos",
+  "start": 11.187,
+  "end": 11.719
+ },
+ {
+  "id": "w35",
+  "text": "Passo",
+  "start": 12.249,
+  "end": 12.585
+ },
+ {
+  "id": "w36",
+  "text": "um",
+  "start": 12.597,
+  "end": 12.782
+ },
+ {
+  "id": "w37",
+  "text": "na",
+  "start": 13.002,
+  "end": 13.141
+ },
+ {
+  "id": "w38",
+  "text": "tela",
+  "start": 13.152,
+  "end": 13.453
+ },
+ {
+  "id": "w39",
+  "text": "de",
+  "start": 13.465,
+  "end": 13.557
+ },
+ {
+  "id": "w40",
+  "text": "pagamento",
+  "start": 13.569,
+  "end": 14.032
+ },
+ {
+  "id": "w41",
+  "text": "do",
+  "start": 14.043,
+  "end": 14.136
+ },
+ {
+  "id": "w42",
+  "text": "banco",
+  "start": 14.147,
+  "end": 14.495
+ },
+ {
+  "id": "w43",
+  "text": "leia",
+  "start": 14.691,
+  "end": 14.877
+ },
+ {
+  "id": "w44",
+  "text": "o",
+  "start": 14.888,
+  "end": 14.923
+ },
+ {
+  "id": "w45",
+  "text": "nome",
+  "start": 14.935,
+  "end": 15.212
+ },
+ {
+  "id": "w46",
+  "text": "do",
+  "start": 15.224,
+  "end": 15.316
+ },
+ {
+  "id": "w47",
+  "text": "beneficiário",
+  "start": 15.328,
+  "end": 16.034
+ },
+ {
+  "id": "w48",
+  "text": "Ele",
+  "start": 16.564,
+  "end": 16.749
+ },
+ {
+  "id": "w49",
+  "text": "precisa",
+  "start": 16.761,
+  "end": 17.166
+ },
+ {
+  "id": "w50",
+  "text": "ser",
+  "start": 17.177,
+  "end": 17.316
+ },
+ {
+  "id": "w51",
+  "text": "igual",
+  "start": 17.328,
+  "end": 17.617
+ },
+ {
+  "id": "w52",
+  "text": "ao",
+  "start": 17.629,
+  "end": 17.721
+ },
+ {
+  "id": "w53",
+  "text": "da",
+  "start": 17.733,
+  "end": 17.802
+ },
+ {
+  "id": "w54",
+  "text": "empresa",
+  "start": 17.814,
+  "end": 18.231
+ },
+ {
+  "id": "w55",
+  "text": "que",
+  "start": 18.242,
+  "end": 18.335
+ },
+ {
+  "id": "w56",
+  "text": "você",
+  "start": 18.346,
+  "end": 18.589
+ },
+ {
+  "id": "w57",
+  "text": "deve",
+  "start": 18.601,
+  "end": 18.809
+ },
+ {
+  "id": "w58",
+  "text": "pagar",
+  "start": 18.821,
+  "end": 19.18
+ },
+ {
+  "id": "w59",
+  "text": "Passo",
+  "start": 19.71,
+  "end": 20.011
+ },
+ {
+  "id": "w60",
+  "text": "dois",
+  "start": 20.022,
+  "end": 20.369
+ },
+ {
+  "id": "w61",
+  "text": "confira",
+  "start": 20.659,
+  "end": 21.191
+ },
+ {
+  "id": "w62",
+  "text": "se",
+  "start": 21.203,
+  "end": 21.295
+ },
+ {
+  "id": "w63",
+  "text": "os",
+  "start": 21.307,
+  "end": 21.411
+ },
+ {
+  "id": "w64",
+  "text": "três",
+  "start": 21.423,
+  "end": 21.677
+ },
+ {
+  "id": "w65",
+  "text": "primeiros",
+  "start": 21.689,
+  "end": 22.14
+ },
+ {
+  "id": "w66",
+  "text": "números",
+  "start": 22.152,
+  "end": 22.511
+ },
+ {
+  "id": "w67",
+  "text": "do",
+  "start": 22.522,
+  "end": 22.638
+ },
+ {
+  "id": "w68",
+  "text": "código",
+  "start": 22.65,
+  "end": 23.02
+ },
+ {
+  "id": "w69",
+  "text": "de",
+  "start": 23.032,
+  "end": 23.101
+ },
+ {
+  "id": "w70",
+  "text": "barras",
+  "start": 23.113,
+  "end": 23.413
+ },
+ {
+  "id": "w71",
+  "text": "batem",
+  "start": 23.425,
+  "end": 23.795
+ },
+ {
+  "id": "w72",
+  "text": "com",
+  "start": 23.807,
+  "end": 23.981
+ },
+ {
+  "id": "w73",
+  "text": "o",
+  "start": 23.992,
+  "end": 24.027
+ },
+ {
+  "id": "w74",
+  "text": "banco",
+  "start": 24.039,
+  "end": 24.363
+ },
+ {
+  "id": "w75",
+  "text": "do",
+  "start": 24.374,
+  "end": 24.455
+ },
+ {
+  "id": "w76",
+  "text": "boleto",
+  "start": 24.467,
+  "end": 24.907
+ },
+ {
+  "id": "w77",
+  "text": "Se",
+  "start": 25.437,
+  "end": 25.656
+ },
+ {
+  "id": "w78",
+  "text": "forem",
+  "start": 25.668,
+  "end": 25.946
+ },
+ {
+  "id": "w79",
+  "text": "de",
+  "start": 25.957,
+  "end": 26.108
+ },
+ {
+  "id": "w80",
+  "text": "outro",
+  "start": 26.119,
+  "end": 26.351
+ },
+ {
+  "id": "w81",
+  "text": "banco",
+  "start": 26.363,
+  "end": 26.756
+ },
+ {
+  "id": "w82",
+  "text": "é",
+  "start": 26.86,
+  "end": 26.93
+ },
+ {
+  "id": "w83",
+  "text": "sinal",
+  "start": 26.941,
+  "end": 27.3
+ },
+ {
+  "id": "w84",
+  "text": "de",
+  "start": 27.312,
+  "end": 27.381
+ },
+ {
+  "id": "w85",
+  "text": "alerta",
+  "start": 27.393,
+  "end": 27.844
+ },
+ {
+  "id": "w86",
+  "text": "Passo",
+  "start": 28.374,
+  "end": 28.687
+ },
+ {
+  "id": "w87",
+  "text": "três",
+  "start": 28.698,
+  "end": 29.092
+ },
+ {
+  "id": "w88",
+  "text": "na",
+  "start": 29.254,
+  "end": 29.427
+ },
+ {
+  "id": "w89",
+  "text": "dúvida",
+  "start": 29.439,
+  "end": 29.844
+ },
+ {
+  "id": "w90",
+  "text": "ligue",
+  "start": 30.11,
+  "end": 30.353
+ },
+ {
+  "id": "w91",
+  "text": "pro",
+  "start": 30.365,
+  "end": 30.492
+ },
+ {
+  "id": "w92",
+  "text": "fornecedor",
+  "start": 30.504,
+  "end": 31.14
+ },
+ {
+  "id": "w93",
+  "text": "no",
+  "start": 31.383,
+  "end": 31.476
+ },
+ {
+  "id": "w94",
+  "text": "telefone",
+  "start": 31.487,
+  "end": 31.962
+ },
+ {
+  "id": "w95",
+  "text": "que",
+  "start": 31.974,
+  "end": 32.066
+ },
+ {
+  "id": "w96",
+  "text": "você",
+  "start": 32.078,
+  "end": 32.321
+ },
+ {
+  "id": "w97",
+  "text": "já",
+  "start": 32.332,
+  "end": 32.448
+ },
+ {
+  "id": "w98",
+  "text": "tinha",
+  "start": 32.46,
+  "end": 32.807
+ },
+ {
+  "id": "w99",
+  "text": "nunca",
+  "start": 33.004,
+  "end": 33.328
+ },
+ {
+  "id": "w100",
+  "text": "o",
+  "start": 33.339,
+  "end": 33.374
+ },
+ {
+  "id": "w101",
+  "text": "do",
+  "start": 33.386,
+  "end": 33.49
+ },
+ {
+  "id": "w102",
+  "text": "e-mail",
+  "start": 33.501,
+  "end": 33.849
+ },
+ {
+  "id": "w103",
+  "text": "Enquanto",
+  "start": 34.379,
+  "end": 34.865
+ },
+ {
+  "id": "w104",
+  "text": "não",
+  "start": 34.876,
+  "end": 35.073
+ },
+ {
+  "id": "w105",
+  "text": "confirmar",
+  "start": 35.085,
+  "end": 35.663
+ },
+ {
+  "id": "w106",
+  "text": "não",
+  "start": 35.779,
+  "end": 36.034
+ },
+ {
+  "id": "w107",
+  "text": "pague",
+  "start": 36.045,
+  "end": 36.416
+ },
+ {
+  "id": "w108",
+  "text": "Pronto",
+  "start": 36.946,
+  "end": 37.328
+ },
+ {
+  "id": "w109",
+  "text": "o",
+  "start": 37.64,
+  "end": 37.721
+ },
+ {
+  "id": "w110",
+  "text": "dinheiro",
+  "start": 37.733,
+  "end": 38.08
+ },
+ {
+  "id": "w111",
+  "text": "vai",
+  "start": 38.091,
+  "end": 38.23
+ },
+ {
+  "id": "w112",
+  "text": "pra",
+  "start": 38.242,
+  "end": 38.369
+ },
+ {
+  "id": "w113",
+  "text": "quem",
+  "start": 38.381,
+  "end": 38.566
+ },
+ {
+  "id": "w114",
+  "text": "deve",
+  "start": 38.578,
+  "end": 38.832
+ },
+ {
+  "id": "w115",
+  "text": "receber",
+  "start": 38.844,
+  "end": 39.318
+ },
+ {
+  "id": "w116",
+  "text": "Não",
+  "start": 39.848,
+  "end": 40.091
+ },
+ {
+  "id": "w117",
+  "text": "resolveu",
+  "start": 40.103,
+  "end": 40.67
+ },
+ {
+  "id": "w118",
+  "text": "A",
+  "start": 41.465,
+  "end": 41.569
+ },
+ {
+  "id": "w119",
+  "text": "Akylla",
+  "start": 41.581,
+  "end": 41.939
+ },
+ {
+  "id": "w120",
+  "text": "Studio",
+  "start": 41.951,
+  "end": 42.333
+ },
+ {
+  "id": "w121",
+  "text": "resolve",
+  "start": 42.345,
+  "end": 42.831
+ },
+ {
+  "id": "w122",
+  "text": "pra",
+  "start": 42.842,
+  "end": 42.993
+ },
+ {
+  "id": "w123",
+  "text": "você",
+  "start": 43.004,
+  "end": 43.421
+ },
+ {
+  "id": "w124",
+  "text": "Chama",
+  "start": 43.951,
+  "end": 44.275
+ },
+ {
+  "id": "w125",
+  "text": "no",
+  "start": 44.287,
+  "end": 44.356
+ },
+ {
+  "id": "w126",
+  "text": "WhatsApp",
+  "start": 44.368,
+  "end": 44.981
+ },
+ {
+  "id": "w127",
+  "text": "seis",
+  "start": 45.259,
+  "end": 45.537
+ },
+ {
+  "id": "w128",
+  "text": "dois",
+  "start": 45.548,
+  "end": 45.93
+ },
+ {
+  "id": "w129",
+  "text": "nove",
+  "start": 46.127,
+  "end": 46.463
+ },
+ {
+  "id": "w130",
+  "text": "nove",
+  "start": 46.474,
+  "end": 46.752
+ },
+ {
+  "id": "w131",
+  "text": "um",
+  "start": 46.764,
+  "end": 46.856
+ },
+ {
+  "id": "w132",
+  "text": "seis",
+  "start": 46.868,
+  "end": 47.145
+ },
+ {
+  "id": "w133",
+  "text": "cinco",
+  "start": 47.157,
+  "end": 47.504
+ },
+ {
+  "id": "w134",
+  "text": "sete",
+  "start": 47.794,
+  "end": 48.106
+ },
+ {
+  "id": "w135",
+  "text": "seis",
+  "start": 48.118,
+  "end": 48.338
+ },
+ {
+  "id": "w136",
+  "text": "um",
+  "start": 48.349,
+  "end": 48.488
+ },
+ {
+  "id": "w137",
+  "text": "nove",
+  "start": 48.5,
+  "end": 48.858
+ }
+]
