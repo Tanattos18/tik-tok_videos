@@ -1,0 +1,794 @@
+[
+ {
+  "id": "w0",
+  "text": "O",
+  "start": 0.2,
+  "end": 0.281
+ },
+ {
+  "id": "w1",
+  "text": "Wi-Fi",
+  "start": 0.293,
+  "end": 0.744
+ },
+ {
+  "id": "w2",
+  "text": "do",
+  "start": 0.756,
+  "end": 0.837
+ },
+ {
+  "id": "w3",
+  "text": "escritório",
+  "start": 0.848,
+  "end": 1.357
+ },
+ {
+  "id": "w4",
+  "text": "não",
+  "start": 1.369,
+  "end": 1.566
+ },
+ {
+  "id": "w5",
+  "text": "para",
+  "start": 1.577,
+  "end": 1.774
+ },
+ {
+  "id": "w6",
+  "text": "de",
+  "start": 1.786,
+  "end": 1.878
+ },
+ {
+  "id": "w7",
+  "text": "travar",
+  "start": 1.89,
+  "end": 2.26
+ },
+ {
+  "id": "w8",
+  "text": "Calma",
+  "start": 3.055,
+  "end": 3.437
+ },
+ {
+  "id": "w9",
+  "text": "tem",
+  "start": 3.726,
+  "end": 3.877
+ },
+ {
+  "id": "w10",
+  "text": "conserto",
+  "start": 3.888,
+  "end": 4.502
+ },
+ {
+  "id": "w11",
+  "text": "Por",
+  "start": 5.032,
+  "end": 5.194
+ },
+ {
+  "id": "w12",
+  "text": "dentro",
+  "start": 5.205,
+  "end": 5.611
+ },
+ {
+  "id": "w13",
+  "text": "o",
+  "start": 5.854,
+  "end": 5.9
+ },
+ {
+  "id": "w14",
+  "text": "sinal",
+  "start": 5.911,
+  "end": 6.224
+ },
+ {
+  "id": "w15",
+  "text": "sai",
+  "start": 6.236,
+  "end": 6.444
+ },
+ {
+  "id": "w16",
+  "text": "do",
+  "start": 6.455,
+  "end": 6.548
+ },
+ {
+  "id": "w17",
+  "text": "roteador",
+  "start": 6.56,
+  "end": 7.08
+ },
+ {
+  "id": "w18",
+  "text": "bate",
+  "start": 7.266,
+  "end": 7.555
+ },
+ {
+  "id": "w19",
+  "text": "nas",
+  "start": 7.567,
+  "end": 7.717
+ },
+ {
+  "id": "w20",
+  "text": "paredes",
+  "start": 7.729,
+  "end": 8.249
+ },
+ {
+  "id": "w21",
+  "text": "e",
+  "start": 8.527,
+  "end": 8.597
+ },
+ {
+  "id": "w22",
+  "text": "o",
+  "start": 8.608,
+  "end": 8.631
+ },
+ {
+  "id": "w23",
+  "text": "micro-ondas",
+  "start": 8.643,
+  "end": 9.349
+ },
+ {
+  "id": "w24",
+  "text": "e",
+  "start": 9.361,
+  "end": 9.465
+ },
+ {
+  "id": "w25",
+  "text": "o",
+  "start": 9.476,
+  "end": 9.534
+ },
+ {
+  "id": "w26",
+  "text": "aquário",
+  "start": 9.546,
+  "end": 9.916
+ },
+ {
+  "id": "w27",
+  "text": "ainda",
+  "start": 9.928,
+  "end": 10.182
+ },
+ {
+  "id": "w28",
+  "text": "atrapalham",
+  "start": 10.194,
+  "end": 10.749
+ },
+ {
+  "id": "w29",
+  "text": "Dá",
+  "start": 11.279,
+  "end": 11.465
+ },
+ {
+  "id": "w30",
+  "text": "pra",
+  "start": 11.476,
+  "end": 11.603
+ },
+ {
+  "id": "w31",
+  "text": "melhorar",
+  "start": 11.615,
+  "end": 11.997
+ },
+ {
+  "id": "w32",
+  "text": "em",
+  "start": 12.009,
+  "end": 12.113
+ },
+ {
+  "id": "w33",
+  "text": "três",
+  "start": 12.124,
+  "end": 12.414
+ },
+ {
+  "id": "w34",
+  "text": "passos",
+  "start": 12.425,
+  "end": 12.969
+ },
+ {
+  "id": "w35",
+  "text": "Passo",
+  "start": 13.499,
+  "end": 13.846
+ },
+ {
+  "id": "w36",
+  "text": "um",
+  "start": 13.858,
+  "end": 14.032
+ },
+ {
+  "id": "w37",
+  "text": "coloque",
+  "start": 14.367,
+  "end": 14.784
+ },
+ {
+  "id": "w38",
+  "text": "o",
+  "start": 14.796,
+  "end": 14.83
+ },
+ {
+  "id": "w39",
+  "text": "roteador",
+  "start": 14.842,
+  "end": 15.351
+ },
+ {
+  "id": "w40",
+  "text": "no",
+  "start": 15.363,
+  "end": 15.455
+ },
+ {
+  "id": "w41",
+  "text": "meio",
+  "start": 15.467,
+  "end": 15.687
+ },
+ {
+  "id": "w42",
+  "text": "do",
+  "start": 15.698,
+  "end": 15.803
+ },
+ {
+  "id": "w43",
+  "text": "escritório",
+  "start": 15.814,
+  "end": 16.37
+ },
+ {
+  "id": "w44",
+  "text": "num",
+  "start": 16.613,
+  "end": 16.763
+ },
+ {
+  "id": "w45",
+  "text": "lugar",
+  "start": 16.775,
+  "end": 17.064
+ },
+ {
+  "id": "w46",
+  "text": "alto",
+  "start": 17.076,
+  "end": 17.365
+ },
+ {
+  "id": "w47",
+  "text": "e",
+  "start": 17.377,
+  "end": 17.411
+ },
+ {
+  "id": "w48",
+  "text": "aberto",
+  "start": 17.423,
+  "end": 17.921
+ },
+ {
+  "id": "w49",
+  "text": "Nunca",
+  "start": 18.451,
+  "end": 18.809
+ },
+ {
+  "id": "w50",
+  "text": "no",
+  "start": 18.821,
+  "end": 18.902
+ },
+ {
+  "id": "w51",
+  "text": "chão",
+  "start": 18.914,
+  "end": 19.203
+ },
+ {
+  "id": "w52",
+  "text": "atrás",
+  "start": 19.446,
+  "end": 19.735
+ },
+ {
+  "id": "w53",
+  "text": "de",
+  "start": 19.747,
+  "end": 19.805
+ },
+ {
+  "id": "w54",
+  "text": "armário",
+  "start": 19.816,
+  "end": 20.175
+ },
+ {
+  "id": "w55",
+  "text": "ou",
+  "start": 20.187,
+  "end": 20.268
+ },
+ {
+  "id": "w56",
+  "text": "no",
+  "start": 20.279,
+  "end": 20.383
+ },
+ {
+  "id": "w57",
+  "text": "canto",
+  "start": 20.395,
+  "end": 20.777
+ },
+ {
+  "id": "w58",
+  "text": "Passo",
+  "start": 21.307,
+  "end": 21.631
+ },
+ {
+  "id": "w59",
+  "text": "dois",
+  "start": 21.643,
+  "end": 22.001
+ },
+ {
+  "id": "w60",
+  "text": "afaste",
+  "start": 22.279,
+  "end": 22.777
+ },
+ {
+  "id": "w61",
+  "text": "ele",
+  "start": 22.789,
+  "end": 22.916
+ },
+ {
+  "id": "w62",
+  "text": "do",
+  "start": 22.927,
+  "end": 23.032
+ },
+ {
+  "id": "w63",
+  "text": "micro-ondas",
+  "start": 23.043,
+  "end": 23.819
+ },
+ {
+  "id": "w64",
+  "text": "do",
+  "start": 24.039,
+  "end": 24.212
+ },
+ {
+  "id": "w65",
+  "text": "aquário",
+  "start": 24.224,
+  "end": 24.675
+ },
+ {
+  "id": "w66",
+  "text": "e",
+  "start": 24.687,
+  "end": 24.733
+ },
+ {
+  "id": "w67",
+  "text": "de",
+  "start": 24.745,
+  "end": 24.826
+ },
+ {
+  "id": "w68",
+  "text": "espelhos",
+  "start": 24.837,
+  "end": 25.231
+ },
+ {
+  "id": "w69",
+  "text": "grandes",
+  "start": 25.242,
+  "end": 25.833
+ },
+ {
+  "id": "w70",
+  "text": "Pelo",
+  "start": 26.363,
+  "end": 26.582
+ },
+ {
+  "id": "w71",
+  "text": "menos",
+  "start": 26.594,
+  "end": 26.941
+ },
+ {
+  "id": "w72",
+  "text": "três",
+  "start": 26.953,
+  "end": 27.265
+ },
+ {
+  "id": "w73",
+  "text": "metros",
+  "start": 27.277,
+  "end": 27.659
+ },
+ {
+  "id": "w74",
+  "text": "do",
+  "start": 27.67,
+  "end": 27.775
+ },
+ {
+  "id": "w75",
+  "text": "micro-ondas",
+  "start": 27.786,
+  "end": 28.573
+ },
+ {
+  "id": "w76",
+  "text": "Passo",
+  "start": 29.103,
+  "end": 29.427
+ },
+ {
+  "id": "w77",
+  "text": "três",
+  "start": 29.439,
+  "end": 29.821
+ },
+ {
+  "id": "w78",
+  "text": "se",
+  "start": 30.075,
+  "end": 30.203
+ },
+ {
+  "id": "w79",
+  "text": "ainda",
+  "start": 30.214,
+  "end": 30.492
+ },
+ {
+  "id": "w80",
+  "text": "não",
+  "start": 30.504,
+  "end": 30.689
+ },
+ {
+  "id": "w81",
+  "text": "chega",
+  "start": 30.7,
+  "end": 31.094
+ },
+ {
+  "id": "w82",
+  "text": "ponha",
+  "start": 31.337,
+  "end": 31.534
+ },
+ {
+  "id": "w83",
+  "text": "um",
+  "start": 31.545,
+  "end": 31.615
+ },
+ {
+  "id": "w84",
+  "text": "segundo",
+  "start": 31.626,
+  "end": 32.031
+ },
+ {
+  "id": "w85",
+  "text": "ponto",
+  "start": 32.043,
+  "end": 32.344
+ },
+ {
+  "id": "w86",
+  "text": "de",
+  "start": 32.356,
+  "end": 32.425
+ },
+ {
+  "id": "w87",
+  "text": "acesso",
+  "start": 32.437,
+  "end": 32.911
+ },
+ {
+  "id": "w88",
+  "text": "ligado",
+  "start": 33.166,
+  "end": 33.582
+ },
+ {
+  "id": "w89",
+  "text": "por",
+  "start": 33.594,
+  "end": 33.756
+ },
+ {
+  "id": "w90",
+  "text": "cabo",
+  "start": 33.768,
+  "end": 34.068
+ },
+ {
+  "id": "w91",
+  "text": "ao",
+  "start": 34.08,
+  "end": 34.161
+ },
+ {
+  "id": "w92",
+  "text": "roteador",
+  "start": 34.173,
+  "end": 34.693
+ },
+ {
+  "id": "w93",
+  "text": "Sem",
+  "start": 35.223,
+  "end": 35.513
+ },
+ {
+  "id": "w94",
+  "text": "cabo",
+  "start": 35.524,
+  "end": 35.895
+ },
+ {
+  "id": "w95",
+  "text": "um",
+  "start": 36.115,
+  "end": 36.23
+ },
+ {
+  "id": "w96",
+  "text": "repetidor",
+  "start": 36.242,
+  "end": 36.763
+ },
+ {
+  "id": "w97",
+  "text": "ajuda",
+  "start": 36.774,
+  "end": 37.191
+ },
+ {
+  "id": "w98",
+  "text": "mas",
+  "start": 37.411,
+  "end": 37.619
+ },
+ {
+  "id": "w99",
+  "text": "rende",
+  "start": 37.631,
+  "end": 37.932
+ },
+ {
+  "id": "w100",
+  "text": "menos",
+  "start": 37.943,
+  "end": 38.383
+ },
+ {
+  "id": "w101",
+  "text": "Pronto",
+  "start": 38.913,
+  "end": 39.295
+ },
+ {
+  "id": "w102",
+  "text": "o",
+  "start": 39.55,
+  "end": 39.608
+ },
+ {
+  "id": "w103",
+  "text": "sinal",
+  "start": 39.619,
+  "end": 39.932
+ },
+ {
+  "id": "w104",
+  "text": "chega",
+  "start": 39.943,
+  "end": 40.21
+ },
+ {
+  "id": "w105",
+  "text": "forte",
+  "start": 40.221,
+  "end": 40.568
+ },
+ {
+  "id": "w106",
+  "text": "em",
+  "start": 40.58,
+  "end": 40.661
+ },
+ {
+  "id": "w107",
+  "text": "todas",
+  "start": 40.672,
+  "end": 40.962
+ },
+ {
+  "id": "w108",
+  "text": "as",
+  "start": 40.973,
+  "end": 41.159
+ },
+ {
+  "id": "w109",
+  "text": "mesas",
+  "start": 41.17,
+  "end": 41.656
+ },
+ {
+  "id": "w110",
+  "text": "Não",
+  "start": 42.186,
+  "end": 42.429
+ },
+ {
+  "id": "w111",
+  "text": "resolveu",
+  "start": 42.441,
+  "end": 43.008
+ },
+ {
+  "id": "w112",
+  "text": "A",
+  "start": 43.803,
+  "end": 43.907
+ },
+ {
+  "id": "w113",
+  "text": "Akylla",
+  "start": 43.919,
+  "end": 44.278
+ },
+ {
+  "id": "w114",
+  "text": "Studio",
+  "start": 44.289,
+  "end": 44.671
+ },
+ {
+  "id": "w115",
+  "text": "resolve",
+  "start": 44.683,
+  "end": 45.169
+ },
+ {
+  "id": "w116",
+  "text": "pra",
+  "start": 45.18,
+  "end": 45.331
+ },
+ {
+  "id": "w117",
+  "text": "você",
+  "start": 45.342,
+  "end": 45.759
+ },
+ {
+  "id": "w118",
+  "text": "Chama",
+  "start": 46.289,
+  "end": 46.613
+ },
+ {
+  "id": "w119",
+  "text": "no",
+  "start": 46.625,
+  "end": 46.694
+ },
+ {
+  "id": "w120",
+  "text": "WhatsApp",
+  "start": 46.706,
+  "end": 47.319
+ },
+ {
+  "id": "w121",
+  "text": "seis",
+  "start": 47.597,
+  "end": 47.875
+ },
+ {
+  "id": "w122",
+  "text": "dois",
+  "start": 47.886,
+  "end": 48.268
+ },
+ {
+  "id": "w123",
+  "text": "nove",
+  "start": 48.465,
+  "end": 48.801
+ },
+ {
+  "id": "w124",
+  "text": "nove",
+  "start": 48.812,
+  "end": 49.09
+ },
+ {
+  "id": "w125",
+  "text": "um",
+  "start": 49.102,
+  "end": 49.194
+ },
+ {
+  "id": "w126",
+  "text": "seis",
+  "start": 49.206,
+  "end": 49.483
+ },
+ {
+  "id": "w127",
+  "text": "cinco",
+  "start": 49.495,
+  "end": 49.842
+ },
+ {
+  "id": "w128",
+  "text": "sete",
+  "start": 50.132,
+  "end": 50.444
+ },
+ {
+  "id": "w129",
+  "text": "seis",
+  "start": 50.456,
+  "end": 50.676
+ },
+ {
+  "id": "w130",
+  "text": "um",
+  "start": 50.687,
+  "end": 50.826
+ },
+ {
+  "id": "w131",
+  "text": "nove",
+  "start": 50.838,
+  "end": 51.196
+ }
+]
