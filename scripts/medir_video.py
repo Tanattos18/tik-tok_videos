@@ -28,6 +28,11 @@ def main():
     a.add_argument("--limiar", type=float, default=4.0, help="sensibilidade da troca de cena (scdet), menor = conta mais")
     a.add_argument("--conferir", action="store_true", help="termina com ok/FALHOU e código de saída")
     a.add_argument("--max-dur", type=float, default=0, help="duração máxima aceita no --conferir (0 = sem limite)")
+    # Perfil mais calmo do Suporte de TI (07/12/2026): cortes a cada 2,5-3,5 s e 55-65 s (os padrões continuam os do Akylla)
+    a.add_argument("--min-dur", type=float, default=0, help="duração mínima aceita no --conferir (0 = sem limite)")
+    a.add_argument("--ritmo-min", type=float, default=4.5, help="mínimo de cortes a cada 10 s")
+    a.add_argument("--ritmo-max", type=float, default=0, help="máximo de cortes a cada 10 s (0 = sem limite)")
+    a.add_argument("--parado-max", type=float, default=3.5, help="maior trecho sem mudança aceito, em segundos")
     o = a.parse_args()
 
     dur = float(subprocess.run(["ffprobe", "-v", "error", "-show_entries", "format=duration", "-of", "csv=p=0", o.video], capture_output=True, text=True).stdout)
@@ -81,14 +86,18 @@ def main():
     if o.conferir:
         ritmo = len(trocas) / dur * 10
         motivos = []
-        if ritmo < 4.5:
-            motivos.append(f"ritmo {ritmo:.1f} cortes/10 s (minimo 4,5: um corte com algo novo a cada 1,5-2,5 s; nunca zoom ou flash)")
-        if maior > 3.5:
-            motivos.append(f"trecho parado de {maior:.1f} s (maximo 3,5)")
+        if ritmo < o.ritmo_min:
+            motivos.append(f"ritmo {ritmo:.1f} cortes/10 s (minimo {o.ritmo_min:g}: cortes com algo novo; nunca zoom ou flash)")
+        if o.ritmo_max and ritmo > o.ritmo_max:
+            motivos.append(f"ritmo {ritmo:.1f} cortes/10 s (maximo {o.ritmo_max:g}: transicoes rapidas demais, deixe cada cena 2,5-3,5 s)")
+        if maior > o.parado_max:
+            motivos.append(f"trecho parado de {maior:.1f} s (maximo {o.parado_max:g})")
         if len(buracos) > 2:
             motivos.append(f"{len(buracos)} silencios mortos (maximo 2): falta a trilha baixa nas pausas")
         if branco > 1.0:
             motivos.append(f"{branco:.1f} s de tela quase branca (maximo 1; tire flash e baixe a luz)")
+        if o.min_dur and dur < o.min_dur:
+            motivos.append(f"duracao {dur:.0f} s (minimo {o.min_dur:.0f}: igual aos outros videos)")
         if o.max_dur and dur > o.max_dur:
             motivos.append(f"duracao {dur:.0f} s (maximo {o.max_dur:.0f})")
         if pico and float(pico[-1]) > -1.0:

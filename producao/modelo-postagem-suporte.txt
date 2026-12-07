@@ -1,5 +1,5 @@
 ################################################################################
-  AKYLLA STUDIO | SUPORTE DE TI  |  <TÍTULO CURTO DO TEMA>
+  SUPORTE DE TI  |  <TÍTULO CURTO DO TEMA>
   Postar em: <dia da semana> <dd/mm/aaaa> às <HH>h (Brasília), mesmo horário no Instagram, no Facebook e no YouTube
 ################################################################################
 
@@ -18,14 +18,13 @@ Os 3 passos ..: 1) <passo>  2) <passo>  3) <passo>
 Fontes .......: <cada fonte de fontes.md: nome + link>
 Medidor ......: <resultado de medir_video.py --conferir (a linha final "ok" e os números)>
 
-== 3. YOUTUBE (Shorts, canal Akylla Studio) ====================================
+== 3. YOUTUBE (Shorts) ==========================================================
 TÍTULO (até 100 caracteres):
 <o problema, em forma de pergunta ou alerta>
 
 DESCRIÇÃO:
 <o problema em 1 frase>
 <os 3 passos em 1 linha cada>
-Não resolveu? A Akylla Studio resolve pra você: WhatsApp (62) 99165-7619
 
 Sons: <créditos CC0 dos efeitos (autores)> + sons sintetizados. Animação 3D própria.
 
@@ -46,7 +45,7 @@ LEGENDA (até 2.200 caracteres; use 400 a 900; só a 1ª linha aparece antes do 
 <1ª linha: o problema + 1 emoji>
 <2 a 3 frases: por que acontece, em linguagem de dono de empresa>
 <os 3 passos, um por linha, com 1️⃣ 2️⃣ 3️⃣>
-Não resolveu? A Akylla Studio resolve pra você 👉 WhatsApp (62) 99165-7619
+<"Salva esse vídeo e manda pra quem cuida da TI da empresa" ou frase parecida>
 <pergunta para comentar + 👇>
 #suportedeti #dicasdeti #pequenasempresas #empreendedorismo #tecnologia #<tema>  (5 a 10 hashtags)
 
@@ -56,17 +55,16 @@ CONFIGURAÇÃO:
 - Rótulo de IA: NÃO (animação própria)  |  Local: <cidade da empresa, se quiser>
 - Programar: <dd/mm/aaaa> às <HH>:00
 
-== 5. FACEBOOK (Reels, página da Akylla Studio) ================================
+== 5. FACEBOOK (Reels) =========================================================
 LEGENDA (aceita texto longo; use 300 a 700):
 <1ª linha: o problema + 1 emoji>
 <1 a 2 frases: por que acontece>
 <os 3 passos, um por linha>
-Não resolveu? Chame a Akylla Studio no WhatsApp: (62) 99165-7619
+<pergunta para comentar>
 #suportedeti #pequenasempresas #<tema>  (3 a 5 hashtags)
 
 CONFIGURAÇÃO:
-- Publicar como Reels na página da Akylla Studio (não no perfil pessoal)
-- Botão: "Enviar mensagem pelo WhatsApp", se a página tiver o WhatsApp ligado
+- Publicar como Reels na página (não no perfil pessoal)
 - Programar: <dd/mm/aaaa> às <HH>:00
 
 == 6. CHECKLIST =================================================================

@@ -152,7 +152,9 @@ function DecidirAkylla($cfg) {
 function MedidorOk($mp4) {
   $py = Join-Path $raiz 'programas\voz\.venv\Scripts\python.exe'
   if (-not (Test-Path $py)) { $py = 'python' }
-  $saida = @(& $py -I (Join-Path $raiz 'canais\scripts\medir_video.py') $mp4 --conferir --max-dur 65 2>&1)
+  # Suporte de TI (07/12/2026): perfil mais calmo, igual em duração aos outros vídeos (55-65 s, corte a cada 2,5-3,5 s)
+  $perfil = if ($Canal -eq 'suporte') { @('--min-dur', '55', '--ritmo-min', '2.6', '--ritmo-max', '4.2', '--parado-max', '4.5') } else { @() }
+  $saida = @(& $py -I (Join-Path $raiz 'canais\scripts\medir_video.py') $mp4 --conferir --max-dur 65 @perfil 2>&1)
   return ($LASTEXITCODE -eq 0) -and ([string]$saida[-1]).Trim() -eq 'ok'
 }
 

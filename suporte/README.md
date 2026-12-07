@@ -1,8 +1,8 @@
-# Suporte de TI (Akylla Studio)
+# Suporte de TI
 
-Dicas rápidas de suporte de TI para pequenas empresas, em vídeo vertical (9:16, 35-55 s), para **Instagram Reels**,
-**Facebook Reels** e **YouTube Shorts**. Cada vídeo mostra o problema, o que acontece por dentro, a solução em 3 passos e o
-WhatsApp da Akylla Studio no fim. Criado em 04/12/2026.
+Dicas rápidas de suporte de TI para pequenas empresas, em vídeo vertical (9:16, 55-65 s, como os outros vídeos do estúdio), para
+**Instagram Reels**, **Facebook Reels** e **YouTube Shorts**. Cada vídeo mostra o problema, o que acontece por dentro e a solução em
+3 passos, com cortes calmos (a cada 2,5-3,5 s) e um fecho neutro, sem marca e sem contato (07/12/2026). Criado em 04/12/2026.
 
 ## Como fazer um vídeo
 Na raiz do estúdio: **`Fazer video Suporte.bat`** (menu igual aos outros: quantidade, V = ver o próximo, C = conferir).
