@@ -13,6 +13,8 @@ export type Visual = {
   mascara?: boolean; nadadeiras?: boolean;
   // 07/12/2026 (EP 21): jaleco de cientista e lupa
   jaleco?: boolean; lupa?: boolean;
+  // 07/12/2026 (EP 22): colete salva-vidas
+  colete?: boolean;
 };
 
 export const LUMI: Visual = { pele: 0xc98a5e, cabelo: 0x3a2558, mecha: 0x25d6c6, roupa: 0xff6b4a, roupa2: 0xd94f33, perna: 0x3657c9, tenis: 0xf4f1e8, sola: 0xffc93c, estiloCabelo: "coques", roupaTipo: "moletom", estampa: "estrela", corEstampa: 0xffd84a, mochila: 0x3fbf6a, lanterna: true };
@@ -205,6 +207,13 @@ export const criarPessoa = (v: Visual) => {
     caixa(0.2, 0.7, 1.0, v.barba, -0.64, 0.3, 0.12, cabeca);
     caixa(0.2, 0.7, 1.0, v.barba, 0.64, 0.3, 0.12, cabeca);
     caixa(0.62, 0.1, 0.12, v.barba, 0, 0.36, 0.66, cabeca); // bigode
+  }
+  if (v.colete) {
+    caixa(1.16, 1.0, 0.76, 0xff7a1a, 0, 0.5, 0, tronco);
+    caixa(0.16, 1.02, 0.78, 0xf6f8fc, 0, 0.5, 0, tronco);
+    caixa(1.18, 0.14, 0.78, 0xffe84a, 0, 0.18, 0, tronco);
+    caixa(0.3, 0.3, 0.04, 0xffe84a, -0.3, 0.55, 0.39, tronco, true);
+    caixa(1.18, 0.16, 0.5, 0xff7a1a, 0, 1.0, 0, tronco);
   }
   if (v.jaleco) {
     caixa(1.1, 1.0, 0.7, 0xf6f8fc, 0, 0.5, 0, tronco);

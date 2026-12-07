@@ -1,0 +1,4573 @@
+{
+"duracao": 368.03786848072565,
+"cenas": [
+{
+"id": "musica_abertura",
+"de": 0.0,
+"ate": 40.0,
+"musica": "abertura",
+"abre": 0.0,
+"periodo": 0.518,
+"fase": 0.0,
+"palavras": [
+{
+"text": "Ei",
+"start": 0.0,
+"end": 0.38,
+"nota": 60,
+"novaLinha": true
+},
+{
+"text": "turminha",
+"start": 2.02,
+"end": 2.32,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "Vem",
+"start": 3.8,
+"end": 4.4,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "cantar",
+"start": 6.38,
+"end": 6.68,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "Jesus",
+"start": 6.98,
+"end": 7.82,
+"nota": 60,
+"novaLinha": true
+},
+{
+"text": "acalma",
+"start": 8.12,
+"end": 8.88,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "o",
+"start": 8.88,
+"end": 9.28,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "mar",
+"start": 9.28,
+"end": 9.6,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "Mar",
+"start": 9.765,
+"end": 10.201,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "Mar",
+"start": 10.25,
+"end": 11.15,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "Mão",
+"start": 11.704,
+"end": 12.078,
+"nota": 60,
+"novaLinha": true
+},
+{
+"text": "pra",
+"start": 12.12,
+"end": 12.34,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "cima",
+"start": 12.34,
+"end": 12.72,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "vem",
+"start": 12.96,
+"end": 13.12,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "cantar",
+"start": 14.34,
+"end": 14.64,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "Uô",
+"start": 14.94,
+"end": 15.38,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "uô",
+"start": 15.44,
+"end": 15.86,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "Vento",
+"start": 15.86,
+"end": 16.36,
+"nota": 60,
+"novaLinha": true
+},
+{
+"text": "forte",
+"start": 16.36,
+"end": 16.86,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "onda",
+"start": 17.24,
+"end": 17.42,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "grande",
+"start": 17.42,
+"end": 17.94,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "ele",
+"start": 17.94,
+"end": 18.14,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "fala",
+"start": 18.14,
+"end": 18.4,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "e",
+"start": 18.4,
+"end": 18.6,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "tudo",
+"start": 18.6,
+"end": 18.64,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "passa",
+"start": 18.64,
+"end": 19.0,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "Bate",
+"start": 19.0,
+"end": 19.36,
+"nota": 60,
+"novaLinha": true
+},
+{
+"text": "palma",
+"start": 19.6,
+"end": 20.1,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "bate",
+"start": 20.3,
+"end": 20.4,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "o",
+"start": 20.45,
+"end": 20.585,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "pé",
+"start": 20.6,
+"end": 21.02,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "Aleluia",
+"start": 23.96,
+"end": 24.26,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "A",
+"start": 24.56,
+"end": 25.4,
+"nota": 60,
+"novaLinha": true
+},
+{
+"text": "tempestade",
+"start": 25.4,
+"end": 26.24,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "veio",
+"start": 26.24,
+"end": 26.8,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "e",
+"start": 26.8,
+"end": 27.42,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "o",
+"start": 27.42,
+"end": 27.66,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "barquinho",
+"start": 27.66,
+"end": 28.3,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "balançou",
+"start": 36.78,
+"end": 37.08,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "Mas",
+"start": 37.38,
+"end": 38.02,
+"nota": 60,
+"novaLinha": true
+},
+{
+"text": "Jesus",
+"start": 38.02,
+"end": 38.46,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "estava",
+"start": 38.46,
+"end": 39.12,
+"nota": 60,
+"novaLinha": false
+}
+]
+},
+{
+"id": "casa",
+"de": 40.3,
+"ate": 104.30646258503401,
+"falas": [
+{
+"quem": "N",
+"texto": "Numa tarde de chuva forte, a turma brincava de marinheiro no quintal, de colete salva-vidas.",
+"de": 41.0,
+"ate": 46.823,
+"palavras": [
+{
+"text": "Numa",
+"start": 41.05,
+"end": 41.297
+},
+{
+"text": "tarde",
+"start": 41.31,
+"end": 41.675
+},
+{
+"text": "de",
+"start": 41.688,
+"end": 41.779
+},
+{
+"text": "chuva",
+"start": 41.792,
+"end": 42.131
+},
+{
+"text": "forte",
+"start": 42.144,
+"end": 42.704
+},
+{
+"text": "a",
+"start": 42.86,
+"end": 42.951
+},
+{
+"text": "turma",
+"start": 42.977,
+"end": 43.316
+},
+{
+"text": "brincava",
+"start": 43.329,
+"end": 43.836
+},
+{
+"text": "de",
+"start": 43.849,
+"end": 43.941
+},
+{
+"text": "marinheiro",
+"start": 43.954,
+"end": 44.448
+},
+{
+"text": "no",
+"start": 44.461,
+"end": 44.566
+},
+{
+"text": "quintal",
+"start": 44.579,
+"end": 45.086
+},
+{
+"text": "de",
+"start": 45.178,
+"end": 45.282
+},
+{
+"text": "colete",
+"start": 45.295,
+"end": 45.724
+},
+{
+"text": "salva-vidas",
+"start": 45.737,
+"end": 46.623
+}
+]
+},
+{
+"quem": "E",
+"texto": "Ai! Foi um trovão! Eu tenho medo de tempestade!",
+"de": 47.373,
+"ate": 50.842,
+"palavras": [
+{
+"text": "Ai",
+"start": 47.423,
+"end": 47.796
+},
+{
+"text": "Foi",
+"start": 48.046,
+"end": 48.25
+},
+{
+"text": "um",
+"start": 48.262,
+"end": 48.334
+},
+{
+"text": "trovão",
+"start": 48.346,
+"end": 48.839
+},
+{
+"text": "Eu",
+"start": 49.092,
+"end": 49.212
+},
+{
+"text": "tenho",
+"start": 49.224,
+"end": 49.428
+},
+{
+"text": "medo",
+"start": 49.44,
+"end": 49.741
+},
+{
+"text": "de",
+"start": 49.753,
+"end": 49.849
+},
+{
+"text": "tempestade",
+"start": 49.861,
+"end": 50.642
+}
+]
+},
+{
+"quem": "M",
+"texto": "Calma, Eloá! Foi só um barulhinho lá longe.",
+"de": 51.662,
+"ate": 55.698,
+"palavras": [
+{
+"text": "Calma",
+"start": 51.712,
+"end": 52.166
+},
+{
+"text": "Eloá",
+"start": 52.386,
+"end": 52.974
+},
+{
+"text": "Foi",
+"start": 53.819,
+"end": 54.076
+},
+{
+"text": "só",
+"start": 54.089,
+"end": 54.309
+},
+{
+"text": "um",
+"start": 54.321,
+"end": 54.395
+},
+{
+"text": "barulhinho",
+"start": 54.407,
+"end": 54.873
+},
+{
+"text": "lá",
+"start": 54.885,
+"end": 55.02
+},
+{
+"text": "longe",
+"start": 55.032,
+"end": 55.498
+}
+]
+},
+{
+"quem": "L",
+"texto": "Gente... a Eloá está com medo.",
+"de": 56.118,
+"ate": 58.28,
+"palavras": [
+{
+"text": "Gente",
+"start": 56.168,
+"end": 56.67
+},
+{
+"text": "a",
+"start": 56.903,
+"end": 57.001
+},
+{
+"text": "Eloá",
+"start": 57.014,
+"end": 57.295
+},
+{
+"text": "está",
+"start": 57.308,
+"end": 57.54
+},
+{
+"text": "com",
+"start": 57.553,
+"end": 57.7
+},
+{
+"text": "medo",
+"start": 57.712,
+"end": 58.08
+}
+]
+},
+{
+"quem": "E",
+"texto": "Quando troveja de noite, eu nem consigo dormir!",
+"de": 58.7,
+"ate": 61.414,
+"palavras": [
+{
+"text": "Quando",
+"start": 58.75,
+"end": 59.014
+},
+{
+"text": "troveja",
+"start": 59.026,
+"end": 59.471
+},
+{
+"text": "de",
+"start": 59.483,
+"end": 59.591
+},
+{
+"text": "noite",
+"start": 59.603,
+"end": 60.036
+},
+{
+"text": "eu",
+"start": 60.06,
+"end": 60.144
+},
+{
+"text": "nem",
+"start": 60.156,
+"end": 60.336
+},
+{
+"text": "consigo",
+"start": 60.348,
+"end": 60.781
+},
+{
+"text": "dormir",
+"start": 60.793,
+"end": 61.214
+}
+]
+},
+{
+"quem": "L",
+"texto": "Eu sei. Hoje eu vou mostrar uma tempestade que terminou em paz.",
+"de": 61.834,
+"ate": 65.882,
+"palavras": [
+{
+"text": "Eu",
+"start": 61.884,
+"end": 62.031
+},
+{
+"text": "sei",
+"start": 62.043,
+"end": 62.447
+},
+{
+"text": "Hoje",
+"start": 62.704,
+"end": 63.01
+},
+{
+"text": "eu",
+"start": 63.022,
+"end": 63.084
+},
+{
+"text": "vou",
+"start": 63.096,
+"end": 63.243
+},
+{
+"text": "mostrar",
+"start": 63.255,
+"end": 63.684
+},
+{
+"text": "uma",
+"start": 63.696,
+"end": 63.843
+},
+{
+"text": "tempestade",
+"start": 63.856,
+"end": 64.53
+},
+{
+"text": "que",
+"start": 64.542,
+"end": 64.64
+},
+{
+"text": "terminou",
+"start": 64.652,
+"end": 65.118
+},
+{
+"text": "em",
+"start": 65.13,
+"end": 65.216
+},
+{
+"text": "paz",
+"start": 65.228,
+"end": 65.682
+}
+]
+},
+{
+"quem": "M",
+"texto": "Uma tempestade que terminou em paz? Onde, Lumi?",
+"de": 66.302,
+"ate": 70.362,
+"palavras": [
+{
+"text": "Uma",
+"start": 66.352,
+"end": 66.597
+},
+{
+"text": "tempestade",
+"start": 66.609,
+"end": 67.283
+},
+{
+"text": "que",
+"start": 67.295,
+"end": 67.381
+},
+{
+"text": "terminou",
+"start": 67.393,
+"end": 67.822
+},
+{
+"text": "em",
+"start": 67.835,
+"end": 67.933
+},
+{
+"text": "paz",
+"start": 67.945,
+"end": 68.362
+},
+{
+"text": "Onde",
+"start": 69.206,
+"end": 69.561
+},
+{
+"text": "Lumi",
+"start": 69.758,
+"end": 70.162
+}
+]
+},
+{
+"quem": "L",
+"texto": "Na Bíblia! Vamos ver o que aconteceu com Jesus e os amigos dele num barco.",
+"de": 70.782,
+"ate": 75.48,
+"palavras": [
+{
+"text": "Na",
+"start": 70.832,
+"end": 71.004
+},
+{
+"text": "Bíblia",
+"start": 71.016,
+"end": 71.506
+},
+{
+"text": "Vamos",
+"start": 71.762,
+"end": 72.13
+},
+{
+"text": "ver",
+"start": 72.142,
+"end": 72.326
+},
+{
+"text": "o",
+"start": 72.338,
+"end": 72.387
+},
+{
+"text": "que",
+"start": 72.4,
+"end": 72.485
+},
+{
+"text": "aconteceu",
+"start": 72.498,
+"end": 73.049
+},
+{
+"text": "com",
+"start": 73.061,
+"end": 73.208
+},
+{
+"text": "Jesus",
+"start": 73.221,
+"end": 73.65
+},
+{
+"text": "e",
+"start": 73.662,
+"end": 73.784
+},
+{
+"text": "os",
+"start": 73.809,
+"end": 73.858
+},
+{
+"text": "amigos",
+"start": 73.87,
+"end": 74.385
+},
+{
+"text": "dele",
+"start": 74.397,
+"end": 74.667
+},
+{
+"text": "num",
+"start": 74.679,
+"end": 74.838
+},
+{
+"text": "barco",
+"start": 74.851,
+"end": 75.28
+}
+]
+},
+{
+"quem": "E",
+"texto": "Uau! Eu vou entrar num barco? Ainda bem que eu já estou de colete salva-vidas!",
+"de": 75.9,
+"ate": 80.691,
+"palavras": [
+{
+"text": "Uau",
+"start": 75.95,
+"end": 76.346
+},
+{
+"text": "Eu",
+"start": 76.609,
+"end": 76.717
+},
+{
+"text": "vou",
+"start": 76.729,
+"end": 76.897
+},
+{
+"text": "entrar",
+"start": 76.909,
+"end": 77.174
+},
+{
+"text": "num",
+"start": 77.186,
+"end": 77.342
+},
+{
+"text": "barco",
+"start": 77.354,
+"end": 77.811
+},
+{
+"text": "Ainda",
+"start": 78.064,
+"end": 78.388
+},
+{
+"text": "bem",
+"start": 78.4,
+"end": 78.653
+},
+{
+"text": "que",
+"start": 78.665,
+"end": 78.725
+},
+{
+"text": "eu",
+"start": 78.737,
+"end": 78.797
+},
+{
+"text": "já",
+"start": 78.809,
+"end": 78.941
+},
+{
+"text": "estou",
+"start": 78.953,
+"end": 79.229
+},
+{
+"text": "de",
+"start": 79.241,
+"end": 79.326
+},
+{
+"text": "colete",
+"start": 79.338,
+"end": 79.698
+},
+{
+"text": "salva-vidas",
+"start": 79.71,
+"end": 80.491
+}
+]
+},
+{
+"quem": "L",
+"texto": "Isso mesmo! Mas lá a gente só olha, sem mexer em nada.",
+"de": 81.111,
+"ate": 84.927,
+"palavras": [
+{
+"text": "Isso",
+"start": 81.161,
+"end": 81.419
+},
+{
+"text": "mesmo",
+"start": 81.431,
+"end": 81.897
+},
+{
+"text": "Mas",
+"start": 82.153,
+"end": 82.41
+},
+{
+"text": "lá",
+"start": 82.423,
+"end": 82.619
+},
+{
+"text": "a",
+"start": 82.631,
+"end": 82.68
+},
+{
+"text": "gente",
+"start": 82.692,
+"end": 83.011
+},
+{
+"text": "só",
+"start": 83.023,
+"end": 83.232
+},
+{
+"text": "olha",
+"start": 83.244,
+"end": 83.575
+},
+{
+"text": "sem",
+"start": 83.611,
+"end": 83.82
+},
+{
+"text": "mexer",
+"start": 83.832,
+"end": 84.175
+},
+{
+"text": "em",
+"start": 84.187,
+"end": 84.298
+},
+{
+"text": "nada",
+"start": 84.31,
+"end": 84.727
+}
+]
+},
+{
+"quem": "N",
+"texto": "A Lumi abriu a Bíblia no livro de Marcos, capítulo quatro, e acendeu a sua lanterna em cima da página.",
+"de": 85.347,
+"ate": 91.677,
+"palavras": [
+{
+"text": "A",
+"start": 85.397,
+"end": 85.488
+},
+{
+"text": "Lumi",
+"start": 85.501,
+"end": 85.748
+},
+{
+"text": "abriu",
+"start": 85.761,
+"end": 86.1
+},
+{
+"text": "a",
+"start": 86.113,
+"end": 86.191
+},
+{
+"text": "Bíblia",
+"start": 86.204,
+"end": 86.569
+},
+{
+"text": "no",
+"start": 86.582,
+"end": 86.686
+},
+{
+"text": "livro",
+"start": 86.699,
+"end": 87.037
+},
+{
+"text": "de",
+"start": 87.05,
+"end": 87.155
+},
+{
+"text": "Marcos",
+"start": 87.168,
+"end": 87.649
+},
+{
+"text": "capítulo",
+"start": 87.675,
+"end": 88.222
+},
+{
+"text": "quatro",
+"start": 88.235,
+"end": 88.704
+},
+{
+"text": "e",
+"start": 88.964,
+"end": 89.03
+},
+{
+"text": "acendeu",
+"start": 89.043,
+"end": 89.511
+},
+{
+"text": "a",
+"start": 89.524,
+"end": 89.576
+},
+{
+"text": "sua",
+"start": 89.589,
+"end": 89.798
+},
+{
+"text": "lanterna",
+"start": 89.811,
+"end": 90.358
+},
+{
+"text": "em",
+"start": 90.371,
+"end": 90.462
+},
+{
+"text": "cima",
+"start": 90.475,
+"end": 90.761
+},
+{
+"text": "da",
+"start": 90.774,
+"end": 90.892
+},
+{
+"text": "página",
+"start": 90.905,
+"end": 91.477
+}
+]
+},
+{
+"quem": "L",
+"texto": "A Bíblia diz: lâmpada para os meus pés é a tua palavra. Segura firme, turma!",
+"de": 92.227,
+"ate": 97.525,
+"palavras": [
+{
+"text": "A",
+"start": 92.277,
+"end": 92.388
+},
+{
+"text": "Bíblia",
+"start": 92.4,
+"end": 92.78
+},
+{
+"text": "diz",
+"start": 92.792,
+"end": 93.16
+},
+{
+"text": "lâmpada",
+"start": 93.38,
+"end": 93.846
+},
+{
+"text": "para",
+"start": 93.858,
+"end": 94.03
+},
+{
+"text": "os",
+"start": 94.042,
+"end": 94.152
+},
+{
+"text": "meus",
+"start": 94.165,
+"end": 94.398
+},
+{
+"text": "pés",
+"start": 94.41,
+"end": 94.643
+},
+{
+"text": "é",
+"start": 94.655,
+"end": 94.802
+},
+{
+"text": "a",
+"start": 94.814,
+"end": 94.9
+},
+{
+"text": "tua",
+"start": 94.925,
+"end": 95.133
+},
+{
+"text": "palavra",
+"start": 95.145,
+"end": 95.697
+},
+{
+"text": "Segura",
+"start": 95.953,
+"end": 96.443
+},
+{
+"text": "firme",
+"start": 96.455,
+"end": 96.86
+},
+{
+"text": "turma",
+"start": 96.897,
+"end": 97.325
+}
+]
+},
+{
+"quem": "N",
+"texto": "A luz ficou forte, cada vez mais forte... e a turma foi parar dentro da história!",
+"de": 97.945,
+"ate": 103.156,
+"palavras": [
+{
+"text": "A",
+"start": 97.995,
+"end": 98.1
+},
+{
+"text": "luz",
+"start": 98.113,
+"end": 98.334
+},
+{
+"text": "ficou",
+"start": 98.347,
+"end": 98.621
+},
+{
+"text": "forte",
+"start": 98.634,
+"end": 99.18
+},
+{
+"text": "cada",
+"start": 99.245,
+"end": 99.545
+},
+{
+"text": "vez",
+"start": 99.558,
+"end": 99.805
+},
+{
+"text": "mais",
+"start": 99.818,
+"end": 100.053
+},
+{
+"text": "forte",
+"start": 100.066,
+"end": 100.574
+},
+{
+"text": "e",
+"start": 100.821,
+"end": 100.899
+},
+{
+"text": "a",
+"start": 100.912,
+"end": 101.003
+},
+{
+"text": "turma",
+"start": 101.016,
+"end": 101.381
+},
+{
+"text": "foi",
+"start": 101.394,
+"end": 101.524
+},
+{
+"text": "parar",
+"start": 101.537,
+"end": 101.889
+},
+{
+"text": "dentro",
+"start": 101.902,
+"end": 102.292
+},
+{
+"text": "da",
+"start": 102.305,
+"end": 102.41
+},
+{
+"text": "história",
+"start": 102.423,
+"end": 102.956
+}
+]
+}
+]
+},
+{
+"id": "mar1",
+"de": 104.30646258503401,
+"ate": 146.96596371882086,
+"falas": [
+{
+"quem": "E",
+"texto": "Olha! A gente está num barquinho, bem pertinho do barco de Jesus!",
+"de": 105.006,
+"ate": 109.113,
+"palavras": [
+{
+"text": "Olha",
+"start": 105.056,
+"end": 105.441
+},
+{
+"text": "A",
+"start": 105.692,
+"end": 105.788
+},
+{
+"text": "gente",
+"start": 105.8,
+"end": 106.064
+},
+{
+"text": "está",
+"start": 106.076,
+"end": 106.268
+},
+{
+"text": "num",
+"start": 106.281,
+"end": 106.401
+},
+{
+"text": "barquinho",
+"start": 106.413,
+"end": 106.966
+},
+{
+"text": "bem",
+"start": 107.11,
+"end": 107.314
+},
+{
+"text": "pertinho",
+"start": 107.326,
+"end": 107.783
+},
+{
+"text": "do",
+"start": 107.795,
+"end": 107.903
+},
+{
+"text": "barco",
+"start": 107.915,
+"end": 108.24
+},
+{
+"text": "de",
+"start": 108.252,
+"end": 108.336
+},
+{
+"text": "Jesus",
+"start": 108.348,
+"end": 108.913
+}
+]
+},
+{
+"quem": "N",
+"texto": "Naquele dia, sendo já tarde, Jesus tinha ensinado a muita gente à beira do mar. Então ele disse aos discípulos:",
+"de": 109.533,
+"ate": 116.582,
+"palavras": [
+{
+"text": "Naquele",
+"start": 109.583,
+"end": 110.012
+},
+{
+"text": "dia",
+"start": 110.025,
+"end": 110.403
+},
+{
+"text": "sendo",
+"start": 110.429,
+"end": 110.742
+},
+{
+"text": "já",
+"start": 110.755,
+"end": 110.898
+},
+{
+"text": "tarde",
+"start": 110.911,
+"end": 111.393
+},
+{
+"text": "Jesus",
+"start": 111.471,
+"end": 111.927
+},
+{
+"text": "tinha",
+"start": 111.94,
+"end": 112.135
+},
+{
+"text": "ensinado",
+"start": 112.148,
+"end": 112.721
+},
+{
+"text": "a",
+"start": 112.734,
+"end": 112.773
+},
+{
+"text": "muita",
+"start": 112.786,
+"end": 113.176
+},
+{
+"text": "gente",
+"start": 113.19,
+"end": 113.515
+},
+{
+"text": "à",
+"start": 113.528,
+"end": 113.567
+},
+{
+"text": "beira",
+"start": 113.58,
+"end": 113.893
+},
+{
+"text": "do",
+"start": 113.906,
+"end": 114.023
+},
+{
+"text": "mar.",
+"start": 114.036,
+"end": 114.296
+},
+{
+"text": "Então",
+"start": 114.572,
+"end": 114.962
+},
+{
+"text": "ele",
+"start": 114.975,
+"end": 115.132
+},
+{
+"text": "disse",
+"start": 115.145,
+"end": 115.444
+},
+{
+"text": "aos",
+"start": 115.457,
+"end": 115.6
+},
+{
+"text": "discípulos",
+"start": 115.613,
+"end": 116.382
+}
+]
+},
+{
+"quem": "A",
+"texto": "Passemos para o outro lado.",
+"de": 117.132,
+"ate": 118.991,
+"palavras": [
+{
+"text": "Passemos",
+"start": 117.182,
+"end": 117.82
+},
+{
+"text": "para",
+"start": 117.833,
+"end": 118.006
+},
+{
+"text": "o",
+"start": 118.019,
+"end": 118.059
+},
+{
+"text": "outro",
+"start": 118.073,
+"end": 118.392
+},
+{
+"text": "lado",
+"start": 118.405,
+"end": 118.791
+}
+]
+},
+{
+"quem": "N",
+"texto": "E eles, deixando a multidão, o levaram consigo, assim como estava, no barco; e havia também com ele outros barquinhos.",
+"de": 119.411,
+"ate": 126.562,
+"palavras": [
+{
+"text": "E",
+"start": 119.461,
+"end": 119.591
+},
+{
+"text": "eles",
+"start": 119.604,
+"end": 119.943
+},
+{
+"text": "deixando",
+"start": 119.969,
+"end": 120.398
+},
+{
+"text": "a",
+"start": 120.411,
+"end": 120.437
+},
+{
+"text": "multidão",
+"start": 120.45,
+"end": 121.049
+},
+{
+"text": "o",
+"start": 121.075,
+"end": 121.101
+},
+{
+"text": "levaram",
+"start": 121.114,
+"end": 121.518
+},
+{
+"text": "consigo",
+"start": 121.531,
+"end": 122.156
+},
+{
+"text": "assim",
+"start": 122.247,
+"end": 122.521
+},
+{
+"text": "como",
+"start": 122.534,
+"end": 122.716
+},
+{
+"text": "estava",
+"start": 122.729,
+"end": 123.211
+},
+{
+"text": "no",
+"start": 123.237,
+"end": 123.354
+},
+{
+"text": "barco",
+"start": 123.367,
+"end": 123.823
+},
+{
+"text": "e",
+"start": 124.07,
+"end": 124.148
+},
+{
+"text": "havia",
+"start": 124.161,
+"end": 124.474
+},
+{
+"text": "também",
+"start": 124.487,
+"end": 124.864
+},
+{
+"text": "com",
+"start": 124.877,
+"end": 125.086
+},
+{
+"text": "ele",
+"start": 125.099,
+"end": 125.268
+},
+{
+"text": "outros",
+"start": 125.281,
+"end": 125.633
+},
+{
+"text": "barquinhos",
+"start": 125.646,
+"end": 126.362
+}
+]
+},
+{
+"quem": "M",
+"texto": "Outros barquinhos! Igual ao nosso!",
+"de": 127.112,
+"ate": 130.425,
+"palavras": [
+{
+"text": "Outros",
+"start": 127.162,
+"end": 127.566
+},
+{
+"text": "barquinhos",
+"start": 127.578,
+"end": 128.289
+},
+{
+"text": "Igual",
+"start": 129.134,
+"end": 129.575
+},
+{
+"text": "ao",
+"start": 129.587,
+"end": 129.71
+},
+{
+"text": "nosso",
+"start": 129.722,
+"end": 130.225
+}
+]
+},
+{
+"quem": "L",
+"texto": "Psiu! Vamos só observar, turma.",
+"de": 130.845,
+"ate": 133.447,
+"palavras": [
+{
+"text": "Psiu",
+"start": 130.895,
+"end": 131.287
+},
+{
+"text": "Vamos",
+"start": 131.555,
+"end": 131.874
+},
+{
+"text": "só",
+"start": 131.886,
+"end": 132.033
+},
+{
+"text": "observar",
+"start": 132.046,
+"end": 132.732
+},
+{
+"text": "turma",
+"start": 132.818,
+"end": 133.247
+}
+]
+},
+{
+"quem": "N",
+"texto": "O barco foi se afastando da praia, e o céu foi ficando cada vez mais escuro.",
+"de": 133.867,
+"ate": 138.726,
+"palavras": [
+{
+"text": "O",
+"start": 133.917,
+"end": 134.021
+},
+{
+"text": "barco",
+"start": 134.034,
+"end": 134.45
+},
+{
+"text": "foi",
+"start": 134.463,
+"end": 134.62
+},
+{
+"text": "se",
+"start": 134.633,
+"end": 134.737
+},
+{
+"text": "afastando",
+"start": 134.75,
+"end": 135.284
+},
+{
+"text": "da",
+"start": 135.297,
+"end": 135.427
+},
+{
+"text": "praia",
+"start": 135.44,
+"end": 135.844
+},
+{
+"text": "e",
+"start": 136.078,
+"end": 136.143
+},
+{
+"text": "o",
+"start": 136.156,
+"end": 136.208
+},
+{
+"text": "céu",
+"start": 136.221,
+"end": 136.495
+},
+{
+"text": "foi",
+"start": 136.508,
+"end": 136.664
+},
+{
+"text": "ficando",
+"start": 136.677,
+"end": 137.133
+},
+{
+"text": "cada",
+"start": 137.146,
+"end": 137.432
+},
+{
+"text": "vez",
+"start": 137.445,
+"end": 137.693
+},
+{
+"text": "mais",
+"start": 137.706,
+"end": 137.914
+},
+{
+"text": "escuro",
+"start": 137.927,
+"end": 138.526
+}
+]
+},
+{
+"quem": "E",
+"texto": "Está tudo tão quietinho... só se ouve a água batendo.",
+"de": 139.276,
+"ate": 142.555,
+"palavras": [
+{
+"text": "Está",
+"start": 139.326,
+"end": 139.566
+},
+{
+"text": "tudo",
+"start": 139.59,
+"end": 139.843
+},
+{
+"text": "tão",
+"start": 139.855,
+"end": 140.047
+},
+{
+"text": "quietinho",
+"start": 140.059,
+"end": 140.612
+},
+{
+"text": "só",
+"start": 140.864,
+"end": 141.033
+},
+{
+"text": "se",
+"start": 141.045,
+"end": 141.213
+},
+{
+"text": "ouve",
+"start": 141.225,
+"end": 141.465
+},
+{
+"text": "a",
+"start": 141.477,
+"end": 141.501
+},
+{
+"text": "água",
+"start": 141.513,
+"end": 141.802
+},
+{
+"text": "batendo",
+"start": 141.814,
+"end": 142.355
+}
+]
+},
+{
+"quem": "N",
+"texto": "Mas, de repente, o vento começou a soprar.",
+"de": 142.975,
+"ate": 145.816,
+"palavras": [
+{
+"text": "Mas",
+"start": 143.025,
+"end": 143.389
+},
+{
+"text": "de",
+"start": 143.428,
+"end": 143.546
+},
+{
+"text": "repente",
+"start": 143.559,
+"end": 144.132
+},
+{
+"text": "o",
+"start": 144.223,
+"end": 144.301
+},
+{
+"text": "vento",
+"start": 144.314,
+"end": 144.626
+},
+{
+"text": "começou",
+"start": 144.639,
+"end": 145.056
+},
+{
+"text": "a",
+"start": 145.069,
+"end": 145.108
+},
+{
+"text": "soprar",
+"start": 145.121,
+"end": 145.616
+}
+]
+}
+]
+},
+{
+"id": "mar2",
+"de": 146.96596371882086,
+"ate": 189.00752834467116,
+"falas": [
+{
+"quem": "N",
+"texto": "E levantou-se grande temporal de vento, e subiam as ondas por cima do barco, de maneira que já se enchia.",
+"de": 147.666,
+"ate": 154.023,
+"palavras": [
+{
+"text": "E",
+"start": 147.716,
+"end": 147.794
+},
+{
+"text": "levantou-se",
+"start": 147.807,
+"end": 148.458
+},
+{
+"text": "grande",
+"start": 148.471,
+"end": 148.836
+},
+{
+"text": "temporal",
+"start": 148.849,
+"end": 149.344
+},
+{
+"text": "de",
+"start": 149.357,
+"end": 149.474
+},
+{
+"text": "vento",
+"start": 149.487,
+"end": 149.917
+},
+{
+"text": "e",
+"start": 150.047,
+"end": 150.073
+},
+{
+"text": "subiam",
+"start": 150.086,
+"end": 150.581
+},
+{
+"text": "as",
+"start": 150.594,
+"end": 150.646
+},
+{
+"text": "ondas",
+"start": 150.659,
+"end": 151.101
+},
+{
+"text": "por",
+"start": 151.114,
+"end": 151.271
+},
+{
+"text": "cima",
+"start": 151.284,
+"end": 151.57
+},
+{
+"text": "do",
+"start": 151.583,
+"end": 151.7
+},
+{
+"text": "barco",
+"start": 151.713,
+"end": 152.156
+},
+{
+"text": "de",
+"start": 152.299,
+"end": 152.39
+},
+{
+"text": "maneira",
+"start": 152.403,
+"end": 152.846
+},
+{
+"text": "que",
+"start": 152.859,
+"end": 152.963
+},
+{
+"text": "já",
+"start": 152.976,
+"end": 153.146
+},
+{
+"text": "se",
+"start": 153.159,
+"end": 153.302
+},
+{
+"text": "enchia",
+"start": 153.315,
+"end": 153.823
+}
+]
+},
+{
+"quem": "E",
+"texto": "Ai, ai, ai! As ondas estão enormes!",
+"de": 155.373,
+"ate": 158.205,
+"palavras": [
+{
+"text": "Ai",
+"start": 155.423,
+"end": 155.627
+},
+{
+"text": "ai",
+"start": 155.771,
+"end": 155.952
+},
+{
+"text": "ai",
+"start": 156.0,
+"end": 156.312
+},
+{
+"text": "As",
+"start": 156.563,
+"end": 156.683
+},
+{
+"text": "ondas",
+"start": 156.695,
+"end": 157.043
+},
+{
+"text": "estão",
+"start": 157.055,
+"end": 157.38
+},
+{
+"text": "enormes",
+"start": 157.392,
+"end": 158.005
+}
+]
+},
+{
+"quem": "M",
+"texto": "O nosso barquinho está balançando muito!",
+"de": 158.625,
+"ate": 161.13,
+"palavras": [
+{
+"text": "O",
+"start": 158.675,
+"end": 158.798
+},
+{
+"text": "nosso",
+"start": 158.81,
+"end": 159.153
+},
+{
+"text": "barquinho",
+"start": 159.165,
+"end": 159.631
+},
+{
+"text": "está",
+"start": 159.643,
+"end": 159.815
+},
+{
+"text": "balançando",
+"start": 159.827,
+"end": 160.452
+},
+{
+"text": "muito",
+"start": 160.464,
+"end": 160.93
+}
+]
+},
+{
+"quem": "L",
+"texto": "Calma, turma! Segura firme!",
+"de": 161.55,
+"ate": 163.993,
+"palavras": [
+{
+"text": "Calma",
+"start": 161.6,
+"end": 162.017
+},
+{
+"text": "turma",
+"start": 162.053,
+"end": 162.482
+},
+{
+"text": "Segura",
+"start": 162.739,
+"end": 163.302
+},
+{
+"text": "firme",
+"start": 163.315,
+"end": 163.793
+}
+]
+},
+{
+"quem": "N",
+"texto": "E Jesus estava na popa, dormindo sobre uma almofada.",
+"de": 164.413,
+"ate": 167.814,
+"palavras": [
+{
+"text": "E",
+"start": 164.463,
+"end": 164.528
+},
+{
+"text": "Jesus",
+"start": 164.541,
+"end": 164.918
+},
+{
+"text": "estava",
+"start": 164.931,
+"end": 165.361
+},
+{
+"text": "na",
+"start": 165.374,
+"end": 165.504
+},
+{
+"text": "popa",
+"start": 165.517,
+"end": 165.921
+},
+{
+"text": "dormindo",
+"start": 165.973,
+"end": 166.494
+},
+{
+"text": "sobre",
+"start": 166.507,
+"end": 166.806
+},
+{
+"text": "uma",
+"start": 166.819,
+"end": 166.937
+},
+{
+"text": "almofada",
+"start": 166.95,
+"end": 167.614
+}
+]
+},
+{
+"quem": "E",
+"texto": "Jesus está dormindo, no meio da tempestade?",
+"de": 168.364,
+"ate": 171.138,
+"palavras": [
+{
+"text": "Jesus",
+"start": 168.414,
+"end": 168.798
+},
+{
+"text": "está",
+"start": 168.81,
+"end": 169.075
+},
+{
+"text": "dormindo",
+"start": 169.087,
+"end": 169.64
+},
+{
+"text": "no",
+"start": 169.7,
+"end": 169.796
+},
+{
+"text": "meio",
+"start": 169.808,
+"end": 170.024
+},
+{
+"text": "da",
+"start": 170.036,
+"end": 170.144
+},
+{
+"text": "tempestade",
+"start": 170.156,
+"end": 170.938
+}
+]
+},
+{
+"quem": "N",
+"texto": "Os discípulos despertaram Jesus, dizendo: Mestre, não se te dá que pereçamos?",
+"de": 171.558,
+"ate": 176.821,
+"palavras": [
+{
+"text": "Os",
+"start": 171.608,
+"end": 171.764
+},
+{
+"text": "discípulos",
+"start": 171.777,
+"end": 172.363
+},
+{
+"text": "despertaram",
+"start": 172.376,
+"end": 173.079
+},
+{
+"text": "Jesus",
+"start": 173.092,
+"end": 173.652
+},
+{
+"text": "dizendo",
+"start": 173.704,
+"end": 174.277
+},
+{
+"text": "Mestre",
+"start": 174.498,
+"end": 174.98
+},
+{
+"text": "não",
+"start": 175.084,
+"end": 175.241
+},
+{
+"text": "se",
+"start": 175.254,
+"end": 175.371
+},
+{
+"text": "te",
+"start": 175.384,
+"end": 175.501
+},
+{
+"text": "dá",
+"start": 175.514,
+"end": 175.67
+},
+{
+"text": "que",
+"start": 175.683,
+"end": 175.8
+},
+{
+"text": "pereçamos",
+"start": 175.813,
+"end": 176.621
+}
+]
+},
+{
+"quem": "L",
+"texto": "Eles estão com muito medo. Vamos ver o que Jesus vai fazer.",
+"de": 177.371,
+"ate": 181.088,
+"palavras": [
+{
+"text": "Eles",
+"start": 177.421,
+"end": 177.605
+},
+{
+"text": "estão",
+"start": 177.617,
+"end": 177.96
+},
+{
+"text": "com",
+"start": 177.972,
+"end": 178.119
+},
+{
+"text": "muito",
+"start": 178.132,
+"end": 178.401
+},
+{
+"text": "medo",
+"start": 178.413,
+"end": 178.818
+},
+{
+"text": "Vamos",
+"start": 179.074,
+"end": 179.466
+},
+{
+"text": "ver",
+"start": 179.479,
+"end": 179.675
+},
+{
+"text": "o",
+"start": 179.687,
+"end": 179.736
+},
+{
+"text": "que",
+"start": 179.748,
+"end": 179.846
+},
+{
+"text": "Jesus",
+"start": 179.858,
+"end": 180.312
+},
+{
+"text": "vai",
+"start": 180.324,
+"end": 180.459
+},
+{
+"text": "fazer",
+"start": 180.471,
+"end": 180.888
+}
+]
+},
+{
+"quem": "N",
+"texto": "E ele, despertando, repreendeu o vento, e disse ao mar:",
+"de": 181.508,
+"ate": 185.065,
+"palavras": [
+{
+"text": "E",
+"start": 181.558,
+"end": 181.701
+},
+{
+"text": "ele",
+"start": 181.714,
+"end": 182.014
+},
+{
+"text": "despertando",
+"start": 182.053,
+"end": 182.86
+},
+{
+"text": "repreendeu",
+"start": 182.886,
+"end": 183.472
+},
+{
+"text": "o",
+"start": 183.485,
+"end": 183.524
+},
+{
+"text": "vento",
+"start": 183.537,
+"end": 184.006
+},
+{
+"text": "e",
+"start": 184.045,
+"end": 184.136
+},
+{
+"text": "disse",
+"start": 184.149,
+"end": 184.449
+},
+{
+"text": "ao",
+"start": 184.462,
+"end": 184.566
+},
+{
+"text": "mar",
+"start": 184.579,
+"end": 184.865
+}
+]
+},
+{
+"quem": "A",
+"texto": "Cala-te, aquieta-te.",
+"de": 186.115,
+"ate": 187.988,
+"palavras": [
+{
+"text": "Cala-te",
+"start": 186.165,
+"end": 186.803
+},
+{
+"text": "aquieta-te",
+"start": 186.963,
+"end": 187.788
+}
+]
+}
+]
+},
+{
+"id": "mar3",
+"de": 189.00752834467116,
+"ate": 231.0827891156462,
+"falas": [
+{
+"quem": "N",
+"texto": "E o vento se aquietou, e houve grande bonança.",
+"de": 189.708,
+"ate": 192.627,
+"palavras": [
+{
+"text": "E",
+"start": 189.758,
+"end": 189.875
+},
+{
+"text": "o",
+"start": 189.888,
+"end": 189.953
+},
+{
+"text": "vento",
+"start": 189.966,
+"end": 190.265
+},
+{
+"text": "se",
+"start": 190.278,
+"end": 190.383
+},
+{
+"text": "aquietou",
+"start": 190.396,
+"end": 191.047
+},
+{
+"text": "e",
+"start": 191.086,
+"end": 191.203
+},
+{
+"text": "houve",
+"start": 191.216,
+"end": 191.476
+},
+{
+"text": "grande",
+"start": 191.489,
+"end": 191.828
+},
+{
+"text": "bonança",
+"start": 191.841,
+"end": 192.427
+}
+]
+},
+{
+"quem": "E",
+"texto": "O vento parou! E o mar ficou paradinho, igual a um espelho!",
+"de": 194.777,
+"ate": 198.631,
+"palavras": [
+{
+"text": "O",
+"start": 194.827,
+"end": 194.947
+},
+{
+"text": "vento",
+"start": 194.959,
+"end": 195.247
+},
+{
+"text": "parou",
+"start": 195.259,
+"end": 195.668
+},
+{
+"text": "E",
+"start": 195.919,
+"end": 196.027
+},
+{
+"text": "o",
+"start": 196.039,
+"end": 196.087
+},
+{
+"text": "mar",
+"start": 196.099,
+"end": 196.291
+},
+{
+"text": "ficou",
+"start": 196.303,
+"end": 196.604
+},
+{
+"text": "paradinho",
+"start": 196.616,
+"end": 197.229
+},
+{
+"text": "igual",
+"start": 197.433,
+"end": 197.746
+},
+{
+"text": "a",
+"start": 197.758,
+"end": 197.806
+},
+{
+"text": "um",
+"start": 197.818,
+"end": 197.902
+},
+{
+"text": "espelho",
+"start": 197.914,
+"end": 198.431
+}
+]
+},
+{
+"quem": "M",
+"texto": "Só com a voz dele! Eu nem acredito!",
+"de": 199.051,
+"ate": 202.547,
+"palavras": [
+{
+"text": "Só",
+"start": 199.101,
+"end": 199.407
+},
+{
+"text": "com",
+"start": 199.419,
+"end": 199.591
+},
+{
+"text": "a",
+"start": 199.603,
+"end": 199.664
+},
+{
+"text": "voz",
+"start": 199.677,
+"end": 199.946
+},
+{
+"text": "dele",
+"start": 199.959,
+"end": 200.387
+},
+{
+"text": "Eu",
+"start": 201.232,
+"end": 201.404
+},
+{
+"text": "nem",
+"start": 201.416,
+"end": 201.698
+},
+{
+"text": "acredito",
+"start": 201.71,
+"end": 202.347
+}
+]
+},
+{
+"quem": "N",
+"texto": "E Jesus disse aos discípulos:",
+"de": 202.967,
+"ate": 205.118,
+"palavras": [
+{
+"text": "E",
+"start": 203.017,
+"end": 203.082
+},
+{
+"text": "Jesus",
+"start": 203.095,
+"end": 203.655
+},
+{
+"text": "disse",
+"start": 203.668,
+"end": 203.942
+},
+{
+"text": "aos",
+"start": 203.955,
+"end": 204.085
+},
+{
+"text": "discípulos",
+"start": 204.098,
+"end": 204.918
+}
+]
+},
+{
+"quem": "A",
+"texto": "Por que estais tão temerosos? Como não tendes fé?",
+"de": 205.668,
+"ate": 210.004,
+"palavras": [
+{
+"text": "Por",
+"start": 205.718,
+"end": 205.918
+},
+{
+"text": "que",
+"start": 205.931,
+"end": 206.091
+},
+{
+"text": "estais",
+"start": 206.104,
+"end": 206.556
+},
+{
+"text": "tão",
+"start": 206.569,
+"end": 206.756
+},
+{
+"text": "temerosos",
+"start": 206.769,
+"end": 207.553
+},
+{
+"text": "Como",
+"start": 208.474,
+"end": 208.847
+},
+{
+"text": "não",
+"start": 208.86,
+"end": 209.099
+},
+{
+"text": "tendes",
+"start": 209.112,
+"end": 209.498
+},
+{
+"text": "fé",
+"start": 209.511,
+"end": 209.804
+}
+]
+},
+{
+"quem": "N",
+"texto": "E sentiram um grande temor, e diziam uns aos outros: Mas quem é este, que até o vento e o mar lhe obedecem?",
+"de": 210.924,
+"ate": 217.658,
+"palavras": [
+{
+"text": "E",
+"start": 210.974,
+"end": 211.052
+},
+{
+"text": "sentiram",
+"start": 211.065,
+"end": 211.586
+},
+{
+"text": "um",
+"start": 211.599,
+"end": 211.677
+},
+{
+"text": "grande",
+"start": 211.69,
+"end": 212.068
+},
+{
+"text": "temor",
+"start": 212.081,
+"end": 212.523
+},
+{
+"text": "e",
+"start": 212.706,
+"end": 212.771
+},
+{
+"text": "diziam",
+"start": 212.784,
+"end": 213.227
+},
+{
+"text": "uns",
+"start": 213.24,
+"end": 213.279
+},
+{
+"text": "aos",
+"start": 213.292,
+"end": 213.5
+},
+{
+"text": "outros",
+"start": 213.513,
+"end": 214.073
+},
+{
+"text": "Mas",
+"start": 214.333,
+"end": 214.503
+},
+{
+"text": "quem",
+"start": 214.516,
+"end": 214.789
+},
+{
+"text": "é",
+"start": 214.802,
+"end": 214.906
+},
+{
+"text": "este",
+"start": 214.919,
+"end": 215.31
+},
+{
+"text": "que",
+"start": 215.349,
+"end": 215.453
+},
+{
+"text": "até",
+"start": 215.466,
+"end": 215.701
+},
+{
+"text": "o",
+"start": 215.714,
+"end": 215.779
+},
+{
+"text": "vento",
+"start": 215.792,
+"end": 216.221
+},
+{
+"text": "e",
+"start": 216.234,
+"end": 216.326
+},
+{
+"text": "o",
+"start": 216.339,
+"end": 216.404
+},
+{
+"text": "mar",
+"start": 216.417,
+"end": 216.625
+},
+{
+"text": "lhe",
+"start": 216.638,
+"end": 216.742
+},
+{
+"text": "obedecem",
+"start": 216.755,
+"end": 217.458
+}
+]
+},
+{
+"quem": "L",
+"texto": "O vento e o mar obedecem a Jesus! Ele cuida da gente em qualquer tempestade.",
+"de": 218.208,
+"ate": 223.041,
+"palavras": [
+{
+"text": "O",
+"start": 218.258,
+"end": 218.369
+},
+{
+"text": "vento",
+"start": 218.381,
+"end": 218.785
+},
+{
+"text": "e",
+"start": 218.798,
+"end": 218.871
+},
+{
+"text": "o",
+"start": 218.883,
+"end": 218.945
+},
+{
+"text": "mar",
+"start": 218.957,
+"end": 219.141
+},
+{
+"text": "obedecem",
+"start": 219.153,
+"end": 219.753
+},
+{
+"text": "a",
+"start": 219.766,
+"end": 219.815
+},
+{
+"text": "Jesus",
+"start": 219.827,
+"end": 220.452
+},
+{
+"text": "Ele",
+"start": 220.708,
+"end": 220.892
+},
+{
+"text": "cuida",
+"start": 220.904,
+"end": 221.199
+},
+{
+"text": "da",
+"start": 221.211,
+"end": 221.346
+},
+{
+"text": "gente",
+"start": 221.358,
+"end": 221.664
+},
+{
+"text": "em",
+"start": 221.677,
+"end": 221.726
+},
+{
+"text": "qualquer",
+"start": 221.738,
+"end": 222.081
+},
+{
+"text": "tempestade",
+"start": 222.093,
+"end": 222.841
+}
+]
+},
+{
+"quem": "E",
+"texto": "Então Jesus cuida de mim também quando troveja?",
+"de": 223.461,
+"ate": 226.379,
+"palavras": [
+{
+"text": "Então",
+"start": 223.511,
+"end": 223.823
+},
+{
+"text": "Jesus",
+"start": 223.835,
+"end": 224.244
+},
+{
+"text": "cuida",
+"start": 224.256,
+"end": 224.532
+},
+{
+"text": "de",
+"start": 224.544,
+"end": 224.653
+},
+{
+"text": "mim",
+"start": 224.665,
+"end": 224.857
+},
+{
+"text": "também",
+"start": 224.869,
+"end": 225.266
+},
+{
+"text": "quando",
+"start": 225.278,
+"end": 225.554
+},
+{
+"text": "troveja",
+"start": 225.566,
+"end": 226.179
+}
+]
+},
+{
+"quem": "L",
+"texto": "Cuida sim, Eloá. Hora de voltar para casa, turma!",
+"de": 226.799,
+"ate": 230.063,
+"palavras": [
+{
+"text": "Cuida",
+"start": 226.849,
+"end": 227.155
+},
+{
+"text": "sim",
+"start": 227.168,
+"end": 227.486
+},
+{
+"text": "Eloá",
+"start": 227.523,
+"end": 227.903
+},
+{
+"text": "Hora",
+"start": 228.159,
+"end": 228.392
+},
+{
+"text": "de",
+"start": 228.404,
+"end": 228.49
+},
+{
+"text": "voltar",
+"start": 228.502,
+"end": 228.833
+},
+{
+"text": "para",
+"start": 228.846,
+"end": 229.042
+},
+{
+"text": "casa",
+"start": 229.054,
+"end": 229.434
+},
+{
+"text": "turma",
+"start": 229.458,
+"end": 229.863
+}
+]
+}
+]
+},
+{
+"id": "volta",
+"de": 231.0827891156462,
+"ate": 279.781179138322,
+"falas": [
+{
+"quem": "N",
+"texto": "E a luz da lanterna trouxe a turma de volta para o quintal.",
+"de": 231.783,
+"ate": 235.301,
+"palavras": [
+{
+"text": "E",
+"start": 231.833,
+"end": 231.937
+},
+{
+"text": "a",
+"start": 231.95,
+"end": 232.028
+},
+{
+"text": "luz",
+"start": 232.041,
+"end": 232.249
+},
+{
+"text": "da",
+"start": 232.262,
+"end": 232.354
+},
+{
+"text": "lanterna",
+"start": 232.367,
+"end": 232.979
+},
+{
+"text": "trouxe",
+"start": 232.992,
+"end": 233.356
+},
+{
+"text": "a",
+"start": 233.369,
+"end": 233.434
+},
+{
+"text": "turma",
+"start": 233.46,
+"end": 233.812
+},
+{
+"text": "de",
+"start": 233.825,
+"end": 233.942
+},
+{
+"text": "volta",
+"start": 233.955,
+"end": 234.372
+},
+{
+"text": "para",
+"start": 234.385,
+"end": 234.541
+},
+{
+"text": "o",
+"start": 234.554,
+"end": 234.58
+},
+{
+"text": "quintal",
+"start": 234.593,
+"end": 235.101
+}
+]
+},
+{
+"quem": "E",
+"texto": "Lumi... Jesus mandou o mar ficar calminho!",
+"de": 235.851,
+"ate": 238.755,
+"palavras": [
+{
+"text": "Lumi",
+"start": 235.901,
+"end": 236.37
+},
+{
+"text": "Jesus",
+"start": 236.62,
+"end": 237.101
+},
+{
+"text": "mandou",
+"start": 237.113,
+"end": 237.426
+},
+{
+"text": "o",
+"start": 237.438,
+"end": 237.462
+},
+{
+"text": "mar",
+"start": 237.474,
+"end": 237.666
+},
+{
+"text": "ficar",
+"start": 237.678,
+"end": 237.978
+},
+{
+"text": "calminho",
+"start": 237.99,
+"end": 238.555
+}
+]
+},
+{
+"quem": "M",
+"texto": "E olha lá fora: a chuva já está bem fraquinha.",
+"de": 239.175,
+"ate": 242.305,
+"palavras": [
+{
+"text": "E",
+"start": 239.225,
+"end": 239.348
+},
+{
+"text": "olha",
+"start": 239.36,
+"end": 239.593
+},
+{
+"text": "lá",
+"start": 239.605,
+"end": 239.716
+},
+{
+"text": "fora",
+"start": 239.728,
+"end": 240.132
+},
+{
+"text": "a",
+"start": 240.402,
+"end": 240.5
+},
+{
+"text": "chuva",
+"start": 240.512,
+"end": 240.904
+},
+{
+"text": "já",
+"start": 240.917,
+"end": 241.027
+},
+{
+"text": "está",
+"start": 241.039,
+"end": 241.272
+},
+{
+"text": "bem",
+"start": 241.284,
+"end": 241.529
+},
+{
+"text": "fraquinha",
+"start": 241.542,
+"end": 242.105
+}
+]
+},
+{
+"quem": "N",
+"texto": "O trovão só roncava de muito longe, e o sol já espiava por entre as nuvens.",
+"de": 242.725,
+"ate": 247.689,
+"palavras": [
+{
+"text": "O",
+"start": 242.775,
+"end": 242.879
+},
+{
+"text": "trovão",
+"start": 242.893,
+"end": 243.296
+},
+{
+"text": "só",
+"start": 243.309,
+"end": 243.491
+},
+{
+"text": "roncava",
+"start": 243.504,
+"end": 243.999
+},
+{
+"text": "de",
+"start": 244.012,
+"end": 244.116
+},
+{
+"text": "muito",
+"start": 244.129,
+"end": 244.455
+},
+{
+"text": "longe",
+"start": 244.468,
+"end": 244.885
+},
+{
+"text": "e",
+"start": 245.106,
+"end": 245.171
+},
+{
+"text": "o",
+"start": 245.184,
+"end": 245.249
+},
+{
+"text": "sol",
+"start": 245.262,
+"end": 245.562
+},
+{
+"text": "já",
+"start": 245.575,
+"end": 245.718
+},
+{
+"text": "espiava",
+"start": 245.731,
+"end": 246.317
+},
+{
+"text": "por",
+"start": 246.33,
+"end": 246.473
+},
+{
+"text": "entre",
+"start": 246.486,
+"end": 246.734
+},
+{
+"text": "as",
+"start": 246.747,
+"end": 246.877
+},
+{
+"text": "nuvens",
+"start": 246.89,
+"end": 247.489
+}
+]
+},
+{
+"quem": "L",
+"texto": "Quando a gente sente medo, pode falar com Jesus. Ele escuta a gente.",
+"de": 248.239,
+"ate": 252.409,
+"palavras": [
+{
+"text": "Quando",
+"start": 248.289,
+"end": 248.522
+},
+{
+"text": "a",
+"start": 248.534,
+"end": 248.583
+},
+{
+"text": "gente",
+"start": 248.595,
+"end": 248.865
+},
+{
+"text": "sente",
+"start": 248.877,
+"end": 249.183
+},
+{
+"text": "medo",
+"start": 249.196,
+"end": 249.514
+},
+{
+"text": "pode",
+"start": 249.539,
+"end": 249.808
+},
+{
+"text": "falar",
+"start": 249.821,
+"end": 250.139
+},
+{
+"text": "com",
+"start": 250.152,
+"end": 250.299
+},
+{
+"text": "Jesus",
+"start": 250.311,
+"end": 250.875
+},
+{
+"text": "Ele",
+"start": 251.131,
+"end": 251.278
+},
+{
+"text": "escuta",
+"start": 251.29,
+"end": 251.683
+},
+{
+"text": "a",
+"start": 251.695,
+"end": 251.732
+},
+{
+"text": "gente",
+"start": 251.744,
+"end": 252.209
+}
+]
+},
+{
+"quem": "E",
+"texto": "Hoje de noite eu vou dormir tranquila!",
+"de": 252.829,
+"ate": 255.099,
+"palavras": [
+{
+"text": "Hoje",
+"start": 252.879,
+"end": 253.192
+},
+{
+"text": "de",
+"start": 253.204,
+"end": 253.3
+},
+{
+"text": "noite",
+"start": 253.312,
+"end": 253.673
+},
+{
+"text": "eu",
+"start": 253.685,
+"end": 253.745
+},
+{
+"text": "vou",
+"start": 253.757,
+"end": 253.925
+},
+{
+"text": "dormir",
+"start": 253.937,
+"end": 254.286
+},
+{
+"text": "tranquila",
+"start": 254.298,
+"end": 254.899
+}
+]
+},
+{
+"quem": "N",
+"texto": "É hora do Versículo da Lumi! Vamos repetir juntos?",
+"de": 255.519,
+"ate": 259.286,
+"palavras": [
+{
+"text": "É",
+"start": 255.569,
+"end": 255.699
+},
+{
+"text": "hora",
+"start": 255.712,
+"end": 256.011
+},
+{
+"text": "do",
+"start": 256.024,
+"end": 256.129
+},
+{
+"text": "Versículo",
+"start": 256.142,
+"end": 256.728
+},
+{
+"text": "da",
+"start": 256.741,
+"end": 256.858
+},
+{
+"text": "Lumi",
+"start": 256.871,
+"end": 257.287
+},
+{
+"text": "Vamos",
+"start": 257.563,
+"end": 257.941
+},
+{
+"text": "repetir",
+"start": 257.954,
+"end": 258.435
+},
+{
+"text": "juntos",
+"start": 258.448,
+"end": 259.086
+}
+]
+},
+{
+"quem": "L",
+"texto": "Em paz me deito e logo pego no sono. Salmo quatro, versículo oito.",
+"de": 259.836,
+"ate": 264.436,
+"palavras": [
+{
+"text": "Em",
+"start": 259.886,
+"end": 260.033
+},
+{
+"text": "paz",
+"start": 260.046,
+"end": 260.279
+},
+{
+"text": "me",
+"start": 260.291,
+"end": 260.413
+},
+{
+"text": "deito",
+"start": 260.426,
+"end": 260.793
+},
+{
+"text": "e",
+"start": 260.806,
+"end": 260.842
+},
+{
+"text": "logo",
+"start": 260.855,
+"end": 261.173
+},
+{
+"text": "pego",
+"start": 261.185,
+"end": 261.48
+},
+{
+"text": "no",
+"start": 261.492,
+"end": 261.59
+},
+{
+"text": "sono",
+"start": 261.602,
+"end": 262.019
+},
+{
+"text": "Salmo",
+"start": 262.275,
+"end": 262.741
+},
+{
+"text": "quatro",
+"start": 262.753,
+"end": 263.219
+},
+{
+"text": "versículo",
+"start": 263.268,
+"end": 263.819
+},
+{
+"text": "oito",
+"start": 263.832,
+"end": 264.236
+}
+]
+},
+{
+"quem": "E",
+"texto": "Em paz me deito e logo pego no sono!",
+"de": 264.856,
+"ate": 267.221,
+"palavras": [
+{
+"text": "Em",
+"start": 264.906,
+"end": 265.05
+},
+{
+"text": "paz",
+"start": 265.062,
+"end": 265.303
+},
+{
+"text": "me",
+"start": 265.315,
+"end": 265.435
+},
+{
+"text": "deito",
+"start": 265.447,
+"end": 265.807
+},
+{
+"text": "e",
+"start": 265.819,
+"end": 265.855
+},
+{
+"text": "logo",
+"start": 265.868,
+"end": 266.192
+},
+{
+"text": "pego",
+"start": 266.204,
+"end": 266.468
+},
+{
+"text": "no",
+"start": 266.48,
+"end": 266.589
+},
+{
+"text": "sono",
+"start": 266.601,
+"end": 267.021
+}
+]
+},
+{
+"quem": "M",
+"texto": "Em paz me deito e logo pego no sono!",
+"de": 267.641,
+"ate": 270.22,
+"palavras": [
+{
+"text": "Em",
+"start": 267.691,
+"end": 267.863
+},
+{
+"text": "paz",
+"start": 267.875,
+"end": 268.182
+},
+{
+"text": "me",
+"start": 268.194,
+"end": 268.304
+},
+{
+"text": "deito",
+"start": 268.316,
+"end": 268.684
+},
+{
+"text": "e",
+"start": 268.696,
+"end": 268.721
+},
+{
+"text": "logo",
+"start": 268.733,
+"end": 269.113
+},
+{
+"text": "pego",
+"start": 269.125,
+"end": 269.444
+},
+{
+"text": "no",
+"start": 269.456,
+"end": 269.566
+},
+{
+"text": "sono",
+"start": 269.579,
+"end": 270.02
+}
+]
+},
+{
+"quem": "N",
+"texto": "Jesus tem poder sobre o vento e sobre o mar, e cuida de cada um de nós.",
+"de": 270.64,
+"ate": 275.161,
+"palavras": [
+{
+"text": "Jesus",
+"start": 270.69,
+"end": 271.159
+},
+{
+"text": "tem",
+"start": 271.172,
+"end": 271.315
+},
+{
+"text": "poder",
+"start": 271.328,
+"end": 271.679
+},
+{
+"text": "sobre",
+"start": 271.692,
+"end": 271.966
+},
+{
+"text": "o",
+"start": 271.979,
+"end": 272.031
+},
+{
+"text": "vento",
+"start": 272.044,
+"end": 272.409
+},
+{
+"text": "e",
+"start": 272.422,
+"end": 272.461
+},
+{
+"text": "sobre",
+"start": 272.474,
+"end": 272.773
+},
+{
+"text": "o",
+"start": 272.786,
+"end": 272.825
+},
+{
+"text": "mar",
+"start": 272.838,
+"end": 273.112
+},
+{
+"text": "e",
+"start": 273.346,
+"end": 273.424
+},
+{
+"text": "cuida",
+"start": 273.437,
+"end": 273.789
+},
+{
+"text": "de",
+"start": 273.802,
+"end": 273.919
+},
+{
+"text": "cada",
+"start": 273.932,
+"end": 274.258
+},
+{
+"text": "um",
+"start": 274.271,
+"end": 274.388
+},
+{
+"text": "de",
+"start": 274.401,
+"end": 274.518
+},
+{
+"text": "nós",
+"start": 274.531,
+"end": 274.961
+}
+]
+},
+{
+"quem": "E",
+"texto": "Agora, vamos cantar o louvor da tempestade acalmada!",
+"de": 275.711,
+"ate": 278.761,
+"palavras": [
+{
+"text": "Agora",
+"start": 275.761,
+"end": 276.193
+},
+{
+"text": "vamos",
+"start": 276.217,
+"end": 276.47
+},
+{
+"text": "cantar",
+"start": 276.482,
+"end": 276.818
+},
+{
+"text": "o",
+"start": 276.83,
+"end": 276.866
+},
+{
+"text": "louvor",
+"start": 276.878,
+"end": 277.239
+},
+{
+"text": "da",
+"start": 277.251,
+"end": 277.359
+},
+{
+"text": "tempestade",
+"start": 277.371,
+"end": 277.936
+},
+{
+"text": "acalmada",
+"start": 277.948,
+"end": 278.561
+}
+]
+}
+]
+},
+{
+"id": "musica_final",
+"de": 279.781179138322,
+"ate": 350.16015873015874,
+"musica": "final",
+"abre": 0.0,
+"periodo": 0.518,
+"fase": 0.0,
+"palavras": [
+{
+"text": "Ei",
+"start": 279.781,
+"end": 280.161,
+"nota": 60,
+"novaLinha": true
+},
+{
+"text": "turminha",
+"start": 281.801,
+"end": 282.101,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "Vem",
+"start": 283.581,
+"end": 284.181,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "cantar",
+"start": 286.161,
+"end": 286.461,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "Jesus",
+"start": 286.761,
+"end": 287.601,
+"nota": 60,
+"novaLinha": true
+},
+{
+"text": "acalma",
+"start": 287.901,
+"end": 288.661,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "o",
+"start": 288.661,
+"end": 289.061,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "mar",
+"start": 289.061,
+"end": 289.381,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "Mar",
+"start": 289.546,
+"end": 289.982,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "Mar",
+"start": 290.031,
+"end": 290.931,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "Mão",
+"start": 291.485,
+"end": 291.859,
+"nota": 60,
+"novaLinha": true
+},
+{
+"text": "pra",
+"start": 291.901,
+"end": 292.121,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "cima",
+"start": 292.121,
+"end": 292.501,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "vem",
+"start": 292.741,
+"end": 292.901,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "cantar",
+"start": 294.121,
+"end": 294.421,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "Uô",
+"start": 294.721,
+"end": 295.161,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "uô",
+"start": 295.221,
+"end": 295.641,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "Vento",
+"start": 295.641,
+"end": 296.141,
+"nota": 60,
+"novaLinha": true
+},
+{
+"text": "forte",
+"start": 296.141,
+"end": 296.641,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "onda",
+"start": 297.021,
+"end": 297.201,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "grande",
+"start": 297.201,
+"end": 297.721,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "ele",
+"start": 297.721,
+"end": 297.921,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "fala",
+"start": 297.921,
+"end": 298.181,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "e",
+"start": 298.181,
+"end": 298.381,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "tudo",
+"start": 298.381,
+"end": 298.421,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "passa",
+"start": 298.421,
+"end": 298.781,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "Bate",
+"start": 298.781,
+"end": 299.141,
+"nota": 60,
+"novaLinha": true
+},
+{
+"text": "palma",
+"start": 299.381,
+"end": 299.881,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "bate",
+"start": 300.081,
+"end": 300.181,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "o",
+"start": 300.231,
+"end": 300.366,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "pé",
+"start": 300.381,
+"end": 300.801,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "Aleluia",
+"start": 303.741,
+"end": 304.041,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "A",
+"start": 304.341,
+"end": 305.181,
+"nota": 60,
+"novaLinha": true
+},
+{
+"text": "tempestade",
+"start": 305.181,
+"end": 306.021,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "veio",
+"start": 306.021,
+"end": 306.581,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "e",
+"start": 306.581,
+"end": 307.201,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "o",
+"start": 307.201,
+"end": 307.441,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "barquinho",
+"start": 307.441,
+"end": 308.081,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "balançou",
+"start": 316.561,
+"end": 316.861,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "Mas",
+"start": 317.161,
+"end": 317.801,
+"nota": 60,
+"novaLinha": true
+},
+{
+"text": "Jesus",
+"start": 317.801,
+"end": 318.241,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "estava",
+"start": 318.241,
+"end": 318.901,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "ali",
+"start": 318.901,
+"end": 319.321,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "e",
+"start": 319.321,
+"end": 319.901,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "o",
+"start": 319.901,
+"end": 320.161,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "mar",
+"start": 320.161,
+"end": 320.401,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "escutou",
+"start": 320.401,
+"end": 321.421,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "Cala-te",
+"start": 322.581,
+"end": 322.881,
+"nota": 60,
+"novaLinha": true
+},
+{
+"text": "aquieta-te",
+"start": 323.181,
+"end": 323.441,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "ele",
+"start": 323.861,
+"end": 324.121,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "disse",
+"start": 324.121,
+"end": 324.581,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "com",
+"start": 324.581,
+"end": 325.001,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "amor",
+"start": 325.001,
+"end": 325.581,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "E",
+"start": 325.581,
+"end": 326.161,
+"nota": 60,
+"novaLinha": true
+},
+{
+"text": "o",
+"start": 326.161,
+"end": 326.361,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "vento",
+"start": 326.361,
+"end": 326.781,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "se",
+"start": 326.781,
+"end": 327.061,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "calou",
+"start": 327.061,
+"end": 327.488,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "veio",
+"start": 327.488,
+"end": 327.872,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "a",
+"start": 327.914,
+"end": 328.298,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "paz",
+"start": 328.341,
+"end": 328.861,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "do",
+"start": 328.861,
+"end": 329.181,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "Senhor",
+"start": 329.181,
+"end": 329.621,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "Jesus",
+"start": 329.621,
+"end": 330.041,
+"nota": 60,
+"novaLinha": true
+},
+{
+"text": "acalma",
+"start": 330.201,
+"end": 330.421,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "o",
+"start": 330.421,
+"end": 330.491,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "mar",
+"start": 330.491,
+"end": 330.561,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "Mar",
+"start": 330.561,
+"end": 331.041,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "Mar",
+"start": 332.021,
+"end": 332.43,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "Mão",
+"start": 332.43,
+"end": 332.547,
+"nota": 60,
+"novaLinha": true
+},
+{
+"text": "pra",
+"start": 332.547,
+"end": 332.664,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "cima",
+"start": 332.664,
+"end": 332.781,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "vem",
+"start": 333.781,
+"end": 334.381,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "cantar",
+"start": 334.381,
+"end": 334.584,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "Uô",
+"start": 334.584,
+"end": 334.766,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "uô",
+"start": 334.786,
+"end": 335.393,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "Vento",
+"start": 335.461,
+"end": 336.521,
+"nota": 60,
+"novaLinha": true
+},
+{
+"text": "forte",
+"start": 336.521,
+"end": 337.041,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "onda",
+"start": 337.381,
+"end": 337.561,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "grande",
+"start": 337.561,
+"end": 338.081,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "ele",
+"start": 338.081,
+"end": 338.621,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "fala",
+"start": 338.621,
+"end": 339.061,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "e",
+"start": 339.061,
+"end": 339.321,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "tudo",
+"start": 339.321,
+"end": 339.521,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "passa",
+"start": 339.521,
+"end": 340.021,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "Bate",
+"start": 340.021,
+"end": 340.501,
+"nota": 60,
+"novaLinha": true
+},
+{
+"text": "palma",
+"start": 340.681,
+"end": 341.241,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "bate",
+"start": 341.241,
+"end": 341.501,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "o",
+"start": 341.501,
+"end": 341.735,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "pé",
+"start": 341.761,
+"end": 342.101,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "Aleluia",
+"start": 343.481,
+"end": 343.521,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "Jesus",
+"start": 344.081,
+"end": 344.981,
+"nota": 60,
+"novaLinha": true
+},
+{
+"text": "acalma",
+"start": 345.321,
+"end": 345.801,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "o",
+"start": 345.801,
+"end": 346.401,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "mar",
+"start": 346.401,
+"end": 346.501,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "Aleluia",
+"start": 347.681,
+"end": 348.161,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "Êêê",
+"start": 348.31,
+"end": 349.21,
+"nota": 60,
+"novaLinha": false
+}
+]
+},
+{
+"id": "tchau",
+"de": 350.4601587301587,
+"ate": 366.03786848072565,
+"falas": [
+{
+"quem": "L",
+"texto": "Até logo, turminha! Gostou de ver Jesus acalmar a tempestade com a gente?",
+"de": 351.16,
+"ate": 355.87,
+"palavras": [
+{
+"text": "Até",
+"start": 351.21,
+"end": 351.455
+},
+{
+"text": "logo",
+"start": 351.468,
+"end": 351.835
+},
+{
+"text": "turminha",
+"start": 351.86,
+"end": 352.374
+},
+{
+"text": "Gostou",
+"start": 352.631,
+"end": 352.998
+},
+{
+"text": "de",
+"start": 353.011,
+"end": 353.133
+},
+{
+"text": "ver",
+"start": 353.145,
+"end": 353.342
+},
+{
+"text": "Jesus",
+"start": 353.354,
+"end": 353.697
+},
+{
+"text": "acalmar",
+"start": 353.709,
+"end": 354.224
+},
+{
+"text": "a",
+"start": 354.236,
+"end": 354.297
+},
+{
+"text": "tempestade",
+"start": 354.31,
+"end": 354.935
+},
+{
+"text": "com",
+"start": 354.947,
+"end": 355.082
+},
+{
+"text": "a",
+"start": 355.094,
+"end": 355.143
+},
+{
+"text": "gente",
+"start": 355.155,
+"end": 355.67
+}
+]
+},
+{
+"quem": "E",
+"texto": "E não esquece: quando tiver medo, fale com Jesus!",
+"de": 356.29,
+"ate": 359.389,
+"palavras": [
+{
+"text": "E",
+"start": 356.34,
+"end": 356.412
+},
+{
+"text": "não",
+"start": 356.424,
+"end": 356.556
+},
+{
+"text": "esquece",
+"start": 356.568,
+"end": 357.121
+},
+{
+"text": "quando",
+"start": 357.217,
+"end": 357.482
+},
+{
+"text": "tiver",
+"start": 357.494,
+"end": 357.806
+},
+{
+"text": "medo",
+"start": 357.818,
+"end": 358.167
+},
+{
+"text": "fale",
+"start": 358.191,
+"end": 358.455
+},
+{
+"text": "com",
+"start": 358.467,
+"end": 358.624
+},
+{
+"text": "Jesus",
+"start": 358.636,
+"end": 359.189
+}
+]
+},
+{
+"quem": "M",
+"texto": "E na próxima história da Bíblia, você vem com a gente!",
+"de": 359.809,
+"ate": 363.11,
+"palavras": [
+{
+"text": "E",
+"start": 359.859,
+"end": 359.969
+},
+{
+"text": "na",
+"start": 359.981,
+"end": 360.116
+},
+{
+"text": "próxima",
+"start": 360.128,
+"end": 360.545
+},
+{
+"text": "história",
+"start": 360.557,
+"end": 360.912
+},
+{
+"text": "da",
+"start": 360.925,
+"end": 361.035
+},
+{
+"text": "Bíblia",
+"start": 361.047,
+"end": 361.415
+},
+{
+"text": "você",
+"start": 361.672,
+"end": 361.954
+},
+{
+"text": "vem",
+"start": 361.966,
+"end": 362.224
+},
+{
+"text": "com",
+"start": 362.236,
+"end": 362.395
+},
+{
+"text": "a",
+"start": 362.408,
+"end": 362.457
+},
+{
+"text": "gente",
+"start": 362.469,
+"end": 362.91
+}
+]
+},
+{
+"quem": "L",
+"texto": "Até a próxima história!",
+"de": 363.53,
+"ate": 365.018,
+"palavras": [
+{
+"text": "Até",
+"start": 363.58,
+"end": 363.813
+},
+{
+"text": "a",
+"start": 363.825,
+"end": 363.886
+},
+{
+"text": "próxima",
+"start": 363.899,
+"end": 364.303
+},
+{
+"text": "história",
+"start": 364.315,
+"end": 364.818
+}
+]
+}
+]
+}
+]
+}
