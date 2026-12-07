@@ -42,6 +42,8 @@ import { Video as VideoEp19, DURACAO_EP19 } from "./ep19/Video";
 import { CapaEp19 } from "./ep19/Capa";
 import { Video as VideoEp20, DURACAO_EP20 } from "./ep20/Video";
 import { CapaEp20 } from "./ep20/Capa";
+import { Video as VideoEp21, DURACAO_EP21 } from "./ep21/Video";
+import { CapaEp21 } from "./ep21/Capa";
 import { Banner, Logo, LogoNome } from "./marca/Marca";
 import { CapaEp1 } from "./marca/CapaEp1";
 import { CapaEp2 } from "./marca/CapaEp2";
@@ -125,6 +127,8 @@ export const Root = () => (
     <Composition id="CapaEp19" component={CapaEp19} width={1920} height={1080} fps={FPS} durationInFrames={1} />
     <Composition id="LumiEp20" component={VideoEp20} width={1920} height={1080} fps={FPS} durationInFrames={Math.ceil(DURACAO_EP20 * FPS)} />
     <Composition id="CapaEp20" component={CapaEp20} width={1920} height={1080} fps={FPS} durationInFrames={1} />
+    <Composition id="LumiEp21" component={VideoEp21} width={1920} height={1080} fps={FPS} durationInFrames={Math.ceil(DURACAO_EP21 * FPS)} />
+    <Composition id="CapaEp21" component={CapaEp21} width={1920} height={1080} fps={FPS} durationInFrames={1} />
     <Composition id="LumiEp11" component={VideoEp11} width={1920} height={1080} fps={FPS} durationInFrames={Math.ceil(DURACAO_EP11 * FPS)} />
     <Composition id="CapaEp11" component={CapaEp11} width={1920} height={1080} fps={FPS} durationInFrames={1} />
     <Composition id="Lumi" component={Video} width={1920} height={1080} fps={FPS} durationInFrames={Math.ceil(DUR * FPS)} />

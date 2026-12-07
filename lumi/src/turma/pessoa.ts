@@ -11,6 +11,8 @@ export type Visual = {
   chapeu?: number; touca?: number; cachecol?: number; binoculo?: boolean; barba?: number; veu?: number; cajado?: boolean; semEstampa?: boolean;
   // 18/11/2026 (EP 15): máscara e pé de pato de mergulho
   mascara?: boolean; nadadeiras?: boolean;
+  // 07/12/2026 (EP 21): jaleco de cientista e lupa
+  jaleco?: boolean; lupa?: boolean;
 };
 
 export const LUMI: Visual = { pele: 0xc98a5e, cabelo: 0x3a2558, mecha: 0x25d6c6, roupa: 0xff6b4a, roupa2: 0xd94f33, perna: 0x3657c9, tenis: 0xf4f1e8, sola: 0xffc93c, estiloCabelo: "coques", roupaTipo: "moletom", estampa: "estrela", corEstampa: 0xffd84a, mochila: 0x3fbf6a, lanterna: true };
@@ -119,6 +121,14 @@ export const criarPessoa = (v: Visual) => {
     lanterna.add(luz);
   }
 
+  if (v.lupa) {
+    caixa(0.06, 0.46, 0.06, 0x6a4a2a, 0, -0.28, 0.12, lanterna, true);
+    caixa(0.44, 0.06, 0.06, 0x2a2d33, 0, -0.5, 0.14, lanterna, true);
+    caixa(0.44, 0.06, 0.06, 0x2a2d33, 0, -0.9, 0.14, lanterna, true);
+    for (const sx of [-0.2, 0.2]) caixa(0.06, 0.46, 0.06, 0x2a2d33, sx, -0.7, 0.14, lanterna, true);
+    caixa(0.34, 0.34, 0.03, 0xbfe8ff, 0, -0.7, 0.14, lanterna, true);
+  }
+
   const cabeca = grupo(0, 1.04, 0, tronco);
   caixa(1.4, 1.22, 1.24, v.pele, 0, 0.61, 0, cabeca);
   if (v.estiloCabelo === "coques") {
@@ -195,6 +205,13 @@ export const criarPessoa = (v: Visual) => {
     caixa(0.2, 0.7, 1.0, v.barba, -0.64, 0.3, 0.12, cabeca);
     caixa(0.2, 0.7, 1.0, v.barba, 0.64, 0.3, 0.12, cabeca);
     caixa(0.62, 0.1, 0.12, v.barba, 0, 0.36, 0.66, cabeca); // bigode
+  }
+  if (v.jaleco) {
+    caixa(1.1, 1.0, 0.7, 0xf6f8fc, 0, 0.5, 0, tronco);
+    caixa(0.14, 1.02, 0.72, v.roupa, 0, 0.5, 0, tronco);
+    caixa(1.12, 0.46, 0.72, 0xf6f8fc, 0, -0.04, 0, tronco);
+    caixa(0.3, 0.26, 0.04, 0xdfe6f0, 0.3, 0.38, 0.37, tronco, true);
+    caixa(0.05, 0.2, 0.05, 0x3a7aff, 0.36, 0.5, 0.4, tronco, true);
   }
   if (v.binoculo) {
     caixa(0.5, 0.3, 0.22, 0x2a2d33, 0, 0.62, 0.42, tronco);
