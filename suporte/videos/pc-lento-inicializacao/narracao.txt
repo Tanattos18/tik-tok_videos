@@ -1,0 +1,16 @@
+O PC demora uma eternidade pra ligar? A culpa é de programa escondido
+Por dentro, toda vez que o Windows liga, dez programas abrem juntos e brigam pela memória
+Aí o computador engasga e você fica esperando
+O processador e a memória ficam lotados, e tudo demora pra abrir
+Dá pra resolver em três passos
+Passo um: aperte Control, Shift e Esc, pra abrir o Gerenciador de Tarefas
+Clique na aba Aplicativos de inicialização
+No Windows dez, ela se chama Inicializar
+Passo dois: olhe a coluna Impacto, e ache os de impacto alto
+Clique com o botão direito no que você não usa ao ligar, e escolha Desativar
+Isso não apaga o programa, ele só deixa de abrir sozinho
+Na dúvida, não mexa: pesquise o nome antes
+Passo três: reinicie o computador e confira
+Pronto, ele liga bem mais rápido
+E a memória sobra pro que você realmente precisa
+Salva esse vídeo e manda pra quem cuida da TI da empresa

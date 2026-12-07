@@ -1,0 +1,968 @@
+[
+ {
+  "id": "w0",
+  "text": "O",
+  "start": 0.2,
+  "end": 0.319
+ },
+ {
+  "id": "w1",
+  "text": "PC",
+  "start": 0.331,
+  "end": 0.605
+ },
+ {
+  "id": "w2",
+  "text": "demora",
+  "start": 0.617,
+  "end": 0.974
+ },
+ {
+  "id": "w3",
+  "text": "uma",
+  "start": 0.986,
+  "end": 1.069
+ },
+ {
+  "id": "w4",
+  "text": "eternidade",
+  "start": 1.081,
+  "end": 1.7
+ },
+ {
+  "id": "w5",
+  "text": "pra",
+  "start": 1.712,
+  "end": 1.855
+ },
+ {
+  "id": "w6",
+  "text": "ligar",
+  "start": 1.867,
+  "end": 2.212
+ },
+ {
+  "id": "w7",
+  "text": "A",
+  "start": 3.031,
+  "end": 3.138
+ },
+ {
+  "id": "w8",
+  "text": "culpa",
+  "start": 3.15,
+  "end": 3.495
+ },
+ {
+  "id": "w9",
+  "text": "é",
+  "start": 3.507,
+  "end": 3.579
+ },
+ {
+  "id": "w10",
+  "text": "de",
+  "start": 3.59,
+  "end": 3.674
+ },
+ {
+  "id": "w11",
+  "text": "programa",
+  "start": 3.686,
+  "end": 4.09
+ },
+ {
+  "id": "w12",
+  "text": "escondido",
+  "start": 4.102,
+  "end": 4.698
+ },
+ {
+  "id": "w13",
+  "text": "Por",
+  "start": 5.228,
+  "end": 5.406
+ },
+ {
+  "id": "w14",
+  "text": "dentro",
+  "start": 5.418,
+  "end": 5.799
+ },
+ {
+  "id": "w15",
+  "text": "toda",
+  "start": 6.037,
+  "end": 6.299
+ },
+ {
+  "id": "w16",
+  "text": "vez",
+  "start": 6.311,
+  "end": 6.597
+ },
+ {
+  "id": "w17",
+  "text": "que",
+  "start": 6.609,
+  "end": 6.692
+ },
+ {
+  "id": "w18",
+  "text": "o",
+  "start": 6.704,
+  "end": 6.751
+ },
+ {
+  "id": "w19",
+  "text": "Windows",
+  "start": 6.763,
+  "end": 7.156
+ },
+ {
+  "id": "w20",
+  "text": "liga",
+  "start": 7.168,
+  "end": 7.454
+ },
+ {
+  "id": "w21",
+  "text": "dez",
+  "start": 7.668,
+  "end": 7.954
+ },
+ {
+  "id": "w22",
+  "text": "programas",
+  "start": 7.966,
+  "end": 8.418
+ },
+ {
+  "id": "w23",
+  "text": "abrem",
+  "start": 8.43,
+  "end": 8.787
+ },
+ {
+  "id": "w24",
+  "text": "juntos",
+  "start": 8.799,
+  "end": 9.12
+ },
+ {
+  "id": "w25",
+  "text": "e",
+  "start": 9.132,
+  "end": 9.251
+ },
+ {
+  "id": "w26",
+  "text": "brigam",
+  "start": 9.263,
+  "end": 9.597
+ },
+ {
+  "id": "w27",
+  "text": "pela",
+  "start": 9.609,
+  "end": 9.787
+ },
+ {
+  "id": "w28",
+  "text": "memória",
+  "start": 9.799,
+  "end": 10.251
+ },
+ {
+  "id": "w29",
+  "text": "Aí",
+  "start": 10.781,
+  "end": 11.091
+ },
+ {
+  "id": "w30",
+  "text": "o",
+  "start": 11.103,
+  "end": 11.138
+ },
+ {
+  "id": "w31",
+  "text": "computador",
+  "start": 11.15,
+  "end": 11.662
+ },
+ {
+  "id": "w32",
+  "text": "engasga",
+  "start": 11.674,
+  "end": 12.258
+ },
+ {
+  "id": "w33",
+  "text": "e",
+  "start": 12.269,
+  "end": 12.341
+ },
+ {
+  "id": "w34",
+  "text": "você",
+  "start": 12.353,
+  "end": 12.603
+ },
+ {
+  "id": "w35",
+  "text": "fica",
+  "start": 12.615,
+  "end": 12.829
+ },
+ {
+  "id": "w36",
+  "text": "esperando",
+  "start": 12.841,
+  "end": 13.4
+ },
+ {
+  "id": "w37",
+  "text": "O",
+  "start": 13.93,
+  "end": 14.049
+ },
+ {
+  "id": "w38",
+  "text": "processador",
+  "start": 14.061,
+  "end": 14.704
+ },
+ {
+  "id": "w39",
+  "text": "e",
+  "start": 14.716,
+  "end": 14.752
+ },
+ {
+  "id": "w40",
+  "text": "a",
+  "start": 14.764,
+  "end": 14.811
+ },
+ {
+  "id": "w41",
+  "text": "memória",
+  "start": 14.823,
+  "end": 15.24
+ },
+ {
+  "id": "w42",
+  "text": "ficam",
+  "start": 15.252,
+  "end": 15.573
+ },
+ {
+  "id": "w43",
+  "text": "lotados",
+  "start": 15.585,
+  "end": 16.109
+ },
+ {
+  "id": "w44",
+  "text": "e",
+  "start": 16.383,
+  "end": 16.49
+ },
+ {
+  "id": "w45",
+  "text": "tudo",
+  "start": 16.502,
+  "end": 16.764
+ },
+ {
+  "id": "w46",
+  "text": "demora",
+  "start": 16.776,
+  "end": 17.192
+ },
+ {
+  "id": "w47",
+  "text": "pra",
+  "start": 17.204,
+  "end": 17.335
+ },
+ {
+  "id": "w48",
+  "text": "abrir",
+  "start": 17.347,
+  "end": 17.621
+ },
+ {
+  "id": "w49",
+  "text": "Dá",
+  "start": 18.151,
+  "end": 18.353
+ },
+ {
+  "id": "w50",
+  "text": "pra",
+  "start": 18.365,
+  "end": 18.532
+ },
+ {
+  "id": "w51",
+  "text": "resolver",
+  "start": 18.544,
+  "end": 18.984
+ },
+ {
+  "id": "w52",
+  "text": "em",
+  "start": 18.996,
+  "end": 19.115
+ },
+ {
+  "id": "w53",
+  "text": "três",
+  "start": 19.127,
+  "end": 19.425
+ },
+ {
+  "id": "w54",
+  "text": "passos",
+  "start": 19.436,
+  "end": 19.984
+ },
+ {
+  "id": "w55",
+  "text": "Passo",
+  "start": 20.514,
+  "end": 20.847
+ },
+ {
+  "id": "w56",
+  "text": "um",
+  "start": 20.859,
+  "end": 21.002
+ },
+ {
+  "id": "w57",
+  "text": "aperte",
+  "start": 21.264,
+  "end": 21.693
+ },
+ {
+  "id": "w58",
+  "text": "Control",
+  "start": 21.705,
+  "end": 22.181
+ },
+ {
+  "id": "w59",
+  "text": "Shift",
+  "start": 22.455,
+  "end": 22.835
+ },
+ {
+  "id": "w60",
+  "text": "e",
+  "start": 22.847,
+  "end": 22.883
+ },
+ {
+  "id": "w61",
+  "text": "Esc",
+  "start": 22.895,
+  "end": 23.264
+ },
+ {
+  "id": "w62",
+  "text": "pra",
+  "start": 23.514,
+  "end": 23.681
+ },
+ {
+  "id": "w63",
+  "text": "abrir",
+  "start": 23.693,
+  "end": 23.99
+ },
+ {
+  "id": "w64",
+  "text": "o",
+  "start": 24.002,
+  "end": 24.026
+ },
+ {
+  "id": "w65",
+  "text": "Gerenciador",
+  "start": 24.038,
+  "end": 24.693
+ },
+ {
+  "id": "w66",
+  "text": "de",
+  "start": 24.705,
+  "end": 24.824
+ },
+ {
+  "id": "w67",
+  "text": "Tarefas",
+  "start": 24.835,
+  "end": 25.49
+ },
+ {
+  "id": "w68",
+  "text": "Clique",
+  "start": 26.02,
+  "end": 26.342
+ },
+ {
+  "id": "w69",
+  "text": "na",
+  "start": 26.354,
+  "end": 26.437
+ },
+ {
+  "id": "w70",
+  "text": "aba",
+  "start": 26.449,
+  "end": 26.651
+ },
+ {
+  "id": "w71",
+  "text": "Aplicativos",
+  "start": 26.663,
+  "end": 27.306
+ },
+ {
+  "id": "w72",
+  "text": "de",
+  "start": 27.318,
+  "end": 27.401
+ },
+ {
+  "id": "w73",
+  "text": "inicialização",
+  "start": 27.413,
+  "end": 28.234
+ },
+ {
+  "id": "w74",
+  "text": "No",
+  "start": 28.764,
+  "end": 28.907
+ },
+ {
+  "id": "w75",
+  "text": "Windows",
+  "start": 28.919,
+  "end": 29.336
+ },
+ {
+  "id": "w76",
+  "text": "dez",
+  "start": 29.348,
+  "end": 29.693
+ },
+ {
+  "id": "w77",
+  "text": "ela",
+  "start": 29.967,
+  "end": 30.169
+ },
+ {
+  "id": "w78",
+  "text": "se",
+  "start": 30.181,
+  "end": 30.312
+ },
+ {
+  "id": "w79",
+  "text": "chama",
+  "start": 30.324,
+  "end": 30.61
+ },
+ {
+  "id": "w80",
+  "text": "Inicializar",
+  "start": 30.622,
+  "end": 31.241
+ },
+ {
+  "id": "w81",
+  "text": "Passo",
+  "start": 31.771,
+  "end": 32.092
+ },
+ {
+  "id": "w82",
+  "text": "dois",
+  "start": 32.104,
+  "end": 32.437
+ },
+ {
+  "id": "w83",
+  "text": "olhe",
+  "start": 32.723,
+  "end": 32.949
+ },
+ {
+  "id": "w84",
+  "text": "a",
+  "start": 32.961,
+  "end": 33.009
+ },
+ {
+  "id": "w85",
+  "text": "coluna",
+  "start": 33.021,
+  "end": 33.378
+ },
+ {
+  "id": "w86",
+  "text": "Impacto",
+  "start": 33.39,
+  "end": 33.89
+ },
+ {
+  "id": "w87",
+  "text": "e",
+  "start": 34.116,
+  "end": 34.223
+ },
+ {
+  "id": "w88",
+  "text": "ache",
+  "start": 34.235,
+  "end": 34.497
+ },
+ {
+  "id": "w89",
+  "text": "os",
+  "start": 34.509,
+  "end": 34.568
+ },
+ {
+  "id": "w90",
+  "text": "de",
+  "start": 34.58,
+  "end": 34.651
+ },
+ {
+  "id": "w91",
+  "text": "impacto",
+  "start": 34.663,
+  "end": 35.14
+ },
+ {
+  "id": "w92",
+  "text": "alto",
+  "start": 35.151,
+  "end": 35.473
+ },
+ {
+  "id": "w93",
+  "text": "Clique",
+  "start": 36.003,
+  "end": 36.348
+ },
+ {
+  "id": "w94",
+  "text": "com",
+  "start": 36.36,
+  "end": 36.503
+ },
+ {
+  "id": "w95",
+  "text": "o",
+  "start": 36.515,
+  "end": 36.539
+ },
+ {
+  "id": "w96",
+  "text": "botão",
+  "start": 36.55,
+  "end": 36.836
+ },
+ {
+  "id": "w97",
+  "text": "direito",
+  "start": 36.848,
+  "end": 37.17
+ },
+ {
+  "id": "w98",
+  "text": "no",
+  "start": 37.181,
+  "end": 37.265
+ },
+ {
+  "id": "w99",
+  "text": "que",
+  "start": 37.277,
+  "end": 37.372
+ },
+ {
+  "id": "w100",
+  "text": "você",
+  "start": 37.384,
+  "end": 37.634
+ },
+ {
+  "id": "w101",
+  "text": "não",
+  "start": 37.646,
+  "end": 37.908
+ },
+ {
+  "id": "w102",
+  "text": "usa",
+  "start": 37.92,
+  "end": 38.122
+ },
+ {
+  "id": "w103",
+  "text": "ao",
+  "start": 38.134,
+  "end": 38.205
+ },
+ {
+  "id": "w104",
+  "text": "ligar",
+  "start": 38.217,
+  "end": 38.574
+ },
+ {
+  "id": "w105",
+  "text": "e",
+  "start": 38.812,
+  "end": 38.848
+ },
+ {
+  "id": "w106",
+  "text": "escolha",
+  "start": 38.86,
+  "end": 39.289
+ },
+ {
+  "id": "w107",
+  "text": "Desativar",
+  "start": 39.3,
+  "end": 39.86
+ },
+ {
+  "id": "w108",
+  "text": "Isso",
+  "start": 40.39,
+  "end": 40.676
+ },
+ {
+  "id": "w109",
+  "text": "não",
+  "start": 40.688,
+  "end": 40.831
+ },
+ {
+  "id": "w110",
+  "text": "apaga",
+  "start": 40.842,
+  "end": 41.14
+ },
+ {
+  "id": "w111",
+  "text": "o",
+  "start": 41.152,
+  "end": 41.176
+ },
+ {
+  "id": "w112",
+  "text": "programa",
+  "start": 41.188,
+  "end": 41.664
+ },
+ {
+  "id": "w113",
+  "text": "ele",
+  "start": 41.89,
+  "end": 42.057
+ },
+ {
+  "id": "w114",
+  "text": "só",
+  "start": 42.069,
+  "end": 42.223
+ },
+ {
+  "id": "w115",
+  "text": "deixa",
+  "start": 42.235,
+  "end": 42.569
+ },
+ {
+  "id": "w116",
+  "text": "de",
+  "start": 42.58,
+  "end": 42.652
+ },
+ {
+  "id": "w117",
+  "text": "abrir",
+  "start": 42.664,
+  "end": 42.938
+ },
+ {
+  "id": "w118",
+  "text": "sozinho",
+  "start": 42.95,
+  "end": 43.557
+ },
+ {
+  "id": "w119",
+  "text": "Na",
+  "start": 44.087,
+  "end": 44.289
+ },
+ {
+  "id": "w120",
+  "text": "dúvida",
+  "start": 44.301,
+  "end": 44.718
+ },
+ {
+  "id": "w121",
+  "text": "não",
+  "start": 44.932,
+  "end": 45.087
+ },
+ {
+  "id": "w122",
+  "text": "mexa",
+  "start": 45.099,
+  "end": 45.468
+ },
+ {
+  "id": "w123",
+  "text": "pesquise",
+  "start": 45.634,
+  "end": 46.099
+ },
+ {
+  "id": "w124",
+  "text": "o",
+  "start": 46.11,
+  "end": 46.134
+ },
+ {
+  "id": "w125",
+  "text": "nome",
+  "start": 46.146,
+  "end": 46.456
+ },
+ {
+  "id": "w126",
+  "text": "antes",
+  "start": 46.468,
+  "end": 46.932
+ },
+ {
+  "id": "w127",
+  "text": "Passo",
+  "start": 47.462,
+  "end": 47.795
+ },
+ {
+  "id": "w128",
+  "text": "três",
+  "start": 47.807,
+  "end": 48.188
+ },
+ {
+  "id": "w129",
+  "text": "reinicie",
+  "start": 48.438,
+  "end": 48.926
+ },
+ {
+  "id": "w130",
+  "text": "o",
+  "start": 48.938,
+  "end": 48.974
+ },
+ {
+  "id": "w131",
+  "text": "computador",
+  "start": 48.986,
+  "end": 49.593
+ },
+ {
+  "id": "w132",
+  "text": "e",
+  "start": 49.605,
+  "end": 49.652
+ },
+ {
+  "id": "w133",
+  "text": "confira",
+  "start": 49.664,
+  "end": 50.212
+ },
+ {
+  "id": "w134",
+  "text": "Pronto",
+  "start": 50.742,
+  "end": 51.135
+ },
+ {
+  "id": "w135",
+  "text": "ele",
+  "start": 51.385,
+  "end": 51.516
+ },
+ {
+  "id": "w136",
+  "text": "liga",
+  "start": 51.528,
+  "end": 51.766
+ },
+ {
+  "id": "w137",
+  "text": "bem",
+  "start": 51.778,
+  "end": 51.992
+ },
+ {
+  "id": "w138",
+  "text": "mais",
+  "start": 52.004,
+  "end": 52.194
+ },
+ {
+  "id": "w139",
+  "text": "rápido",
+  "start": 52.206,
+  "end": 52.611
+ },
+ {
+  "id": "w140",
+  "text": "E",
+  "start": 53.141,
+  "end": 53.248
+ },
+ {
+  "id": "w141",
+  "text": "a",
+  "start": 53.26,
+  "end": 53.307
+ },
+ {
+  "id": "w142",
+  "text": "memória",
+  "start": 53.319,
+  "end": 53.712
+ },
+ {
+  "id": "w143",
+  "text": "sobra",
+  "start": 53.724,
+  "end": 54.069
+ },
+ {
+  "id": "w144",
+  "text": "pro",
+  "start": 54.081,
+  "end": 54.26
+ },
+ {
+  "id": "w145",
+  "text": "que",
+  "start": 54.272,
+  "end": 54.379
+ },
+ {
+  "id": "w146",
+  "text": "você",
+  "start": 54.391,
+  "end": 54.665
+ },
+ {
+  "id": "w147",
+  "text": "realmente",
+  "start": 54.677,
+  "end": 55.188
+ },
+ {
+  "id": "w148",
+  "text": "precisa",
+  "start": 55.2,
+  "end": 55.724
+ },
+ {
+  "id": "w149",
+  "text": "Salva",
+  "start": 56.254,
+  "end": 56.659
+ },
+ {
+  "id": "w150",
+  "text": "esse",
+  "start": 56.671,
+  "end": 56.837
+ },
+ {
+  "id": "w151",
+  "text": "vídeo",
+  "start": 56.849,
+  "end": 57.135
+ },
+ {
+  "id": "w152",
+  "text": "e",
+  "start": 57.147,
+  "end": 57.171
+ },
+ {
+  "id": "w153",
+  "text": "manda",
+  "start": 57.183,
+  "end": 57.552
+ },
+ {
+  "id": "w154",
+  "text": "pra",
+  "start": 57.564,
+  "end": 57.695
+ },
+ {
+  "id": "w155",
+  "text": "quem",
+  "start": 57.706,
+  "end": 57.885
+ },
+ {
+  "id": "w156",
+  "text": "cuida",
+  "start": 57.897,
+  "end": 58.183
+ },
+ {
+  "id": "w157",
+  "text": "da",
+  "start": 58.195,
+  "end": 58.29
+ },
+ {
+  "id": "w158",
+  "text": "TI",
+  "start": 58.302,
+  "end": 58.397
+ },
+ {
+  "id": "w159",
+  "text": "da",
+  "start": 58.409,
+  "end": 58.468
+ },
+ {
+  "id": "w160",
+  "text": "empresa",
+  "start": 58.48,
+  "end": 58.933
+ }
+]
