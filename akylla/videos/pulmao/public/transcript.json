@@ -1,0 +1,836 @@
+[
+ {
+  "id": "w0",
+  "text": "Em",
+  "start": 0.2,
+  "end": 0.336
+ },
+ {
+  "id": "w1",
+  "text": "mil",
+  "start": 0.348,
+  "end": 0.473
+ },
+ {
+  "id": "w2",
+  "text": "novecentos",
+  "start": 0.484,
+  "end": 0.995
+ },
+ {
+  "id": "w3",
+  "text": "e",
+  "start": 1.007,
+  "end": 1.098
+ },
+ {
+  "id": "w4",
+  "text": "vinte",
+  "start": 1.109,
+  "end": 1.28
+ },
+ {
+  "id": "w5",
+  "text": "e",
+  "start": 1.291,
+  "end": 1.314
+ },
+ {
+  "id": "w6",
+  "text": "oito",
+  "start": 1.325,
+  "end": 1.598
+ },
+ {
+  "id": "w7",
+  "text": "uma",
+  "start": 1.87,
+  "end": 2.03
+ },
+ {
+  "id": "w8",
+  "text": "menina",
+  "start": 2.041,
+  "end": 2.382
+ },
+ {
+  "id": "w9",
+  "text": "de",
+  "start": 2.393,
+  "end": 2.53
+ },
+ {
+  "id": "w10",
+  "text": "oito",
+  "start": 2.541,
+  "end": 2.825
+ },
+ {
+  "id": "w11",
+  "text": "anos",
+  "start": 2.836,
+  "end": 3.109
+ },
+ {
+  "id": "w12",
+  "text": "parou",
+  "start": 3.12,
+  "end": 3.416
+ },
+ {
+  "id": "w13",
+  "text": "de",
+  "start": 3.427,
+  "end": 3.507
+ },
+ {
+  "id": "w14",
+  "text": "respirar",
+  "start": 3.518,
+  "end": 3.995
+ },
+ {
+  "id": "w15",
+  "text": "Era",
+  "start": 4.525,
+  "end": 4.787
+ },
+ {
+  "id": "w16",
+  "text": "pólio",
+  "start": 4.798,
+  "end": 5.128
+ },
+ {
+  "id": "w17",
+  "text": "e",
+  "start": 5.344,
+  "end": 5.435
+ },
+ {
+  "id": "w18",
+  "text": "o",
+  "start": 5.446,
+  "end": 5.514
+ },
+ {
+  "id": "w19",
+  "text": "corpo",
+  "start": 5.525,
+  "end": 5.866
+ },
+ {
+  "id": "w20",
+  "text": "dela",
+  "start": 5.878,
+  "end": 6.105
+ },
+ {
+  "id": "w21",
+  "text": "não",
+  "start": 6.116,
+  "end": 6.264
+ },
+ {
+  "id": "w22",
+  "text": "conseguia",
+  "start": 6.275,
+  "end": 6.753
+ },
+ {
+  "id": "w23",
+  "text": "mais",
+  "start": 6.764,
+  "end": 7.003
+ },
+ {
+  "id": "w24",
+  "text": "puxar",
+  "start": 7.014,
+  "end": 7.355
+ },
+ {
+  "id": "w25",
+  "text": "o",
+  "start": 7.366,
+  "end": 7.435
+ },
+ {
+  "id": "w26",
+  "text": "ar",
+  "start": 7.446,
+  "end": 7.594
+ },
+ {
+  "id": "w27",
+  "text": "No",
+  "start": 8.124,
+  "end": 8.249
+ },
+ {
+  "id": "w28",
+  "text": "hospital",
+  "start": 8.26,
+  "end": 8.726
+ },
+ {
+  "id": "w29",
+  "text": "infantil",
+  "start": 8.737,
+  "end": 9.135
+ },
+ {
+  "id": "w30",
+  "text": "de",
+  "start": 9.146,
+  "end": 9.237
+ },
+ {
+  "id": "w31",
+  "text": "Boston",
+  "start": 9.249,
+  "end": 9.658
+ },
+ {
+  "id": "w32",
+  "text": "dois",
+  "start": 9.851,
+  "end": 10.078
+ },
+ {
+  "id": "w33",
+  "text": "engenheiros",
+  "start": 10.09,
+  "end": 10.646
+ },
+ {
+  "id": "w34",
+  "text": "ligaram",
+  "start": 10.658,
+  "end": 10.965
+ },
+ {
+  "id": "w35",
+  "text": "uma",
+  "start": 10.976,
+  "end": 11.124
+ },
+ {
+  "id": "w36",
+  "text": "caixa",
+  "start": 11.135,
+  "end": 11.442
+ },
+ {
+  "id": "w37",
+  "text": "de",
+  "start": 11.453,
+  "end": 11.533
+ },
+ {
+  "id": "w38",
+  "text": "metal",
+  "start": 11.544,
+  "end": 11.919
+ },
+ {
+  "id": "w39",
+  "text": "Philip",
+  "start": 12.449,
+  "end": 12.824
+ },
+ {
+  "id": "w40",
+  "text": "Drinker",
+  "start": 12.835,
+  "end": 13.222
+ },
+ {
+  "id": "w41",
+  "text": "e",
+  "start": 13.233,
+  "end": 13.267
+ },
+ {
+  "id": "w42",
+  "text": "Louis",
+  "start": 13.279,
+  "end": 13.529
+ },
+ {
+  "id": "w43",
+  "text": "Shaw",
+  "start": 13.54,
+  "end": 13.756
+ },
+ {
+  "id": "w44",
+  "text": "tinham",
+  "start": 13.767,
+  "end": 14.04
+ },
+ {
+  "id": "w45",
+  "text": "feito",
+  "start": 14.051,
+  "end": 14.335
+ },
+ {
+  "id": "w46",
+  "text": "o",
+  "start": 14.347,
+  "end": 14.381
+ },
+ {
+  "id": "w47",
+  "text": "pulmão",
+  "start": 14.392,
+  "end": 14.733
+ },
+ {
+  "id": "w48",
+  "text": "de",
+  "start": 14.745,
+  "end": 14.835
+ },
+ {
+  "id": "w49",
+  "text": "aço",
+  "start": 14.847,
+  "end": 15.165
+ },
+ {
+  "id": "w50",
+  "text": "Ele",
+  "start": 15.695,
+  "end": 15.877
+ },
+ {
+  "id": "w51",
+  "text": "puxava",
+  "start": 15.888,
+  "end": 16.297
+ },
+ {
+  "id": "w52",
+  "text": "o",
+  "start": 16.309,
+  "end": 16.354
+ },
+ {
+  "id": "w53",
+  "text": "ar",
+  "start": 16.365,
+  "end": 16.513
+ },
+ {
+  "id": "w54",
+  "text": "pra",
+  "start": 16.525,
+  "end": 16.695
+ },
+ {
+  "id": "w55",
+  "text": "dentro",
+  "start": 16.706,
+  "end": 16.945
+ },
+ {
+  "id": "w56",
+  "text": "dela",
+  "start": 16.956,
+  "end": 17.274
+ },
+ {
+  "id": "w57",
+  "text": "e",
+  "start": 17.525,
+  "end": 17.581
+ },
+ {
+  "id": "w58",
+  "text": "ela",
+  "start": 17.593,
+  "end": 17.763
+ },
+ {
+  "id": "w59",
+  "text": "voltou",
+  "start": 17.775,
+  "end": 18.15
+ },
+ {
+  "id": "w60",
+  "text": "a",
+  "start": 18.161,
+  "end": 18.206
+ },
+ {
+  "id": "w61",
+  "text": "respirar",
+  "start": 18.218,
+  "end": 18.695
+ },
+ {
+  "id": "w62",
+  "text": "Mas",
+  "start": 19.225,
+  "end": 19.509
+ },
+ {
+  "id": "w63",
+  "text": "como",
+  "start": 19.52,
+  "end": 19.782
+ },
+ {
+  "id": "w64",
+  "text": "o",
+  "start": 19.793,
+  "end": 19.839
+ },
+ {
+  "id": "w65",
+  "text": "pulmão",
+  "start": 19.85,
+  "end": 20.214
+ },
+ {
+  "id": "w66",
+  "text": "de",
+  "start": 20.225,
+  "end": 20.293
+ },
+ {
+  "id": "w67",
+  "text": "verdade",
+  "start": 20.305,
+  "end": 20.77
+ },
+ {
+  "id": "w68",
+  "text": "faz",
+  "start": 20.782,
+  "end": 20.975
+ },
+ {
+  "id": "w69",
+  "text": "isso",
+  "start": 20.986,
+  "end": 21.407
+ },
+ {
+  "id": "w70",
+  "text": "O",
+  "start": 21.937,
+  "end": 22.05
+ },
+ {
+  "id": "w71",
+  "text": "ar",
+  "start": 22.062,
+  "end": 22.187
+ },
+ {
+  "id": "w72",
+  "text": "entra",
+  "start": 22.198,
+  "end": 22.516
+ },
+ {
+  "id": "w73",
+  "text": "desce",
+  "start": 22.709,
+  "end": 22.982
+ },
+ {
+  "id": "w74",
+  "text": "pela",
+  "start": 22.994,
+  "end": 23.164
+ },
+ {
+  "id": "w75",
+  "text": "traqueia",
+  "start": 23.175,
+  "end": 23.562
+ },
+ {
+  "id": "w76",
+  "text": "e",
+  "start": 23.573,
+  "end": 23.619
+ },
+ {
+  "id": "w77",
+  "text": "se",
+  "start": 23.63,
+  "end": 23.732
+ },
+ {
+  "id": "w78",
+  "text": "divide",
+  "start": 23.744,
+  "end": 24.062
+ },
+ {
+  "id": "w79",
+  "text": "em",
+  "start": 24.073,
+  "end": 24.153
+ },
+ {
+  "id": "w80",
+  "text": "tubos",
+  "start": 24.164,
+  "end": 24.459
+ },
+ {
+  "id": "w81",
+  "text": "cada",
+  "start": 24.471,
+  "end": 24.744
+ },
+ {
+  "id": "w82",
+  "text": "vez",
+  "start": 24.755,
+  "end": 24.971
+ },
+ {
+  "id": "w83",
+  "text": "menores",
+  "start": 24.982,
+  "end": 25.528
+ },
+ {
+  "id": "w84",
+  "text": "No",
+  "start": 26.058,
+  "end": 26.228
+ },
+ {
+  "id": "w85",
+  "text": "fim",
+  "start": 26.24,
+  "end": 26.444
+ },
+ {
+  "id": "w86",
+  "text": "de",
+  "start": 26.455,
+  "end": 26.592
+ },
+ {
+  "id": "w87",
+  "text": "cada",
+  "start": 26.603,
+  "end": 26.865
+ },
+ {
+  "id": "w88",
+  "text": "um",
+  "start": 26.876,
+  "end": 27.115
+ },
+ {
+  "id": "w89",
+  "text": "tem",
+  "start": 27.126,
+  "end": 27.262
+ },
+ {
+  "id": "w90",
+  "text": "um",
+  "start": 27.274,
+  "end": 27.353
+ },
+ {
+  "id": "w91",
+  "text": "saquinho",
+  "start": 27.365,
+  "end": 27.83
+ },
+ {
+  "id": "w92",
+  "text": "o",
+  "start": 28.001,
+  "end": 28.069
+ },
+ {
+  "id": "w93",
+  "text": "alvéolo",
+  "start": 28.08,
+  "end": 28.535
+ },
+ {
+  "id": "w94",
+  "text": "Cada",
+  "start": 29.065,
+  "end": 29.326
+ },
+ {
+  "id": "w95",
+  "text": "pulmão",
+  "start": 29.338,
+  "end": 29.758
+ },
+ {
+  "id": "w96",
+  "text": "tem",
+  "start": 29.77,
+  "end": 29.895
+ },
+ {
+  "id": "w97",
+  "text": "uns",
+  "start": 29.906,
+  "end": 30.042
+ },
+ {
+  "id": "w98",
+  "text": "trezentos",
+  "start": 30.054,
+  "end": 30.633
+ },
+ {
+  "id": "w99",
+  "text": "milhões",
+  "start": 30.645,
+  "end": 31.042
+ },
+ {
+  "id": "w100",
+  "text": "deles",
+  "start": 31.054,
+  "end": 31.497
+ },
+ {
+  "id": "w101",
+  "text": "Na",
+  "start": 32.027,
+  "end": 32.197
+ },
+ {
+  "id": "w102",
+  "text": "parede",
+  "start": 32.209,
+  "end": 32.595
+ },
+ {
+  "id": "w103",
+  "text": "finíssima",
+  "start": 32.606,
+  "end": 33.106
+ },
+ {
+  "id": "w104",
+  "text": "deles",
+  "start": 33.118,
+  "end": 33.459
+ },
+ {
+  "id": "w105",
+  "text": "o",
+  "start": 33.709,
+  "end": 33.754
+ },
+ {
+  "id": "w106",
+  "text": "oxigênio",
+  "start": 33.765,
+  "end": 34.356
+ },
+ {
+  "id": "w107",
+  "text": "passa",
+  "start": 34.368,
+  "end": 34.652
+ },
+ {
+  "id": "w108",
+  "text": "pro",
+  "start": 34.663,
+  "end": 34.811
+ },
+ {
+  "id": "w109",
+  "text": "sangue",
+  "start": 34.822,
+  "end": 35.22
+ },
+ {
+  "id": "w110",
+  "text": "e",
+  "start": 35.231,
+  "end": 35.277
+ },
+ {
+  "id": "w111",
+  "text": "o",
+  "start": 35.288,
+  "end": 35.322
+ },
+ {
+  "id": "w112",
+  "text": "gás",
+  "start": 35.334,
+  "end": 35.549
+ },
+ {
+  "id": "w113",
+  "text": "carbônico",
+  "start": 35.561,
+  "end": 36.14
+ },
+ {
+  "id": "w114",
+  "text": "sai",
+  "start": 36.152,
+  "end": 36.447
+ },
+ {
+  "id": "w115",
+  "text": "Abertos",
+  "start": 36.977,
+  "end": 37.591
+ },
+ {
+  "id": "w116",
+  "text": "daria",
+  "start": 37.773,
+  "end": 38.102
+ },
+ {
+  "id": "w117",
+  "text": "uns",
+  "start": 38.114,
+  "end": 38.284
+ },
+ {
+  "id": "w118",
+  "text": "setenta",
+  "start": 38.295,
+  "end": 38.693
+ },
+ {
+  "id": "w119",
+  "text": "metros",
+  "start": 38.704,
+  "end": 39.023
+ },
+ {
+  "id": "w120",
+  "text": "quadrados",
+  "start": 39.034,
+  "end": 39.648
+ },
+ {
+  "id": "w121",
+  "text": "um",
+  "start": 39.966,
+  "end": 40.091
+ },
+ {
+  "id": "w122",
+  "text": "apartamento",
+  "start": 40.102,
+  "end": 40.75
+ },
+ {
+  "id": "w123",
+  "text": "Cada",
+  "start": 41.28,
+  "end": 41.53
+ },
+ {
+  "id": "w124",
+  "text": "respiração",
+  "start": 41.541,
+  "end": 42.166
+ },
+ {
+  "id": "w125",
+  "text": "é",
+  "start": 42.178,
+  "end": 42.223
+ },
+ {
+  "id": "w126",
+  "text": "uma",
+  "start": 42.234,
+  "end": 42.405
+ },
+ {
+  "id": "w127",
+  "text": "troca",
+  "start": 42.416,
+  "end": 42.757
+ },
+ {
+  "id": "w128",
+  "text": "que",
+  "start": 42.769,
+  "end": 42.859
+ },
+ {
+  "id": "w129",
+  "text": "você",
+  "start": 42.871,
+  "end": 43.121
+ },
+ {
+  "id": "w130",
+  "text": "nem",
+  "start": 43.132,
+  "end": 43.359
+ },
+ {
+  "id": "w131",
+  "text": "percebe",
+  "start": 43.371,
+  "end": 43.928
+ },
+ {
+  "id": "w132",
+  "text": "Comenta",
+  "start": 44.458,
+  "end": 44.924
+ },
+ {
+  "id": "w133",
+  "text": "AR",
+  "start": 44.935,
+  "end": 45.367
+ },
+ {
+  "id": "w134",
+  "text": "se",
+  "start": 45.378,
+  "end": 45.492
+ },
+ {
+  "id": "w135",
+  "text": "você",
+  "start": 45.503,
+  "end": 45.764
+ },
+ {
+  "id": "w136",
+  "text": "respirou",
+  "start": 45.776,
+  "end": 46.196
+ },
+ {
+  "id": "w137",
+  "text": "fundo",
+  "start": 46.208,
+  "end": 46.492
+ },
+ {
+  "id": "w138",
+  "text": "agora",
+  "start": 46.503,
+  "end": 46.901
+ }
+]
