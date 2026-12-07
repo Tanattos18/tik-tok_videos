@@ -1,0 +1,61 @@
+import * as THREE from "three";
+import { liso } from "../../../base/mat";
+import { CENAS, GRUPOS, cenaEm } from "./tempo";
+
+// Câmera: um plano por corte (CENAS[k]), parado ou se aproximando devagar; corte seco (a tela faz o chicote leve).
+type V3 = [number, number, number];
+const PL: { p: V3; l: V3; fov: number }[] = [];
+const P = (k: number, p: V3, l: V3, fov = 38) => { PL[k] = { p, l, fov }; };
+P(0, [4, 5, 27], [0, 3, 0], 40);
+P(1, [3.2, 2.9, 4.2], [3, 2.55, 0.3], 36);
+P(2, [4, 5, 27], [0, 3, 0], 40);
+P(3, [9, 3, 10], [4, 1.5, -1], 40);
+P(4, [-2, 2.5, 9.5], [0, 1.2, -0.5], 40);
+P(5, [0, 1.9, 4.6], [0, 1.9, 0], 34);
+P(6, [0, 3.2, 7.5], [0, 3.0, -2], 40);
+P(7, [0, 3.2, 7.5], [0, 3.0, -2], 40);
+P(8, [2.6, 1.7, 4.4], [0, 0.9, 1], 38);
+P(9, [-1.5, 2.0, 5.8], [-1.5, 1.9, 1.5], 34);
+P(10, [1.6, 3.0, 5.6], [0.6, 2.4, 0.4], 36);
+P(11, [2.8, 4.5, 3.2], [2.8, 4.4, -4.6], 38);
+P(12, [-3.6, 2.0, 5.2], [-1.5, 1.9, 1.5], 34);
+P(13, [4, 5, 27], [0, 3, 0], 40);
+P(14, [2.0, 3.7, 5.6], [2, 2.1, 0.8], 36);
+P(15, [30, 0, 9.5], [30, 0, 0], 38);
+P(16, [0, 0, 17], [0, 0, 2.5], 38);
+P(17, [0, -0.8, 19.5], [0, -0.8, 0], 38);
+P(18, [0, 4, 8], [0, 4, 0], 38);
+P(19, [3.8, 5.6, 6.5], [0, 4, 0], 38);
+P(20, [0, -0.2, 10.5], [0, -0.3, 0], 38);
+P(21, [-5, -1, 8.5], [0, -1, 0], 38);
+P(22, [0, 3.5, 9.5], [0, 3.5, 0], 38);
+P(23, [0.3, -3.3, 6], [0.3, -3.4, 0], 36);
+P(24, [4.2, -4, 5.5], [0, -3.6, 0], 38);
+P(25, [2.3, -5.3, 6], [2.3, -5.3, 0], 36);
+P(26, [2.5, -3, 13], [1, -4, 0], 38);
+P(27, [0, -0.8, 19.5], [0, -0.8, 0], 38);
+P(28, [2.3, -5.0, 7.5], [2.3, -5.3, 0], 38);
+P(29, [0, 18, 10], [0, 0, -9], 42);
+P(30, [5, 5, 5.5], [-1, 0.8, -1], 40);
+P(31, [-3.4, 2.1, 5.0], [-1.5, 2.0, 1.5], 34);
+P(32, [4, 5, 27], [0, 3, 0], 40);
+
+const V = (v: V3) => v;
+export let distanciaFoco = 8;
+export const X = (g: number) => g * 400;
+export const posicionarCamera = (cam: THREE.PerspectiveCamera, t: number) => {
+  const k = cenaEm(t);
+  const a = PL[k];
+  const dt = t - CENAS[k];
+  const p = V(a.p), l = V(a.l);
+  // aproximação lenta dentro do plano
+  const f = Math.min(0.07, dt * 0.022);
+  const ox = X(GRUPOS[k]);
+  const dir = new THREE.Vector3(l[0] - p[0], l[1] - p[1], l[2] - p[2]).multiplyScalar(f);
+  cam.position.set(ox + p[0] + dir.x, p[1] + dir.y, p[2] + dir.z);
+  cam.lookAt(ox + l[0], l[1], l[2]);
+  cam.fov = a.fov; cam.near = 0.05; cam.far = 400; cam.updateProjectionMatrix();
+  distanciaFoco = Math.hypot(p[0] - l[0], p[1] - l[1], p[2] - l[2]);
+  void liso;
+};
+export const CORTES = CENAS.slice(1);
