@@ -132,6 +132,13 @@ def main():
     prev.paste(pv, (0, 0), mask)
     prev.save(SAIDA / "previa-logo-98px.png")
 
+    # Marca-d'água do player (150x150, PNG até 1 MB): a logo em círculo, fora dele transparente.
+    agua = lg.resize((150, 150), Image.LANCZOS).convert("RGBA")
+    grande = Image.new("L", (600, 600), 0)  # máscara feita 4x maior: borda do círculo sem serrilhado
+    ImageDraw.Draw(grande).ellipse((8, 8, 591, 591), fill=255)
+    agua.putalpha(grande.resize((150, 150), Image.LANCZOS))
+    agua.save(SAIDA / "marca-dagua.png", optimize=True)
+
     bn, (direita, baixo) = banner()
     bn.save(SAIDA / "banner.jpg", quality=92)
     # Prévia com a área segura marcada (conferência, não enviar).
@@ -145,6 +152,8 @@ def main():
     assert Image.open(SAIDA / "banner.jpg").size == (2560, 1440)
     assert (SAIDA / "logo.png").stat().st_size < 4 * 2**20
     assert (SAIDA / "banner.jpg").stat().st_size < 6 * 2**20
+    assert Image.open(SAIDA / "marca-dagua.png").size == (150, 150)
+    assert (SAIDA / "marca-dagua.png").stat().st_size < 2**20
     assert direita <= 2053 and baixo <= 931, f"texto fora da área segura: {direita}, {baixo}"
     print("ok", SAIDA)
 
