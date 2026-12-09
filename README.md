@@ -69,5 +69,7 @@ e os efeitos CC0 da biblioteca.
 
 ## Encerrados (só arquivo)
 
-- `cortes/` (DKS GAMES, cortes de lives de GTA 6): encerrado pelo usuário em 30/11/2026; o código trava na entrada e nada é postado.
-- `jogos/` (piloto "E se sua vó jogasse videogame?", 26/11/2026): em espera; o foco é só Akylla e Lumi.
+Ficam em `arquivo/` desde 08/12/2026:
+
+- `arquivo/cortes/` (DKS GAMES, cortes de lives de GTA 6, com os `pedido-cortes*.md`): encerrado pelo usuário em 30/11/2026; o código trava na entrada e nada é postado.
+- `arquivo/jogos/` (piloto "E se sua vó jogasse videogame?", 26/11/2026): em espera; o foco é só Akylla e Lumi.
