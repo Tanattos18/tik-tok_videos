@@ -32,3 +32,7 @@ logs/
 
 # Efeitos sonoros reais CC0 (Openverse) usados pelos três canais: entram no git para o outro notebook ter os mesmos sons (24/11/2026)
 !sons/biblioteca/*.mp3
+
+# Arquivo Sombrio: atalhos (junções) do public de cada episódio para os cenários e a biblioteca de sons
+arquivo-sombrio/videos/*/public/cenarios
+arquivo-sombrio/videos/*/public/biblioteca

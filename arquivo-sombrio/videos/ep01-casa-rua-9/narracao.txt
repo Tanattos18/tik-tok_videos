@@ -1,0 +1,32 @@
+[clara] Ninguém mora na casa da Rua 9 há trinta anos
+[clara] Então por que, toda noite, às três da manhã, a luz do sótão acende?
+[arquivista] Arquivo número um. A Casa da Rua 9. Parte um
+[clara] Meu nome é Clara. Mês passado, eu me mudei com meu irmão Rafael e minha sobrinha Lia para a casa da frente
+[clara] O aluguel era barato demais. Hoje eu sei por quê
+[clara] A casa da Rua 9 fica bem na frente da minha janela. Vidros quebrados, mato alto, e uma janela redonda lá no alto, no sótão
+[clara] No primeiro dia, a vizinha, dona Odete, apareceu no portão. Não disse bom dia. Só apontou para a casa abandonada e falou
+[odete] Não olhe para a janela redonda depois das três
+[rafael] Velha doida
+[clara] O Rafael riu. Eu ri também. Naquela noite, ninguém riu
+[pausa 1.6]
+[clara] Eu acordei com o telefone tocando. Três horas em ponto
+[clara] Atendi. Do outro lado, só um chiado. E uma respiração
+[clara] Desliguei. E foi aí que eu vi. A janela redonda do sótão, do outro lado da rua, estava acesa
+[clara] E tinha alguém nela. Parado. Olhando direto para o meu quarto
+[clara] Eu fiquei ali, sem respirar. Contei até dez. Quando olhei de novo, a janela estava escura
+[clara] Mas a luz do corredor da minha casa, que eu tinha certeza que estava apagada, agora estava acesa
+[pausa 1.0]
+[clara] De manhã, a Lia desceu a escada com um desenho na mão. Uma casa. Uma janela redonda. E um homem comprido demais
+[lia] Tia, ele disse que quer brincar comigo
+[clara] O Rafael disse que era imaginação de criança. Mas o desenho tinha um detalhe que a Lia não tinha como saber
+[clara] O número da casa. Nove. Escrito ao contrário, como se alguém olhasse de dentro
+[clara] Naquela noite, esperei o Rafael dormir. Peguei a lanterna e atravessei a rua
+[clara] O portão estava aberto. A porta também
+[clara] Lá dentro, o cheiro era de mofo e de vela queimada. Como se alguém tivesse acabado de apagar uma
+[clara] Um corredor comprido. E no fim dele, uma porta entreaberta, com luz
+[clara] Eu dei um passo. Depois outro. O chão rangia a cada passo
+[pausa 1.4]
+[clara] Até que, do escuro, uma voz sussurrou
+[vulto] Clara
+[clara] Eu nunca disse o meu nome para ninguém naquela rua
+[arquivista] Continua na parte dois. Comente parte dois para liberar

@@ -466,5 +466,41 @@
   "pagina": "https://freesound.org/people/AGC66/sounds/395245",
   "fonte": "freesound",
   "duracao_s": 10.1
+ },
+ "porta-rangendo-668b58ba.mp3": {
+  "id": "668b58ba-9237-454d-acac-e1eb8d644603",
+  "titulo": "Wooden door creaking",
+  "autor": "TheBuilder15",
+  "licenca": "cc0 1.0",
+  "pagina": "https://freesound.org/people/TheBuilder15/sounds/367052",
+  "fonte": "freesound",
+  "duracao_s": 3.38
+ },
+ "passos-assoalho-e6c7c7f3.mp3": {
+  "id": "e6c7c7f3-ef1a-4e12-aa6d-1047ec1314ed",
+  "titulo": "Footsteps with floor creak",
+  "autor": "TheBuilder15",
+  "licenca": "cc0 1.0",
+  "pagina": "https://freesound.org/people/TheBuilder15/sounds/367050",
+  "fonte": "freesound",
+  "duracao_s": 3.02
+ },
+ "vento-janela-90fa6e34.mp3": {
+  "id": "90fa6e34-7569-4180-8a90-b7beecfa56aa",
+  "titulo": "Wind Howling thru window crack.mp3",
+  "autor": "DAVESTALKER",
+  "licenca": "cc0 1.0",
+  "pagina": "https://freesound.org/people/DAVESTALKER/sounds/331527",
+  "fonte": "freesound",
+  "duracao_s": 40.53
+ },
+ "portao-rangendo-d39be335.mp3": {
+  "id": "d39be335-8cd8-46f9-bda9-27f7e7a75bd7",
+  "titulo": "Gate Creak.mp3",
+  "autor": "recklessgoomba",
+  "licenca": "cc0 1.0",
+  "pagina": "https://freesound.org/people/recklessgoomba/sounds/483163",
+  "fonte": "freesound",
+  "duracao_s": 6.62
  }
 }
