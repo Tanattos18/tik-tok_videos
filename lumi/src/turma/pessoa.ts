@@ -8,7 +8,7 @@ export type Visual = {
   estiloCabelo: "coques" | "cachos" | "bone"; acessorio?: number; roupaTipo: "moletom" | "vestido" | "camiseta";
   estampa: "estrela" | "coracao" | "dino"; corEstampa: number; mochila?: number; lanterna?: boolean; escala?: number;
   // 16/11/2026 (série bíblica): chapéu de turista, binóculo no pescoço, barba, véu/manto de cabeça e cajado
-  chapeu?: number; touca?: number; cachecol?: number; binoculo?: boolean; barba?: number; veu?: number; cajado?: boolean; semEstampa?: boolean;
+  chapeu?: number; boneVirado?: number; touca?: number; cachecol?: number; binoculo?: boolean; barba?: number; veu?: number; cajado?: boolean; semEstampa?: boolean;
   // 18/11/2026 (EP 15): máscara e pé de pato de mergulho
   mascara?: boolean; nadadeiras?: boolean;
   // 07/12/2026 (EP 21): jaleco de cientista e lupa
@@ -193,6 +193,12 @@ export const criarPessoa = (v: Visual) => {
     caixa(2.3, 0.08, 2.1, v.chapeu, 0, topo, 0.02, cabeca);
     caixa(1.5, 0.42, 1.4, v.chapeu, 0, topo + 0.24, 0, cabeca);
     caixa(1.52, 0.12, 1.42, 0xff6b4a, 0, topo + 0.08, 0, cabeca);
+  }
+  if (v.boneVirado !== undefined) {
+    const topo = v.estiloCabelo === "cachos" ? 1.56 : v.estiloCabelo === "coques" ? 1.5 : 1.6;
+    caixa(1.5, 0.4, 1.4, v.boneVirado, 0, topo + 0.2, 0, cabeca);
+    caixa(1.52, 0.1, 1.42, 0xffffff, 0, topo + 0.02, 0, cabeca);
+    caixa(1.2, 0.08, 0.7, v.boneVirado, 0, topo + 0.04, -0.95, cabeca);
   }
   if (v.veu !== undefined) {
     caixa(1.62, 0.3, 1.46, v.veu, 0, 1.28, -0.02, cabeca);
