@@ -1,0 +1,783 @@
+{
+"palavras": [
+{
+"text": "Ei",
+"start": 0.0,
+"end": 0.3,
+"nota": 60,
+"ouvida": true,
+"linha": 0
+},
+{
+"text": "turminha",
+"start": 4.68,
+"end": 5.68,
+"nota": 60,
+"ouvida": true,
+"linha": 0
+},
+{
+"text": "Vem",
+"start": 5.68,
+"end": 6.94,
+"nota": 60,
+"ouvida": true,
+"linha": 0
+},
+{
+"text": "cantar",
+"start": 6.94,
+"end": 7.86,
+"nota": 60,
+"ouvida": true,
+"linha": 0
+},
+{
+"text": "José",
+"start": 8.92,
+"end": 9.38,
+"nota": 60,
+"ouvida": true,
+"linha": 1
+},
+{
+"text": "ganhou",
+"start": 9.38,
+"end": 9.98,
+"nota": 60,
+"ouvida": true,
+"linha": 1
+},
+{
+"text": "uma",
+"start": 9.98,
+"end": 10.28,
+"nota": 60,
+"ouvida": true,
+"linha": 1
+},
+{
+"text": "túnica",
+"start": 10.28,
+"end": 10.7,
+"nota": 60,
+"ouvida": true,
+"linha": 1
+},
+{
+"text": "colorida",
+"start": 10.7,
+"end": 10.94,
+"nota": 60,
+"ouvida": true,
+"linha": 1
+},
+{
+"text": "Hey",
+"start": 10.94,
+"end": 11.156,
+"nota": 60,
+"ouvida": false,
+"linha": 1
+},
+{
+"text": "Hey",
+"start": 11.18,
+"end": 11.9,
+"nota": 60,
+"ouvida": false,
+"linha": 1
+},
+{
+"text": "Perdoou",
+"start": 11.98,
+"end": 13.72,
+"nota": 60,
+"ouvida": true,
+"linha": 2
+},
+{
+"text": "os",
+"start": 13.72,
+"end": 13.98,
+"nota": 60,
+"ouvida": true,
+"linha": 2
+},
+{
+"text": "seus",
+"start": 13.98,
+"end": 14.14,
+"nota": 60,
+"ouvida": true,
+"linha": 2
+},
+{
+"text": "irmãos",
+"start": 14.14,
+"end": 14.78,
+"nota": 60,
+"ouvida": true,
+"linha": 2
+},
+{
+"text": "de",
+"start": 14.78,
+"end": 14.94,
+"nota": 60,
+"ouvida": true,
+"linha": 2
+},
+{
+"text": "coração",
+"start": 14.94,
+"end": 15.311,
+"nota": 60,
+"ouvida": true,
+"linha": 2
+},
+{
+"text": "Uô",
+"start": 15.311,
+"end": 15.644,
+"nota": 60,
+"ouvida": false,
+"linha": 2
+},
+{
+"text": "uô",
+"start": 15.681,
+"end": 16.581,
+"nota": 60,
+"ouvida": false,
+"linha": 2
+},
+{
+"text": "Perdoar",
+"start": 17.04,
+"end": 17.86,
+"nota": 60,
+"ouvida": true,
+"linha": 3
+},
+{
+"text": "deixa",
+"start": 17.86,
+"end": 17.96,
+"nota": 60,
+"ouvida": true,
+"linha": 3
+},
+{
+"text": "a",
+"start": 17.94,
+"end": 18.04,
+"nota": 60,
+"ouvida": false,
+"linha": 3
+},
+{
+"text": "vida",
+"start": 18.02,
+"end": 18.12,
+"nota": 60,
+"ouvida": false,
+"linha": 3
+},
+{
+"text": "mais",
+"start": 18.1,
+"end": 18.38,
+"nota": 60,
+"ouvida": true,
+"linha": 3
+},
+{
+"text": "bonita",
+"start": 18.38,
+"end": 19.02,
+"nota": 60,
+"ouvida": true,
+"linha": 3
+},
+{
+"text": "Bate",
+"start": 19.24,
+"end": 19.52,
+"nota": 60,
+"ouvida": true,
+"linha": 4
+},
+{
+"text": "palma",
+"start": 19.52,
+"end": 20.12,
+"nota": 60,
+"ouvida": true,
+"linha": 4
+},
+{
+"text": "bate",
+"start": 20.3,
+"end": 20.58,
+"nota": 60,
+"ouvida": true,
+"linha": 4
+},
+{
+"text": "o",
+"start": 20.58,
+"end": 20.7,
+"nota": 60,
+"ouvida": true,
+"linha": 4
+},
+{
+"text": "pé",
+"start": 20.7,
+"end": 21.02,
+"nota": 60,
+"ouvida": true,
+"linha": 4
+},
+{
+"text": "Aleluia",
+"start": 21.42,
+"end": 22.28,
+"nota": 60,
+"ouvida": true,
+"linha": 4
+},
+{
+"text": "José",
+"start": 29.3,
+"end": 30.1,
+"nota": 60,
+"ouvida": true,
+"linha": 5
+},
+{
+"text": "tinha",
+"start": 30.1,
+"end": 30.47,
+"nota": 60,
+"ouvida": true,
+"linha": 5
+},
+{
+"text": "onze",
+"start": 30.47,
+"end": 30.803,
+"nota": 60,
+"ouvida": false,
+"linha": 5
+},
+{
+"text": "irmãos",
+"start": 30.84,
+"end": 31.32,
+"nota": 60,
+"ouvida": true,
+"linha": 5
+},
+{
+"text": "e",
+"start": 31.32,
+"end": 31.46,
+"nota": 60,
+"ouvida": true,
+"linha": 5
+},
+{
+"text": "um",
+"start": 31.46,
+"end": 31.56,
+"nota": 60,
+"ouvida": true,
+"linha": 5
+},
+{
+"text": "pai",
+"start": 31.56,
+"end": 31.76,
+"nota": 60,
+"ouvida": true,
+"linha": 5
+},
+{
+"text": "que",
+"start": 31.76,
+"end": 31.98,
+"nota": 60,
+"ouvida": true,
+"linha": 5
+},
+{
+"text": "muito",
+"start": 31.98,
+"end": 32.17,
+"nota": 60,
+"ouvida": true,
+"linha": 5
+},
+{
+"text": "o",
+"start": 32.17,
+"end": 32.341,
+"nota": 60,
+"ouvida": false,
+"linha": 5
+},
+{
+"text": "amava",
+"start": 32.36,
+"end": 33.5,
+"nota": 60,
+"ouvida": true,
+"linha": 5
+},
+{
+"text": "Os",
+"start": 33.5,
+"end": 33.98,
+"nota": 60,
+"ouvida": true,
+"linha": 6
+},
+{
+"text": "irmãos",
+"start": 33.98,
+"end": 34.38,
+"nota": 60,
+"ouvida": true,
+"linha": 6
+},
+{
+"text": "sentiram",
+"start": 34.38,
+"end": 34.96,
+"nota": 60,
+"ouvida": true,
+"linha": 6
+},
+{
+"text": "ciúme",
+"start": 35.18,
+"end": 35.68,
+"nota": 60,
+"ouvida": true,
+"linha": 6
+},
+{
+"text": "e",
+"start": 35.68,
+"end": 35.88,
+"nota": 60,
+"ouvida": true,
+"linha": 6
+},
+{
+"text": "o",
+"start": 35.88,
+"end": 36.0,
+"nota": 60,
+"ouvida": true,
+"linha": 6
+},
+{
+"text": "mandaram",
+"start": 36.0,
+"end": 36.62,
+"nota": 60,
+"ouvida": true,
+"linha": 6
+},
+{
+"text": "pro",
+"start": 36.62,
+"end": 36.94,
+"nota": 60,
+"ouvida": true,
+"linha": 6
+},
+{
+"text": "Egito",
+"start": 36.94,
+"end": 37.64,
+"nota": 60,
+"ouvida": true,
+"linha": 6
+},
+{
+"text": "Mas",
+"start": 41.52,
+"end": 42.32,
+"nota": 60,
+"ouvida": true,
+"linha": 7
+},
+{
+"text": "Deus",
+"start": 42.32,
+"end": 42.64,
+"nota": 60,
+"ouvida": true,
+"linha": 7
+},
+{
+"text": "cuidou",
+"start": 42.64,
+"end": 43.36,
+"nota": 60,
+"ouvida": true,
+"linha": 7
+},
+{
+"text": "dele",
+"start": 43.36,
+"end": 43.96,
+"nota": 60,
+"ouvida": true,
+"linha": 7
+},
+{
+"text": "em",
+"start": 43.96,
+"end": 44.5,
+"nota": 60,
+"ouvida": true,
+"linha": 7
+},
+{
+"text": "todo",
+"start": 44.5,
+"end": 44.84,
+"nota": 60,
+"ouvida": true,
+"linha": 7
+},
+{
+"text": "lugar",
+"start": 44.84,
+"end": 45.68,
+"nota": 60,
+"ouvida": true,
+"linha": 7
+},
+{
+"text": "José",
+"start": 46.22,
+"end": 46.72,
+"nota": 60,
+"ouvida": true,
+"linha": 8
+},
+{
+"text": "perdoou",
+"start": 46.72,
+"end": 47.88,
+"nota": 60,
+"ouvida": true,
+"linha": 8
+},
+{
+"text": "e",
+"start": 47.88,
+"end": 48.26,
+"nota": 60,
+"ouvida": true,
+"linha": 8
+},
+{
+"text": "abraçou",
+"start": 48.26,
+"end": 48.5,
+"nota": 60,
+"ouvida": true,
+"linha": 8
+},
+{
+"text": "que",
+"start": 48.5,
+"end": 48.716,
+"nota": 60,
+"ouvida": false,
+"linha": 8
+},
+{
+"text": "amor",
+"start": 48.74,
+"end": 48.956,
+"nota": 60,
+"ouvida": false,
+"linha": 8
+},
+{
+"text": "meu",
+"start": 48.98,
+"end": 49.34,
+"nota": 60,
+"ouvida": true,
+"linha": 8
+},
+{
+"text": "Senhor",
+"start": 49.34,
+"end": 49.84,
+"nota": 60,
+"ouvida": true,
+"linha": 8
+},
+{
+"text": "José",
+"start": 50.64,
+"end": 51.34,
+"nota": 60,
+"ouvida": true,
+"linha": 9
+},
+{
+"text": "ganhou",
+"start": 51.34,
+"end": 52.1,
+"nota": 60,
+"ouvida": true,
+"linha": 9
+},
+{
+"text": "uma",
+"start": 52.1,
+"end": 52.74,
+"nota": 60,
+"ouvida": true,
+"linha": 9
+},
+{
+"text": "túnica",
+"start": 52.74,
+"end": 53.38,
+"nota": 60,
+"ouvida": true,
+"linha": 9
+},
+{
+"text": "colorida",
+"start": 53.38,
+"end": 53.688,
+"nota": 60,
+"ouvida": true,
+"linha": 9
+},
+{
+"text": "Hey",
+"start": 53.688,
+"end": 53.964,
+"nota": 60,
+"ouvida": false,
+"linha": 9
+},
+{
+"text": "Hey",
+"start": 53.995,
+"end": 54.895,
+"nota": 60,
+"ouvida": false,
+"linha": 9
+},
+{
+"text": "Perdoou",
+"start": 55.02,
+"end": 56.16,
+"nota": 60,
+"ouvida": true,
+"linha": 10
+},
+{
+"text": "os",
+"start": 56.16,
+"end": 56.44,
+"nota": 60,
+"ouvida": true,
+"linha": 10
+},
+{
+"text": "seus",
+"start": 56.44,
+"end": 56.58,
+"nota": 60,
+"ouvida": true,
+"linha": 10
+},
+{
+"text": "irmãos",
+"start": 56.58,
+"end": 57.22,
+"nota": 60,
+"ouvida": true,
+"linha": 10
+},
+{
+"text": "de",
+"start": 57.22,
+"end": 57.36,
+"nota": 60,
+"ouvida": true,
+"linha": 10
+},
+{
+"text": "coração",
+"start": 57.36,
+"end": 57.702,
+"nota": 60,
+"ouvida": true,
+"linha": 10
+},
+{
+"text": "Uô",
+"start": 57.702,
+"end": 58.01,
+"nota": 60,
+"ouvida": false,
+"linha": 10
+},
+{
+"text": "uô",
+"start": 58.045,
+"end": 58.945,
+"nota": 60,
+"ouvida": false,
+"linha": 10
+},
+{
+"text": "Perdoar",
+"start": 59.3,
+"end": 60.3,
+"nota": 60,
+"ouvida": true,
+"linha": 11
+},
+{
+"text": "deixa",
+"start": 60.3,
+"end": 60.84,
+"nota": 60,
+"ouvida": true,
+"linha": 11
+},
+{
+"text": "a",
+"start": 64.64,
+"end": 65.14,
+"nota": 60,
+"ouvida": true,
+"linha": 11
+},
+{
+"text": "vida",
+"start": 65.14,
+"end": 65.5,
+"nota": 60,
+"ouvida": true,
+"linha": 11
+},
+{
+"text": "mais",
+"start": 65.5,
+"end": 65.92,
+"nota": 60,
+"ouvida": true,
+"linha": 11
+},
+{
+"text": "bonita",
+"start": 65.92,
+"end": 66.62,
+"nota": 60,
+"ouvida": true,
+"linha": 11
+},
+{
+"text": "Bate",
+"start": 66.62,
+"end": 67.08,
+"nota": 60,
+"ouvida": true,
+"linha": 12
+},
+{
+"text": "palma",
+"start": 67.08,
+"end": 67.64,
+"nota": 60,
+"ouvida": true,
+"linha": 12
+},
+{
+"text": "bate",
+"start": 68.06,
+"end": 68.16,
+"nota": 60,
+"ouvida": true,
+"linha": 12
+},
+{
+"text": "o",
+"start": 68.1,
+"end": 68.28,
+"nota": 60,
+"ouvida": true,
+"linha": 12
+},
+{
+"text": "pé",
+"start": 68.28,
+"end": 68.483,
+"nota": 60,
+"ouvida": true,
+"linha": 12
+},
+{
+"text": "Aleluia",
+"start": 68.483,
+"end": 69.031,
+"nota": 60,
+"ouvida": false,
+"linha": 12
+},
+{
+"text": "José",
+"start": 69.091,
+"end": 69.365,
+"nota": 60,
+"ouvida": false,
+"linha": 13
+},
+{
+"text": "perdoou",
+"start": 69.396,
+"end": 69.67,
+"nota": 60,
+"ouvida": false,
+"linha": 13
+},
+{
+"text": "Aleluia",
+"start": 69.7,
+"end": 70.677,
+"nota": 60,
+"ouvida": true,
+"linha": 13
+},
+{
+"text": "Êêê",
+"start": 70.677,
+"end": 71.577,
+"nota": 60,
+"ouvida": false,
+"linha": 13
+}
+],
+"periodo": 0.518,
+"fase": 0.02,
+"duracao": 100.00802721088435
+}

@@ -8,7 +8,7 @@ export type Visual = {
   estiloCabelo: "coques" | "cachos" | "bone"; acessorio?: number; roupaTipo: "moletom" | "vestido" | "camiseta";
   estampa: "estrela" | "coracao" | "dino"; corEstampa: number; mochila?: number; lanterna?: boolean; escala?: number;
   // 16/11/2026 (série bíblica): chapéu de turista, binóculo no pescoço, barba, véu/manto de cabeça e cajado
-  chapeu?: number; boneVirado?: number; touca?: number; cachecol?: number; binoculo?: boolean; barba?: number; veu?: number; cajado?: boolean; semEstampa?: boolean;
+  chapeu?: number; boneVirado?: number; turbante?: number; touca?: number; cachecol?: number; binoculo?: boolean; barba?: number; veu?: number; cajado?: boolean; semEstampa?: boolean;
   // 18/11/2026 (EP 15): máscara e pé de pato de mergulho
   mascara?: boolean; nadadeiras?: boolean;
   // 07/12/2026 (EP 21): jaleco de cientista e lupa
@@ -193,6 +193,15 @@ export const criarPessoa = (v: Visual) => {
     caixa(2.3, 0.08, 2.1, v.chapeu, 0, topo, 0.02, cabeca);
     caixa(1.5, 0.42, 1.4, v.chapeu, 0, topo + 0.24, 0, cabeca);
     caixa(1.52, 0.12, 1.42, 0xff6b4a, 0, topo + 0.08, 0, cabeca);
+  }
+  if (v.turbante !== undefined) {
+    // Turbante de viajante: pano enrolado em volta da cabeça, com a ponta caída atrás
+    const topo = v.estiloCabelo === "cachos" ? 1.56 : v.estiloCabelo === "coques" ? 1.5 : 1.6;
+    caixa(1.58, 0.3, 1.48, v.turbante, 0, topo + 0.06, 0, cabeca);
+    caixa(1.5, 0.22, 1.4, new THREE.Color(v.turbante).multiplyScalar(0.85).getHex(), 0, topo + 0.3, 0, cabeca);
+    caixa(0.9, 0.16, 0.9, v.turbante, 0, topo + 0.48, 0, cabeca);
+    caixa(1.62, 0.1, 1.52, 0xffd84a, 0, topo - 0.06, 0, cabeca);
+    caixa(0.4, 0.7, 0.14, v.turbante, 0.4, topo - 0.34, -0.78, cabeca);
   }
   if (v.boneVirado !== undefined) {
     const topo = v.estiloCabelo === "cachos" ? 1.56 : v.estiloCabelo === "coques" ? 1.5 : 1.6;
