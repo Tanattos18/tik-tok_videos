@@ -1,0 +1,831 @@
+{
+"palavras": [
+{
+"text": "Ei",
+"start": 4.3,
+"end": 4.98,
+"nota": 60,
+"ouvida": true,
+"linha": 0
+},
+{
+"text": "turminha",
+"start": 4.98,
+"end": 5.66,
+"nota": 60,
+"ouvida": true,
+"linha": 0
+},
+{
+"text": "Vem",
+"start": 6.68,
+"end": 7.36,
+"nota": 60,
+"ouvida": true,
+"linha": 0
+},
+{
+"text": "cantar",
+"start": 7.36,
+"end": 8.04,
+"nota": 60,
+"ouvida": true,
+"linha": 0
+},
+{
+"text": "Cinco",
+"start": 8.68,
+"end": 9.18,
+"nota": 60,
+"ouvida": true,
+"linha": 1
+},
+{
+"text": "pães",
+"start": 9.18,
+"end": 9.96,
+"nota": 60,
+"ouvida": true,
+"linha": 1
+},
+{
+"text": "e",
+"start": 9.96,
+"end": 10.3,
+"nota": 60,
+"ouvida": true,
+"linha": 1
+},
+{
+"text": "dois",
+"start": 10.3,
+"end": 10.62,
+"nota": 60,
+"ouvida": true,
+"linha": 1
+},
+{
+"text": "peixinhos",
+"start": 10.62,
+"end": 11.059,
+"nota": 60,
+"ouvida": true,
+"linha": 1
+},
+{
+"text": "Hey",
+"start": 11.059,
+"end": 11.454,
+"nota": 60,
+"ouvida": false,
+"linha": 1
+},
+{
+"text": "Hey",
+"start": 11.497,
+"end": 12.397,
+"nota": 60,
+"ouvida": false,
+"linha": 1
+},
+{
+"text": "Mão",
+"start": 12.96,
+"end": 13.16,
+"nota": 60,
+"ouvida": true,
+"linha": 2
+},
+{
+"text": "pra",
+"start": 13.16,
+"end": 13.34,
+"nota": 60,
+"ouvida": true,
+"linha": 2
+},
+{
+"text": "cima",
+"start": 13.34,
+"end": 13.76,
+"nota": 60,
+"ouvida": true,
+"linha": 2
+},
+{
+"text": "vem",
+"start": 13.96,
+"end": 14.16,
+"nota": 60,
+"ouvida": true,
+"linha": 2
+},
+{
+"text": "cantar",
+"start": 14.16,
+"end": 14.82,
+"nota": 60,
+"ouvida": true,
+"linha": 2
+},
+{
+"text": "Uô",
+"start": 16.54,
+"end": 16.64,
+"nota": 60,
+"ouvida": true,
+"linha": 2
+},
+{
+"text": "uô",
+"start": 16.64,
+"end": 16.82,
+"nota": 60,
+"ouvida": true,
+"linha": 2
+},
+{
+"text": "Quem",
+"start": 17.06,
+"end": 17.34,
+"nota": 60,
+"ouvida": true,
+"linha": 3
+},
+{
+"text": "reparte",
+"start": 17.34,
+"end": 17.96,
+"nota": 60,
+"ouvida": true,
+"linha": 3
+},
+{
+"text": "com",
+"start": 17.96,
+"end": 18.3,
+"nota": 60,
+"ouvida": true,
+"linha": 3
+},
+{
+"text": "alegria",
+"start": 18.3,
+"end": 19.0,
+"nota": 60,
+"ouvida": true,
+"linha": 3
+},
+{
+"text": "vê",
+"start": 19.0,
+"end": 19.36,
+"nota": 60,
+"ouvida": true,
+"linha": 3
+},
+{
+"text": "o",
+"start": 19.36,
+"end": 19.48,
+"nota": 60,
+"ouvida": true,
+"linha": 3
+},
+{
+"text": "pouco",
+"start": 19.58,
+"end": 19.778,
+"nota": 60,
+"ouvida": false,
+"linha": 3
+},
+{
+"text": "se",
+"start": 19.8,
+"end": 19.998,
+"nota": 60,
+"ouvida": false,
+"linha": 3
+},
+{
+"text": "multiplicar",
+"start": 20.02,
+"end": 21.06,
+"nota": 60,
+"ouvida": true,
+"linha": 3
+},
+{
+"text": "Bate",
+"start": 21.227,
+"end": 21.635,
+"nota": 60,
+"ouvida": false,
+"linha": 4
+},
+{
+"text": "palma",
+"start": 21.68,
+"end": 22.047,
+"nota": 60,
+"ouvida": true,
+"linha": 4
+},
+{
+"text": "bate",
+"start": 22.047,
+"end": 22.377,
+"nota": 60,
+"ouvida": false,
+"linha": 4
+},
+{
+"text": "o",
+"start": 22.413,
+"end": 22.743,
+"nota": 60,
+"ouvida": false,
+"linha": 4
+},
+{
+"text": "pé",
+"start": 22.78,
+"end": 23.02,
+"nota": 60,
+"ouvida": true,
+"linha": 4
+},
+{
+"text": "Aleluia",
+"start": 23.02,
+"end": 24.3,
+"nota": 60,
+"ouvida": true,
+"linha": 4
+},
+{
+"text": "Um",
+"start": 25.5,
+"end": 26.18,
+"nota": 60,
+"ouvida": true,
+"linha": 5
+},
+{
+"text": "menino",
+"start": 26.18,
+"end": 26.76,
+"nota": 60,
+"ouvida": true,
+"linha": 5
+},
+{
+"text": "lá",
+"start": 26.76,
+"end": 27.14,
+"nota": 60,
+"ouvida": true,
+"linha": 5
+},
+{
+"text": "no",
+"start": 30.76,
+"end": 30.94,
+"nota": 60,
+"ouvida": true,
+"linha": 5
+},
+{
+"text": "monte",
+"start": 30.94,
+"end": 31.32,
+"nota": 60,
+"ouvida": true,
+"linha": 5
+},
+{
+"text": "seu",
+"start": 31.32,
+"end": 31.82,
+"nota": 60,
+"ouvida": true,
+"linha": 5
+},
+{
+"text": "lanchinho",
+"start": 31.82,
+"end": 32.36,
+"nota": 60,
+"ouvida": true,
+"linha": 5
+},
+{
+"text": "ofereceu",
+"start": 32.36,
+"end": 33.28,
+"nota": 60,
+"ouvida": true,
+"linha": 5
+},
+{
+"text": "Jesus",
+"start": 33.28,
+"end": 34.18,
+"nota": 60,
+"ouvida": true,
+"linha": 6
+},
+{
+"text": "deu",
+"start": 34.18,
+"end": 34.58,
+"nota": 60,
+"ouvida": true,
+"linha": 6
+},
+{
+"text": "graças",
+"start": 34.58,
+"end": 35.12,
+"nota": 60,
+"ouvida": true,
+"linha": 6
+},
+{
+"text": "ao",
+"start": 35.12,
+"end": 35.38,
+"nota": 60,
+"ouvida": true,
+"linha": 6
+},
+{
+"text": "Senhor",
+"start": 35.38,
+"end": 35.78,
+"nota": 60,
+"ouvida": true,
+"linha": 6
+},
+{
+"text": "e",
+"start": 35.92,
+"end": 36.406,
+"nota": 60,
+"ouvida": false,
+"linha": 6
+},
+{
+"text": "o",
+"start": 36.46,
+"end": 36.68,
+"nota": 60,
+"ouvida": true,
+"linha": 6
+},
+{
+"text": "pão",
+"start": 36.68,
+"end": 36.9,
+"nota": 60,
+"ouvida": true,
+"linha": 6
+},
+{
+"text": "se",
+"start": 36.9,
+"end": 37.18,
+"nota": 60,
+"ouvida": true,
+"linha": 6
+},
+{
+"text": "repartiu",
+"start": 37.18,
+"end": 38.06,
+"nota": 60,
+"ouvida": true,
+"linha": 6
+},
+{
+"text": "Todo",
+"start": 41.62,
+"end": 42.18,
+"nota": 60,
+"ouvida": true,
+"linha": 7
+},
+{
+"text": "mundo",
+"start": 42.18,
+"end": 42.72,
+"nota": 60,
+"ouvida": true,
+"linha": 7
+},
+{
+"text": "se",
+"start": 42.72,
+"end": 43.08,
+"nota": 60,
+"ouvida": true,
+"linha": 7
+},
+{
+"text": "sentou",
+"start": 43.08,
+"end": 43.76,
+"nota": 60,
+"ouvida": true,
+"linha": 7
+},
+{
+"text": "todo",
+"start": 43.76,
+"end": 44.22,
+"nota": 60,
+"ouvida": true,
+"linha": 7
+},
+{
+"text": "mundo",
+"start": 44.22,
+"end": 44.82,
+"nota": 60,
+"ouvida": true,
+"linha": 7
+},
+{
+"text": "se",
+"start": 44.82,
+"end": 45.18,
+"nota": 60,
+"ouvida": true,
+"linha": 7
+},
+{
+"text": "fartou",
+"start": 45.18,
+"end": 45.84,
+"nota": 60,
+"ouvida": true,
+"linha": 7
+},
+{
+"text": "Doze",
+"start": 45.84,
+"end": 46.46,
+"nota": 60,
+"ouvida": true,
+"linha": 8
+},
+{
+"text": "cestos",
+"start": 46.46,
+"end": 46.98,
+"nota": 60,
+"ouvida": true,
+"linha": 8
+},
+{
+"text": "sobejaram",
+"start": 46.98,
+"end": 48.18,
+"nota": 60,
+"ouvida": true,
+"linha": 8
+},
+{
+"text": "que",
+"start": 48.18,
+"end": 48.62,
+"nota": 60,
+"ouvida": true,
+"linha": 8
+},
+{
+"text": "bênção",
+"start": 48.62,
+"end": 49.18,
+"nota": 60,
+"ouvida": true,
+"linha": 8
+},
+{
+"text": "o",
+"start": 49.18,
+"end": 49.52,
+"nota": 60,
+"ouvida": true,
+"linha": 8
+},
+{
+"text": "Senhor",
+"start": 49.52,
+"end": 49.8,
+"nota": 60,
+"ouvida": true,
+"linha": 8
+},
+{
+"text": "mandou",
+"start": 49.8,
+"end": 50.66,
+"nota": 60,
+"ouvida": true,
+"linha": 8
+},
+{
+"text": "Cinco",
+"start": 50.742,
+"end": 51.006,
+"nota": 60,
+"ouvida": false,
+"linha": 9
+},
+{
+"text": "pães",
+"start": 51.035,
+"end": 51.299,
+"nota": 60,
+"ouvida": false,
+"linha": 9
+},
+{
+"text": "e",
+"start": 51.329,
+"end": 51.593,
+"nota": 60,
+"ouvida": false,
+"linha": 9
+},
+{
+"text": "dois",
+"start": 51.622,
+"end": 51.886,
+"nota": 60,
+"ouvida": false,
+"linha": 9
+},
+{
+"text": "peixinhos",
+"start": 51.916,
+"end": 52.18,
+"nota": 60,
+"ouvida": false,
+"linha": 9
+},
+{
+"text": "Hey",
+"start": 52.209,
+"end": 52.473,
+"nota": 60,
+"ouvida": false,
+"linha": 9
+},
+{
+"text": "Hey",
+"start": 52.503,
+"end": 53.383,
+"nota": 60,
+"ouvida": false,
+"linha": 9
+},
+{
+"text": "Mão",
+"start": 53.481,
+"end": 53.745,
+"nota": 60,
+"ouvida": false,
+"linha": 10
+},
+{
+"text": "pra",
+"start": 53.774,
+"end": 54.038,
+"nota": 60,
+"ouvida": false,
+"linha": 10
+},
+{
+"text": "cima",
+"start": 54.068,
+"end": 54.332,
+"nota": 60,
+"ouvida": false,
+"linha": 10
+},
+{
+"text": "vem",
+"start": 54.361,
+"end": 54.625,
+"nota": 60,
+"ouvida": false,
+"linha": 10
+},
+{
+"text": "cantar",
+"start": 54.655,
+"end": 54.919,
+"nota": 60,
+"ouvida": false,
+"linha": 10
+},
+{
+"text": "Uô",
+"start": 54.948,
+"end": 55.212,
+"nota": 60,
+"ouvida": false,
+"linha": 10
+},
+{
+"text": "uô",
+"start": 55.242,
+"end": 56.122,
+"nota": 60,
+"ouvida": false,
+"linha": 10
+},
+{
+"text": "Quem",
+"start": 56.22,
+"end": 56.64,
+"nota": 60,
+"ouvida": true,
+"linha": 11
+},
+{
+"text": "reparte",
+"start": 56.64,
+"end": 57.26,
+"nota": 60,
+"ouvida": true,
+"linha": 11
+},
+{
+"text": "com",
+"start": 57.26,
+"end": 57.62,
+"nota": 60,
+"ouvida": true,
+"linha": 11
+},
+{
+"text": "alegria",
+"start": 57.62,
+"end": 58.3,
+"nota": 60,
+"ouvida": true,
+"linha": 11
+},
+{
+"text": "vê",
+"start": 58.3,
+"end": 58.64,
+"nota": 60,
+"ouvida": true,
+"linha": 11
+},
+{
+"text": "o",
+"start": 58.64,
+"end": 58.873,
+"nota": 60,
+"ouvida": true,
+"linha": 11
+},
+{
+"text": "pouco",
+"start": 58.873,
+"end": 59.083,
+"nota": 60,
+"ouvida": false,
+"linha": 11
+},
+{
+"text": "se",
+"start": 59.107,
+"end": 59.317,
+"nota": 60,
+"ouvida": false,
+"linha": 11
+},
+{
+"text": "multiplicar",
+"start": 59.34,
+"end": 60.38,
+"nota": 60,
+"ouvida": true,
+"linha": 11
+},
+{
+"text": "Bate",
+"start": 60.504,
+"end": 60.896,
+"nota": 60,
+"ouvida": false,
+"linha": 12
+},
+{
+"text": "palma",
+"start": 60.94,
+"end": 61.353,
+"nota": 60,
+"ouvida": true,
+"linha": 12
+},
+{
+"text": "bate",
+"start": 61.353,
+"end": 61.725,
+"nota": 60,
+"ouvida": false,
+"linha": 12
+},
+{
+"text": "o",
+"start": 61.767,
+"end": 62.139,
+"nota": 60,
+"ouvida": false,
+"linha": 12
+},
+{
+"text": "pé",
+"start": 62.18,
+"end": 62.3,
+"nota": 60,
+"ouvida": true,
+"linha": 12
+},
+{
+"text": "Aleluia",
+"start": 62.3,
+"end": 63.58,
+"nota": 60,
+"ouvida": true,
+"linha": 12
+},
+{
+"text": "Cinco",
+"start": 65.08,
+"end": 65.56,
+"nota": 60,
+"ouvida": true,
+"linha": 13
+},
+{
+"text": "pães",
+"start": 65.56,
+"end": 66.06,
+"nota": 60,
+"ouvida": true,
+"linha": 13
+},
+{
+"text": "e",
+"start": 66.06,
+"end": 66.2,
+"nota": 60,
+"ouvida": true,
+"linha": 13
+},
+{
+"text": "dois",
+"start": 66.2,
+"end": 66.5,
+"nota": 60,
+"ouvida": true,
+"linha": 13
+},
+{
+"text": "peixinhos",
+"start": 66.5,
+"end": 67.44,
+"nota": 60,
+"ouvida": true,
+"linha": 13
+},
+{
+"text": "Aleluia",
+"start": 70.9,
+"end": 71.427,
+"nota": 60,
+"ouvida": true,
+"linha": 13
+},
+{
+"text": "Êêê",
+"start": 71.427,
+"end": 72.327,
+"nota": 60,
+"ouvida": false,
+"linha": 13
+}
+],
+"periodo": 0.518,
+"fase": 0.02,
+"duracao": 96.0
+}

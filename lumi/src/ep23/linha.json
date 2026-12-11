@@ -1,0 +1,4948 @@
+{
+"duracao": 393.64226757369624,
+"cenas": [
+{
+"id": "musica_abertura",
+"de": 0.0,
+"ate": 40.0,
+"musica": "abertura",
+"abre": 4.3,
+"periodo": 0.518,
+"fase": 0.02,
+"palavras": [
+{
+"text": "Ei",
+"start": 4.3,
+"end": 4.98,
+"nota": 60,
+"novaLinha": true
+},
+{
+"text": "turminha",
+"start": 6.08,
+"end": 6.38,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "Vem",
+"start": 6.68,
+"end": 7.36,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "cantar",
+"start": 7.36,
+"end": 8.04,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "Cinco",
+"start": 8.68,
+"end": 9.18,
+"nota": 60,
+"novaLinha": true
+},
+{
+"text": "pães",
+"start": 9.18,
+"end": 9.96,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "e",
+"start": 9.96,
+"end": 10.3,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "dois",
+"start": 10.3,
+"end": 10.62,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "peixinhos",
+"start": 10.62,
+"end": 11.059,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "Hey",
+"start": 11.059,
+"end": 11.454,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "Hey",
+"start": 11.497,
+"end": 12.397,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "Mão",
+"start": 12.96,
+"end": 13.16,
+"nota": 60,
+"novaLinha": true
+},
+{
+"text": "pra",
+"start": 13.16,
+"end": 13.34,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "cima",
+"start": 13.34,
+"end": 13.76,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "vem",
+"start": 13.96,
+"end": 14.16,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "cantar",
+"start": 15.94,
+"end": 16.24,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "Uô",
+"start": 16.54,
+"end": 16.64,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "uô",
+"start": 16.64,
+"end": 16.82,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "Quem",
+"start": 17.06,
+"end": 17.34,
+"nota": 60,
+"novaLinha": true
+},
+{
+"text": "reparte",
+"start": 17.34,
+"end": 17.96,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "com",
+"start": 17.96,
+"end": 18.3,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "alegria",
+"start": 18.3,
+"end": 19.0,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "vê",
+"start": 19.0,
+"end": 19.36,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "o",
+"start": 19.36,
+"end": 19.48,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "pouco",
+"start": 19.58,
+"end": 19.778,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "se",
+"start": 19.8,
+"end": 19.998,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "multiplicar",
+"start": 20.02,
+"end": 21.06,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "Bate",
+"start": 21.227,
+"end": 21.635,
+"nota": 60,
+"novaLinha": true
+},
+{
+"text": "palma",
+"start": 21.68,
+"end": 22.047,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "bate",
+"start": 22.047,
+"end": 22.377,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "o",
+"start": 22.413,
+"end": 22.743,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "pé",
+"start": 22.78,
+"end": 23.02,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "Aleluia",
+"start": 24.9,
+"end": 25.2,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "Um",
+"start": 25.5,
+"end": 26.18,
+"nota": 60,
+"novaLinha": true
+},
+{
+"text": "menino",
+"start": 26.18,
+"end": 26.76,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "lá",
+"start": 30.16,
+"end": 30.46,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "no",
+"start": 30.76,
+"end": 30.94,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "monte",
+"start": 30.94,
+"end": 31.32,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "seu",
+"start": 31.32,
+"end": 31.82,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "lanchinho",
+"start": 31.82,
+"end": 32.36,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "ofereceu",
+"start": 32.36,
+"end": 33.28,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "Jesus",
+"start": 33.28,
+"end": 34.18,
+"nota": 60,
+"novaLinha": true
+},
+{
+"text": "deu",
+"start": 34.18,
+"end": 34.58,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "graças",
+"start": 34.58,
+"end": 35.12,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "ao",
+"start": 35.12,
+"end": 35.38,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "Senhor",
+"start": 35.38,
+"end": 35.78,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "e",
+"start": 35.92,
+"end": 36.406,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "o",
+"start": 36.46,
+"end": 36.68,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "pão",
+"start": 36.68,
+"end": 36.9,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "se",
+"start": 36.9,
+"end": 37.18,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "repartiu",
+"start": 37.18,
+"end": 38.06,
+"nota": 60,
+"novaLinha": false
+}
+]
+},
+{
+"id": "casa",
+"de": 40.3,
+"ate": 106.79233560090704,
+"falas": [
+{
+"quem": "N",
+"texto": "Numa tarde de sol, a turma fez um piquenique no quintal, cada um de chapéu e com a sua cesta.",
+"de": 41.0,
+"ate": 46.966,
+"palavras": [
+{
+"text": "Numa",
+"start": 41.05,
+"end": 41.31
+},
+{
+"text": "tarde",
+"start": 41.323,
+"end": 41.675
+},
+{
+"text": "de",
+"start": 41.688,
+"end": 41.792
+},
+{
+"text": "sol",
+"start": 41.805,
+"end": 42.196
+},
+{
+"text": "a",
+"start": 42.326,
+"end": 42.417
+},
+{
+"text": "turma",
+"start": 42.43,
+"end": 42.782
+},
+{
+"text": "fez",
+"start": 42.795,
+"end": 42.964
+},
+{
+"text": "um",
+"start": 42.977,
+"end": 43.146
+},
+{
+"text": "piquenique",
+"start": 43.159,
+"end": 43.719
+},
+{
+"text": "no",
+"start": 43.732,
+"end": 43.836
+},
+{
+"text": "quintal",
+"start": 43.849,
+"end": 44.37
+},
+{
+"text": "cada",
+"start": 44.566,
+"end": 44.865
+},
+{
+"text": "um",
+"start": 44.878,
+"end": 45.034
+},
+{
+"text": "de",
+"start": 45.047,
+"end": 45.139
+},
+{
+"text": "chapéu",
+"start": 45.152,
+"end": 45.685
+},
+{
+"text": "e",
+"start": 45.724,
+"end": 45.803
+},
+{
+"text": "com",
+"start": 45.816,
+"end": 45.959
+},
+{
+"text": "a",
+"start": 45.972,
+"end": 46.024
+},
+{
+"text": "sua",
+"start": 46.037,
+"end": 46.245
+},
+{
+"text": "cesta",
+"start": 46.258,
+"end": 46.766
+}
+]
+},
+{
+"quem": "E",
+"texto": "Miguel, eu esqueci o meu lanche em casa. Você divide um pouquinho comigo?",
+"de": 47.516,
+"ate": 52.115,
+"palavras": [
+{
+"text": "Miguel",
+"start": 47.566,
+"end": 48.071
+},
+{
+"text": "eu",
+"start": 48.311,
+"end": 48.42
+},
+{
+"text": "esqueci",
+"start": 48.432,
+"end": 48.852
+},
+{
+"text": "o",
+"start": 48.864,
+"end": 48.912
+},
+{
+"text": "meu",
+"start": 48.924,
+"end": 49.081
+},
+{
+"text": "lanche",
+"start": 49.093,
+"end": 49.393
+},
+{
+"text": "em",
+"start": 49.405,
+"end": 49.489
+},
+{
+"text": "casa",
+"start": 49.501,
+"end": 49.922
+},
+{
+"text": "Você",
+"start": 50.172,
+"end": 50.437
+},
+{
+"text": "divide",
+"start": 50.449,
+"end": 50.845
+},
+{
+"text": "um",
+"start": 50.858,
+"end": 50.918
+},
+{
+"text": "pouquinho",
+"start": 50.93,
+"end": 51.362
+},
+{
+"text": "comigo",
+"start": 51.374,
+"end": 51.915
+}
+]
+},
+{
+"quem": "M",
+"texto": "Não! É o meu lanche, e eu estou com muita fome!",
+"de": 52.535,
+"ate": 56.681,
+"palavras": [
+{
+"text": "Não",
+"start": 52.585,
+"end": 53.002
+},
+{
+"text": "É",
+"start": 53.847,
+"end": 53.981
+},
+{
+"text": "o",
+"start": 53.994,
+"end": 54.03
+},
+{
+"text": "meu",
+"start": 54.043,
+"end": 54.251
+},
+{
+"text": "lanche",
+"start": 54.263,
+"end": 54.704
+},
+{
+"text": "e",
+"start": 54.937,
+"end": 55.023
+},
+{
+"text": "eu",
+"start": 55.035,
+"end": 55.17
+},
+{
+"text": "estou",
+"start": 55.182,
+"end": 55.44
+},
+{
+"text": "com",
+"start": 55.452,
+"end": 55.636
+},
+{
+"text": "muita",
+"start": 55.648,
+"end": 56.04
+},
+{
+"text": "fome",
+"start": 56.052,
+"end": 56.481
+}
+]
+},
+{
+"quem": "E",
+"texto": "Só um pedacinho...",
+"de": 57.101,
+"ate": 58.385,
+"palavras": [
+{
+"text": "Só",
+"start": 57.151,
+"end": 57.44
+},
+{
+"text": "um",
+"start": 57.452,
+"end": 57.536
+},
+{
+"text": "pedacinho",
+"start": 57.548,
+"end": 58.185
+}
+]
+},
+{
+"quem": "M",
+"texto": "Não quero dividir! Cada um cuida do seu!",
+"de": 58.805,
+"ate": 62.449,
+"palavras": [
+{
+"text": "Não",
+"start": 58.855,
+"end": 59.161
+},
+{
+"text": "quero",
+"start": 59.174,
+"end": 59.492
+},
+{
+"text": "dividir",
+"start": 59.504,
+"end": 60.007
+},
+{
+"text": "Cada",
+"start": 60.852,
+"end": 61.121
+},
+{
+"text": "um",
+"start": 61.133,
+"end": 61.354
+},
+{
+"text": "cuida",
+"start": 61.366,
+"end": 61.697
+},
+{
+"text": "do",
+"start": 61.709,
+"end": 61.832
+},
+{
+"text": "seu",
+"start": 61.844,
+"end": 62.249
+}
+]
+},
+{
+"quem": "L",
+"texto": "Gente... eu vou mostrar uma história sobre um lanche pequenininho que alimentou muita gente.",
+"de": 62.869,
+"ate": 67.776,
+"palavras": [
+{
+"text": "Gente",
+"start": 62.919,
+"end": 63.421
+},
+{
+"text": "eu",
+"start": 63.495,
+"end": 63.568
+},
+{
+"text": "vou",
+"start": 63.58,
+"end": 63.715
+},
+{
+"text": "mostrar",
+"start": 63.727,
+"end": 64.169
+},
+{
+"text": "uma",
+"start": 64.181,
+"end": 64.303
+},
+{
+"text": "história",
+"start": 64.316,
+"end": 64.757
+},
+{
+"text": "sobre",
+"start": 64.769,
+"end": 65.063
+},
+{
+"text": "um",
+"start": 65.075,
+"end": 65.161
+},
+{
+"text": "lanche",
+"start": 65.174,
+"end": 65.492
+},
+{
+"text": "pequenininho",
+"start": 65.504,
+"end": 66.166
+},
+{
+"text": "que",
+"start": 66.178,
+"end": 66.264
+},
+{
+"text": "alimentou",
+"start": 66.276,
+"end": 66.73
+},
+{
+"text": "muita",
+"start": 66.742,
+"end": 67.061
+},
+{
+"text": "gente",
+"start": 67.073,
+"end": 67.575
+}
+]
+},
+{
+"quem": "M",
+"texto": "Um lanche pequenininho que alimentou muita gente? Onde, Lumi?",
+"de": 68.196,
+"ate": 72.82,
+"palavras": [
+{
+"text": "Um",
+"start": 68.246,
+"end": 68.417
+},
+{
+"text": "lanche",
+"start": 68.429,
+"end": 68.736
+},
+{
+"text": "pequenininho",
+"start": 68.748,
+"end": 69.385
+},
+{
+"text": "que",
+"start": 69.398,
+"end": 69.471
+},
+{
+"text": "alimentou",
+"start": 69.483,
+"end": 69.973
+},
+{
+"text": "muita",
+"start": 69.986,
+"end": 70.39
+},
+{
+"text": "gente",
+"start": 70.402,
+"end": 70.819
+},
+{
+"text": "Onde",
+"start": 71.664,
+"end": 72.019
+},
+{
+"text": "Lumi",
+"start": 72.215,
+"end": 72.62
+}
+]
+},
+{
+"quem": "L",
+"texto": "Na Bíblia! Vamos ver o que aconteceu com Jesus e um rapaz que tinha cinco pães e dois peixinhos.",
+"de": 73.24,
+"ate": 79.126,
+"palavras": [
+{
+"text": "Na",
+"start": 73.29,
+"end": 73.461
+},
+{
+"text": "Bíblia",
+"start": 73.473,
+"end": 73.964
+},
+{
+"text": "Vamos",
+"start": 74.22,
+"end": 74.575
+},
+{
+"text": "ver",
+"start": 74.588,
+"end": 74.771
+},
+{
+"text": "o",
+"start": 74.784,
+"end": 74.833
+},
+{
+"text": "que",
+"start": 74.845,
+"end": 74.931
+},
+{
+"text": "aconteceu",
+"start": 74.943,
+"end": 75.482
+},
+{
+"text": "com",
+"start": 75.494,
+"end": 75.642
+},
+{
+"text": "Jesus",
+"start": 75.654,
+"end": 76.07
+},
+{
+"text": "e",
+"start": 76.083,
+"end": 76.193
+},
+{
+"text": "um",
+"start": 76.218,
+"end": 76.316
+},
+{
+"text": "rapaz",
+"start": 76.328,
+"end": 76.757
+},
+{
+"text": "que",
+"start": 76.769,
+"end": 76.892
+},
+{
+"text": "tinha",
+"start": 76.904,
+"end": 77.149
+},
+{
+"text": "cinco",
+"start": 77.161,
+"end": 77.541
+},
+{
+"text": "pães",
+"start": 77.553,
+"end": 77.798
+},
+{
+"text": "e",
+"start": 77.811,
+"end": 77.933
+},
+{
+"text": "dois",
+"start": 77.945,
+"end": 78.203
+},
+{
+"text": "peixinhos",
+"start": 78.215,
+"end": 78.926
+}
+]
+},
+{
+"quem": "E",
+"texto": "Uau! Eu vou! E já estou de chapéu e com a minha cesta!",
+"de": 79.546,
+"ate": 83.255,
+"palavras": [
+{
+"text": "Uau",
+"start": 79.596,
+"end": 79.992
+},
+{
+"text": "Eu",
+"start": 80.255,
+"end": 80.399
+},
+{
+"text": "vou",
+"start": 80.411,
+"end": 80.724
+},
+{
+"text": "E",
+"start": 80.976,
+"end": 81.048
+},
+{
+"text": "já",
+"start": 81.06,
+"end": 81.18
+},
+{
+"text": "estou",
+"start": 81.192,
+"end": 81.493
+},
+{
+"text": "de",
+"start": 81.505,
+"end": 81.589
+},
+{
+"text": "chapéu",
+"start": 81.601,
+"end": 82.094
+},
+{
+"text": "e",
+"start": 82.118,
+"end": 82.178
+},
+{
+"text": "com",
+"start": 82.19,
+"end": 82.322
+},
+{
+"text": "a",
+"start": 82.334,
+"end": 82.37
+},
+{
+"text": "minha",
+"start": 82.382,
+"end": 82.563
+},
+{
+"text": "cesta",
+"start": 82.575,
+"end": 83.055
+}
+]
+},
+{
+"quem": "L",
+"texto": "Isso mesmo! Mas lá a gente só olha, sem mexer em nada.",
+"de": 83.675,
+"ate": 87.491,
+"palavras": [
+{
+"text": "Isso",
+"start": 83.725,
+"end": 83.983
+},
+{
+"text": "mesmo",
+"start": 83.995,
+"end": 84.461
+},
+{
+"text": "Mas",
+"start": 84.717,
+"end": 84.974
+},
+{
+"text": "lá",
+"start": 84.987,
+"end": 85.183
+},
+{
+"text": "a",
+"start": 85.195,
+"end": 85.244
+},
+{
+"text": "gente",
+"start": 85.256,
+"end": 85.575
+},
+{
+"text": "só",
+"start": 85.587,
+"end": 85.796
+},
+{
+"text": "olha",
+"start": 85.808,
+"end": 86.139
+},
+{
+"text": "sem",
+"start": 86.175,
+"end": 86.384
+},
+{
+"text": "mexer",
+"start": 86.396,
+"end": 86.739
+},
+{
+"text": "em",
+"start": 86.751,
+"end": 86.862
+},
+{
+"text": "nada",
+"start": 86.874,
+"end": 87.291
+}
+]
+},
+{
+"quem": "N",
+"texto": "A Lumi abriu a Bíblia no livro de João, capítulo seis, e acendeu a sua lanterna em cima da página.",
+"de": 87.911,
+"ate": 94.163,
+"palavras": [
+{
+"text": "A",
+"start": 87.961,
+"end": 88.052
+},
+{
+"text": "Lumi",
+"start": 88.065,
+"end": 88.312
+},
+{
+"text": "abriu",
+"start": 88.325,
+"end": 88.664
+},
+{
+"text": "a",
+"start": 88.677,
+"end": 88.755
+},
+{
+"text": "Bíblia",
+"start": 88.768,
+"end": 89.146
+},
+{
+"text": "no",
+"start": 89.159,
+"end": 89.263
+},
+{
+"text": "livro",
+"start": 89.276,
+"end": 89.614
+},
+{
+"text": "de",
+"start": 89.627,
+"end": 89.732
+},
+{
+"text": "João",
+"start": 89.745,
+"end": 90.174
+},
+{
+"text": "capítulo",
+"start": 90.226,
+"end": 90.76
+},
+{
+"text": "seis",
+"start": 90.773,
+"end": 91.203
+},
+{
+"text": "e",
+"start": 91.476,
+"end": 91.554
+},
+{
+"text": "acendeu",
+"start": 91.567,
+"end": 92.023
+},
+{
+"text": "a",
+"start": 92.036,
+"end": 92.088
+},
+{
+"text": "sua",
+"start": 92.101,
+"end": 92.297
+},
+{
+"text": "lanterna",
+"start": 92.31,
+"end": 92.857
+},
+{
+"text": "em",
+"start": 92.87,
+"end": 92.961
+},
+{
+"text": "cima",
+"start": 92.974,
+"end": 93.26
+},
+{
+"text": "da",
+"start": 93.273,
+"end": 93.39
+},
+{
+"text": "página",
+"start": 93.403,
+"end": 93.963
+}
+]
+},
+{
+"quem": "L",
+"texto": "A Bíblia diz: lâmpada para os meus pés é a tua palavra. Segura firme, turma!",
+"de": 94.713,
+"ate": 100.011,
+"palavras": [
+{
+"text": "A",
+"start": 94.763,
+"end": 94.874
+},
+{
+"text": "Bíblia",
+"start": 94.886,
+"end": 95.266
+},
+{
+"text": "diz",
+"start": 95.278,
+"end": 95.646
+},
+{
+"text": "lâmpada",
+"start": 95.866,
+"end": 96.332
+},
+{
+"text": "para",
+"start": 96.344,
+"end": 96.516
+},
+{
+"text": "os",
+"start": 96.528,
+"end": 96.638
+},
+{
+"text": "meus",
+"start": 96.651,
+"end": 96.883
+},
+{
+"text": "pés",
+"start": 96.896,
+"end": 97.129
+},
+{
+"text": "é",
+"start": 97.141,
+"end": 97.288
+},
+{
+"text": "a",
+"start": 97.3,
+"end": 97.386
+},
+{
+"text": "tua",
+"start": 97.41,
+"end": 97.619
+},
+{
+"text": "palavra",
+"start": 97.631,
+"end": 98.182
+},
+{
+"text": "Segura",
+"start": 98.439,
+"end": 98.929
+},
+{
+"text": "firme",
+"start": 98.941,
+"end": 99.346
+},
+{
+"text": "turma",
+"start": 99.382,
+"end": 99.811
+}
+]
+},
+{
+"quem": "N",
+"texto": "A luz ficou forte, cada vez mais forte... e a turma foi parar dentro da história!",
+"de": 100.431,
+"ate": 105.642,
+"palavras": [
+{
+"text": "A",
+"start": 100.481,
+"end": 100.586
+},
+{
+"text": "luz",
+"start": 100.599,
+"end": 100.82
+},
+{
+"text": "ficou",
+"start": 100.833,
+"end": 101.106
+},
+{
+"text": "forte",
+"start": 101.119,
+"end": 101.666
+},
+{
+"text": "cada",
+"start": 101.731,
+"end": 102.031
+},
+{
+"text": "vez",
+"start": 102.044,
+"end": 102.291
+},
+{
+"text": "mais",
+"start": 102.304,
+"end": 102.539
+},
+{
+"text": "forte",
+"start": 102.552,
+"end": 103.06
+},
+{
+"text": "e",
+"start": 103.307,
+"end": 103.385
+},
+{
+"text": "a",
+"start": 103.398,
+"end": 103.489
+},
+{
+"text": "turma",
+"start": 103.502,
+"end": 103.867
+},
+{
+"text": "foi",
+"start": 103.88,
+"end": 104.01
+},
+{
+"text": "parar",
+"start": 104.023,
+"end": 104.375
+},
+{
+"text": "dentro",
+"start": 104.388,
+"end": 104.778
+},
+{
+"text": "da",
+"start": 104.791,
+"end": 104.895
+},
+{
+"text": "história",
+"start": 104.908,
+"end": 105.442
+}
+]
+}
+]
+},
+{
+"id": "c1",
+"de": 106.79233560090704,
+"ate": 170.33564625850337,
+"falas": [
+{
+"quem": "E",
+"texto": "Olha quanta gente! A gente está num morro bem verdinho, bem pertinho do mar da Galileia!",
+"de": 107.492,
+"ate": 112.813,
+"palavras": [
+{
+"text": "Olha",
+"start": 107.542,
+"end": 107.807
+},
+{
+"text": "quanta",
+"start": 107.831,
+"end": 108.143
+},
+{
+"text": "gente",
+"start": 108.155,
+"end": 108.66
+},
+{
+"text": "A",
+"start": 108.911,
+"end": 109.019
+},
+{
+"text": "gente",
+"start": 109.031,
+"end": 109.319
+},
+{
+"text": "está",
+"start": 109.331,
+"end": 109.524
+},
+{
+"text": "num",
+"start": 109.536,
+"end": 109.656
+},
+{
+"text": "morro",
+"start": 109.668,
+"end": 109.98
+},
+{
+"text": "bem",
+"start": 109.992,
+"end": 110.209
+},
+{
+"text": "verdinho",
+"start": 110.221,
+"end": 110.75
+},
+{
+"text": "bem",
+"start": 110.918,
+"end": 111.11
+},
+{
+"text": "pertinho",
+"start": 111.122,
+"end": 111.591
+},
+{
+"text": "do",
+"start": 111.603,
+"end": 111.711
+},
+{
+"text": "mar",
+"start": 111.723,
+"end": 111.903
+},
+{
+"text": "da",
+"start": 111.915,
+"end": 112.012
+},
+{
+"text": "Galileia",
+"start": 112.024,
+"end": 112.613
+}
+]
+},
+{
+"quem": "N",
+"texto": "Depois disto, Jesus partiu para o outro lado do mar da Galileia. E grande multidão o seguia, porque via os sinais que ele fazia.",
+"de": 113.233,
+"ate": 121.167,
+"palavras": [
+{
+"text": "Depois",
+"start": 113.283,
+"end": 113.738
+},
+{
+"text": "disto",
+"start": 113.751,
+"end": 114.155
+},
+{
+"text": "Jesus",
+"start": 114.259,
+"end": 114.676
+},
+{
+"text": "partiu",
+"start": 114.689,
+"end": 115.145
+},
+{
+"text": "para",
+"start": 115.158,
+"end": 115.366
+},
+{
+"text": "o",
+"start": 115.379,
+"end": 115.418
+},
+{
+"text": "outro",
+"start": 115.431,
+"end": 115.783
+},
+{
+"text": "lado",
+"start": 115.796,
+"end": 116.108
+},
+{
+"text": "do",
+"start": 116.121,
+"end": 116.238
+},
+{
+"text": "mar",
+"start": 116.251,
+"end": 116.447
+},
+{
+"text": "da",
+"start": 116.46,
+"end": 116.564
+},
+{
+"text": "Galileia",
+"start": 116.577,
+"end": 117.215
+},
+{
+"text": "E",
+"start": 117.49,
+"end": 117.595
+},
+{
+"text": "grande",
+"start": 117.608,
+"end": 117.985
+},
+{
+"text": "multidão",
+"start": 117.998,
+"end": 118.493
+},
+{
+"text": "o",
+"start": 118.506,
+"end": 118.558
+},
+{
+"text": "seguia",
+"start": 118.571,
+"end": 119.066
+},
+{
+"text": "porque",
+"start": 119.092,
+"end": 119.417
+},
+{
+"text": "via",
+"start": 119.43,
+"end": 119.639
+},
+{
+"text": "os",
+"start": 119.652,
+"end": 119.73
+},
+{
+"text": "sinais",
+"start": 119.743,
+"end": 120.16
+},
+{
+"text": "que",
+"start": 120.173,
+"end": 120.264
+},
+{
+"text": "ele",
+"start": 120.277,
+"end": 120.394
+},
+{
+"text": "fazia",
+"start": 120.407,
+"end": 120.967
+}
+]
+},
+{
+"quem": "N",
+"texto": "E Jesus subiu ao monte, e assentou-se ali com os seus discípulos.",
+"de": 121.717,
+"ate": 126.03,
+"palavras": [
+{
+"text": "E",
+"start": 121.767,
+"end": 121.832
+},
+{
+"text": "Jesus",
+"start": 121.845,
+"end": 122.327
+},
+{
+"text": "subiu",
+"start": 122.34,
+"end": 122.718
+},
+{
+"text": "ao",
+"start": 122.731,
+"end": 122.835
+},
+{
+"text": "monte",
+"start": 122.848,
+"end": 123.33
+},
+{
+"text": "e",
+"start": 123.577,
+"end": 123.655
+},
+{
+"text": "assentou-se",
+"start": 123.668,
+"end": 124.293
+},
+{
+"text": "ali",
+"start": 124.306,
+"end": 124.58
+},
+{
+"text": "com",
+"start": 124.593,
+"end": 124.749
+},
+{
+"text": "os",
+"start": 124.762,
+"end": 124.84
+},
+{
+"text": "seus",
+"start": 124.853,
+"end": 125.074
+},
+{
+"text": "discípulos",
+"start": 125.087,
+"end": 125.83
+}
+]
+},
+{
+"quem": "M",
+"texto": "Tem muita, muita gente chegando!",
+"de": 126.58,
+"ate": 128.913,
+"palavras": [
+{
+"text": "Tem",
+"start": 126.63,
+"end": 126.813
+},
+{
+"text": "muita",
+"start": 126.826,
+"end": 127.291
+},
+{
+"text": "muita",
+"start": 127.5,
+"end": 127.892
+},
+{
+"text": "gente",
+"start": 127.904,
+"end": 128.174
+},
+{
+"text": "chegando",
+"start": 128.186,
+"end": 128.713
+}
+]
+},
+{
+"quem": "L",
+"texto": "Psiu! Vamos só observar, turma.",
+"de": 129.333,
+"ate": 131.935,
+"palavras": [
+{
+"text": "Psiu",
+"start": 129.383,
+"end": 129.775
+},
+{
+"text": "Vamos",
+"start": 130.044,
+"end": 130.362
+},
+{
+"text": "só",
+"start": 130.375,
+"end": 130.522
+},
+{
+"text": "observar",
+"start": 130.534,
+"end": 131.22
+},
+{
+"text": "turma",
+"start": 131.306,
+"end": 131.735
+}
+]
+},
+{
+"quem": "N",
+"texto": "Então Jesus, levantando os olhos, e vendo que uma grande multidão vinha ter com ele, disse a Filipe:",
+"de": 132.355,
+"ate": 138.555,
+"palavras": [
+{
+"text": "Então",
+"start": 132.405,
+"end": 132.756
+},
+{
+"text": "Jesus",
+"start": 132.769,
+"end": 133.29
+},
+{
+"text": "levantando",
+"start": 133.316,
+"end": 133.902
+},
+{
+"text": "os",
+"start": 133.915,
+"end": 133.954
+},
+{
+"text": "olhos",
+"start": 133.967,
+"end": 134.462
+},
+{
+"text": "e",
+"start": 134.723,
+"end": 134.788
+},
+{
+"text": "vendo",
+"start": 134.801,
+"end": 135.139
+},
+{
+"text": "que",
+"start": 135.152,
+"end": 135.256
+},
+{
+"text": "uma",
+"start": 135.269,
+"end": 135.439
+},
+{
+"text": "grande",
+"start": 135.452,
+"end": 135.829
+},
+{
+"text": "multidão",
+"start": 135.842,
+"end": 136.389
+},
+{
+"text": "vinha",
+"start": 136.402,
+"end": 136.663
+},
+{
+"text": "ter",
+"start": 136.676,
+"end": 136.845
+},
+{
+"text": "com",
+"start": 136.858,
+"end": 137.092
+},
+{
+"text": "ele",
+"start": 137.105,
+"end": 137.366
+},
+{
+"text": "disse",
+"start": 137.496,
+"end": 137.782
+},
+{
+"text": "a",
+"start": 137.795,
+"end": 137.835
+},
+{
+"text": "Filipe",
+"start": 137.848,
+"end": 138.355
+}
+]
+},
+{
+"quem": "A",
+"texto": "Onde compraremos pão, para estes comerem?",
+"de": 139.105,
+"ate": 142.135,
+"palavras": [
+{
+"text": "Onde",
+"start": 139.155,
+"end": 139.488
+},
+{
+"text": "compraremos",
+"start": 139.501,
+"end": 140.166
+},
+{
+"text": "pão",
+"start": 140.179,
+"end": 140.485
+},
+{
+"text": "para",
+"start": 140.791,
+"end": 141.057
+},
+{
+"text": "estes",
+"start": 141.07,
+"end": 141.403
+},
+{
+"text": "comerem",
+"start": 141.416,
+"end": 141.935
+}
+]
+},
+{
+"quem": "N",
+"texto": "Filipe respondeu: Duzentos dinheiros de pão não lhes bastarão, para que cada um deles tome um pouco.",
+"de": 143.155,
+"ate": 149.238,
+"palavras": [
+{
+"text": "Filipe",
+"start": 143.205,
+"end": 143.686
+},
+{
+"text": "respondeu",
+"start": 143.699,
+"end": 144.337
+},
+{
+"text": "Duzentos",
+"start": 144.611,
+"end": 145.106
+},
+{
+"text": "dinheiros",
+"start": 145.119,
+"end": 145.574
+},
+{
+"text": "de",
+"start": 145.587,
+"end": 145.705
+},
+{
+"text": "pão",
+"start": 145.718,
+"end": 145.952
+},
+{
+"text": "não",
+"start": 145.965,
+"end": 146.147
+},
+{
+"text": "lhes",
+"start": 146.16,
+"end": 146.33
+},
+{
+"text": "bastarão",
+"start": 146.343,
+"end": 146.929
+},
+{
+"text": "para",
+"start": 146.955,
+"end": 147.163
+},
+{
+"text": "que",
+"start": 147.176,
+"end": 147.306
+},
+{
+"text": "cada",
+"start": 147.319,
+"end": 147.632
+},
+{
+"text": "um",
+"start": 147.645,
+"end": 147.762
+},
+{
+"text": "deles",
+"start": 147.775,
+"end": 148.205
+},
+{
+"text": "tome",
+"start": 148.218,
+"end": 148.465
+},
+{
+"text": "um",
+"start": 148.478,
+"end": 148.582
+},
+{
+"text": "pouco",
+"start": 148.595,
+"end": 149.038
+}
+]
+},
+{
+"quem": "E",
+"texto": "Eita! É muita gente e quase nada de comida!",
+"de": 149.788,
+"ate": 152.788,
+"palavras": [
+{
+"text": "Eita",
+"start": 149.838,
+"end": 150.259
+},
+{
+"text": "É",
+"start": 150.509,
+"end": 150.617
+},
+{
+"text": "muita",
+"start": 150.629,
+"end": 150.954
+},
+{
+"text": "gente",
+"start": 150.966,
+"end": 151.302
+},
+{
+"text": "e",
+"start": 151.314,
+"end": 151.35
+},
+{
+"text": "quase",
+"start": 151.362,
+"end": 151.675
+},
+{
+"text": "nada",
+"start": 151.687,
+"end": 151.999
+},
+{
+"text": "de",
+"start": 152.011,
+"end": 152.096
+},
+{
+"text": "comida",
+"start": 152.108,
+"end": 152.588
+}
+]
+},
+{
+"quem": "N",
+"texto": "E um dos seus discípulos, André, irmão de Simão Pedro, disse: Está aqui um rapaz que tem cinco pães de cevada e dois peixinhos; mas que é isto para tantos?",
+"de": 153.208,
+"ate": 163.198,
+"palavras": [
+{
+"text": "E",
+"start": 153.258,
+"end": 153.363
+},
+{
+"text": "um",
+"start": 153.376,
+"end": 153.48
+},
+{
+"text": "dos",
+"start": 153.493,
+"end": 153.636
+},
+{
+"text": "seus",
+"start": 153.649,
+"end": 153.844
+},
+{
+"text": "discípulos",
+"start": 153.857,
+"end": 154.521
+},
+{
+"text": "André",
+"start": 154.574,
+"end": 154.938
+},
+{
+"text": "irmão",
+"start": 155.159,
+"end": 155.524
+},
+{
+"text": "de",
+"start": 155.537,
+"end": 155.628
+},
+{
+"text": "Simão",
+"start": 155.641,
+"end": 156.006
+},
+{
+"text": "Pedro",
+"start": 156.019,
+"end": 156.475
+},
+{
+"text": "disse",
+"start": 156.527,
+"end": 156.982
+},
+{
+"text": "Está",
+"start": 157.243,
+"end": 157.464
+},
+{
+"text": "aqui",
+"start": 157.477,
+"end": 157.699
+},
+{
+"text": "um",
+"start": 157.712,
+"end": 157.803
+},
+{
+"text": "rapaz",
+"start": 157.816,
+"end": 158.284
+},
+{
+"text": "que",
+"start": 158.297,
+"end": 158.415
+},
+{
+"text": "tem",
+"start": 158.428,
+"end": 158.597
+},
+{
+"text": "cinco",
+"start": 158.61,
+"end": 158.988
+},
+{
+"text": "pães",
+"start": 159.001,
+"end": 159.274
+},
+{
+"text": "de",
+"start": 159.287,
+"end": 159.378
+},
+{
+"text": "cevada",
+"start": 159.391,
+"end": 159.977
+},
+{
+"text": "e",
+"start": 159.99,
+"end": 160.068
+},
+{
+"text": "dois",
+"start": 160.081,
+"end": 160.368
+},
+{
+"text": "peixinhos",
+"start": 160.381,
+"end": 161.11
+},
+{
+"text": "mas",
+"start": 161.396,
+"end": 161.566
+},
+{
+"text": "que",
+"start": 161.579,
+"end": 161.709
+},
+{
+"text": "é",
+"start": 161.722,
+"end": 161.865
+},
+{
+"text": "isto",
+"start": 161.878,
+"end": 162.178
+},
+{
+"text": "para",
+"start": 162.191,
+"end": 162.412
+},
+{
+"text": "tantos",
+"start": 162.425,
+"end": 162.998
+}
+]
+},
+{
+"quem": "M",
+"texto": "Só cinco pãezinhos e dois peixinhos? É o lanche de um menino, igual ao meu!",
+"de": 163.748,
+"ate": 169.316,
+"palavras": [
+{
+"text": "Só",
+"start": 163.798,
+"end": 164.043
+},
+{
+"text": "cinco",
+"start": 164.055,
+"end": 164.435
+},
+{
+"text": "pãezinhos",
+"start": 164.448,
+"end": 164.962
+},
+{
+"text": "e",
+"start": 164.974,
+"end": 165.085
+},
+{
+"text": "dois",
+"start": 165.097,
+"end": 165.318
+},
+{
+"text": "peixinhos",
+"start": 165.33,
+"end": 165.967
+},
+{
+"text": "É",
+"start": 166.812,
+"end": 166.947
+},
+{
+"text": "o",
+"start": 166.959,
+"end": 167.02
+},
+{
+"text": "lanche",
+"start": 167.032,
+"end": 167.449
+},
+{
+"text": "de",
+"start": 167.461,
+"end": 167.523
+},
+{
+"text": "um",
+"start": 167.535,
+"end": 167.596
+},
+{
+"text": "menino",
+"start": 167.608,
+"end": 168.037
+},
+{
+"text": "igual",
+"start": 168.295,
+"end": 168.674
+},
+{
+"text": "ao",
+"start": 168.687,
+"end": 168.785
+},
+{
+"text": "meu",
+"start": 168.797,
+"end": 169.116
+}
+]
+}
+]
+},
+{
+"id": "c2",
+"de": 170.33564625850337,
+"ate": 219.77625850340132,
+"falas": [
+{
+"quem": "N",
+"texto": "E disse Jesus:",
+"de": 171.036,
+"ate": 172.392,
+"palavras": [
+{
+"text": "E",
+"start": 171.086,
+"end": 171.19
+},
+{
+"text": "disse",
+"start": 171.203,
+"end": 171.502
+},
+{
+"text": "Jesus",
+"start": 171.515,
+"end": 172.192
+}
+]
+},
+{
+"quem": "A",
+"texto": "Mandai assentar os homens.",
+"de": 172.942,
+"ate": 174.934,
+"palavras": [
+{
+"text": "Mandai",
+"start": 172.992,
+"end": 173.511
+},
+{
+"text": "assentar",
+"start": 173.524,
+"end": 174.083
+},
+{
+"text": "os",
+"start": 174.096,
+"end": 174.149
+},
+{
+"text": "homens",
+"start": 174.163,
+"end": 174.734
+}
+]
+},
+{
+"quem": "N",
+"texto": "E havia muita relva naquele lugar. Assentaram-se, pois, os homens, em número de quase cinco mil.",
+"de": 176.054,
+"ate": 182.335,
+"palavras": [
+{
+"text": "E",
+"start": 176.104,
+"end": 176.222
+},
+{
+"text": "havia",
+"start": 176.235,
+"end": 176.56
+},
+{
+"text": "muita",
+"start": 176.573,
+"end": 176.925
+},
+{
+"text": "relva",
+"start": 176.938,
+"end": 177.289
+},
+{
+"text": "naquele",
+"start": 177.302,
+"end": 177.706
+},
+{
+"text": "lugar",
+"start": 177.719,
+"end": 178.149
+},
+{
+"text": "Assentaram-se",
+"start": 178.424,
+"end": 179.284
+},
+{
+"text": "pois",
+"start": 179.323,
+"end": 179.661
+},
+{
+"text": "os",
+"start": 179.726,
+"end": 179.804
+},
+{
+"text": "homens",
+"start": 179.817,
+"end": 180.377
+},
+{
+"text": "em",
+"start": 180.482,
+"end": 180.573
+},
+{
+"text": "número",
+"start": 180.586,
+"end": 180.924
+},
+{
+"text": "de",
+"start": 180.937,
+"end": 181.054
+},
+{
+"text": "quase",
+"start": 181.067,
+"end": 181.432
+},
+{
+"text": "cinco",
+"start": 181.445,
+"end": 181.823
+},
+{
+"text": "mil.",
+"start": 181.836,
+"end": 182.135
+}
+]
+},
+{
+"quem": "E",
+"texto": "Todo mundo sentou na grama, igualzinho ao nosso piquenique!",
+"de": 182.885,
+"ate": 186.296,
+"palavras": [
+{
+"text": "Todo",
+"start": 182.935,
+"end": 183.212
+},
+{
+"text": "mundo",
+"start": 183.224,
+"end": 183.524
+},
+{
+"text": "sentou",
+"start": 183.536,
+"end": 183.873
+},
+{
+"text": "na",
+"start": 183.885,
+"end": 184.017
+},
+{
+"text": "grama",
+"start": 184.029,
+"end": 184.39
+},
+{
+"text": "igualzinho",
+"start": 184.534,
+"end": 185.099
+},
+{
+"text": "ao",
+"start": 185.111,
+"end": 185.195
+},
+{
+"text": "nosso",
+"start": 185.207,
+"end": 185.483
+},
+{
+"text": "piquenique",
+"start": 185.495,
+"end": 186.096
+}
+]
+},
+{
+"quem": "N",
+"texto": "E Jesus tomou os pães e, havendo dado graças, repartiu-os pelos discípulos.",
+"de": 186.716,
+"ate": 191.55,
+"palavras": [
+{
+"text": "E",
+"start": 186.766,
+"end": 186.831
+},
+{
+"text": "Jesus",
+"start": 186.844,
+"end": 187.3
+},
+{
+"text": "tomou",
+"start": 187.313,
+"end": 187.6
+},
+{
+"text": "os",
+"start": 187.613,
+"end": 187.743
+},
+{
+"text": "pães",
+"start": 187.756,
+"end": 188.029
+},
+{
+"text": "e",
+"start": 188.042,
+"end": 188.159
+},
+{
+"text": "havendo",
+"start": 188.251,
+"end": 188.641
+},
+{
+"text": "dado",
+"start": 188.654,
+"end": 188.954
+},
+{
+"text": "graças",
+"start": 188.967,
+"end": 189.501
+},
+{
+"text": "repartiu-os",
+"start": 189.618,
+"end": 190.256
+},
+{
+"text": "pelos",
+"start": 190.269,
+"end": 190.542
+},
+{
+"text": "discípulos",
+"start": 190.555,
+"end": 191.35
+}
+]
+},
+{
+"quem": "M",
+"texto": "O rapaz deu o lanche inteirinho! Sem guardar nada!",
+"de": 192.6,
+"ate": 196.758,
+"palavras": [
+{
+"text": "O",
+"start": 192.65,
+"end": 192.772
+},
+{
+"text": "rapaz",
+"start": 192.784,
+"end": 193.226
+},
+{
+"text": "deu",
+"start": 193.238,
+"end": 193.434
+},
+{
+"text": "o",
+"start": 193.446,
+"end": 193.471
+},
+{
+"text": "lanche",
+"start": 193.483,
+"end": 193.863
+},
+{
+"text": "inteirinho",
+"start": 193.875,
+"end": 194.463
+},
+{
+"text": "Sem",
+"start": 195.308,
+"end": 195.614
+},
+{
+"text": "guardar",
+"start": 195.627,
+"end": 196.105
+},
+{
+"text": "nada",
+"start": 196.117,
+"end": 196.558
+}
+]
+},
+{
+"quem": "N",
+"texto": "E os discípulos repartiram pelos que estavam assentados; e igualmente também dos peixes, quanto eles queriam.",
+"de": 197.178,
+"ate": 203.392,
+"palavras": [
+{
+"text": "E",
+"start": 197.228,
+"end": 197.332
+},
+{
+"text": "os",
+"start": 197.345,
+"end": 197.449
+},
+{
+"text": "discípulos",
+"start": 197.462,
+"end": 197.996
+},
+{
+"text": "repartiram",
+"start": 198.009,
+"end": 198.634
+},
+{
+"text": "pelos",
+"start": 198.647,
+"end": 198.908
+},
+{
+"text": "que",
+"start": 198.921,
+"end": 198.999
+},
+{
+"text": "estavam",
+"start": 199.012,
+"end": 199.429
+},
+{
+"text": "assentados",
+"start": 199.442,
+"end": 200.184
+},
+{
+"text": "e",
+"start": 200.457,
+"end": 200.522
+},
+{
+"text": "igualmente",
+"start": 200.535,
+"end": 201.121
+},
+{
+"text": "também",
+"start": 201.134,
+"end": 201.486
+},
+{
+"text": "dos",
+"start": 201.499,
+"end": 201.694
+},
+{
+"text": "peixes",
+"start": 201.707,
+"end": 202.163
+},
+{
+"text": "quanto",
+"start": 202.202,
+"end": 202.488
+},
+{
+"text": "eles",
+"start": 202.501,
+"end": 202.684
+},
+{
+"text": "queriam",
+"start": 202.697,
+"end": 203.192
+}
+]
+},
+{
+"quem": "E",
+"texto": "Tem pão, e mais pão, e mais pão! Todo mundo está comendo!",
+"de": 203.942,
+"ate": 207.591,
+"palavras": [
+{
+"text": "Tem",
+"start": 203.992,
+"end": 204.172
+},
+{
+"text": "pão",
+"start": 204.184,
+"end": 204.472
+},
+{
+"text": "e",
+"start": 204.508,
+"end": 204.568
+},
+{
+"text": "mais",
+"start": 204.58,
+"end": 204.833
+},
+{
+"text": "pão",
+"start": 204.845,
+"end": 205.121
+},
+{
+"text": "e",
+"start": 205.193,
+"end": 205.266
+},
+{
+"text": "mais",
+"start": 205.278,
+"end": 205.542
+},
+{
+"text": "pão",
+"start": 205.554,
+"end": 205.855
+},
+{
+"text": "Todo",
+"start": 206.105,
+"end": 206.381
+},
+{
+"text": "mundo",
+"start": 206.393,
+"end": 206.658
+},
+{
+"text": "está",
+"start": 206.67,
+"end": 206.862
+},
+{
+"text": "comendo",
+"start": 206.874,
+"end": 207.391
+}
+]
+},
+{
+"quem": "L",
+"texto": "Olha como o lanche vai passando de mão em mão!",
+"de": 208.011,
+"ate": 210.516,
+"palavras": [
+{
+"text": "Olha",
+"start": 208.061,
+"end": 208.331
+},
+{
+"text": "como",
+"start": 208.343,
+"end": 208.563
+},
+{
+"text": "o",
+"start": 208.576,
+"end": 208.612
+},
+{
+"text": "lanche",
+"start": 208.625,
+"end": 208.98
+},
+{
+"text": "vai",
+"start": 208.992,
+"end": 209.127
+},
+{
+"text": "passando",
+"start": 209.139,
+"end": 209.568
+},
+{
+"text": "de",
+"start": 209.581,
+"end": 209.679
+},
+{
+"text": "mão",
+"start": 209.691,
+"end": 209.899
+},
+{
+"text": "em",
+"start": 209.912,
+"end": 210.01
+},
+{
+"text": "mão",
+"start": 210.022,
+"end": 210.316
+}
+]
+},
+{
+"quem": "N",
+"texto": "E, quando estavam saciados, disse aos seus discípulos:",
+"de": 210.936,
+"ate": 214.233,
+"palavras": [
+{
+"text": "E",
+"start": 210.986,
+"end": 211.09
+},
+{
+"text": "quando",
+"start": 211.116,
+"end": 211.351
+},
+{
+"text": "estavam",
+"start": 211.364,
+"end": 211.728
+},
+{
+"text": "saciados",
+"start": 211.741,
+"end": 212.483
+},
+{
+"text": "disse",
+"start": 212.627,
+"end": 212.926
+},
+{
+"text": "aos",
+"start": 212.939,
+"end": 213.069
+},
+{
+"text": "seus",
+"start": 213.082,
+"end": 213.291
+},
+{
+"text": "discípulos",
+"start": 213.304,
+"end": 214.033
+}
+]
+},
+{
+"quem": "A",
+"texto": "Recolhei os pedaços que sobejaram, para que nada se perca.",
+"de": 214.783,
+"ate": 218.756,
+"palavras": [
+{
+"text": "Recolhei",
+"start": 214.833,
+"end": 215.351
+},
+{
+"text": "os",
+"start": 215.365,
+"end": 215.484
+},
+{
+"text": "pedaços",
+"start": 215.498,
+"end": 216.07
+},
+{
+"text": "que",
+"start": 216.083,
+"end": 216.189
+},
+{
+"text": "sobejaram",
+"start": 216.203,
+"end": 216.881
+},
+{
+"text": "para",
+"start": 217.2,
+"end": 217.426
+},
+{
+"text": "que",
+"start": 217.439,
+"end": 217.572
+},
+{
+"text": "nada",
+"start": 217.585,
+"end": 217.958
+},
+{
+"text": "se",
+"start": 217.971,
+"end": 218.117
+},
+{
+"text": "perca",
+"start": 218.131,
+"end": 218.556
+}
+]
+}
+]
+},
+{
+"id": "c3",
+"de": 219.77625850340132,
+"ate": 255.22582766439908,
+"falas": [
+{
+"quem": "N",
+"texto": "Recolheram-nos, pois, e encheram doze cestos de pedaços dos cinco pães de cevada, que sobejaram aos que haviam comido.",
+"de": 220.476,
+"ate": 227.81,
+"palavras": [
+{
+"text": "Recolheram-nos",
+"start": 220.526,
+"end": 221.334
+},
+{
+"text": "pois",
+"start": 221.36,
+"end": 221.711
+},
+{
+"text": "e",
+"start": 221.737,
+"end": 221.802
+},
+{
+"text": "encheram",
+"start": 221.815,
+"end": 222.284
+},
+{
+"text": "doze",
+"start": 222.297,
+"end": 222.649
+},
+{
+"text": "cestos",
+"start": 222.662,
+"end": 223.209
+},
+{
+"text": "de",
+"start": 223.222,
+"end": 223.313
+},
+{
+"text": "pedaços",
+"start": 223.326,
+"end": 223.912
+},
+{
+"text": "dos",
+"start": 223.925,
+"end": 224.094
+},
+{
+"text": "cinco",
+"start": 224.107,
+"end": 224.446
+},
+{
+"text": "pães",
+"start": 224.459,
+"end": 224.732
+},
+{
+"text": "de",
+"start": 224.745,
+"end": 224.836
+},
+{
+"text": "cevada",
+"start": 224.849,
+"end": 225.422
+},
+{
+"text": "que",
+"start": 225.617,
+"end": 225.722
+},
+{
+"text": "sobejaram",
+"start": 225.735,
+"end": 226.412
+},
+{
+"text": "aos",
+"start": 226.425,
+"end": 226.607
+},
+{
+"text": "que",
+"start": 226.62,
+"end": 226.724
+},
+{
+"text": "haviam",
+"start": 226.737,
+"end": 227.063
+},
+{
+"text": "comido",
+"start": 227.076,
+"end": 227.61
+}
+]
+},
+{
+"quem": "E",
+"texto": "Doze cestos cheinhos! Sobrou pão!",
+"de": 228.36,
+"ate": 231.06,
+"palavras": [
+{
+"text": "Doze",
+"start": 228.41,
+"end": 228.746
+},
+{
+"text": "cestos",
+"start": 228.758,
+"end": 229.179
+},
+{
+"text": "cheinhos",
+"start": 229.191,
+"end": 229.792
+},
+{
+"text": "Sobrou",
+"start": 230.042,
+"end": 230.499
+},
+{
+"text": "pão",
+"start": 230.523,
+"end": 230.86
+}
+]
+},
+{
+"quem": "M",
+"texto": "Do lanche de um menino! Eu nem acredito!",
+"de": 231.48,
+"ate": 235.025,
+"palavras": [
+{
+"text": "Do",
+"start": 231.53,
+"end": 231.738
+},
+{
+"text": "lanche",
+"start": 231.75,
+"end": 232.204
+},
+{
+"text": "de",
+"start": 232.216,
+"end": 232.314
+},
+{
+"text": "um",
+"start": 232.326,
+"end": 232.388
+},
+{
+"text": "menino",
+"start": 232.4,
+"end": 232.865
+},
+{
+"text": "Eu",
+"start": 233.71,
+"end": 233.882
+},
+{
+"text": "nem",
+"start": 233.894,
+"end": 234.176
+},
+{
+"text": "acredito",
+"start": 234.188,
+"end": 234.825
+}
+]
+},
+{
+"quem": "N",
+"texto": "Vendo, pois, aqueles homens o milagre que Jesus tinha feito, diziam: Este é verdadeiramente o Profeta que devia vir ao mundo.",
+"de": 235.445,
+"ate": 243.234,
+"palavras": [
+{
+"text": "Vendo",
+"start": 235.495,
+"end": 235.951
+},
+{
+"text": "pois",
+"start": 235.977,
+"end": 236.342
+},
+{
+"text": "aqueles",
+"start": 236.381,
+"end": 236.706
+},
+{
+"text": "homens",
+"start": 236.719,
+"end": 237.123
+},
+{
+"text": "o",
+"start": 237.136,
+"end": 237.253
+},
+{
+"text": "milagre",
+"start": 237.266,
+"end": 237.774
+},
+{
+"text": "que",
+"start": 237.787,
+"end": 237.878
+},
+{
+"text": "Jesus",
+"start": 237.891,
+"end": 238.334
+},
+{
+"text": "tinha",
+"start": 238.347,
+"end": 238.594
+},
+{
+"text": "feito",
+"start": 238.607,
+"end": 239.024
+},
+{
+"text": "diziam",
+"start": 239.063,
+"end": 239.649
+},
+{
+"text": "Este",
+"start": 239.935,
+"end": 240.222
+},
+{
+"text": "é",
+"start": 240.235,
+"end": 240.274
+},
+{
+"text": "verdadeiramente",
+"start": 240.287,
+"end": 241.185
+},
+{
+"text": "o",
+"start": 241.198,
+"end": 241.224
+},
+{
+"text": "Profeta",
+"start": 241.237,
+"end": 241.797
+},
+{
+"text": "que",
+"start": 241.81,
+"end": 241.902
+},
+{
+"text": "devia",
+"start": 241.915,
+"end": 242.292
+},
+{
+"text": "vir",
+"start": 242.305,
+"end": 242.487
+},
+{
+"text": "ao",
+"start": 242.5,
+"end": 242.592
+},
+{
+"text": "mundo",
+"start": 242.605,
+"end": 243.034
+}
+]
+},
+{
+"quem": "L",
+"texto": "Jesus alimentou todo mundo, a partir do lanche de um rapaz.",
+"de": 244.184,
+"ate": 247.903,
+"palavras": [
+{
+"text": "Jesus",
+"start": 244.234,
+"end": 244.651
+},
+{
+"text": "alimentou",
+"start": 244.663,
+"end": 245.252
+},
+{
+"text": "todo",
+"start": 245.301,
+"end": 245.57
+},
+{
+"text": "mundo",
+"start": 245.582,
+"end": 245.962
+},
+{
+"text": "a",
+"start": 245.999,
+"end": 246.06
+},
+{
+"text": "partir",
+"start": 246.073,
+"end": 246.428
+},
+{
+"text": "do",
+"start": 246.44,
+"end": 246.563
+},
+{
+"text": "lanche",
+"start": 246.575,
+"end": 246.93
+},
+{
+"text": "de",
+"start": 246.943,
+"end": 247.028
+},
+{
+"text": "um",
+"start": 247.041,
+"end": 247.114
+},
+{
+"text": "rapaz",
+"start": 247.126,
+"end": 247.702
+}
+]
+},
+{
+"quem": "M",
+"texto": "Hum... eu acho que fui um pouquinho egoísta com a Eloá.",
+"de": 248.323,
+"ate": 251.563,
+"palavras": [
+{
+"text": "Hum",
+"start": 248.373,
+"end": 248.63
+},
+{
+"text": "eu",
+"start": 248.912,
+"end": 249.108
+},
+{
+"text": "acho",
+"start": 249.12,
+"end": 249.402
+},
+{
+"text": "que",
+"start": 249.414,
+"end": 249.537
+},
+{
+"text": "fui",
+"start": 249.549,
+"end": 249.696
+},
+{
+"text": "um",
+"start": 249.708,
+"end": 249.806
+},
+{
+"text": "pouquinho",
+"start": 249.819,
+"end": 250.223
+},
+{
+"text": "egoísta",
+"start": 250.235,
+"end": 250.725
+},
+{
+"text": "com",
+"start": 250.738,
+"end": 250.873
+},
+{
+"text": "a",
+"start": 250.885,
+"end": 250.909
+},
+{
+"text": "Eloá",
+"start": 250.922,
+"end": 251.363
+}
+]
+},
+{
+"quem": "L",
+"texto": "Então vamos voltar para casa, turma!",
+"de": 251.983,
+"ate": 254.206,
+"palavras": [
+{
+"text": "Então",
+"start": 252.033,
+"end": 252.351
+},
+{
+"text": "vamos",
+"start": 252.364,
+"end": 252.621
+},
+{
+"text": "voltar",
+"start": 252.633,
+"end": 252.952
+},
+{
+"text": "para",
+"start": 252.964,
+"end": 253.148
+},
+{
+"text": "casa",
+"start": 253.16,
+"end": 253.565
+},
+{
+"text": "turma",
+"start": 253.601,
+"end": 254.006
+}
+]
+}
+]
+},
+{
+"id": "volta",
+"de": 255.22582766439908,
+"ate": 301.6241723356009,
+"falas": [
+{
+"quem": "N",
+"texto": "E a luz da lanterna trouxe a turma de volta para o quintal.",
+"de": 255.926,
+"ate": 259.444,
+"palavras": [
+{
+"text": "E",
+"start": 255.976,
+"end": 256.08
+},
+{
+"text": "a",
+"start": 256.093,
+"end": 256.171
+},
+{
+"text": "luz",
+"start": 256.184,
+"end": 256.392
+},
+{
+"text": "da",
+"start": 256.406,
+"end": 256.497
+},
+{
+"text": "lanterna",
+"start": 256.51,
+"end": 257.122
+},
+{
+"text": "trouxe",
+"start": 257.135,
+"end": 257.499
+},
+{
+"text": "a",
+"start": 257.512,
+"end": 257.577
+},
+{
+"text": "turma",
+"start": 257.603,
+"end": 257.955
+},
+{
+"text": "de",
+"start": 257.968,
+"end": 258.085
+},
+{
+"text": "volta",
+"start": 258.098,
+"end": 258.515
+},
+{
+"text": "para",
+"start": 258.528,
+"end": 258.684
+},
+{
+"text": "o",
+"start": 258.697,
+"end": 258.723
+},
+{
+"text": "quintal",
+"start": 258.736,
+"end": 259.244
+}
+]
+},
+{
+"quem": "M",
+"texto": "Eloá, desculpa! Toma, vamos dividir o meu lanche!",
+"de": 259.994,
+"ate": 264.814,
+"palavras": [
+{
+"text": "Eloá",
+"start": 260.044,
+"end": 260.547
+},
+{
+"text": "desculpa",
+"start": 260.816,
+"end": 261.564
+},
+{
+"text": "Toma",
+"start": 262.408,
+"end": 262.739
+},
+{
+"text": "vamos",
+"start": 263.046,
+"end": 263.352
+},
+{
+"text": "dividir",
+"start": 263.364,
+"end": 263.818
+},
+{
+"text": "o",
+"start": 263.83,
+"end": 263.879
+},
+{
+"text": "meu",
+"start": 263.891,
+"end": 264.112
+},
+{
+"text": "lanche",
+"start": 264.124,
+"end": 264.614
+}
+]
+},
+{
+"quem": "E",
+"texto": "Oba! Obrigada, Miguel! Fica bem mais gostoso quando a gente divide!",
+"de": 265.234,
+"ate": 269.821,
+"palavras": [
+{
+"text": "Oba",
+"start": 265.284,
+"end": 265.717
+},
+{
+"text": "Obrigada",
+"start": 265.967,
+"end": 266.58
+},
+{
+"text": "Miguel",
+"start": 266.604,
+"end": 267.061
+},
+{
+"text": "Fica",
+"start": 267.314,
+"end": 267.59
+},
+{
+"text": "bem",
+"start": 267.602,
+"end": 267.83
+},
+{
+"text": "mais",
+"start": 267.842,
+"end": 268.047
+},
+{
+"text": "gostoso",
+"start": 268.059,
+"end": 268.576
+},
+{
+"text": "quando",
+"start": 268.588,
+"end": 268.792
+},
+{
+"text": "a",
+"start": 268.804,
+"end": 268.852
+},
+{
+"text": "gente",
+"start": 268.864,
+"end": 269.116
+},
+{
+"text": "divide",
+"start": 269.128,
+"end": 269.621
+}
+]
+},
+{
+"quem": "N",
+"texto": "O Miguel partiu o pão ao meio, e a Eloá abriu um sorriso de orelha a orelha.",
+"de": 270.241,
+"ate": 274.879,
+"palavras": [
+{
+"text": "O",
+"start": 270.291,
+"end": 270.369
+},
+{
+"text": "Miguel",
+"start": 270.382,
+"end": 270.786
+},
+{
+"text": "partiu",
+"start": 270.799,
+"end": 271.164
+},
+{
+"text": "o",
+"start": 271.177,
+"end": 271.216
+},
+{
+"text": "pão",
+"start": 271.242,
+"end": 271.489
+},
+{
+"text": "ao",
+"start": 271.502,
+"end": 271.593
+},
+{
+"text": "meio",
+"start": 271.606,
+"end": 271.997
+},
+{
+"text": "e",
+"start": 272.218,
+"end": 272.309
+},
+{
+"text": "a",
+"start": 272.322,
+"end": 272.388
+},
+{
+"text": "Eloá",
+"start": 272.401,
+"end": 272.752
+},
+{
+"text": "abriu",
+"start": 272.765,
+"end": 273.039
+},
+{
+"text": "um",
+"start": 273.052,
+"end": 273.13
+},
+{
+"text": "sorriso",
+"start": 273.143,
+"end": 273.664
+},
+{
+"text": "de",
+"start": 273.677,
+"end": 273.768
+},
+{
+"text": "orelha",
+"start": 273.781,
+"end": 274.119
+},
+{
+"text": "a",
+"start": 274.132,
+"end": 274.211
+},
+{
+"text": "orelha",
+"start": 274.224,
+"end": 274.679
+}
+]
+},
+{
+"quem": "L",
+"texto": "Quando a gente reparte com carinho, todo mundo fica feliz.",
+"de": 275.429,
+"ate": 278.657,
+"palavras": [
+{
+"text": "Quando",
+"start": 275.479,
+"end": 275.7
+},
+{
+"text": "a",
+"start": 275.712,
+"end": 275.761
+},
+{
+"text": "gente",
+"start": 275.773,
+"end": 276.031
+},
+{
+"text": "reparte",
+"start": 276.043,
+"end": 276.496
+},
+{
+"text": "com",
+"start": 276.509,
+"end": 276.656
+},
+{
+"text": "carinho",
+"start": 276.668,
+"end": 277.121
+},
+{
+"text": "todo",
+"start": 277.183,
+"end": 277.465
+},
+{
+"text": "mundo",
+"start": 277.477,
+"end": 277.759
+},
+{
+"text": "fica",
+"start": 277.771,
+"end": 278.041
+},
+{
+"text": "feliz",
+"start": 278.053,
+"end": 278.457
+}
+]
+},
+{
+"quem": "N",
+"texto": "É hora do Versículo da Lumi! Vamos repetir juntos?",
+"de": 279.077,
+"ate": 282.845,
+"palavras": [
+{
+"text": "É",
+"start": 279.127,
+"end": 279.257
+},
+{
+"text": "hora",
+"start": 279.27,
+"end": 279.57
+},
+{
+"text": "do",
+"start": 279.583,
+"end": 279.687
+},
+{
+"text": "Versículo",
+"start": 279.7,
+"end": 280.286
+},
+{
+"text": "da",
+"start": 280.299,
+"end": 280.416
+},
+{
+"text": "Lumi",
+"start": 280.429,
+"end": 280.846
+},
+{
+"text": "Vamos",
+"start": 281.122,
+"end": 281.499
+},
+{
+"text": "repetir",
+"start": 281.512,
+"end": 281.994
+},
+{
+"text": "juntos",
+"start": 282.007,
+"end": 282.645
+}
+]
+},
+{
+"quem": "L",
+"texto": "Deus ama quem dá com alegria. Segunda Coríntios nove, versículo sete.",
+"de": 283.395,
+"ate": 288.056,
+"palavras": [
+{
+"text": "Deus",
+"start": 283.445,
+"end": 283.666
+},
+{
+"text": "ama",
+"start": 283.678,
+"end": 284.033
+},
+{
+"text": "quem",
+"start": 284.045,
+"end": 284.229
+},
+{
+"text": "dá",
+"start": 284.242,
+"end": 284.389
+},
+{
+"text": "com",
+"start": 284.401,
+"end": 284.548
+},
+{
+"text": "alegria",
+"start": 284.56,
+"end": 285.099
+},
+{
+"text": "Segunda",
+"start": 285.356,
+"end": 285.87
+},
+{
+"text": "Coríntios",
+"start": 285.883,
+"end": 286.385
+},
+{
+"text": "nove",
+"start": 286.397,
+"end": 286.765
+},
+{
+"text": "versículo",
+"start": 286.814,
+"end": 287.329
+},
+{
+"text": "sete",
+"start": 287.341,
+"end": 287.856
+}
+]
+},
+{
+"quem": "E",
+"texto": "Deus ama quem dá com alegria!",
+"de": 288.476,
+"ate": 290.36,
+"palavras": [
+{
+"text": "Deus",
+"start": 288.526,
+"end": 288.742
+},
+{
+"text": "ama",
+"start": 288.754,
+"end": 289.103
+},
+{
+"text": "quem",
+"start": 289.115,
+"end": 289.283
+},
+{
+"text": "dá",
+"start": 289.295,
+"end": 289.463
+},
+{
+"text": "com",
+"start": 289.475,
+"end": 289.607
+},
+{
+"text": "alegria",
+"start": 289.62,
+"end": 290.16
+}
+]
+},
+{
+"quem": "M",
+"texto": "Deus ama quem dá com alegria!",
+"de": 290.78,
+"ate": 292.844,
+"palavras": [
+{
+"text": "Deus",
+"start": 290.83,
+"end": 291.112
+},
+{
+"text": "ama",
+"start": 291.125,
+"end": 291.492
+},
+{
+"text": "quem",
+"start": 291.504,
+"end": 291.701
+},
+{
+"text": "dá",
+"start": 291.713,
+"end": 291.884
+},
+{
+"text": "com",
+"start": 291.897,
+"end": 292.068
+},
+{
+"text": "alegria",
+"start": 292.08,
+"end": 292.644
+}
+]
+},
+{
+"quem": "N",
+"texto": "Jesus gosta de ver a gente repartindo com alegria e com carinho.",
+"de": 293.264,
+"ate": 297.316,
+"palavras": [
+{
+"text": "Jesus",
+"start": 293.314,
+"end": 293.809
+},
+{
+"text": "gosta",
+"start": 293.822,
+"end": 294.239
+},
+{
+"text": "de",
+"start": 294.252,
+"end": 294.369
+},
+{
+"text": "ver",
+"start": 294.382,
+"end": 294.577
+},
+{
+"text": "a",
+"start": 294.59,
+"end": 294.668
+},
+{
+"text": "gente",
+"start": 294.681,
+"end": 295.046
+},
+{
+"text": "repartindo",
+"start": 295.059,
+"end": 295.658
+},
+{
+"text": "com",
+"start": 295.671,
+"end": 295.801
+},
+{
+"text": "alegria",
+"start": 295.814,
+"end": 296.361
+},
+{
+"text": "e",
+"start": 296.374,
+"end": 296.439
+},
+{
+"text": "com",
+"start": 296.452,
+"end": 296.608
+},
+{
+"text": "carinho",
+"start": 296.621,
+"end": 297.116
+}
+]
+},
+{
+"quem": "E",
+"texto": "Agora, vamos cantar o louvor dos cinco pães!",
+"de": 297.866,
+"ate": 300.604,
+"palavras": [
+{
+"text": "Agora",
+"start": 297.916,
+"end": 298.349
+},
+{
+"text": "vamos",
+"start": 298.373,
+"end": 298.625
+},
+{
+"text": "cantar",
+"start": 298.637,
+"end": 298.998
+},
+{
+"text": "o",
+"start": 299.01,
+"end": 299.046
+},
+{
+"text": "louvor",
+"start": 299.058,
+"end": 299.419
+},
+{
+"text": "dos",
+"start": 299.431,
+"end": 299.599
+},
+{
+"text": "cinco",
+"start": 299.611,
+"end": 299.911
+},
+{
+"text": "pães",
+"start": 299.923,
+"end": 300.404
+}
+]
+}
+]
+},
+{
+"id": "musica_final",
+"de": 301.6241723356009,
+"ate": 375.10115646258504,
+"musica": "final",
+"abre": 4.3,
+"periodo": 0.518,
+"fase": 0.02,
+"palavras": [
+{
+"text": "Ei",
+"start": 305.924,
+"end": 306.604,
+"nota": 60,
+"novaLinha": true
+},
+{
+"text": "turminha",
+"start": 307.704,
+"end": 308.004,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "Vem",
+"start": 308.304,
+"end": 308.984,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "cantar",
+"start": 308.984,
+"end": 309.664,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "Cinco",
+"start": 310.304,
+"end": 310.804,
+"nota": 60,
+"novaLinha": true
+},
+{
+"text": "pães",
+"start": 310.804,
+"end": 311.584,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "e",
+"start": 311.584,
+"end": 311.924,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "dois",
+"start": 311.924,
+"end": 312.244,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "peixinhos",
+"start": 312.244,
+"end": 312.683,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "Hey",
+"start": 312.683,
+"end": 313.078,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "Hey",
+"start": 313.121,
+"end": 314.021,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "Mão",
+"start": 314.584,
+"end": 314.784,
+"nota": 60,
+"novaLinha": true
+},
+{
+"text": "pra",
+"start": 314.784,
+"end": 314.964,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "cima",
+"start": 314.964,
+"end": 315.384,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "vem",
+"start": 315.584,
+"end": 315.784,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "cantar",
+"start": 317.564,
+"end": 317.864,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "Uô",
+"start": 318.164,
+"end": 318.264,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "uô",
+"start": 318.264,
+"end": 318.444,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "Quem",
+"start": 318.684,
+"end": 318.964,
+"nota": 60,
+"novaLinha": true
+},
+{
+"text": "reparte",
+"start": 318.964,
+"end": 319.584,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "com",
+"start": 319.584,
+"end": 319.924,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "alegria",
+"start": 319.924,
+"end": 320.624,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "vê",
+"start": 320.624,
+"end": 320.984,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "o",
+"start": 320.984,
+"end": 321.104,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "pouco",
+"start": 321.204,
+"end": 321.402,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "se",
+"start": 321.424,
+"end": 321.622,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "multiplicar",
+"start": 321.644,
+"end": 322.684,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "Bate",
+"start": 322.851,
+"end": 323.259,
+"nota": 60,
+"novaLinha": true
+},
+{
+"text": "palma",
+"start": 323.304,
+"end": 323.671,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "bate",
+"start": 323.671,
+"end": 324.001,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "o",
+"start": 324.037,
+"end": 324.367,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "pé",
+"start": 324.404,
+"end": 324.644,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "Aleluia",
+"start": 326.524,
+"end": 326.824,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "Um",
+"start": 327.124,
+"end": 327.804,
+"nota": 60,
+"novaLinha": true
+},
+{
+"text": "menino",
+"start": 327.804,
+"end": 328.384,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "lá",
+"start": 331.784,
+"end": 332.084,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "no",
+"start": 332.384,
+"end": 332.564,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "monte",
+"start": 332.564,
+"end": 332.944,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "seu",
+"start": 332.944,
+"end": 333.444,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "lanchinho",
+"start": 333.444,
+"end": 333.984,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "ofereceu",
+"start": 333.984,
+"end": 334.904,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "Jesus",
+"start": 334.904,
+"end": 335.804,
+"nota": 60,
+"novaLinha": true
+},
+{
+"text": "deu",
+"start": 335.804,
+"end": 336.204,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "graças",
+"start": 336.204,
+"end": 336.744,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "ao",
+"start": 336.744,
+"end": 337.004,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "Senhor",
+"start": 337.004,
+"end": 337.404,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "e",
+"start": 337.544,
+"end": 338.03,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "o",
+"start": 338.084,
+"end": 338.304,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "pão",
+"start": 338.304,
+"end": 338.524,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "se",
+"start": 338.524,
+"end": 338.804,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "repartiu",
+"start": 342.644,
+"end": 342.944,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "Todo",
+"start": 343.244,
+"end": 343.804,
+"nota": 60,
+"novaLinha": true
+},
+{
+"text": "mundo",
+"start": 343.804,
+"end": 344.344,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "se",
+"start": 344.344,
+"end": 344.704,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "sentou",
+"start": 344.704,
+"end": 345.384,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "todo",
+"start": 345.384,
+"end": 345.844,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "mundo",
+"start": 345.844,
+"end": 346.444,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "se",
+"start": 346.444,
+"end": 346.804,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "fartou",
+"start": 346.804,
+"end": 347.464,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "Doze",
+"start": 347.464,
+"end": 348.084,
+"nota": 60,
+"novaLinha": true
+},
+{
+"text": "cestos",
+"start": 348.084,
+"end": 348.604,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "sobejaram",
+"start": 348.604,
+"end": 349.804,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "que",
+"start": 349.804,
+"end": 350.244,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "bênção",
+"start": 350.244,
+"end": 350.804,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "o",
+"start": 350.804,
+"end": 351.144,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "Senhor",
+"start": 351.144,
+"end": 351.424,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "mandou",
+"start": 351.424,
+"end": 352.284,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "Cinco",
+"start": 352.366,
+"end": 352.63,
+"nota": 60,
+"novaLinha": true
+},
+{
+"text": "pães",
+"start": 352.659,
+"end": 352.923,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "e",
+"start": 352.953,
+"end": 353.217,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "dois",
+"start": 353.246,
+"end": 353.51,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "peixinhos",
+"start": 353.54,
+"end": 353.804,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "Hey",
+"start": 353.833,
+"end": 354.097,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "Hey",
+"start": 354.127,
+"end": 355.007,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "Mão",
+"start": 355.105,
+"end": 355.369,
+"nota": 60,
+"novaLinha": true
+},
+{
+"text": "pra",
+"start": 355.398,
+"end": 355.662,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "cima",
+"start": 355.692,
+"end": 355.956,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "vem",
+"start": 355.985,
+"end": 356.249,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "cantar",
+"start": 356.279,
+"end": 356.543,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "Uô",
+"start": 356.572,
+"end": 356.836,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "uô",
+"start": 356.866,
+"end": 357.746,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "Quem",
+"start": 357.844,
+"end": 358.264,
+"nota": 60,
+"novaLinha": true
+},
+{
+"text": "reparte",
+"start": 358.264,
+"end": 358.884,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "com",
+"start": 358.884,
+"end": 359.244,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "alegria",
+"start": 359.244,
+"end": 359.924,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "vê",
+"start": 359.924,
+"end": 360.264,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "o",
+"start": 360.264,
+"end": 360.497,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "pouco",
+"start": 360.497,
+"end": 360.707,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "se",
+"start": 360.731,
+"end": 360.941,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "multiplicar",
+"start": 360.964,
+"end": 362.004,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "Bate",
+"start": 362.128,
+"end": 362.52,
+"nota": 60,
+"novaLinha": true
+},
+{
+"text": "palma",
+"start": 362.564,
+"end": 362.977,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "bate",
+"start": 362.977,
+"end": 363.349,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "o",
+"start": 363.391,
+"end": 363.763,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "pé",
+"start": 363.804,
+"end": 363.924,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "Aleluia",
+"start": 366.104,
+"end": 366.404,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "Cinco",
+"start": 366.704,
+"end": 367.184,
+"nota": 60,
+"novaLinha": true
+},
+{
+"text": "pães",
+"start": 367.184,
+"end": 367.684,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "e",
+"start": 367.684,
+"end": 367.824,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "dois",
+"start": 367.824,
+"end": 368.124,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "peixinhos",
+"start": 371.924,
+"end": 372.224,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "Aleluia",
+"start": 372.524,
+"end": 373.051,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "Êêê",
+"start": 373.051,
+"end": 373.951,
+"nota": 60,
+"novaLinha": false
+}
+]
+},
+{
+"id": "tchau",
+"de": 375.40115646258505,
+"ate": 391.64226757369624,
+"falas": [
+{
+"quem": "L",
+"texto": "Até logo, turminha! Gostou de ver Jesus alimentar tanta gente com a gente?",
+"de": 376.101,
+"ate": 380.934,
+"palavras": [
+{
+"text": "Até",
+"start": 376.151,
+"end": 376.396
+},
+{
+"text": "logo",
+"start": 376.409,
+"end": 376.776
+},
+{
+"text": "turminha",
+"start": 376.801,
+"end": 377.315
+},
+{
+"text": "Gostou",
+"start": 377.572,
+"end": 377.927
+},
+{
+"text": "de",
+"start": 377.939,
+"end": 378.062
+},
+{
+"text": "ver",
+"start": 378.074,
+"end": 378.27
+},
+{
+"text": "Jesus",
+"start": 378.283,
+"end": 378.65
+},
+{
+"text": "alimentar",
+"start": 378.662,
+"end": 379.263
+},
+{
+"text": "tanta",
+"start": 379.336,
+"end": 379.631
+},
+{
+"text": "gente",
+"start": 379.643,
+"end": 379.974
+},
+{
+"text": "com",
+"start": 379.986,
+"end": 380.121
+},
+{
+"text": "a",
+"start": 380.133,
+"end": 380.194
+},
+{
+"text": "gente",
+"start": 380.207,
+"end": 380.734
+}
+]
+},
+{
+"quem": "E",
+"texto": "E não esquece: dividir com alegria deixa o coração cheinho!",
+"de": 381.354,
+"ate": 384.993,
+"palavras": [
+{
+"text": "E",
+"start": 381.404,
+"end": 381.476
+},
+{
+"text": "não",
+"start": 381.488,
+"end": 381.632
+},
+{
+"text": "esquece",
+"start": 381.644,
+"end": 382.209
+},
+{
+"text": "dividir",
+"start": 382.425,
+"end": 382.858
+},
+{
+"text": "com",
+"start": 382.87,
+"end": 382.99
+},
+{
+"text": "alegria",
+"start": 383.002,
+"end": 383.447
+},
+{
+"text": "deixa",
+"start": 383.459,
+"end": 383.759
+},
+{
+"text": "o",
+"start": 383.771,
+"end": 383.819
+},
+{
+"text": "coração",
+"start": 383.831,
+"end": 384.24
+},
+{
+"text": "cheinho",
+"start": 384.252,
+"end": 384.793
+}
+]
+},
+{
+"quem": "M",
+"texto": "E na próxima história da Bíblia, você vem com a gente!",
+"de": 385.413,
+"ate": 388.714,
+"palavras": [
+{
+"text": "E",
+"start": 385.463,
+"end": 385.573
+},
+{
+"text": "na",
+"start": 385.586,
+"end": 385.72
+},
+{
+"text": "próxima",
+"start": 385.733,
+"end": 386.149
+},
+{
+"text": "história",
+"start": 386.161,
+"end": 386.517
+},
+{
+"text": "da",
+"start": 386.529,
+"end": 386.639
+},
+{
+"text": "Bíblia",
+"start": 386.652,
+"end": 387.019
+},
+{
+"text": "você",
+"start": 387.277,
+"end": 387.559
+},
+{
+"text": "vem",
+"start": 387.571,
+"end": 387.828
+},
+{
+"text": "com",
+"start": 387.84,
+"end": 388.0
+},
+{
+"text": "a",
+"start": 388.012,
+"end": 388.061
+},
+{
+"text": "gente",
+"start": 388.073,
+"end": 388.514
+}
+]
+},
+{
+"quem": "L",
+"texto": "Até a próxima história!",
+"de": 389.134,
+"ate": 390.622,
+"palavras": [
+{
+"text": "Até",
+"start": 389.184,
+"end": 389.417
+},
+{
+"text": "a",
+"start": 389.43,
+"end": 389.491
+},
+{
+"text": "próxima",
+"start": 389.503,
+"end": 389.908
+},
+{
+"text": "história",
+"start": 389.92,
+"end": 390.422
+}
+]
+}
+]
+}
+]
+}
