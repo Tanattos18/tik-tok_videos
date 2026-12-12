@@ -1,0 +1,4623 @@
+{
+"duracao": 369.23628117913813,
+"cenas": [
+{
+"id": "musica_abertura",
+"de": 0.0,
+"ate": 40.0,
+"musica": "abertura",
+"abre": 4.38,
+"periodo": 0.518,
+"fase": 0.04,
+"palavras": [
+{
+"text": "Ei",
+"start": 4.38,
+"end": 4.58,
+"nota": 60,
+"novaLinha": true
+},
+{
+"text": "turminha",
+"start": 6.04,
+"end": 6.34,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "Vem",
+"start": 6.64,
+"end": 7.02,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "cantar",
+"start": 8.2,
+"end": 8.5,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "Ame",
+"start": 8.8,
+"end": 9.06,
+"nota": 60,
+"novaLinha": true
+},
+{
+"text": "o",
+"start": 9.06,
+"end": 9.16,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "seu",
+"start": 9.16,
+"end": 9.26,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "próximo",
+"start": 9.26,
+"end": 9.86,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "vem",
+"start": 9.86,
+"end": 10.68,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "ajudar",
+"start": 10.88,
+"end": 11.028,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "Hey",
+"start": 11.028,
+"end": 11.163,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "Hey",
+"start": 11.176,
+"end": 11.666,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "Como",
+"start": 11.72,
+"end": 12.087,
+"nota": 60,
+"novaLinha": true
+},
+{
+"text": "o",
+"start": 12.087,
+"end": 12.417,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "bom",
+"start": 12.453,
+"end": 12.783,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "samaritano",
+"start": 12.82,
+"end": 13.8,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "vamos",
+"start": 13.8,
+"end": 14.18,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "cuidar",
+"start": 14.18,
+"end": 14.445,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "Uô",
+"start": 14.445,
+"end": 14.683,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "uô",
+"start": 14.709,
+"end": 15.583,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "Quem",
+"start": 15.68,
+"end": 16.76,
+"nota": 60,
+"novaLinha": true
+},
+{
+"text": "tem",
+"start": 16.76,
+"end": 17.32,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "amor",
+"start": 17.32,
+"end": 17.86,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "sempre",
+"start": 17.86,
+"end": 18.1,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "quer",
+"start": 18.1,
+"end": 18.34,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "ajudar",
+"start": 18.34,
+"end": 18.88,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "Bate",
+"start": 18.88,
+"end": 19.54,
+"nota": 60,
+"novaLinha": true
+},
+{
+"text": "palma",
+"start": 19.54,
+"end": 20.12,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "bate",
+"start": 20.54,
+"end": 20.54,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "o",
+"start": 20.54,
+"end": 20.72,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "pé",
+"start": 20.72,
+"end": 21.02,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "Aleluia",
+"start": 29.4,
+"end": 29.7,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "Um",
+"start": 30.0,
+"end": 30.1,
+"nota": 60,
+"novaLinha": true
+},
+{
+"text": "homem",
+"start": 30.1,
+"end": 30.38,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "na",
+"start": 30.38,
+"end": 30.78,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "estrada",
+"start": 30.78,
+"end": 31.38,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "ficou",
+"start": 31.56,
+"end": 32.14,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "machucado",
+"start": 32.14,
+"end": 33.24,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "Dois",
+"start": 33.24,
+"end": 33.92,
+"nota": 60,
+"novaLinha": true
+},
+{
+"text": "passaram",
+"start": 33.92,
+"end": 34.56,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "direto",
+"start": 34.56,
+"end": 35.56,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "sem",
+"start": 35.56,
+"end": 35.9,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "querer",
+"start": 35.9,
+"end": 36.32,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "olhar",
+"start": 36.32,
+"end": 37.34,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "Mas",
+"start": 37.52,
+"end": 38.1,
+"nota": 60,
+"novaLinha": true
+},
+{
+"text": "o",
+"start": 38.1,
+"end": 38.28,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "samaritano",
+"start": 38.28,
+"end": 39.66,
+"nota": 60,
+"novaLinha": false
+}
+]
+},
+{
+"id": "casa",
+"de": 40.3,
+"ate": 105.34902494331065,
+"falas": [
+{
+"quem": "N",
+"texto": "Numa manhã de sol, a turma brincava no quintal, cada um de chapéu de sol e com o seu kit de primeiros socorros.",
+"de": 41.0,
+"ate": 47.839,
+"palavras": [
+{
+"text": "Numa",
+"start": 41.05,
+"end": 41.284
+},
+{
+"text": "manhã",
+"start": 41.297,
+"end": 41.61
+},
+{
+"text": "de",
+"start": 41.623,
+"end": 41.74
+},
+{
+"text": "sol",
+"start": 41.753,
+"end": 42.157
+},
+{
+"text": "a",
+"start": 42.196,
+"end": 42.274
+},
+{
+"text": "turma",
+"start": 42.287,
+"end": 42.626
+},
+{
+"text": "brincava",
+"start": 42.639,
+"end": 43.159
+},
+{
+"text": "no",
+"start": 43.172,
+"end": 43.277
+},
+{
+"text": "quintal",
+"start": 43.29,
+"end": 43.836
+},
+{
+"text": "cada",
+"start": 43.902,
+"end": 44.214
+},
+{
+"text": "um",
+"start": 44.227,
+"end": 44.383
+},
+{
+"text": "de",
+"start": 44.396,
+"end": 44.488
+},
+{
+"text": "chapéu",
+"start": 44.501,
+"end": 44.917
+},
+{
+"text": "de",
+"start": 44.93,
+"end": 45.034
+},
+{
+"text": "sol",
+"start": 45.047,
+"end": 45.477
+},
+{
+"text": "e",
+"start": 45.503,
+"end": 45.594
+},
+{
+"text": "com",
+"start": 45.607,
+"end": 45.79
+},
+{
+"text": "o",
+"start": 45.803,
+"end": 45.842
+},
+{
+"text": "seu",
+"start": 45.855,
+"end": 46.05
+},
+{
+"text": "kit",
+"start": 46.063,
+"end": 46.363
+},
+{
+"text": "de",
+"start": 46.376,
+"end": 46.467
+},
+{
+"text": "primeiros",
+"start": 46.48,
+"end": 46.909
+},
+{
+"text": "socorros",
+"start": 46.922,
+"end": 47.639
+}
+]
+},
+{
+"quem": "E",
+"texto": "Miguel, hoje chegou um colega novo na minha escola. Ele fala diferente e ficou sozinho no recreio.",
+"de": 48.389,
+"ate": 54.238,
+"palavras": [
+{
+"text": "Miguel",
+"start": 48.439,
+"end": 48.907
+},
+{
+"text": "hoje",
+"start": 49.136,
+"end": 49.388
+},
+{
+"text": "chegou",
+"start": 49.4,
+"end": 49.713
+},
+{
+"text": "um",
+"start": 49.725,
+"end": 49.785
+},
+{
+"text": "colega",
+"start": 49.797,
+"end": 50.193
+},
+{
+"text": "novo",
+"start": 50.205,
+"end": 50.53
+},
+{
+"text": "na",
+"start": 50.542,
+"end": 50.638
+},
+{
+"text": "minha",
+"start": 50.65,
+"end": 50.818
+},
+{
+"text": "escola",
+"start": 50.83,
+"end": 51.371
+},
+{
+"text": "Ele",
+"start": 51.622,
+"end": 51.802
+},
+{
+"text": "fala",
+"start": 51.814,
+"end": 52.066
+},
+{
+"text": "diferente",
+"start": 52.079,
+"end": 52.631
+},
+{
+"text": "e",
+"start": 52.643,
+"end": 52.679
+},
+{
+"text": "ficou",
+"start": 52.691,
+"end": 52.968
+},
+{
+"text": "sozinho",
+"start": 52.98,
+"end": 53.425
+},
+{
+"text": "no",
+"start": 53.437,
+"end": 53.521
+},
+{
+"text": "recreio",
+"start": 53.533,
+"end": 54.038
+}
+]
+},
+{
+"quem": "M",
+"texto": "Ah, eu não vou brincar com ele. Ele é diferente de mim, e eu nem conheço!",
+"de": 54.658,
+"ate": 60.238,
+"palavras": [
+{
+"text": "Ah",
+"start": 54.708,
+"end": 54.977
+},
+{
+"text": "eu",
+"start": 55.222,
+"end": 55.357
+},
+{
+"text": "não",
+"start": 55.369,
+"end": 55.565
+},
+{
+"text": "vou",
+"start": 55.578,
+"end": 55.762
+},
+{
+"text": "brincar",
+"start": 55.774,
+"end": 56.178
+},
+{
+"text": "com",
+"start": 56.19,
+"end": 56.399
+},
+{
+"text": "ele",
+"start": 56.411,
+"end": 56.668
+},
+{
+"text": "Ele",
+"start": 57.513,
+"end": 57.721
+},
+{
+"text": "é",
+"start": 57.734,
+"end": 57.807
+},
+{
+"text": "diferente",
+"start": 57.819,
+"end": 58.273
+},
+{
+"text": "de",
+"start": 58.285,
+"end": 58.383
+},
+{
+"text": "mim",
+"start": 58.395,
+"end": 58.64
+},
+{
+"text": "e",
+"start": 58.922,
+"end": 59.045
+},
+{
+"text": "eu",
+"start": 59.057,
+"end": 59.204
+},
+{
+"text": "nem",
+"start": 59.216,
+"end": 59.462
+},
+{
+"text": "conheço",
+"start": 59.474,
+"end": 60.038
+}
+]
+},
+{
+"quem": "E",
+"texto": "Mas ele estava tão tristinho, Miguel!",
+"de": 60.658,
+"ate": 62.771,
+"palavras": [
+{
+"text": "Mas",
+"start": 60.708,
+"end": 60.84
+},
+{
+"text": "ele",
+"start": 60.852,
+"end": 61.056
+},
+{
+"text": "estava",
+"start": 61.068,
+"end": 61.393
+},
+{
+"text": "tão",
+"start": 61.417,
+"end": 61.609
+},
+{
+"text": "tristinho",
+"start": 61.621,
+"end": 62.114
+},
+{
+"text": "Miguel",
+"start": 62.138,
+"end": 62.571
+}
+]
+},
+{
+"quem": "L",
+"texto": "Calma, gente. Eu conheço uma história de Jesus sobre quem é o nosso próximo.",
+"de": 63.191,
+"ate": 67.778,
+"palavras": [
+{
+"text": "Calma",
+"start": 63.241,
+"end": 63.608
+},
+{
+"text": "gente",
+"start": 63.633,
+"end": 64.147
+},
+{
+"text": "Eu",
+"start": 64.404,
+"end": 64.502
+},
+{
+"text": "conheço",
+"start": 64.514,
+"end": 64.967
+},
+{
+"text": "uma",
+"start": 64.98,
+"end": 65.078
+},
+{
+"text": "história",
+"start": 65.09,
+"end": 65.482
+},
+{
+"text": "de",
+"start": 65.494,
+"end": 65.58
+},
+{
+"text": "Jesus",
+"start": 65.593,
+"end": 66.058
+},
+{
+"text": "sobre",
+"start": 66.07,
+"end": 66.377
+},
+{
+"text": "quem",
+"start": 66.389,
+"end": 66.597
+},
+{
+"text": "é",
+"start": 66.61,
+"end": 66.671
+},
+{
+"text": "o",
+"start": 66.683,
+"end": 66.72
+},
+{
+"text": "nosso",
+"start": 66.732,
+"end": 67.039
+},
+{
+"text": "próximo",
+"start": 67.051,
+"end": 67.578
+}
+]
+},
+{
+"quem": "E",
+"texto": "Nosso próximo? Conta, Lumi!",
+"de": 68.198,
+"ate": 70.357,
+"palavras": [
+{
+"text": "Nosso",
+"start": 68.248,
+"end": 68.572
+},
+{
+"text": "próximo",
+"start": 68.584,
+"end": 69.125
+},
+{
+"text": "Conta",
+"start": 69.376,
+"end": 69.748
+},
+{
+"text": "Lumi",
+"start": 69.772,
+"end": 70.157
+}
+]
+},
+{
+"quem": "L",
+"texto": "É a história de um homem que ficou machucado na estrada, e de quem parou para ajudar.",
+"de": 70.777,
+"ate": 75.12,
+"palavras": [
+{
+"text": "É",
+"start": 70.827,
+"end": 70.925
+},
+{
+"text": "a",
+"start": 70.937,
+"end": 70.986
+},
+{
+"text": "história",
+"start": 70.999,
+"end": 71.415
+},
+{
+"text": "de",
+"start": 71.427,
+"end": 71.513
+},
+{
+"text": "um",
+"start": 71.525,
+"end": 71.611
+},
+{
+"text": "homem",
+"start": 71.624,
+"end": 71.893
+},
+{
+"text": "que",
+"start": 71.905,
+"end": 71.991
+},
+{
+"text": "ficou",
+"start": 72.003,
+"end": 72.261
+},
+{
+"text": "machucado",
+"start": 72.273,
+"end": 72.824
+},
+{
+"text": "na",
+"start": 72.837,
+"end": 72.935
+},
+{
+"text": "estrada",
+"start": 72.947,
+"end": 73.511
+},
+{
+"text": "e",
+"start": 73.633,
+"end": 73.707
+},
+{
+"text": "de",
+"start": 73.719,
+"end": 73.817
+},
+{
+"text": "quem",
+"start": 73.829,
+"end": 73.989
+},
+{
+"text": "parou",
+"start": 74.001,
+"end": 74.295
+},
+{
+"text": "para",
+"start": 74.307,
+"end": 74.454
+},
+{
+"text": "ajudar",
+"start": 74.467,
+"end": 74.92
+}
+]
+},
+{
+"quem": "M",
+"texto": "Uma estrada? Eu quero ver!",
+"de": 75.54,
+"ate": 78.154,
+"palavras": [
+{
+"text": "Uma",
+"start": 75.59,
+"end": 75.786
+},
+{
+"text": "estrada",
+"start": 75.798,
+"end": 76.313
+},
+{
+"text": "Eu",
+"start": 77.158,
+"end": 77.342
+},
+{
+"text": "quero",
+"start": 77.354,
+"end": 77.66
+},
+{
+"text": "ver",
+"start": 77.672,
+"end": 77.954
+}
+]
+},
+{
+"quem": "E",
+"texto": "Eu também! E já estou de chapéu e com o meu kit!",
+"de": 78.574,
+"ate": 81.695,
+"palavras": [
+{
+"text": "Eu",
+"start": 78.624,
+"end": 78.757
+},
+{
+"text": "também",
+"start": 78.769,
+"end": 79.213
+},
+{
+"text": "E",
+"start": 79.464,
+"end": 79.524
+},
+{
+"text": "já",
+"start": 79.536,
+"end": 79.668
+},
+{
+"text": "estou",
+"start": 79.68,
+"end": 79.981
+},
+{
+"text": "de",
+"start": 79.993,
+"end": 80.077
+},
+{
+"text": "chapéu",
+"start": 80.089,
+"end": 80.569
+},
+{
+"text": "e",
+"start": 80.582,
+"end": 80.642
+},
+{
+"text": "com",
+"start": 80.654,
+"end": 80.822
+},
+{
+"text": "o",
+"start": 80.834,
+"end": 80.858
+},
+{
+"text": "meu",
+"start": 80.87,
+"end": 81.026
+},
+{
+"text": "kit",
+"start": 81.038,
+"end": 81.495
+}
+]
+},
+{
+"quem": "L",
+"texto": "Isso mesmo! Mas lá a gente só olha, sem mexer em nada.",
+"de": 82.115,
+"ate": 85.93,
+"palavras": [
+{
+"text": "Isso",
+"start": 82.165,
+"end": 82.422
+},
+{
+"text": "mesmo",
+"start": 82.435,
+"end": 82.9
+},
+{
+"text": "Mas",
+"start": 83.157,
+"end": 83.414
+},
+{
+"text": "lá",
+"start": 83.426,
+"end": 83.622
+},
+{
+"text": "a",
+"start": 83.635,
+"end": 83.684
+},
+{
+"text": "gente",
+"start": 83.696,
+"end": 84.015
+},
+{
+"text": "só",
+"start": 84.027,
+"end": 84.235
+},
+{
+"text": "olha",
+"start": 84.247,
+"end": 84.578
+},
+{
+"text": "sem",
+"start": 84.615,
+"end": 84.823
+},
+{
+"text": "mexer",
+"start": 84.836,
+"end": 85.179
+},
+{
+"text": "em",
+"start": 85.191,
+"end": 85.301
+},
+{
+"text": "nada",
+"start": 85.314,
+"end": 85.73
+}
+]
+},
+{
+"quem": "N",
+"texto": "A Lumi abriu a Bíblia no livro de Lucas, capítulo dez, e acendeu a sua lanterna em cima da página.",
+"de": 86.35,
+"ate": 92.72,
+"palavras": [
+{
+"text": "A",
+"start": 86.4,
+"end": 86.491
+},
+{
+"text": "Lumi",
+"start": 86.504,
+"end": 86.765
+},
+{
+"text": "abriu",
+"start": 86.778,
+"end": 87.116
+},
+{
+"text": "a",
+"start": 87.129,
+"end": 87.207
+},
+{
+"text": "Bíblia",
+"start": 87.221,
+"end": 87.598
+},
+{
+"text": "no",
+"start": 87.611,
+"end": 87.715
+},
+{
+"text": "livro",
+"start": 87.728,
+"end": 88.093
+},
+{
+"text": "de",
+"start": 88.106,
+"end": 88.21
+},
+{
+"text": "Lucas",
+"start": 88.223,
+"end": 88.679
+},
+{
+"text": "capítulo",
+"start": 88.705,
+"end": 89.278
+},
+{
+"text": "dez",
+"start": 89.291,
+"end": 89.668
+},
+{
+"text": "e",
+"start": 89.981,
+"end": 90.059
+},
+{
+"text": "acendeu",
+"start": 90.072,
+"end": 90.541
+},
+{
+"text": "a",
+"start": 90.554,
+"end": 90.606
+},
+{
+"text": "sua",
+"start": 90.619,
+"end": 90.827
+},
+{
+"text": "lanterna",
+"start": 90.84,
+"end": 91.387
+},
+{
+"text": "em",
+"start": 91.4,
+"end": 91.491
+},
+{
+"text": "cima",
+"start": 91.504,
+"end": 91.791
+},
+{
+"text": "da",
+"start": 91.804,
+"end": 91.934
+},
+{
+"text": "página",
+"start": 91.947,
+"end": 92.52
+}
+]
+},
+{
+"quem": "L",
+"texto": "A Bíblia diz: lâmpada para os meus pés é a tua palavra. Segura firme, turma!",
+"de": 93.27,
+"ate": 98.568,
+"palavras": [
+{
+"text": "A",
+"start": 93.32,
+"end": 93.43
+},
+{
+"text": "Bíblia",
+"start": 93.443,
+"end": 93.822
+},
+{
+"text": "diz",
+"start": 93.835,
+"end": 94.202
+},
+{
+"text": "lâmpada",
+"start": 94.423,
+"end": 94.889
+},
+{
+"text": "para",
+"start": 94.901,
+"end": 95.072
+},
+{
+"text": "os",
+"start": 95.085,
+"end": 95.195
+},
+{
+"text": "meus",
+"start": 95.207,
+"end": 95.44
+},
+{
+"text": "pés",
+"start": 95.452,
+"end": 95.685
+},
+{
+"text": "é",
+"start": 95.697,
+"end": 95.844
+},
+{
+"text": "a",
+"start": 95.857,
+"end": 95.943
+},
+{
+"text": "tua",
+"start": 95.967,
+"end": 96.175
+},
+{
+"text": "palavra",
+"start": 96.188,
+"end": 96.739
+},
+{
+"text": "Segura",
+"start": 96.995,
+"end": 97.486
+},
+{
+"text": "firme",
+"start": 97.498,
+"end": 97.902
+},
+{
+"text": "turma",
+"start": 97.939,
+"end": 98.368
+}
+]
+},
+{
+"quem": "N",
+"texto": "A luz ficou forte, cada vez mais forte... e a turma foi parar dentro da história!",
+"de": 98.988,
+"ate": 104.199,
+"palavras": [
+{
+"text": "A",
+"start": 99.038,
+"end": 99.142
+},
+{
+"text": "luz",
+"start": 99.155,
+"end": 99.377
+},
+{
+"text": "ficou",
+"start": 99.39,
+"end": 99.663
+},
+{
+"text": "forte",
+"start": 99.676,
+"end": 100.223
+},
+{
+"text": "cada",
+"start": 100.288,
+"end": 100.588
+},
+{
+"text": "vez",
+"start": 100.601,
+"end": 100.848
+},
+{
+"text": "mais",
+"start": 100.861,
+"end": 101.095
+},
+{
+"text": "forte",
+"start": 101.108,
+"end": 101.616
+},
+{
+"text": "e",
+"start": 101.864,
+"end": 101.942
+},
+{
+"text": "a",
+"start": 101.955,
+"end": 102.046
+},
+{
+"text": "turma",
+"start": 102.059,
+"end": 102.423
+},
+{
+"text": "foi",
+"start": 102.437,
+"end": 102.567
+},
+{
+"text": "parar",
+"start": 102.58,
+"end": 102.931
+},
+{
+"text": "dentro",
+"start": 102.944,
+"end": 103.335
+},
+{
+"text": "da",
+"start": 103.348,
+"end": 103.452
+},
+{
+"text": "história",
+"start": 103.465,
+"end": 103.999
+}
+]
+}
+]
+},
+{
+"id": "c1",
+"de": 105.34902494331065,
+"ate": 143.93263038548747,
+"falas": [
+{
+"quem": "E",
+"texto": "Quanta pedra! A gente está na estrada que vai de Jerusalém até Jericó!",
+"de": 106.049,
+"ate": 110.287,
+"palavras": [
+{
+"text": "Quanta",
+"start": 106.099,
+"end": 106.424
+},
+{
+"text": "pedra",
+"start": 106.436,
+"end": 106.892
+},
+{
+"text": "A",
+"start": 107.143,
+"end": 107.251
+},
+{
+"text": "gente",
+"start": 107.263,
+"end": 107.515
+},
+{
+"text": "está",
+"start": 107.527,
+"end": 107.72
+},
+{
+"text": "na",
+"start": 107.732,
+"end": 107.816
+},
+{
+"text": "estrada",
+"start": 107.828,
+"end": 108.309
+},
+{
+"text": "que",
+"start": 108.321,
+"end": 108.429
+},
+{
+"text": "vai",
+"start": 108.441,
+"end": 108.621
+},
+{
+"text": "de",
+"start": 108.633,
+"end": 108.729
+},
+{
+"text": "Jerusalém",
+"start": 108.741,
+"end": 109.354
+},
+{
+"text": "até",
+"start": 109.366,
+"end": 109.583
+},
+{
+"text": "Jericó",
+"start": 109.595,
+"end": 110.087
+}
+]
+},
+{
+"quem": "N",
+"texto": "Jesus contou que certo homem descia de Jerusalém para Jericó,",
+"de": 110.707,
+"ate": 114.799,
+"palavras": [
+{
+"text": "Jesus",
+"start": 110.757,
+"end": 111.278
+},
+{
+"text": "contou",
+"start": 111.291,
+"end": 111.721
+},
+{
+"text": "que",
+"start": 111.734,
+"end": 111.864
+},
+{
+"text": "certo",
+"start": 111.877,
+"end": 112.307
+},
+{
+"text": "homem",
+"start": 112.32,
+"end": 112.619
+},
+{
+"text": "descia",
+"start": 112.632,
+"end": 113.075
+},
+{
+"text": "de",
+"start": 113.088,
+"end": 113.179
+},
+{
+"text": "Jerusalém",
+"start": 113.192,
+"end": 113.856
+},
+{
+"text": "para",
+"start": 113.869,
+"end": 114.052
+},
+{
+"text": "Jericó",
+"start": 114.065,
+"end": 114.599
+}
+]
+},
+{
+"quem": "N",
+"texto": "e caiu nas mãos dos salteadores, os quais o despojaram, e se retiraram, deixando-o meio morto.",
+"de": 115.349,
+"ate": 121.393,
+"palavras": [
+{
+"text": "e",
+"start": 115.399,
+"end": 115.49
+},
+{
+"text": "caiu",
+"start": 115.503,
+"end": 115.815
+},
+{
+"text": "nas",
+"start": 115.828,
+"end": 116.063
+},
+{
+"text": "mãos",
+"start": 116.076,
+"end": 116.375
+},
+{
+"text": "dos",
+"start": 116.388,
+"end": 116.531
+},
+{
+"text": "salteadores",
+"start": 116.544,
+"end": 117.326
+},
+{
+"text": "os",
+"start": 117.508,
+"end": 117.612
+},
+{
+"text": "quais",
+"start": 117.625,
+"end": 117.86
+},
+{
+"text": "o",
+"start": 117.873,
+"end": 117.99
+},
+{
+"text": "despojaram",
+"start": 118.003,
+"end": 118.758
+},
+{
+"text": "e",
+"start": 118.979,
+"end": 119.018
+},
+{
+"text": "se",
+"start": 119.031,
+"end": 119.149
+},
+{
+"text": "retiraram",
+"start": 119.162,
+"end": 119.813
+},
+{
+"text": "deixando-o",
+"start": 119.904,
+"end": 120.451
+},
+{
+"text": "meio",
+"start": 120.464,
+"end": 120.724
+},
+{
+"text": "morto",
+"start": 120.737,
+"end": 121.193
+}
+]
+},
+{
+"quem": "E",
+"texto": "Ai, coitado! Ele ficou sozinho no chão, machucado.",
+"de": 121.943,
+"ate": 125.328,
+"palavras": [
+{
+"text": "Ai",
+"start": 121.993,
+"end": 122.197
+},
+{
+"text": "coitado",
+"start": 122.233,
+"end": 122.834
+},
+{
+"text": "Ele",
+"start": 123.085,
+"end": 123.265
+},
+{
+"text": "ficou",
+"start": 123.277,
+"end": 123.554
+},
+{
+"text": "sozinho",
+"start": 123.566,
+"end": 124.022
+},
+{
+"text": "no",
+"start": 124.034,
+"end": 124.13
+},
+{
+"text": "chão",
+"start": 124.142,
+"end": 124.443
+},
+{
+"text": "machucado",
+"start": 124.467,
+"end": 125.128
+}
+]
+},
+{
+"quem": "N",
+"texto": "E, ao acaso, descia pelo mesmo caminho um certo sacerdote;",
+"de": 125.748,
+"ate": 129.605,
+"palavras": [
+{
+"text": "E",
+"start": 125.798,
+"end": 125.863
+},
+{
+"text": "ao",
+"start": 125.889,
+"end": 126.019
+},
+{
+"text": "acaso",
+"start": 126.032,
+"end": 126.592
+},
+{
+"text": "descia",
+"start": 126.631,
+"end": 127.061
+},
+{
+"text": "pelo",
+"start": 127.074,
+"end": 127.295
+},
+{
+"text": "mesmo",
+"start": 127.308,
+"end": 127.686
+},
+{
+"text": "caminho",
+"start": 127.699,
+"end": 128.103
+},
+{
+"text": "um",
+"start": 128.116,
+"end": 128.181
+},
+{
+"text": "certo",
+"start": 128.194,
+"end": 128.558
+},
+{
+"text": "sacerdote",
+"start": 128.572,
+"end": 129.405
+}
+]
+},
+{
+"quem": "M",
+"texto": "Ele vai ajudar, né, Lumi? Ele é um sacerdote!",
+"de": 130.155,
+"ate": 134.399,
+"palavras": [
+{
+"text": "Ele",
+"start": 130.205,
+"end": 130.425
+},
+{
+"text": "vai",
+"start": 130.438,
+"end": 130.609
+},
+{
+"text": "ajudar",
+"start": 130.622,
+"end": 131.075
+},
+{
+"text": "né",
+"start": 131.185,
+"end": 131.443
+},
+{
+"text": "Lumi",
+"start": 131.553,
+"end": 131.921
+},
+{
+"text": "Ele",
+"start": 132.765,
+"end": 133.035
+},
+{
+"text": "é",
+"start": 133.047,
+"end": 133.157
+},
+{
+"text": "um",
+"start": 133.17,
+"end": 133.28
+},
+{
+"text": "sacerdote",
+"start": 133.292,
+"end": 134.199
+}
+]
+},
+{
+"quem": "L",
+"texto": "Psiu! Vamos só observar, turma.",
+"de": 134.819,
+"ate": 137.421,
+"palavras": [
+{
+"text": "Psiu",
+"start": 134.869,
+"end": 135.261
+},
+{
+"text": "Vamos",
+"start": 135.53,
+"end": 135.848
+},
+{
+"text": "só",
+"start": 135.861,
+"end": 136.008
+},
+{
+"text": "observar",
+"start": 136.02,
+"end": 136.706
+},
+{
+"text": "turma",
+"start": 136.792,
+"end": 137.221
+}
+]
+},
+{
+"quem": "N",
+"texto": "e, vendo-o, passou de largo.",
+"de": 138.441,
+"ate": 140.228,
+"palavras": [
+{
+"text": "e",
+"start": 138.491,
+"end": 138.582
+},
+{
+"text": "vendo-o",
+"start": 138.608,
+"end": 139.064
+},
+{
+"text": "passou",
+"start": 139.09,
+"end": 139.455
+},
+{
+"text": "de",
+"start": 139.468,
+"end": 139.559
+},
+{
+"text": "largo",
+"start": 139.572,
+"end": 140.027
+}
+]
+},
+{
+"quem": "E",
+"texto": "Ele nem parou... Ele foi embora.",
+"de": 140.778,
+"ate": 142.913,
+"palavras": [
+{
+"text": "Ele",
+"start": 140.828,
+"end": 141.02
+},
+{
+"text": "nem",
+"start": 141.032,
+"end": 141.2
+},
+{
+"text": "parou",
+"start": 141.212,
+"end": 141.621
+},
+{
+"text": "Ele",
+"start": 141.871,
+"end": 142.052
+},
+{
+"text": "foi",
+"start": 142.064,
+"end": 142.244
+},
+{
+"text": "embora",
+"start": 142.256,
+"end": 142.713
+}
+]
+}
+]
+},
+{
+"id": "c2",
+"de": 143.93263038548747,
+"ate": 182.13530612244887,
+"falas": [
+{
+"quem": "N",
+"texto": "E igualmente também um levita, chegando àquele lugar, e vendo-o, passou de largo.",
+"de": 144.633,
+"ate": 149.427,
+"palavras": [
+{
+"text": "E",
+"start": 144.683,
+"end": 144.787
+},
+{
+"text": "igualmente",
+"start": 144.8,
+"end": 145.399
+},
+{
+"text": "também",
+"start": 145.412,
+"end": 145.763
+},
+{
+"text": "um",
+"start": 145.776,
+"end": 145.842
+},
+{
+"text": "levita",
+"start": 145.855,
+"end": 146.414
+},
+{
+"text": "chegando",
+"start": 146.545,
+"end": 146.974
+},
+{
+"text": "àquele",
+"start": 146.987,
+"end": 147.222
+},
+{
+"text": "lugar",
+"start": 147.235,
+"end": 147.651
+},
+{
+"text": "e",
+"start": 147.769,
+"end": 147.821
+},
+{
+"text": "vendo-o",
+"start": 147.834,
+"end": 148.25
+},
+{
+"text": "passou",
+"start": 148.276,
+"end": 148.654
+},
+{
+"text": "de",
+"start": 148.667,
+"end": 148.771
+},
+{
+"text": "largo",
+"start": 148.784,
+"end": 149.227
+}
+]
+},
+{
+"quem": "E",
+"texto": "O segundo também foi embora?",
+"de": 149.977,
+"ate": 151.681,
+"palavras": [
+{
+"text": "O",
+"start": 150.027,
+"end": 150.111
+},
+{
+"text": "segundo",
+"start": 150.123,
+"end": 150.52
+},
+{
+"text": "também",
+"start": 150.532,
+"end": 150.856
+},
+{
+"text": "foi",
+"start": 150.868,
+"end": 151.013
+},
+{
+"text": "embora",
+"start": 151.025,
+"end": 151.481
+}
+]
+},
+{
+"quem": "M",
+"texto": "Eu não acredito... eles viram o homem machucado e não ajudaram.",
+"de": 152.101,
+"ate": 155.795,
+"palavras": [
+{
+"text": "Eu",
+"start": 152.151,
+"end": 152.323
+},
+{
+"text": "não",
+"start": 152.335,
+"end": 152.494
+},
+{
+"text": "acredito",
+"start": 152.507,
+"end": 153.046
+},
+{
+"text": "eles",
+"start": 153.254,
+"end": 153.45
+},
+{
+"text": "viram",
+"start": 153.463,
+"end": 153.806
+},
+{
+"text": "o",
+"start": 153.818,
+"end": 153.855
+},
+{
+"text": "homem",
+"start": 153.867,
+"end": 154.112
+},
+{
+"text": "machucado",
+"start": 154.124,
+"end": 154.725
+},
+{
+"text": "e",
+"start": 154.737,
+"end": 154.786
+},
+{
+"text": "não",
+"start": 154.798,
+"end": 155.043
+},
+{
+"text": "ajudaram",
+"start": 155.056,
+"end": 155.595
+}
+]
+},
+{
+"quem": "L",
+"texto": "Shhh... vamos ver o que vai acontecer.",
+"de": 156.215,
+"ate": 159.528,
+"palavras": [
+{
+"text": "Shhh",
+"start": 156.265,
+"end": 157.38
+},
+{
+"text": "vamos",
+"start": 157.636,
+"end": 158.041
+},
+{
+"text": "ver",
+"start": 158.053,
+"end": 158.249
+},
+{
+"text": "o",
+"start": 158.261,
+"end": 158.323
+},
+{
+"text": "que",
+"start": 158.335,
+"end": 158.458
+},
+{
+"text": "vai",
+"start": 158.47,
+"end": 158.654
+},
+{
+"text": "acontecer",
+"start": 158.666,
+"end": 159.328
+}
+]
+},
+{
+"quem": "N",
+"texto": "Mas um samaritano, que ia de viagem, chegou ao pé dele; e, vendo-o, moveu-se de íntima compaixão.",
+"de": 160.548,
+"ate": 166.644,
+"palavras": [
+{
+"text": "Mas",
+"start": 160.598,
+"end": 160.754
+},
+{
+"text": "um",
+"start": 160.767,
+"end": 160.91
+},
+{
+"text": "samaritano",
+"start": 160.923,
+"end": 161.717
+},
+{
+"text": "que",
+"start": 161.757,
+"end": 161.874
+},
+{
+"text": "ia",
+"start": 161.887,
+"end": 162.069
+},
+{
+"text": "de",
+"start": 162.082,
+"end": 162.186
+},
+{
+"text": "viagem",
+"start": 162.199,
+"end": 162.772
+},
+{
+"text": "chegou",
+"start": 162.85,
+"end": 163.189
+},
+{
+"text": "ao",
+"start": 163.202,
+"end": 163.306
+},
+{
+"text": "pé",
+"start": 163.319,
+"end": 163.488
+},
+{
+"text": "dele",
+"start": 163.501,
+"end": 163.879
+},
+{
+"text": "e",
+"start": 164.061,
+"end": 164.126
+},
+{
+"text": "vendo-o",
+"start": 164.152,
+"end": 164.621
+},
+{
+"text": "moveu-se",
+"start": 164.764,
+"end": 165.233
+},
+{
+"text": "de",
+"start": 165.246,
+"end": 165.376
+},
+{
+"text": "íntima",
+"start": 165.389,
+"end": 165.741
+},
+{
+"text": "compaixão",
+"start": 165.754,
+"end": 166.444
+}
+]
+},
+{
+"quem": "N",
+"texto": "E, aproximando-se, atou-lhe as feridas, deitando-lhes azeite e vinho;",
+"de": 167.194,
+"ate": 171.207,
+"palavras": [
+{
+"text": "E",
+"start": 167.244,
+"end": 167.322
+},
+{
+"text": "aproximando-se",
+"start": 167.348,
+"end": 168.234
+},
+{
+"text": "atou-lhe",
+"start": 168.299,
+"end": 168.65
+},
+{
+"text": "as",
+"start": 168.663,
+"end": 168.781
+},
+{
+"text": "feridas",
+"start": 168.794,
+"end": 169.288
+},
+{
+"text": "deitando-lhes",
+"start": 169.405,
+"end": 169.991
+},
+{
+"text": "azeite",
+"start": 170.004,
+"end": 170.577
+},
+{
+"text": "e",
+"start": 170.59,
+"end": 170.642
+},
+{
+"text": "vinho",
+"start": 170.655,
+"end": 171.007
+}
+]
+},
+{
+"quem": "E",
+"texto": "Ele parou para cuidar! Ele tem um coração muito bondoso.",
+"de": 171.757,
+"ate": 175.106,
+"palavras": [
+{
+"text": "Ele",
+"start": 171.807,
+"end": 171.987
+},
+{
+"text": "parou",
+"start": 171.999,
+"end": 172.288
+},
+{
+"text": "para",
+"start": 172.3,
+"end": 172.48
+},
+{
+"text": "cuidar",
+"start": 172.492,
+"end": 172.925
+},
+{
+"text": "Ele",
+"start": 173.175,
+"end": 173.356
+},
+{
+"text": "tem",
+"start": 173.368,
+"end": 173.5
+},
+{
+"text": "um",
+"start": 173.512,
+"end": 173.572
+},
+{
+"text": "coração",
+"start": 173.584,
+"end": 174.017
+},
+{
+"text": "muito",
+"start": 174.029,
+"end": 174.317
+},
+{
+"text": "bondoso",
+"start": 174.329,
+"end": 174.906
+}
+]
+},
+{
+"quem": "M",
+"texto": "E ele nem conhece o homem...",
+"de": 175.526,
+"ate": 177.357,
+"palavras": [
+{
+"text": "E",
+"start": 175.576,
+"end": 175.711
+},
+{
+"text": "ele",
+"start": 175.723,
+"end": 175.907
+},
+{
+"text": "nem",
+"start": 175.919,
+"end": 176.14
+},
+{
+"text": "conhece",
+"start": 176.152,
+"end": 176.679
+},
+{
+"text": "o",
+"start": 176.691,
+"end": 176.777
+},
+{
+"text": "homem",
+"start": 176.789,
+"end": 177.157
+}
+]
+},
+{
+"quem": "L",
+"texto": "Mas Deus conhece, e o samaritano fez o que é certo.",
+"de": 177.777,
+"ate": 181.115,
+"palavras": [
+{
+"text": "Mas",
+"start": 177.827,
+"end": 178.06
+},
+{
+"text": "Deus",
+"start": 178.072,
+"end": 178.317
+},
+{
+"text": "conhece",
+"start": 178.33,
+"end": 178.93
+},
+{
+"text": "e",
+"start": 179.102,
+"end": 179.163
+},
+{
+"text": "o",
+"start": 179.175,
+"end": 179.224
+},
+{
+"text": "samaritano",
+"start": 179.236,
+"end": 179.861
+},
+{
+"text": "fez",
+"start": 179.874,
+"end": 180.094
+},
+{
+"text": "o",
+"start": 180.106,
+"end": 180.229
+},
+{
+"text": "que",
+"start": 180.241,
+"end": 180.315
+},
+{
+"text": "é",
+"start": 180.327,
+"end": 180.388
+},
+{
+"text": "certo",
+"start": 180.401,
+"end": 180.915
+}
+]
+}
+]
+},
+{
+"id": "c3",
+"de": 182.13530612244887,
+"ate": 238.41294784580484,
+"falas": [
+{
+"quem": "N",
+"texto": "e, pondo-o sobre a sua cavalgadura, levou-o para uma estalagem, e cuidou dele.",
+"de": 182.835,
+"ate": 187.643,
+"palavras": [
+{
+"text": "e",
+"start": 182.885,
+"end": 182.95
+},
+{
+"text": "pondo-o",
+"start": 182.976,
+"end": 183.302
+},
+{
+"text": "sobre",
+"start": 183.315,
+"end": 183.706
+},
+{
+"text": "a",
+"start": 183.719,
+"end": 183.758
+},
+{
+"text": "sua",
+"start": 183.771,
+"end": 183.992
+},
+{
+"text": "cavalgadura",
+"start": 184.005,
+"end": 184.812
+},
+{
+"text": "levou-o",
+"start": 185.099,
+"end": 185.503
+},
+{
+"text": "para",
+"start": 185.516,
+"end": 185.672
+},
+{
+"text": "uma",
+"start": 185.685,
+"end": 185.802
+},
+{
+"text": "estalagem",
+"start": 185.815,
+"end": 186.531
+},
+{
+"text": "e",
+"start": 186.557,
+"end": 186.635
+},
+{
+"text": "cuidou",
+"start": 186.648,
+"end": 187.039
+},
+{
+"text": "dele",
+"start": 187.052,
+"end": 187.443
+}
+]
+},
+{
+"quem": "E",
+"texto": "Olha! Ele colocou o homem no burrinho, e a viagem foi devagarzinho.",
+"de": 188.193,
+"ate": 192.407,
+"palavras": [
+{
+"text": "Olha",
+"start": 188.243,
+"end": 188.627
+},
+{
+"text": "Ele",
+"start": 188.878,
+"end": 189.046
+},
+{
+"text": "colocou",
+"start": 189.058,
+"end": 189.479
+},
+{
+"text": "o",
+"start": 189.491,
+"end": 189.527
+},
+{
+"text": "homem",
+"start": 189.539,
+"end": 189.803
+},
+{
+"text": "no",
+"start": 189.815,
+"end": 189.899
+},
+{
+"text": "burrinho",
+"start": 189.911,
+"end": 190.404
+},
+{
+"text": "e",
+"start": 190.62,
+"end": 190.705
+},
+{
+"text": "a",
+"start": 190.717,
+"end": 190.789
+},
+{
+"text": "viagem",
+"start": 190.801,
+"end": 191.258
+},
+{
+"text": "foi",
+"start": 191.27,
+"end": 191.414
+},
+{
+"text": "devagarzinho",
+"start": 191.426,
+"end": 192.207
+}
+]
+},
+{
+"quem": "N",
+"texto": "E, partindo no outro dia, tirou dois dinheiros, e deu-os ao hospedeiro, e disse-lhe: Cuida dele;",
+"de": 192.827,
+"ate": 198.689,
+"palavras": [
+{
+"text": "E",
+"start": 192.877,
+"end": 192.955
+},
+{
+"text": "partindo",
+"start": 192.981,
+"end": 193.489
+},
+{
+"text": "no",
+"start": 193.502,
+"end": 193.593
+},
+{
+"text": "outro",
+"start": 193.606,
+"end": 193.945
+},
+{
+"text": "dia",
+"start": 193.958,
+"end": 194.335
+},
+{
+"text": "tirou",
+"start": 194.361,
+"end": 194.687
+},
+{
+"text": "dois",
+"start": 194.7,
+"end": 195.012
+},
+{
+"text": "dinheiros",
+"start": 195.025,
+"end": 195.572
+},
+{
+"text": "e",
+"start": 195.703,
+"end": 195.781
+},
+{
+"text": "deu-os",
+"start": 195.794,
+"end": 196.041
+},
+{
+"text": "ao",
+"start": 196.054,
+"end": 196.236
+},
+{
+"text": "hospedeiro",
+"start": 196.249,
+"end": 196.927
+},
+{
+"text": "e",
+"start": 196.966,
+"end": 197.057
+},
+{
+"text": "disse-lhe",
+"start": 197.07,
+"end": 197.578
+},
+{
+"text": "Cuida",
+"start": 197.786,
+"end": 198.098
+},
+{
+"text": "dele",
+"start": 198.111,
+"end": 198.489
+}
+]
+},
+{
+"quem": "N",
+"texto": "e tudo o que de mais gastares, eu, quando voltar, te pagarei.",
+"de": 199.239,
+"ate": 202.966,
+"palavras": [
+{
+"text": "e",
+"start": 199.289,
+"end": 199.406
+},
+{
+"text": "tudo",
+"start": 199.419,
+"end": 199.667
+},
+{
+"text": "o",
+"start": 199.68,
+"end": 199.706
+},
+{
+"text": "que",
+"start": 199.719,
+"end": 199.823
+},
+{
+"text": "de",
+"start": 199.836,
+"end": 199.94
+},
+{
+"text": "mais",
+"start": 199.953,
+"end": 200.201
+},
+{
+"text": "gastares",
+"start": 200.214,
+"end": 200.891
+},
+{
+"text": "eu",
+"start": 200.982,
+"end": 201.242
+},
+{
+"text": "quando",
+"start": 201.268,
+"end": 201.542
+},
+{
+"text": "voltar",
+"start": 201.555,
+"end": 202.036
+},
+{
+"text": "te",
+"start": 202.102,
+"end": 202.219
+},
+{
+"text": "pagarei",
+"start": 202.232,
+"end": 202.766
+}
+]
+},
+{
+"quem": "M",
+"texto": "Ele pagou tudo e prometeu voltar. Que amigo!",
+"de": 203.516,
+"ate": 207.086,
+"palavras": [
+{
+"text": "Ele",
+"start": 203.566,
+"end": 203.749
+},
+{
+"text": "pagou",
+"start": 203.762,
+"end": 204.093
+},
+{
+"text": "tudo",
+"start": 204.105,
+"end": 204.411
+},
+{
+"text": "e",
+"start": 204.424,
+"end": 204.46
+},
+{
+"text": "prometeu",
+"start": 204.473,
+"end": 204.914
+},
+{
+"text": "voltar",
+"start": 204.926,
+"end": 205.367
+},
+{
+"text": "Que",
+"start": 206.212,
+"end": 206.371
+},
+{
+"text": "amigo",
+"start": 206.383,
+"end": 206.886
+}
+]
+},
+{
+"quem": "N",
+"texto": "Então Jesus perguntou: Qual destes três te parece que foi o próximo daquele que caiu nas mãos dos salteadores?",
+"de": 208.106,
+"ate": 214.983,
+"palavras": [
+{
+"text": "Então",
+"start": 208.156,
+"end": 208.494
+},
+{
+"text": "Jesus",
+"start": 208.507,
+"end": 208.911
+},
+{
+"text": "perguntou",
+"start": 208.924,
+"end": 209.601
+},
+{
+"text": "Qual",
+"start": 209.927,
+"end": 210.135
+},
+{
+"text": "destes",
+"start": 210.148,
+"end": 210.526
+},
+{
+"text": "três",
+"start": 210.539,
+"end": 210.838
+},
+{
+"text": "te",
+"start": 210.851,
+"end": 210.929
+},
+{
+"text": "parece",
+"start": 210.942,
+"end": 211.411
+},
+{
+"text": "que",
+"start": 211.424,
+"end": 211.515
+},
+{
+"text": "foi",
+"start": 211.528,
+"end": 211.697
+},
+{
+"text": "o",
+"start": 211.71,
+"end": 211.776
+},
+{
+"text": "próximo",
+"start": 211.789,
+"end": 212.257
+},
+{
+"text": "daquele",
+"start": 212.27,
+"end": 212.739
+},
+{
+"text": "que",
+"start": 212.752,
+"end": 212.869
+},
+{
+"text": "caiu",
+"start": 212.882,
+"end": 213.208
+},
+{
+"text": "nas",
+"start": 213.221,
+"end": 213.429
+},
+{
+"text": "mãos",
+"start": 213.442,
+"end": 213.729
+},
+{
+"text": "dos",
+"start": 213.742,
+"end": 213.885
+},
+{
+"text": "salteadores",
+"start": 213.898,
+"end": 214.783
+}
+]
+},
+{
+"quem": "N",
+"texto": "E disse o doutor da lei: O que usou de misericórdia para com ele. Disse-lhe, pois, Jesus: Vai, e faze da mesma maneira.",
+"de": 215.533,
+"ate": 223.181,
+"palavras": [
+{
+"text": "E",
+"start": 215.583,
+"end": 215.688
+},
+{
+"text": "disse",
+"start": 215.701,
+"end": 216.0
+},
+{
+"text": "o",
+"start": 216.013,
+"end": 216.052
+},
+{
+"text": "doutor",
+"start": 216.065,
+"end": 216.417
+},
+{
+"text": "da",
+"start": 216.43,
+"end": 216.547
+},
+{
+"text": "lei",
+"start": 216.56,
+"end": 216.807
+},
+{
+"text": "O",
+"start": 217.081,
+"end": 217.159
+},
+{
+"text": "que",
+"start": 217.172,
+"end": 217.276
+},
+{
+"text": "usou",
+"start": 217.289,
+"end": 217.589
+},
+{
+"text": "de",
+"start": 217.602,
+"end": 217.693
+},
+{
+"text": "misericórdia",
+"start": 217.706,
+"end": 218.487
+},
+{
+"text": "para",
+"start": 218.5,
+"end": 218.708
+},
+{
+"text": "com",
+"start": 218.721,
+"end": 218.943
+},
+{
+"text": "ele",
+"start": 218.956,
+"end": 219.255
+},
+{
+"text": "Disse-lhe",
+"start": 219.531,
+"end": 220.013
+},
+{
+"text": "pois",
+"start": 220.039,
+"end": 220.39
+},
+{
+"text": "Jesus",
+"start": 220.416,
+"end": 220.963
+},
+{
+"text": "Vai",
+"start": 221.158,
+"end": 221.432
+},
+{
+"text": "e",
+"start": 221.458,
+"end": 221.523
+},
+{
+"text": "faze",
+"start": 221.536,
+"end": 221.914
+},
+{
+"text": "da",
+"start": 221.927,
+"end": 222.057
+},
+{
+"text": "mesma",
+"start": 222.07,
+"end": 222.448
+},
+{
+"text": "maneira",
+"start": 222.461,
+"end": 222.981
+}
+]
+},
+{
+"quem": "E",
+"texto": "O samaritano ajudou, mesmo sendo diferente do homem!",
+"de": 223.731,
+"ate": 226.83,
+"palavras": [
+{
+"text": "O",
+"start": 223.781,
+"end": 223.853
+},
+{
+"text": "samaritano",
+"start": 223.865,
+"end": 224.478
+},
+{
+"text": "ajudou",
+"start": 224.49,
+"end": 224.911
+},
+{
+"text": "mesmo",
+"start": 225.007,
+"end": 225.308
+},
+{
+"text": "sendo",
+"start": 225.32,
+"end": 225.62
+},
+{
+"text": "diferente",
+"start": 225.632,
+"end": 226.137
+},
+{
+"text": "do",
+"start": 226.149,
+"end": 226.257
+},
+{
+"text": "homem",
+"start": 226.269,
+"end": 226.63
+}
+]
+},
+{
+"quem": "L",
+"texto": "O nosso próximo é qualquer pessoa que precisa de ajuda.",
+"de": 227.25,
+"ate": 230.343,
+"palavras": [
+{
+"text": "O",
+"start": 227.3,
+"end": 227.373
+},
+{
+"text": "nosso",
+"start": 227.386,
+"end": 227.668
+},
+{
+"text": "próximo",
+"start": 227.68,
+"end": 228.158
+},
+{
+"text": "é",
+"start": 228.17,
+"end": 228.219
+},
+{
+"text": "qualquer",
+"start": 228.231,
+"end": 228.599
+},
+{
+"text": "pessoa",
+"start": 228.611,
+"end": 229.003
+},
+{
+"text": "que",
+"start": 229.016,
+"end": 229.114
+},
+{
+"text": "precisa",
+"start": 229.126,
+"end": 229.567
+},
+{
+"text": "de",
+"start": 229.579,
+"end": 229.653
+},
+{
+"text": "ajuda",
+"start": 229.665,
+"end": 230.143
+}
+]
+},
+{
+"quem": "M",
+"texto": "Até um colega novo que ninguém conhece...",
+"de": 230.763,
+"ate": 233.317,
+"palavras": [
+{
+"text": "Até",
+"start": 230.813,
+"end": 231.083
+},
+{
+"text": "um",
+"start": 231.095,
+"end": 231.181
+},
+{
+"text": "colega",
+"start": 231.193,
+"end": 231.622
+},
+{
+"text": "novo",
+"start": 231.634,
+"end": 232.002
+},
+{
+"text": "que",
+"start": 232.014,
+"end": 232.112
+},
+{
+"text": "ninguém",
+"start": 232.124,
+"end": 232.48
+},
+{
+"text": "conhece",
+"start": 232.492,
+"end": 233.117
+}
+]
+},
+{
+"quem": "L",
+"texto": "Isso mesmo, Miguel! Então vamos voltar para casa, turma!",
+"de": 233.737,
+"ate": 237.393,
+"palavras": [
+{
+"text": "Isso",
+"start": 233.787,
+"end": 234.044
+},
+{
+"text": "mesmo",
+"start": 234.057,
+"end": 234.473
+},
+{
+"text": "Miguel",
+"start": 234.498,
+"end": 234.963
+},
+{
+"text": "Então",
+"start": 235.22,
+"end": 235.539
+},
+{
+"text": "vamos",
+"start": 235.551,
+"end": 235.808
+},
+{
+"text": "voltar",
+"start": 235.82,
+"end": 236.139
+},
+{
+"text": "para",
+"start": 236.151,
+"end": 236.335
+},
+{
+"text": "casa",
+"start": 236.347,
+"end": 236.752
+},
+{
+"text": "turma",
+"start": 236.789,
+"end": 237.193
+}
+]
+}
+]
+},
+{
+"id": "volta",
+"de": 238.41294784580484,
+"ate": 281.7639682539681,
+"falas": [
+{
+"quem": "N",
+"texto": "E a luz da lanterna trouxe a turma de volta para o quintal.",
+"de": 239.113,
+"ate": 242.631,
+"palavras": [
+{
+"text": "E",
+"start": 239.163,
+"end": 239.267
+},
+{
+"text": "a",
+"start": 239.28,
+"end": 239.358
+},
+{
+"text": "luz",
+"start": 239.371,
+"end": 239.58
+},
+{
+"text": "da",
+"start": 239.593,
+"end": 239.684
+},
+{
+"text": "lanterna",
+"start": 239.697,
+"end": 240.309
+},
+{
+"text": "trouxe",
+"start": 240.322,
+"end": 240.686
+},
+{
+"text": "a",
+"start": 240.699,
+"end": 240.765
+},
+{
+"text": "turma",
+"start": 240.791,
+"end": 241.142
+},
+{
+"text": "de",
+"start": 241.155,
+"end": 241.272
+},
+{
+"text": "volta",
+"start": 241.285,
+"end": 241.702
+},
+{
+"text": "para",
+"start": 241.715,
+"end": 241.871
+},
+{
+"text": "o",
+"start": 241.884,
+"end": 241.91
+},
+{
+"text": "quintal",
+"start": 241.923,
+"end": 242.431
+}
+]
+},
+{
+"quem": "M",
+"texto": "Eloá, eu errei. Amanhã eu quero conhecer o seu colega novo.",
+"de": 243.181,
+"ate": 248.05,
+"palavras": [
+{
+"text": "Eloá",
+"start": 243.231,
+"end": 243.77
+},
+{
+"text": "eu",
+"start": 244.126,
+"end": 244.346
+},
+{
+"text": "errei",
+"start": 244.359,
+"end": 244.702
+},
+{
+"text": "Amanhã",
+"start": 245.546,
+"end": 245.988
+},
+{
+"text": "eu",
+"start": 246.0,
+"end": 246.122
+},
+{
+"text": "quero",
+"start": 246.135,
+"end": 246.38
+},
+{
+"text": "conhecer",
+"start": 246.392,
+"end": 246.833
+},
+{
+"text": "o",
+"start": 246.845,
+"end": 246.882
+},
+{
+"text": "seu",
+"start": 246.894,
+"end": 247.066
+},
+{
+"text": "colega",
+"start": 247.078,
+"end": 247.47
+},
+{
+"text": "novo",
+"start": 247.483,
+"end": 247.85
+}
+]
+},
+{
+"quem": "E",
+"texto": "Que bom, Miguel! Eu vou chamar ele para brincar com a gente!",
+"de": 248.47,
+"ate": 251.94,
+"palavras": [
+{
+"text": "Que",
+"start": 248.52,
+"end": 248.665
+},
+{
+"text": "bom",
+"start": 248.677,
+"end": 248.965
+},
+{
+"text": "Miguel",
+"start": 248.989,
+"end": 249.458
+},
+{
+"text": "Eu",
+"start": 249.708,
+"end": 249.805
+},
+{
+"text": "vou",
+"start": 249.817,
+"end": 249.949
+},
+{
+"text": "chamar",
+"start": 249.961,
+"end": 250.285
+},
+{
+"text": "ele",
+"start": 250.297,
+"end": 250.466
+},
+{
+"text": "para",
+"start": 250.478,
+"end": 250.658
+},
+{
+"text": "brincar",
+"start": 250.67,
+"end": 251.042
+},
+{
+"text": "com",
+"start": 251.055,
+"end": 251.175
+},
+{
+"text": "a",
+"start": 251.187,
+"end": 251.235
+},
+{
+"text": "gente",
+"start": 251.247,
+"end": 251.74
+}
+]
+},
+{
+"quem": "N",
+"texto": "Os dois se abraçaram, felizes.",
+"de": 252.36,
+"ate": 254.472,
+"palavras": [
+{
+"text": "Os",
+"start": 252.41,
+"end": 252.566
+},
+{
+"text": "dois",
+"start": 252.579,
+"end": 252.826
+},
+{
+"text": "se",
+"start": 252.839,
+"end": 252.917
+},
+{
+"text": "abraçaram",
+"start": 252.93,
+"end": 253.542
+},
+{
+"text": "felizes",
+"start": 253.568,
+"end": 254.272
+}
+]
+},
+{
+"quem": "L",
+"texto": "Quando a gente ajuda, o coração fica quentinho.",
+"de": 255.022,
+"ate": 257.772,
+"palavras": [
+{
+"text": "Quando",
+"start": 255.072,
+"end": 255.317
+},
+{
+"text": "a",
+"start": 255.329,
+"end": 255.378
+},
+{
+"text": "gente",
+"start": 255.39,
+"end": 255.635
+},
+{
+"text": "ajuda",
+"start": 255.648,
+"end": 256.101
+},
+{
+"text": "o",
+"start": 256.175,
+"end": 256.224
+},
+{
+"text": "coração",
+"start": 256.236,
+"end": 256.702
+},
+{
+"text": "fica",
+"start": 256.714,
+"end": 256.983
+},
+{
+"text": "quentinho",
+"start": 256.996,
+"end": 257.572
+}
+]
+},
+{
+"quem": "N",
+"texto": "É hora do Versículo da Lumi! Vamos repetir juntos?",
+"de": 258.192,
+"ate": 261.959,
+"palavras": [
+{
+"text": "É",
+"start": 258.242,
+"end": 258.372
+},
+{
+"text": "hora",
+"start": 258.385,
+"end": 258.684
+},
+{
+"text": "do",
+"start": 258.697,
+"end": 258.802
+},
+{
+"text": "Versículo",
+"start": 258.815,
+"end": 259.401
+},
+{
+"text": "da",
+"start": 259.414,
+"end": 259.531
+},
+{
+"text": "Lumi",
+"start": 259.544,
+"end": 259.96
+},
+{
+"text": "Vamos",
+"start": 260.236,
+"end": 260.614
+},
+{
+"text": "repetir",
+"start": 260.627,
+"end": 261.108
+},
+{
+"text": "juntos",
+"start": 261.121,
+"end": 261.759
+}
+]
+},
+{
+"quem": "L",
+"texto": "Amarás o teu próximo como a ti mesmo. Lucas dez, versículo vinte e sete.",
+"de": 262.509,
+"ate": 267.452,
+"palavras": [
+{
+"text": "Amarás",
+"start": 262.559,
+"end": 262.939
+},
+{
+"text": "o",
+"start": 262.952,
+"end": 263.099
+},
+{
+"text": "teu",
+"start": 263.111,
+"end": 263.282
+},
+{
+"text": "próximo",
+"start": 263.295,
+"end": 263.785
+},
+{
+"text": "como",
+"start": 263.797,
+"end": 264.03
+},
+{
+"text": "a",
+"start": 264.042,
+"end": 264.079
+},
+{
+"text": "ti",
+"start": 264.091,
+"end": 264.202
+},
+{
+"text": "mesmo",
+"start": 264.214,
+"end": 264.643
+},
+{
+"text": "Lucas",
+"start": 264.899,
+"end": 265.279
+},
+{
+"text": "dez",
+"start": 265.291,
+"end": 265.659
+},
+{
+"text": "versículo",
+"start": 265.806,
+"end": 266.431
+},
+{
+"text": "vinte",
+"start": 266.443,
+"end": 266.688
+},
+{
+"text": "e",
+"start": 266.701,
+"end": 266.725
+},
+{
+"text": "sete",
+"start": 266.737,
+"end": 267.252
+}
+]
+},
+{
+"quem": "E",
+"texto": "Amarás o teu próximo como a ti mesmo!",
+"de": 267.872,
+"ate": 270.093,
+"palavras": [
+{
+"text": "Amarás",
+"start": 267.922,
+"end": 268.271
+},
+{
+"text": "o",
+"start": 268.283,
+"end": 268.415
+},
+{
+"text": "teu",
+"start": 268.427,
+"end": 268.583
+},
+{
+"text": "próximo",
+"start": 268.595,
+"end": 269.064
+},
+{
+"text": "como",
+"start": 269.076,
+"end": 269.292
+},
+{
+"text": "a",
+"start": 269.304,
+"end": 269.34
+},
+{
+"text": "ti",
+"start": 269.352,
+"end": 269.461
+},
+{
+"text": "mesmo",
+"start": 269.473,
+"end": 269.893
+}
+]
+},
+{
+"quem": "M",
+"texto": "Amarás o teu próximo como a ti mesmo!",
+"de": 270.513,
+"ate": 272.957,
+"palavras": [
+{
+"text": "Amarás",
+"start": 270.563,
+"end": 271.029
+},
+{
+"text": "o",
+"start": 271.041,
+"end": 271.188
+},
+{
+"text": "teu",
+"start": 271.201,
+"end": 271.36
+},
+{
+"text": "próximo",
+"start": 271.372,
+"end": 271.85
+},
+{
+"text": "como",
+"start": 271.862,
+"end": 272.095
+},
+{
+"text": "a",
+"start": 272.107,
+"end": 272.156
+},
+{
+"text": "ti",
+"start": 272.169,
+"end": 272.291
+},
+{
+"text": "mesmo",
+"start": 272.303,
+"end": 272.757
+}
+]
+},
+{
+"quem": "N",
+"texto": "Deus nos ama muito, e nos ensina a amar as outras pessoas.",
+"de": 273.377,
+"ate": 277.312,
+"palavras": [
+{
+"text": "Deus",
+"start": 273.427,
+"end": 273.765
+},
+{
+"text": "nos",
+"start": 273.778,
+"end": 273.896
+},
+{
+"text": "ama",
+"start": 273.909,
+"end": 274.182
+},
+{
+"text": "muito",
+"start": 274.195,
+"end": 274.664
+},
+{
+"text": "e",
+"start": 274.898,
+"end": 274.963
+},
+{
+"text": "nos",
+"start": 274.976,
+"end": 275.081
+},
+{
+"text": "ensina",
+"start": 275.094,
+"end": 275.575
+},
+{
+"text": "a",
+"start": 275.588,
+"end": 275.627
+},
+{
+"text": "amar",
+"start": 275.64,
+"end": 275.875
+},
+{
+"text": "as",
+"start": 275.888,
+"end": 275.953
+},
+{
+"text": "outras",
+"start": 275.966,
+"end": 276.396
+},
+{
+"text": "pessoas",
+"start": 276.409,
+"end": 277.112
+}
+]
+},
+{
+"quem": "E",
+"texto": "Agora, vamos cantar o louvor do bom samaritano!",
+"de": 277.862,
+"ate": 280.744,
+"palavras": [
+{
+"text": "Agora",
+"start": 277.912,
+"end": 278.344
+},
+{
+"text": "vamos",
+"start": 278.368,
+"end": 278.633
+},
+{
+"text": "cantar",
+"start": 278.645,
+"end": 278.993
+},
+{
+"text": "o",
+"start": 279.006,
+"end": 279.042
+},
+{
+"text": "louvor",
+"start": 279.054,
+"end": 279.426
+},
+{
+"text": "do",
+"start": 279.438,
+"end": 279.57
+},
+{
+"text": "bom",
+"start": 279.582,
+"end": 279.787
+},
+{
+"text": "samaritano",
+"start": 279.799,
+"end": 280.544
+}
+]
+}
+]
+},
+{
+"id": "musica_final",
+"de": 281.7639682539681,
+"ate": 352.56995464852594,
+"musica": "final",
+"abre": 4.38,
+"periodo": 0.518,
+"fase": 0.04,
+"palavras": [
+{
+"text": "Ei",
+"start": 286.144,
+"end": 286.344,
+"nota": 60,
+"novaLinha": true
+},
+{
+"text": "turminha",
+"start": 287.804,
+"end": 288.104,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "Vem",
+"start": 288.404,
+"end": 288.784,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "cantar",
+"start": 289.964,
+"end": 290.264,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "Ame",
+"start": 290.564,
+"end": 290.824,
+"nota": 60,
+"novaLinha": true
+},
+{
+"text": "o",
+"start": 290.824,
+"end": 290.924,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "seu",
+"start": 290.924,
+"end": 291.024,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "próximo",
+"start": 291.024,
+"end": 291.624,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "vem",
+"start": 291.624,
+"end": 292.444,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "ajudar",
+"start": 292.644,
+"end": 292.792,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "Hey",
+"start": 292.792,
+"end": 292.927,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "Hey",
+"start": 292.94,
+"end": 293.43,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "Como",
+"start": 293.484,
+"end": 293.851,
+"nota": 60,
+"novaLinha": true
+},
+{
+"text": "o",
+"start": 293.851,
+"end": 294.181,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "bom",
+"start": 294.217,
+"end": 294.547,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "samaritano",
+"start": 294.584,
+"end": 295.564,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "vamos",
+"start": 295.564,
+"end": 295.944,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "cuidar",
+"start": 295.944,
+"end": 296.209,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "Uô",
+"start": 296.209,
+"end": 296.447,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "uô",
+"start": 296.473,
+"end": 297.347,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "Quem",
+"start": 297.444,
+"end": 298.524,
+"nota": 60,
+"novaLinha": true
+},
+{
+"text": "tem",
+"start": 298.524,
+"end": 299.084,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "amor",
+"start": 299.084,
+"end": 299.624,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "sempre",
+"start": 299.624,
+"end": 299.864,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "quer",
+"start": 299.864,
+"end": 300.104,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "ajudar",
+"start": 300.104,
+"end": 300.644,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "Bate",
+"start": 300.644,
+"end": 301.304,
+"nota": 60,
+"novaLinha": true
+},
+{
+"text": "palma",
+"start": 301.304,
+"end": 301.884,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "bate",
+"start": 302.304,
+"end": 302.304,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "o",
+"start": 302.304,
+"end": 302.484,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "pé",
+"start": 302.484,
+"end": 302.784,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "Aleluia",
+"start": 311.164,
+"end": 311.464,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "Um",
+"start": 311.764,
+"end": 311.864,
+"nota": 60,
+"novaLinha": true
+},
+{
+"text": "homem",
+"start": 311.864,
+"end": 312.144,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "na",
+"start": 312.144,
+"end": 312.544,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "estrada",
+"start": 312.544,
+"end": 313.144,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "ficou",
+"start": 313.324,
+"end": 313.904,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "machucado",
+"start": 313.904,
+"end": 315.004,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "Dois",
+"start": 315.004,
+"end": 315.684,
+"nota": 60,
+"novaLinha": true
+},
+{
+"text": "passaram",
+"start": 315.684,
+"end": 316.324,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "direto",
+"start": 316.324,
+"end": 317.324,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "sem",
+"start": 317.324,
+"end": 317.664,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "querer",
+"start": 317.664,
+"end": 318.084,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "olhar",
+"start": 318.084,
+"end": 319.104,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "Mas",
+"start": 319.284,
+"end": 319.864,
+"nota": 60,
+"novaLinha": true
+},
+{
+"text": "o",
+"start": 319.864,
+"end": 320.044,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "samaritano",
+"start": 320.044,
+"end": 321.424,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "parou",
+"start": 321.424,
+"end": 322.164,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "pra",
+"start": 322.164,
+"end": 322.564,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "cuidar",
+"start": 322.564,
+"end": 323.244,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "Com",
+"start": 323.364,
+"end": 323.944,
+"nota": 60,
+"novaLinha": true
+},
+{
+"text": "amor",
+"start": 323.944,
+"end": 324.484,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "e",
+"start": 324.484,
+"end": 324.724,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "carinho",
+"start": 324.724,
+"end": 325.644,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "que",
+"start": 325.644,
+"end": 325.944,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "bom",
+"start": 325.944,
+"end": 326.364,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "meu",
+"start": 326.844,
+"end": 326.864,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "Senhor",
+"start": 327.864,
+"end": 328.164,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "Ame",
+"start": 328.464,
+"end": 328.864,
+"nota": 60,
+"novaLinha": true
+},
+{
+"text": "o",
+"start": 328.864,
+"end": 329.144,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "seu",
+"start": 329.144,
+"end": 329.344,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "próximo",
+"start": 329.344,
+"end": 330.004,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "vem",
+"start": 330.004,
+"end": 330.784,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "ajudar",
+"start": 331.044,
+"end": 331.143,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "Hey",
+"start": 331.143,
+"end": 331.242,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "Hey",
+"start": 331.242,
+"end": 331.568,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "Como",
+"start": 331.604,
+"end": 332.217,
+"nota": 60,
+"novaLinha": true
+},
+{
+"text": "o",
+"start": 332.217,
+"end": 332.769,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "bom",
+"start": 332.831,
+"end": 333.383,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "samaritano",
+"start": 333.444,
+"end": 334.024,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "vamos",
+"start": 334.404,
+"end": 334.904,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "cuidar",
+"start": 334.904,
+"end": 335.359,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "Uô",
+"start": 335.359,
+"end": 335.769,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "uô",
+"start": 336.884,
+"end": 337.184,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "Quem",
+"start": 337.484,
+"end": 338.064,
+"nota": 60,
+"novaLinha": true
+},
+{
+"text": "tem",
+"start": 338.064,
+"end": 338.384,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "amor",
+"start": 338.384,
+"end": 338.924,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "sempre",
+"start": 338.924,
+"end": 339.504,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "quer",
+"start": 339.504,
+"end": 339.884,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "ajudar",
+"start": 339.884,
+"end": 340.444,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "Bate",
+"start": 342.004,
+"end": 342.604,
+"nota": 60,
+"novaLinha": true
+},
+{
+"text": "palma",
+"start": 342.604,
+"end": 343.224,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "bate",
+"start": 343.644,
+"end": 343.644,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "o",
+"start": 343.644,
+"end": 343.824,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "pé",
+"start": 346.184,
+"end": 346.484,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "Aleluia",
+"start": 348.324,
+"end": 348.624,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "Vai",
+"start": 348.924,
+"end": 349.524,
+"nota": 60,
+"novaLinha": true
+},
+{
+"text": "e",
+"start": 349.524,
+"end": 349.784,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "faz",
+"start": 349.784,
+"end": 349.944,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "assim",
+"start": 349.944,
+"end": 350.524,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "Aleluia",
+"start": 350.524,
+"end": 351.12,
+"nota": 60,
+"novaLinha": false
+},
+{
+"text": "Êêê",
+"start": 351.12,
+"end": 352.02,
+"nota": 60,
+"novaLinha": false
+}
+]
+},
+{
+"id": "tchau",
+"de": 352.8699546485259,
+"ate": 367.23628117913813,
+"falas": [
+{
+"quem": "L",
+"texto": "Até logo, turminha! Gostou de ver o samaritano ajudar?",
+"de": 353.57,
+"ate": 357.165,
+"palavras": [
+{
+"text": "Até",
+"start": 353.62,
+"end": 353.865
+},
+{
+"text": "logo",
+"start": 353.877,
+"end": 354.245
+},
+{
+"text": "turminha",
+"start": 354.269,
+"end": 354.784
+},
+{
+"text": "Gostou",
+"start": 355.041,
+"end": 355.408
+},
+{
+"text": "de",
+"start": 355.42,
+"end": 355.567
+},
+{
+"text": "ver",
+"start": 355.58,
+"end": 355.788
+},
+{
+"text": "o",
+"start": 355.8,
+"end": 355.849
+},
+{
+"text": "samaritano",
+"start": 355.862,
+"end": 356.474
+},
+{
+"text": "ajudar",
+"start": 356.487,
+"end": 356.965
+}
+]
+},
+{
+"quem": "E",
+"texto": "E não esquece: ajudar deixa o coração quentinho!",
+"de": 357.585,
+"ate": 360.587,
+"palavras": [
+{
+"text": "E",
+"start": 357.635,
+"end": 357.707
+},
+{
+"text": "não",
+"start": 357.719,
+"end": 357.863
+},
+{
+"text": "esquece",
+"start": 357.875,
+"end": 358.416
+},
+{
+"text": "ajudar",
+"start": 358.584,
+"end": 359.029
+},
+{
+"text": "deixa",
+"start": 359.041,
+"end": 359.341
+},
+{
+"text": "o",
+"start": 359.353,
+"end": 359.401
+},
+{
+"text": "coração",
+"start": 359.413,
+"end": 359.822
+},
+{
+"text": "quentinho",
+"start": 359.834,
+"end": 360.387
+}
+]
+},
+{
+"quem": "M",
+"texto": "E na próxima história da Bíblia, você vem com a gente!",
+"de": 361.007,
+"ate": 364.308,
+"palavras": [
+{
+"text": "E",
+"start": 361.057,
+"end": 361.167
+},
+{
+"text": "na",
+"start": 361.18,
+"end": 361.314
+},
+{
+"text": "próxima",
+"start": 361.327,
+"end": 361.743
+},
+{
+"text": "história",
+"start": 361.756,
+"end": 362.111
+},
+{
+"text": "da",
+"start": 362.123,
+"end": 362.233
+},
+{
+"text": "Bíblia",
+"start": 362.246,
+"end": 362.613
+},
+{
+"text": "você",
+"start": 362.871,
+"end": 363.153
+},
+{
+"text": "vem",
+"start": 363.165,
+"end": 363.422
+},
+{
+"text": "com",
+"start": 363.434,
+"end": 363.594
+},
+{
+"text": "a",
+"start": 363.606,
+"end": 363.655
+},
+{
+"text": "gente",
+"start": 363.667,
+"end": 364.108
+}
+]
+},
+{
+"quem": "L",
+"texto": "Até a próxima história!",
+"de": 364.728,
+"ate": 366.216,
+"palavras": [
+{
+"text": "Até",
+"start": 364.778,
+"end": 365.011
+},
+{
+"text": "a",
+"start": 365.024,
+"end": 365.085
+},
+{
+"text": "próxima",
+"start": 365.097,
+"end": 365.502
+},
+{
+"text": "história",
+"start": 365.514,
+"end": 366.016
+}
+]
+}
+]
+}
+]
+}

@@ -1,0 +1,743 @@
+{
+"palavras": [
+{
+"text": "Ei",
+"start": 4.38,
+"end": 4.58,
+"nota": 60,
+"ouvida": true,
+"linha": 0
+},
+{
+"text": "turminha",
+"start": 4.58,
+"end": 5.32,
+"nota": 60,
+"ouvida": true,
+"linha": 0
+},
+{
+"text": "Vem",
+"start": 6.64,
+"end": 7.02,
+"nota": 60,
+"ouvida": true,
+"linha": 0
+},
+{
+"text": "cantar",
+"start": 7.02,
+"end": 8.12,
+"nota": 60,
+"ouvida": true,
+"linha": 0
+},
+{
+"text": "Ame",
+"start": 8.8,
+"end": 9.06,
+"nota": 60,
+"ouvida": true,
+"linha": 1
+},
+{
+"text": "o",
+"start": 9.06,
+"end": 9.16,
+"nota": 60,
+"ouvida": true,
+"linha": 1
+},
+{
+"text": "seu",
+"start": 9.16,
+"end": 9.26,
+"nota": 60,
+"ouvida": true,
+"linha": 1
+},
+{
+"text": "próximo",
+"start": 9.26,
+"end": 9.86,
+"nota": 60,
+"ouvida": true,
+"linha": 1
+},
+{
+"text": "vem",
+"start": 9.86,
+"end": 10.68,
+"nota": 60,
+"ouvida": true,
+"linha": 1
+},
+{
+"text": "ajudar",
+"start": 10.88,
+"end": 11.028,
+"nota": 60,
+"ouvida": true,
+"linha": 1
+},
+{
+"text": "Hey",
+"start": 11.028,
+"end": 11.163,
+"nota": 60,
+"ouvida": false,
+"linha": 1
+},
+{
+"text": "Hey",
+"start": 11.176,
+"end": 11.666,
+"nota": 60,
+"ouvida": false,
+"linha": 1
+},
+{
+"text": "Como",
+"start": 11.72,
+"end": 12.087,
+"nota": 60,
+"ouvida": true,
+"linha": 2
+},
+{
+"text": "o",
+"start": 12.087,
+"end": 12.417,
+"nota": 60,
+"ouvida": false,
+"linha": 2
+},
+{
+"text": "bom",
+"start": 12.453,
+"end": 12.783,
+"nota": 60,
+"ouvida": false,
+"linha": 2
+},
+{
+"text": "samaritano",
+"start": 12.82,
+"end": 13.8,
+"nota": 60,
+"ouvida": true,
+"linha": 2
+},
+{
+"text": "vamos",
+"start": 13.8,
+"end": 14.18,
+"nota": 60,
+"ouvida": true,
+"linha": 2
+},
+{
+"text": "cuidar",
+"start": 14.18,
+"end": 14.445,
+"nota": 60,
+"ouvida": true,
+"linha": 2
+},
+{
+"text": "Uô",
+"start": 14.445,
+"end": 14.683,
+"nota": 60,
+"ouvida": false,
+"linha": 2
+},
+{
+"text": "uô",
+"start": 14.709,
+"end": 15.583,
+"nota": 60,
+"ouvida": false,
+"linha": 2
+},
+{
+"text": "Quem",
+"start": 15.68,
+"end": 16.76,
+"nota": 60,
+"ouvida": true,
+"linha": 3
+},
+{
+"text": "tem",
+"start": 16.76,
+"end": 17.32,
+"nota": 60,
+"ouvida": true,
+"linha": 3
+},
+{
+"text": "amor",
+"start": 17.32,
+"end": 17.86,
+"nota": 60,
+"ouvida": true,
+"linha": 3
+},
+{
+"text": "sempre",
+"start": 17.86,
+"end": 18.1,
+"nota": 60,
+"ouvida": true,
+"linha": 3
+},
+{
+"text": "quer",
+"start": 18.1,
+"end": 18.34,
+"nota": 60,
+"ouvida": true,
+"linha": 3
+},
+{
+"text": "ajudar",
+"start": 18.34,
+"end": 18.88,
+"nota": 60,
+"ouvida": true,
+"linha": 3
+},
+{
+"text": "Bate",
+"start": 18.88,
+"end": 19.54,
+"nota": 60,
+"ouvida": true,
+"linha": 4
+},
+{
+"text": "palma",
+"start": 19.54,
+"end": 20.12,
+"nota": 60,
+"ouvida": true,
+"linha": 4
+},
+{
+"text": "bate",
+"start": 20.54,
+"end": 20.64,
+"nota": 60,
+"ouvida": true,
+"linha": 4
+},
+{
+"text": "o",
+"start": 20.54,
+"end": 20.72,
+"nota": 60,
+"ouvida": true,
+"linha": 4
+},
+{
+"text": "pé",
+"start": 20.72,
+"end": 21.02,
+"nota": 60,
+"ouvida": true,
+"linha": 4
+},
+{
+"text": "Aleluia",
+"start": 21.74,
+"end": 22.28,
+"nota": 60,
+"ouvida": true,
+"linha": 4
+},
+{
+"text": "Um",
+"start": 30.0,
+"end": 30.1,
+"nota": 60,
+"ouvida": true,
+"linha": 5
+},
+{
+"text": "homem",
+"start": 30.1,
+"end": 30.38,
+"nota": 60,
+"ouvida": true,
+"linha": 5
+},
+{
+"text": "na",
+"start": 30.38,
+"end": 30.78,
+"nota": 60,
+"ouvida": true,
+"linha": 5
+},
+{
+"text": "estrada",
+"start": 30.78,
+"end": 31.38,
+"nota": 60,
+"ouvida": true,
+"linha": 5
+},
+{
+"text": "ficou",
+"start": 31.56,
+"end": 32.14,
+"nota": 60,
+"ouvida": true,
+"linha": 5
+},
+{
+"text": "machucado",
+"start": 32.14,
+"end": 33.24,
+"nota": 60,
+"ouvida": true,
+"linha": 5
+},
+{
+"text": "Dois",
+"start": 33.24,
+"end": 33.92,
+"nota": 60,
+"ouvida": true,
+"linha": 6
+},
+{
+"text": "passaram",
+"start": 33.92,
+"end": 34.56,
+"nota": 60,
+"ouvida": true,
+"linha": 6
+},
+{
+"text": "direto",
+"start": 34.56,
+"end": 35.56,
+"nota": 60,
+"ouvida": true,
+"linha": 6
+},
+{
+"text": "sem",
+"start": 35.56,
+"end": 35.9,
+"nota": 60,
+"ouvida": true,
+"linha": 6
+},
+{
+"text": "querer",
+"start": 35.9,
+"end": 36.32,
+"nota": 60,
+"ouvida": true,
+"linha": 6
+},
+{
+"text": "olhar",
+"start": 36.32,
+"end": 37.34,
+"nota": 60,
+"ouvida": true,
+"linha": 6
+},
+{
+"text": "Mas",
+"start": 37.52,
+"end": 38.1,
+"nota": 60,
+"ouvida": true,
+"linha": 7
+},
+{
+"text": "o",
+"start": 38.1,
+"end": 38.28,
+"nota": 60,
+"ouvida": true,
+"linha": 7
+},
+{
+"text": "samaritano",
+"start": 38.28,
+"end": 39.66,
+"nota": 60,
+"ouvida": true,
+"linha": 7
+},
+{
+"text": "parou",
+"start": 39.66,
+"end": 40.4,
+"nota": 60,
+"ouvida": true,
+"linha": 7
+},
+{
+"text": "pra",
+"start": 40.4,
+"end": 40.8,
+"nota": 60,
+"ouvida": true,
+"linha": 7
+},
+{
+"text": "cuidar",
+"start": 40.8,
+"end": 41.48,
+"nota": 60,
+"ouvida": true,
+"linha": 7
+},
+{
+"text": "Com",
+"start": 41.6,
+"end": 42.18,
+"nota": 60,
+"ouvida": true,
+"linha": 8
+},
+{
+"text": "amor",
+"start": 42.18,
+"end": 42.72,
+"nota": 60,
+"ouvida": true,
+"linha": 8
+},
+{
+"text": "e",
+"start": 42.72,
+"end": 42.96,
+"nota": 60,
+"ouvida": true,
+"linha": 8
+},
+{
+"text": "carinho",
+"start": 42.96,
+"end": 43.88,
+"nota": 60,
+"ouvida": true,
+"linha": 8
+},
+{
+"text": "que",
+"start": 43.88,
+"end": 44.18,
+"nota": 60,
+"ouvida": true,
+"linha": 8
+},
+{
+"text": "bom",
+"start": 44.18,
+"end": 44.6,
+"nota": 60,
+"ouvida": true,
+"linha": 8
+},
+{
+"text": "meu",
+"start": 45.08,
+"end": 45.18,
+"nota": 60,
+"ouvida": true,
+"linha": 8
+},
+{
+"text": "Senhor",
+"start": 45.1,
+"end": 45.72,
+"nota": 60,
+"ouvida": true,
+"linha": 8
+},
+{
+"text": "Ame",
+"start": 46.7,
+"end": 47.1,
+"nota": 60,
+"ouvida": true,
+"linha": 9
+},
+{
+"text": "o",
+"start": 47.1,
+"end": 47.38,
+"nota": 60,
+"ouvida": true,
+"linha": 9
+},
+{
+"text": "seu",
+"start": 47.38,
+"end": 47.58,
+"nota": 60,
+"ouvida": true,
+"linha": 9
+},
+{
+"text": "próximo",
+"start": 47.58,
+"end": 48.24,
+"nota": 60,
+"ouvida": true,
+"linha": 9
+},
+{
+"text": "vem",
+"start": 48.24,
+"end": 49.02,
+"nota": 60,
+"ouvida": true,
+"linha": 9
+},
+{
+"text": "ajudar",
+"start": 49.28,
+"end": 49.38,
+"nota": 60,
+"ouvida": true,
+"linha": 9
+},
+{
+"text": "Hey",
+"start": 49.379,
+"end": 49.479,
+"nota": 60,
+"ouvida": false,
+"linha": 9
+},
+{
+"text": "Hey",
+"start": 49.478,
+"end": 49.804,
+"nota": 60,
+"ouvida": false,
+"linha": 9
+},
+{
+"text": "Como",
+"start": 49.84,
+"end": 50.453,
+"nota": 60,
+"ouvida": true,
+"linha": 10
+},
+{
+"text": "o",
+"start": 50.453,
+"end": 51.005,
+"nota": 60,
+"ouvida": false,
+"linha": 10
+},
+{
+"text": "bom",
+"start": 51.067,
+"end": 51.619,
+"nota": 60,
+"ouvida": false,
+"linha": 10
+},
+{
+"text": "samaritano",
+"start": 51.68,
+"end": 52.26,
+"nota": 60,
+"ouvida": true,
+"linha": 10
+},
+{
+"text": "vamos",
+"start": 52.64,
+"end": 53.14,
+"nota": 60,
+"ouvida": true,
+"linha": 10
+},
+{
+"text": "cuidar",
+"start": 53.14,
+"end": 53.595,
+"nota": 60,
+"ouvida": true,
+"linha": 10
+},
+{
+"text": "Uô",
+"start": 53.595,
+"end": 54.005,
+"nota": 60,
+"ouvida": false,
+"linha": 10
+},
+{
+"text": "uô",
+"start": 54.051,
+"end": 54.951,
+"nota": 60,
+"ouvida": false,
+"linha": 10
+},
+{
+"text": "Quem",
+"start": 55.72,
+"end": 56.3,
+"nota": 60,
+"ouvida": true,
+"linha": 11
+},
+{
+"text": "tem",
+"start": 56.3,
+"end": 56.62,
+"nota": 60,
+"ouvida": true,
+"linha": 11
+},
+{
+"text": "amor",
+"start": 56.62,
+"end": 57.16,
+"nota": 60,
+"ouvida": true,
+"linha": 11
+},
+{
+"text": "sempre",
+"start": 57.16,
+"end": 57.74,
+"nota": 60,
+"ouvida": true,
+"linha": 11
+},
+{
+"text": "quer",
+"start": 57.74,
+"end": 58.12,
+"nota": 60,
+"ouvida": true,
+"linha": 11
+},
+{
+"text": "ajudar",
+"start": 58.12,
+"end": 58.68,
+"nota": 60,
+"ouvida": true,
+"linha": 11
+},
+{
+"text": "Bate",
+"start": 58.68,
+"end": 60.84,
+"nota": 60,
+"ouvida": true,
+"linha": 12
+},
+{
+"text": "palma",
+"start": 60.84,
+"end": 61.46,
+"nota": 60,
+"ouvida": true,
+"linha": 12
+},
+{
+"text": "bate",
+"start": 61.88,
+"end": 61.98,
+"nota": 60,
+"ouvida": true,
+"linha": 12
+},
+{
+"text": "o",
+"start": 61.88,
+"end": 62.06,
+"nota": 60,
+"ouvida": true,
+"linha": 12
+},
+{
+"text": "pé",
+"start": 62.06,
+"end": 62.32,
+"nota": 60,
+"ouvida": true,
+"linha": 12
+},
+{
+"text": "Aleluia",
+"start": 65.02,
+"end": 66.18,
+"nota": 60,
+"ouvida": true,
+"linha": 12
+},
+{
+"text": "Vai",
+"start": 67.16,
+"end": 67.76,
+"nota": 60,
+"ouvida": true,
+"linha": 13
+},
+{
+"text": "e",
+"start": 67.76,
+"end": 68.02,
+"nota": 60,
+"ouvida": true,
+"linha": 13
+},
+{
+"text": "faz",
+"start": 68.02,
+"end": 68.18,
+"nota": 60,
+"ouvida": true,
+"linha": 13
+},
+{
+"text": "assim",
+"start": 68.18,
+"end": 68.76,
+"nota": 60,
+"ouvida": true,
+"linha": 13
+},
+{
+"text": "Aleluia",
+"start": 68.76,
+"end": 69.356,
+"nota": 60,
+"ouvida": true,
+"linha": 13
+},
+{
+"text": "Êêê",
+"start": 69.356,
+"end": 70.256,
+"nota": 60,
+"ouvida": false,
+"linha": 13
+}
+],
+"periodo": 0.518,
+"fase": 0.04,
+"duracao": 100.00802721088435
+}
