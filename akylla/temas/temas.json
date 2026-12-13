@@ -51,7 +51,7 @@
 {"n":49,"slug":"pneu","titulo":"Como um pneu é fabricado","categoria":"fabricacao","angulo":"As camadas escondidas sob a borracha e a vulcanização.","status":"pronto","prioridade":2},
 {"n":50,"slug":"piramide-gize","titulo":"Como a Grande Pirâmide pode ter sido construída","categoria":"historia","angulo":"Câmaras internas e as hipóteses dos arqueólogos, deixando claro o que é incerto.","status":"pendente"},
 {"n":51,"slug":"trem-maglev","titulo":"Como um trem flutua sem encostar nos trilhos","categoria":"transporte","angulo":"Ímãs que levantam, guiam e empurram o maglev.","status":"pendente"},
-{"n":52,"slug":"caixa-preta","titulo":"Como uma caixa-preta de avião sobrevive a um acidente","categoria":"aviacao","angulo":"As camadas de proteção em volta da memória e o sinal de localização.","status":"pendente","prioridade":2},
+{"n":52,"slug":"caixa-preta","titulo":"Como uma caixa-preta de avião sobrevive a um acidente","categoria":"aviacao","angulo":"As camadas de proteção em volta da memória e o sinal de localização.","status":"pronto","prioridade":2},
 {"n":53,"slug":"colmeia","titulo":"Como funciona uma colmeia por dentro","categoria":"natureza","angulo":"Hexágonos, ventilação e divisão de trabalho das abelhas.","status":"pendente"},
 {"n":54,"slug":"itaipu","titulo":"Como construíram Itaipu e desviaram um rio inteiro","categoria":"construcao","angulo":"A obra: o canal de desvio do Paraná e o concreto; não repetir o funcionamento da usina.","status":"pendente","relacionado_a":["usina-hidreletrica"]},
 {"n":55,"slug":"bateria-litio","titulo":"Como funciona uma bateria de lítio por dentro","categoria":"tecnologia","angulo":"Íons indo e voltando entre as camadas enroladas.","status":"pendente"},

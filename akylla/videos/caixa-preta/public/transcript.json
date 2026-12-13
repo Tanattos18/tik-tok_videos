@@ -1,0 +1,698 @@
+[
+ {
+  "id": "w0",
+  "text": "Quase",
+  "start": 0.2,
+  "end": 0.564
+ },
+ {
+  "id": "w1",
+  "text": "dois",
+  "start": 0.575,
+  "end": 0.768
+ },
+ {
+  "id": "w2",
+  "text": "anos",
+  "start": 0.78,
+  "end": 1.166
+ },
+ {
+  "id": "w3",
+  "text": "no",
+  "start": 1.177,
+  "end": 1.268
+ },
+ {
+  "id": "w4",
+  "text": "fundo",
+  "start": 1.28,
+  "end": 1.575
+ },
+ {
+  "id": "w5",
+  "text": "do",
+  "start": 1.586,
+  "end": 1.689
+ },
+ {
+  "id": "w6",
+  "text": "mar",
+  "start": 1.7,
+  "end": 1.939
+ },
+ {
+  "id": "w7",
+  "text": "e",
+  "start": 2.245,
+  "end": 2.302
+ },
+ {
+  "id": "w8",
+  "text": "a",
+  "start": 2.314,
+  "end": 2.37
+ },
+ {
+  "id": "w9",
+  "text": "memória",
+  "start": 2.382,
+  "end": 2.802
+ },
+ {
+  "id": "w10",
+  "text": "dela",
+  "start": 2.814,
+  "end": 2.995
+ },
+ {
+  "id": "w11",
+  "text": "ainda",
+  "start": 3.007,
+  "end": 3.302
+ },
+ {
+  "id": "w12",
+  "text": "funcionou",
+  "start": 3.314,
+  "end": 3.859
+ },
+ {
+  "id": "w13",
+  "text": "Em",
+  "start": 4.389,
+  "end": 4.48
+ },
+ {
+  "id": "w14",
+  "text": "dois",
+  "start": 4.491,
+  "end": 4.684
+ },
+ {
+  "id": "w15",
+  "text": "mil",
+  "start": 4.696,
+  "end": 4.798
+ },
+ {
+  "id": "w16",
+  "text": "e",
+  "start": 4.81,
+  "end": 4.844
+ },
+ {
+  "id": "w17",
+  "text": "nove",
+  "start": 4.855,
+  "end": 5.196
+ },
+ {
+  "id": "w18",
+  "text": "um",
+  "start": 5.412,
+  "end": 5.548
+ },
+ {
+  "id": "w19",
+  "text": "Airbus",
+  "start": 5.56,
+  "end": 5.866
+ },
+ {
+  "id": "w20",
+  "text": "da",
+  "start": 5.878,
+  "end": 5.946
+ },
+ {
+  "id": "w21",
+  "text": "Air",
+  "start": 5.957,
+  "end": 6.048
+ },
+ {
+  "id": "w22",
+  "text": "France",
+  "start": 6.06,
+  "end": 6.435
+ },
+ {
+  "id": "w23",
+  "text": "sumiu",
+  "start": 6.446,
+  "end": 6.764
+ },
+ {
+  "id": "w24",
+  "text": "no",
+  "start": 6.775,
+  "end": 6.844
+ },
+ {
+  "id": "w25",
+  "text": "Atlântico",
+  "start": 6.855,
+  "end": 7.423
+ },
+ {
+  "id": "w26",
+  "text": "Por",
+  "start": 7.953,
+  "end": 8.112
+ },
+ {
+  "id": "w27",
+  "text": "um",
+  "start": 8.124,
+  "end": 8.237
+ },
+ {
+  "id": "w28",
+  "text": "mês",
+  "start": 8.249,
+  "end": 8.567
+ },
+ {
+  "id": "w29",
+  "text": "navios",
+  "start": 8.703,
+  "end": 9.078
+ },
+ {
+  "id": "w30",
+  "text": "escutaram",
+  "start": 9.09,
+  "end": 9.612
+ },
+ {
+  "id": "w31",
+  "text": "o",
+  "start": 9.624,
+  "end": 9.646
+ },
+ {
+  "id": "w32",
+  "text": "mar",
+  "start": 9.658,
+  "end": 9.851
+ },
+ {
+  "id": "w33",
+  "text": "atrás",
+  "start": 9.862,
+  "end": 10.158
+ },
+ {
+  "id": "w34",
+  "text": "do",
+  "start": 10.169,
+  "end": 10.249
+ },
+ {
+  "id": "w35",
+  "text": "sinal",
+  "start": 10.26,
+  "end": 10.567
+ },
+ {
+  "id": "w36",
+  "text": "da",
+  "start": 10.578,
+  "end": 10.669
+ },
+ {
+  "id": "w37",
+  "text": "caixa-preta",
+  "start": 10.68,
+  "end": 11.305
+ },
+ {
+  "id": "w38",
+  "text": "Nada",
+  "start": 11.835,
+  "end": 12.165
+ },
+ {
+  "id": "w39",
+  "text": "o",
+  "start": 12.426,
+  "end": 12.517
+ },
+ {
+  "id": "w40",
+  "text": "aviso",
+  "start": 12.529,
+  "end": 12.904
+ },
+ {
+  "id": "w41",
+  "text": "tinha",
+  "start": 12.915,
+  "end": 13.165
+ },
+ {
+  "id": "w42",
+  "text": "falhado",
+  "start": 13.176,
+  "end": 13.642
+ },
+ {
+  "id": "w43",
+  "text": "Só",
+  "start": 14.172,
+  "end": 14.365
+ },
+ {
+  "id": "w44",
+  "text": "dois",
+  "start": 14.377,
+  "end": 14.536
+ },
+ {
+  "id": "w45",
+  "text": "anos",
+  "start": 14.547,
+  "end": 14.854
+ },
+ {
+  "id": "w46",
+  "text": "depois",
+  "start": 14.865,
+  "end": 15.343
+ },
+ {
+  "id": "w47",
+  "text": "robôs",
+  "start": 15.593,
+  "end": 15.922
+ },
+ {
+  "id": "w48",
+  "text": "a",
+  "start": 15.934,
+  "end": 16.047
+ },
+ {
+  "id": "w49",
+  "text": "acharam",
+  "start": 16.059,
+  "end": 16.411
+ },
+ {
+  "id": "w50",
+  "text": "a",
+  "start": 16.422,
+  "end": 16.468
+ },
+ {
+  "id": "w51",
+  "text": "quase",
+  "start": 16.479,
+  "end": 16.775
+ },
+ {
+  "id": "w52",
+  "text": "quatro",
+  "start": 16.786,
+  "end": 17.115
+ },
+ {
+  "id": "w53",
+  "text": "mil",
+  "start": 17.127,
+  "end": 17.309
+ },
+ {
+  "id": "w54",
+  "text": "metros",
+  "start": 17.32,
+  "end": 17.786
+ },
+ {
+  "id": "w55",
+  "text": "Agora",
+  "start": 18.316,
+  "end": 18.782
+ },
+ {
+  "id": "w56",
+  "text": "vamos",
+  "start": 19.089,
+  "end": 19.293
+ },
+ {
+  "id": "w57",
+  "text": "abrir",
+  "start": 19.305,
+  "end": 19.645
+ },
+ {
+  "id": "w58",
+  "text": "essa",
+  "start": 19.657,
+  "end": 19.861
+ },
+ {
+  "id": "w59",
+  "text": "caixa",
+  "start": 19.873,
+  "end": 20.259
+ },
+ {
+  "id": "w60",
+  "text": "A",
+  "start": 20.789,
+  "end": 20.88
+ },
+ {
+  "id": "w61",
+  "text": "memória",
+  "start": 20.891,
+  "end": 21.312
+ },
+ {
+  "id": "w62",
+  "text": "fica",
+  "start": 21.323,
+  "end": 21.516
+ },
+ {
+  "id": "w63",
+  "text": "num",
+  "start": 21.528,
+  "end": 21.675
+ },
+ {
+  "id": "w64",
+  "text": "cofre",
+  "start": 21.687,
+  "end": 22.005
+ },
+ {
+  "id": "w65",
+  "text": "de",
+  "start": 22.016,
+  "end": 22.119
+ },
+ {
+  "id": "w66",
+  "text": "aço",
+  "start": 22.13,
+  "end": 22.46
+ },
+ {
+  "id": "w67",
+  "text": "com",
+  "start": 22.687,
+  "end": 22.846
+ },
+ {
+  "id": "w68",
+  "text": "isolante",
+  "start": 22.857,
+  "end": 23.312
+ },
+ {
+  "id": "w69",
+  "text": "em",
+  "start": 23.323,
+  "end": 23.391
+ },
+ {
+  "id": "w70",
+  "text": "volta",
+  "start": 23.403,
+  "end": 23.755
+ },
+ {
+  "id": "w71",
+  "text": "Aguenta",
+  "start": 24.285,
+  "end": 24.717
+ },
+ {
+  "id": "w72",
+  "text": "três",
+  "start": 24.728,
+  "end": 25.012
+ },
+ {
+  "id": "w73",
+  "text": "mil",
+  "start": 25.024,
+  "end": 25.16
+ },
+ {
+  "id": "w74",
+  "text": "e",
+  "start": 25.171,
+  "end": 25.194
+ },
+ {
+  "id": "w75",
+  "text": "quatrocentos",
+  "start": 25.205,
+  "end": 25.842
+ },
+ {
+  "id": "w76",
+  "text": "G",
+  "start": 25.853,
+  "end": 25.978
+ },
+ {
+  "id": "w77",
+  "text": "e",
+  "start": 25.99,
+  "end": 26.069
+ },
+ {
+  "id": "w78",
+  "text": "mil",
+  "start": 26.08,
+  "end": 26.274
+ },
+ {
+  "id": "w79",
+  "text": "e",
+  "start": 26.285,
+  "end": 26.33
+ },
+ {
+  "id": "w80",
+  "text": "cem",
+  "start": 26.342,
+  "end": 26.569
+ },
+ {
+  "id": "w81",
+  "text": "graus",
+  "start": 26.58,
+  "end": 26.91
+ },
+ {
+  "id": "w82",
+  "text": "por",
+  "start": 26.921,
+  "end": 27.069
+ },
+ {
+  "id": "w83",
+  "text": "uma",
+  "start": 27.08,
+  "end": 27.24
+ },
+ {
+  "id": "w84",
+  "text": "hora",
+  "start": 27.251,
+  "end": 27.535
+ },
+ {
+  "id": "w85",
+  "text": "O",
+  "start": 28.065,
+  "end": 28.167
+ },
+ {
+  "id": "w86",
+  "text": "sinal",
+  "start": 28.179,
+  "end": 28.531
+ },
+ {
+  "id": "w87",
+  "text": "é",
+  "start": 28.542,
+  "end": 28.576
+ },
+ {
+  "id": "w88",
+  "text": "só",
+  "start": 28.588,
+  "end": 28.77
+ },
+ {
+  "id": "w89",
+  "text": "o",
+  "start": 28.781,
+  "end": 28.838
+ },
+ {
+  "id": "w90",
+  "text": "plano",
+  "start": 28.849,
+  "end": 29.167
+ },
+ {
+  "id": "w91",
+  "text": "B",
+  "start": 29.179,
+  "end": 29.474
+ },
+ {
+  "id": "w92",
+  "text": "dura",
+  "start": 29.735,
+  "end": 30.042
+ },
+ {
+  "id": "w93",
+  "text": "cerca",
+  "start": 30.054,
+  "end": 30.406
+ },
+ {
+  "id": "w94",
+  "text": "de",
+  "start": 30.417,
+  "end": 30.531
+ },
+ {
+  "id": "w95",
+  "text": "um",
+  "start": 30.542,
+  "end": 30.622
+ },
+ {
+  "id": "w96",
+  "text": "mês",
+  "start": 30.633,
+  "end": 30.997
+ },
+ {
+  "id": "w97",
+  "text": "Por",
+  "start": 31.527,
+  "end": 31.697
+ },
+ {
+  "id": "w98",
+  "text": "isso",
+  "start": 31.709,
+  "end": 31.97
+ },
+ {
+  "id": "w99",
+  "text": "ela",
+  "start": 31.981,
+  "end": 32.072
+ },
+ {
+  "id": "w100",
+  "text": "é",
+  "start": 32.084,
+  "end": 32.095
+ },
+ {
+  "id": "w101",
+  "text": "laranja",
+  "start": 32.106,
+  "end": 32.584
+ },
+ {
+  "id": "w102",
+  "text": "pra",
+  "start": 32.788,
+  "end": 32.913
+ },
+ {
+  "id": "w103",
+  "text": "ser",
+  "start": 32.925,
+  "end": 33.061
+ },
+ {
+  "id": "w104",
+  "text": "achada",
+  "start": 33.072,
+  "end": 33.481
+ },
+ {
+  "id": "w105",
+  "text": "entre",
+  "start": 33.493,
+  "end": 33.663
+ },
+ {
+  "id": "w106",
+  "text": "os",
+  "start": 33.675,
+  "end": 33.731
+ },
+ {
+  "id": "w107",
+  "text": "destroços",
+  "start": 33.743,
+  "end": 34.425
+ },
+ {
+  "id": "w108",
+  "text": "Comenta",
+  "start": 34.955,
+  "end": 35.375
+ },
+ {
+  "id": "w109",
+  "text": "LARANJA",
+  "start": 35.386,
+  "end": 35.83
+ },
+ {
+  "id": "w110",
+  "text": "se",
+  "start": 35.841,
+  "end": 35.943
+ },
+ {
+  "id": "w111",
+  "text": "você",
+  "start": 35.955,
+  "end": 36.193
+ },
+ {
+  "id": "w112",
+  "text": "achava",
+  "start": 36.205,
+  "end": 36.591
+ },
+ {
+  "id": "w113",
+  "text": "que",
+  "start": 36.602,
+  "end": 36.705
+ },
+ {
+  "id": "w114",
+  "text": "era",
+  "start": 36.716,
+  "end": 36.864
+ },
+ {
+  "id": "w115",
+  "text": "preta",
+  "start": 36.875,
+  "end": 37.239
+ }
+]
