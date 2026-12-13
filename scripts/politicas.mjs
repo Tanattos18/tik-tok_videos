@@ -10,7 +10,8 @@ import fs from "node:fs";
 // --tamanho: políticas do canal Tamanho de Tudo (tamanho/POLITICAS.md)
 const args = process.argv.slice(2);
 // --suporte: políticas do canal Suporte de TI (suporte/POLITICAS.md)
-const canal = args[0] === "--lumi" ? "lumi" : args[0] === "--tamanho" ? "tamanho" : args[0] === "--suporte" ? "suporte" : "akylla";
+// --porque: políticas do formato "Por que?" (porque/POLITICAS.md)
+const canal = args[0] === "--lumi" ? "lumi" : args[0] === "--tamanho" ? "tamanho" : args[0] === "--suporte" ? "suporte" : args[0] === "--porque" ? "porque" : "akylla";
 if (canal !== "akylla") args.shift();
 const ARQ = new URL(`../${canal}/POLITICAS.md`, import.meta.url);
 const texto = fs.readFileSync(ARQ, "utf8");

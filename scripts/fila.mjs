@@ -16,7 +16,10 @@ const TAMANHO = process.argv.includes("--tamanho");
 if (TAMANHO) process.argv.splice(process.argv.indexOf("--tamanho"), 1);
 const SUPORTE = process.argv.includes("--suporte");
 if (SUPORTE) process.argv.splice(process.argv.indexOf("--suporte"), 1);
-const ARQUIVO = join(dirname(fileURLToPath(import.meta.url)), "..", TAMANHO ? "tamanho" : SUPORTE ? "suporte" : "akylla", "temas", "temas.json");
+// --porque (13/12/2026): fila do formato "Por que?" (porque/temas/temas.json), postado no Akylla
+const PORQUE = process.argv.includes("--porque");
+if (PORQUE) process.argv.splice(process.argv.indexOf("--porque"), 1);
+const ARQUIVO = join(dirname(fileURLToPath(import.meta.url)), "..", TAMANHO ? "tamanho" : SUPORTE ? "suporte" : PORQUE ? "porque" : "akylla", "temas", "temas.json");
 const FALTANDO_PARA_REPOR = 2; // com 100 temas, o aviso aparece ao chegar no tema 98
 const HORAS_PADRAO = [7, 19];
 // Teste do fim de semana de 07-08/11/2026: 4 vídeos por dia. Ver temas/horarios.md.

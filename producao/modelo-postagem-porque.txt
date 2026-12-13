@@ -1,0 +1,65 @@
+################################################################################
+  AKYLLA STUDIO  |  POR QUE?  |  <TÍTULO CURTO DO TEMA>
+  Postar em: <dia da semana> <dd/mm/aaaa> às <HH>h (Brasília), mesmo horário no YouTube e no TikTok
+################################################################################
+
+== 1. ARQUIVOS =================================================================
+Vídeo ........: videos-prontos\porque\<slug>.mp4
+Duração ......: <m>min<ss>  |  Formato: 9:16, 1080x1920, 30 fps  |  Tamanho: <NN> MB
+Volume .......: <-14,0> LUFS (medido)
+Capa sugerida : 1º quadro do vídeo (título já aparece em t=0)
+Legenda .....: videos-prontos\porque\<slug>.srt
+
+== 2. TEMA =====================================================================
+Tema .........: <título do tema na fila>
+Categoria ....: <categoria da fila>   |  Nº na fila: <n>   |  Formato: Por que? (bonecos 2D)
+Gancho (1º s) : <a pergunta ou contradição de 3 a 6 palavras escrita no quadro 0> (fórmula: <E se | número absurdo | contradição | pergunta do dia a dia>)
+Resumo .......: <3 a 5 linhas: o que o vídeo mostra, na ordem das cenas>
+Fatos usados .: <cada fato do roteiro com as 2 fontes de fontes.md (nome + link)>
+Medidor ......: <resultado de medir_video.py --conferir --min-dur 30 --max-dur 50 (a linha final ok e os números)>
+
+== 3. YOUTUBE (Shorts) =========================================================
+TÍTULO (até 50 caracteres, palavra-chave no começo, SEM hashtag):
+<título>
+
+DESCRIÇÃO (50 palavras ou mais antes dos créditos):
+<a pergunta do gancho, com a palavra-chave>
+<3 a 5 frases com o que a pessoa buscaria ("como funciona o ...", o nome da peça, de quem inventou), sem entregar o final>
+
+Sons: <créditos CC0 dos efeitos (autores)> + sons sintetizados. Animação 2D própria.
+
+#porque #curiosidades #historia #<tema> #shorts
+
+TAGS (separadas por vírgula, até 500 caracteres):
+<8 a 15 tags>
+
+CONFIGURAÇÃO:
+- Público: NÃO é conteúdo para crianças
+- Conteúdo alterado ou sintético: NÃO (animação 2D, não realista)
+- Categoria: Ciência e tecnologia  |  Idioma do vídeo e do título: Português (Brasil)
+- Visibilidade: Programar para <dd/mm/aaaa> às <HH>:00 (GMT-3) e conferir a hora salva
+- Comentário fixado: <pergunta de escolha, "X ou Y?", ligada ao tema>
+- Playlist (série): Por quê?
+- Vídeo relacionado (campo do Short no Studio): <o vídeo longo da mesma série, ou "nenhum ainda">
+- Legenda: enviar videos-prontos/porque/<slug>.srt em Legendas, Português (Brasil)
+
+== 4. TIKTOK ===================================================================
+LEGENDA (o TikTok aceita até 4.000 caracteres; use 400 a 900. Só a 1ª linha aparece no feed antes do "mais"):
+<1ª linha: o conflito/pergunta do gancho + 1 emoji>
+<2 a 4 frases contando a história com as palavras que alguém buscaria no TikTok (o nome da peça, da máquina, do inventor, do lugar), sem entregar o final>
+<1 frase com o número-surpresa e a comparação brasileira>
+<pergunta que puxa comentário + 👇>
+#porque #curiosidades #historia #<tema> #<categoria>  (3 a 6 hashtags)
+
+CONFIGURAÇÃO:
+- Quem pode ver: Todos  |  Rótulo de conteúdo de IA: desligado
+- Quando publicar: Programar <dd/mm/aaaa> às <HH>:00 (Horário local GMT-3)
+- Capa: o quadro do título (início do vídeo)
+
+== 5. CHECKLIST DE POSTAGEM ====================================================
+[ ] YouTube programado e hora conferida      Link: ______________________
+[ ] TikTok programado (perfil @akylla.studio)
+[ ] Depois de postar: avisar o Claude para marcar "agendado" na fila (--porque)
+
+== 6. NARRAÇÃO COMPLETA (para conferência) =====================================
+<texto completo da narração, uma frase por linha>

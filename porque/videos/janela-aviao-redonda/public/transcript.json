@@ -1,0 +1,806 @@
+[
+ {
+  "id": "w0",
+  "text": "Por",
+  "start": 0.2,
+  "end": 0.36
+ },
+ {
+  "id": "w1",
+  "text": "que",
+  "start": 0.371,
+  "end": 0.52
+ },
+ {
+  "id": "w2",
+  "text": "a",
+  "start": 0.531,
+  "end": 0.617
+ },
+ {
+  "id": "w3",
+  "text": "janela",
+  "start": 0.627,
+  "end": 1.001
+ },
+ {
+  "id": "w4",
+  "text": "do",
+  "start": 1.012,
+  "end": 1.119
+ },
+ {
+  "id": "w5",
+  "text": "avião",
+  "start": 1.129,
+  "end": 1.461
+ },
+ {
+  "id": "w6",
+  "text": "é",
+  "start": 1.471,
+  "end": 1.514
+ },
+ {
+  "id": "w7",
+  "text": "redonda",
+  "start": 1.525,
+  "end": 1.973
+ },
+ {
+  "id": "w8",
+  "text": "Em 1952",
+  "start": 2.503,
+  "end": 3.956
+ },
+ {
+  "id": "w9",
+  "text": "nasceu",
+  "start": 3.967,
+  "end": 4.266
+ },
+ {
+  "id": "w10",
+  "text": "o",
+  "start": 4.277,
+  "end": 4.309
+ },
+ {
+  "id": "w11",
+  "text": "Comet",
+  "start": 4.32,
+  "end": 4.608
+ },
+ {
+  "id": "w12",
+  "text": "o",
+  "start": 4.939,
+  "end": 5.003
+ },
+ {
+  "id": "w13",
+  "text": "primeiro",
+  "start": 5.014,
+  "end": 5.303
+ },
+ {
+  "id": "w14",
+  "text": "jato",
+  "start": 5.313,
+  "end": 5.602
+ },
+ {
+  "id": "w15",
+  "text": "de",
+  "start": 5.612,
+  "end": 5.698
+ },
+ {
+  "id": "w16",
+  "text": "passageiros",
+  "start": 5.709,
+  "end": 6.275
+ },
+ {
+  "id": "w17",
+  "text": "do",
+  "start": 6.285,
+  "end": 6.382
+ },
+ {
+  "id": "w18",
+  "text": "mundo",
+  "start": 6.392,
+  "end": 6.691
+ },
+ {
+  "id": "w19",
+  "text": "Rápido",
+  "start": 7.221,
+  "end": 7.681
+ },
+ {
+  "id": "w20",
+  "text": "moderno",
+  "start": 7.905,
+  "end": 8.375
+ },
+ {
+  "id": "w21",
+  "text": "e",
+  "start": 8.589,
+  "end": 8.653
+ },
+ {
+  "id": "w22",
+  "text": "com",
+  "start": 8.664,
+  "end": 8.835
+ },
+ {
+  "id": "w23",
+  "text": "janelas",
+  "start": 8.845,
+  "end": 9.273
+ },
+ {
+  "id": "w24",
+  "text": "grandes",
+  "start": 9.283,
+  "end": 9.604
+ },
+ {
+  "id": "w25",
+  "text": "e",
+  "start": 9.615,
+  "end": 9.711
+ },
+ {
+  "id": "w26",
+  "text": "quadradas",
+  "start": 9.721,
+  "end": 10.32
+ },
+ {
+  "id": "w27",
+  "text": "Até",
+  "start": 10.85,
+  "end": 11.16
+ },
+ {
+  "id": "w28",
+  "text": "que",
+  "start": 11.17,
+  "end": 11.427
+ },
+ {
+  "id": "w29",
+  "text": "em 1954",
+  "start": 11.598,
+  "end": 13.125
+ },
+ {
+  "id": "w30",
+  "text": "dois",
+  "start": 13.328,
+  "end": 13.627
+ },
+ {
+  "id": "w31",
+  "text": "Comets",
+  "start": 13.638,
+  "end": 14.012
+ },
+ {
+  "id": "w32",
+  "text": "se",
+  "start": 14.023,
+  "end": 14.108
+ },
+ {
+  "id": "w33",
+  "text": "partiram",
+  "start": 14.119,
+  "end": 14.514
+ },
+ {
+  "id": "w34",
+  "text": "no",
+  "start": 14.525,
+  "end": 14.621
+ },
+ {
+  "id": "w35",
+  "text": "ar",
+  "start": 14.632,
+  "end": 14.771
+ },
+ {
+  "id": "w36",
+  "text": "Ninguém",
+  "start": 15.301,
+  "end": 15.696
+ },
+ {
+  "id": "w37",
+  "text": "sabia",
+  "start": 15.707,
+  "end": 16.08
+ },
+ {
+  "id": "w38",
+  "text": "o",
+  "start": 16.091,
+  "end": 16.123
+ },
+ {
+  "id": "w39",
+  "text": "porquê",
+  "start": 16.134,
+  "end": 16.508
+ },
+ {
+  "id": "w40",
+  "text": "Então",
+  "start": 17.038,
+  "end": 17.444
+ },
+ {
+  "id": "w41",
+  "text": "os",
+  "start": 17.454,
+  "end": 17.486
+ },
+ {
+  "id": "w42",
+  "text": "engenheiros",
+  "start": 17.497,
+  "end": 17.999
+ },
+ {
+  "id": "w43",
+  "text": "colocaram",
+  "start": 18.01,
+  "end": 18.459
+ },
+ {
+  "id": "w44",
+  "text": "um",
+  "start": 18.469,
+  "end": 18.523
+ },
+ {
+  "id": "w45",
+  "text": "Comet",
+  "start": 18.533,
+  "end": 18.715
+ },
+ {
+  "id": "w46",
+  "text": "inteiro",
+  "start": 18.726,
+  "end": 19.1
+ },
+ {
+  "id": "w47",
+  "text": "num",
+  "start": 19.11,
+  "end": 19.281
+ },
+ {
+  "id": "w48",
+  "text": "tanque",
+  "start": 19.292,
+  "end": 19.591
+ },
+ {
+  "id": "w49",
+  "text": "de",
+  "start": 19.602,
+  "end": 19.709
+ },
+ {
+  "id": "w50",
+  "text": "água",
+  "start": 19.719,
+  "end": 20.019
+ },
+ {
+  "id": "w51",
+  "text": "Encheram",
+  "start": 20.549,
+  "end": 21.019
+ },
+ {
+  "id": "w52",
+  "text": "e",
+  "start": 21.029,
+  "end": 21.061
+ },
+ {
+  "id": "w53",
+  "text": "esvaziaram",
+  "start": 21.072,
+  "end": 21.628
+ },
+ {
+  "id": "w54",
+  "text": "a",
+  "start": 21.638,
+  "end": 21.67
+ },
+ {
+  "id": "w55",
+  "text": "cabine",
+  "start": 21.681,
+  "end": 21.991
+ },
+ {
+  "id": "w56",
+  "text": "milhares",
+  "start": 22.001,
+  "end": 22.365
+ },
+ {
+  "id": "w57",
+  "text": "de",
+  "start": 22.375,
+  "end": 22.461
+ },
+ {
+  "id": "w58",
+  "text": "vezes",
+  "start": 22.472,
+  "end": 22.878
+ },
+ {
+  "id": "w59",
+  "text": "como",
+  "start": 23.091,
+  "end": 23.273
+ },
+ {
+  "id": "w60",
+  "text": "se",
+  "start": 23.284,
+  "end": 23.401
+ },
+ {
+  "id": "w61",
+  "text": "fossem",
+  "start": 23.412,
+  "end": 23.743
+ },
+ {
+  "id": "w62",
+  "text": "voos",
+  "start": 23.754,
+  "end": 24.17
+ },
+ {
+  "id": "w63",
+  "text": "Até",
+  "start": 24.7,
+  "end": 25.031
+ },
+ {
+  "id": "w64",
+  "text": "que",
+  "start": 25.042,
+  "end": 25.128
+ },
+ {
+  "id": "w65",
+  "text": "o",
+  "start": 25.138,
+  "end": 25.16
+ },
+ {
+  "id": "w66",
+  "text": "metal",
+  "start": 25.17,
+  "end": 25.491
+ },
+ {
+  "id": "w67",
+  "text": "rasgou",
+  "start": 25.502,
+  "end": 25.95
+ },
+ {
+  "id": "w68",
+  "text": "E",
+  "start": 26.48,
+  "end": 26.566
+ },
+ {
+  "id": "w69",
+  "text": "nos",
+  "start": 26.576,
+  "end": 26.694
+ },
+ {
+  "id": "w70",
+  "text": "destroços",
+  "start": 26.705,
+  "end": 27.313
+ },
+ {
+  "id": "w71",
+  "text": "a",
+  "start": 27.549,
+  "end": 27.613
+ },
+ {
+  "id": "w72",
+  "text": "rachadura",
+  "start": 27.623,
+  "end": 28.093
+ },
+ {
+  "id": "w73",
+  "text": "começava",
+  "start": 28.104,
+  "end": 28.553
+ },
+ {
+  "id": "w74",
+  "text": "no",
+  "start": 28.564,
+  "end": 28.649
+ },
+ {
+  "id": "w75",
+  "text": "canto",
+  "start": 28.66,
+  "end": 28.927
+ },
+ {
+  "id": "w76",
+  "text": "de",
+  "start": 28.937,
+  "end": 29.012
+ },
+ {
+  "id": "w77",
+  "text": "uma",
+  "start": 29.023,
+  "end": 29.13
+ },
+ {
+  "id": "w78",
+  "text": "janela",
+  "start": 29.14,
+  "end": 29.536
+ },
+ {
+  "id": "w79",
+  "text": "quadrada",
+  "start": 29.546,
+  "end": 30.038
+ },
+ {
+  "id": "w80",
+  "text": "A",
+  "start": 30.568,
+  "end": 30.675
+ },
+ {
+  "id": "w81",
+  "text": "cada",
+  "start": 30.685,
+  "end": 30.931
+ },
+ {
+  "id": "w82",
+  "text": "voo",
+  "start": 30.942,
+  "end": 31.241
+ },
+ {
+  "id": "w83",
+  "text": "a",
+  "start": 31.38,
+  "end": 31.444
+ },
+ {
+  "id": "w84",
+  "text": "cabine",
+  "start": 31.455,
+  "end": 31.796
+ },
+ {
+  "id": "w85",
+  "text": "incha",
+  "start": 31.807,
+  "end": 32.042
+ },
+ {
+  "id": "w86",
+  "text": "como",
+  "start": 32.053,
+  "end": 32.245
+ },
+ {
+  "id": "w87",
+  "text": "um",
+  "start": 32.256,
+  "end": 32.309
+ },
+ {
+  "id": "w88",
+  "text": "balão",
+  "start": 32.32,
+  "end": 32.673
+ },
+ {
+  "id": "w89",
+  "text": "Na",
+  "start": 33.203,
+  "end": 33.373
+ },
+ {
+  "id": "w90",
+  "text": "curva",
+  "start": 33.384,
+  "end": 33.779
+ },
+ {
+  "id": "w91",
+  "text": "essa",
+  "start": 33.961,
+  "end": 34.185
+ },
+ {
+  "id": "w92",
+  "text": "força",
+  "start": 34.196,
+  "end": 34.538
+ },
+ {
+  "id": "w93",
+  "text": "se",
+  "start": 34.549,
+  "end": 34.645
+ },
+ {
+  "id": "w94",
+  "text": "espalha",
+  "start": 34.655,
+  "end": 35.083
+ },
+ {
+  "id": "w95",
+  "text": "No",
+  "start": 35.613,
+  "end": 35.784
+ },
+ {
+  "id": "w96",
+  "text": "canto",
+  "start": 35.794,
+  "end": 36.158
+ },
+ {
+  "id": "w97",
+  "text": "ela",
+  "start": 36.329,
+  "end": 36.489
+ },
+ {
+  "id": "w98",
+  "text": "se",
+  "start": 36.5,
+  "end": 36.606
+ },
+ {
+  "id": "w99",
+  "text": "concentra",
+  "start": 36.617,
+  "end": 37.087
+ },
+ {
+  "id": "w100",
+  "text": "num",
+  "start": 37.098,
+  "end": 37.247
+ },
+ {
+  "id": "w101",
+  "text": "ponto",
+  "start": 37.258,
+  "end": 37.536
+ },
+ {
+  "id": "w102",
+  "text": "só",
+  "start": 37.547,
+  "end": 37.803
+ },
+ {
+  "id": "w103",
+  "text": "E",
+  "start": 38.333,
+  "end": 38.429
+ },
+ {
+  "id": "w104",
+  "text": "o",
+  "start": 38.44,
+  "end": 38.472
+ },
+ {
+  "id": "w105",
+  "text": "metal",
+  "start": 38.482,
+  "end": 38.814
+ },
+ {
+  "id": "w106",
+  "text": "cansa",
+  "start": 38.824,
+  "end": 39.188
+ },
+ {
+  "id": "w107",
+  "text": "como",
+  "start": 39.38,
+  "end": 39.54
+ },
+ {
+  "id": "w108",
+  "text": "um",
+  "start": 39.551,
+  "end": 39.626
+ },
+ {
+  "id": "w109",
+  "text": "clipe",
+  "start": 39.636,
+  "end": 39.903
+ },
+ {
+  "id": "w110",
+  "text": "dobrado",
+  "start": 39.914,
+  "end": 40.309
+ },
+ {
+  "id": "w111",
+  "text": "até",
+  "start": 40.32,
+  "end": 40.523
+ },
+ {
+  "id": "w112",
+  "text": "quebrar",
+  "start": 40.534,
+  "end": 40.908
+ },
+ {
+  "id": "w113",
+  "text": "Desde",
+  "start": 41.438,
+  "end": 41.801
+ },
+ {
+  "id": "w114",
+  "text": "então",
+  "start": 41.811,
+  "end": 42.121
+ },
+ {
+  "id": "w115",
+  "text": "janela",
+  "start": 42.378,
+  "end": 42.762
+ },
+ {
+  "id": "w116",
+  "text": "de",
+  "start": 42.773,
+  "end": 42.837
+ },
+ {
+  "id": "w117",
+  "text": "avião",
+  "start": 42.848,
+  "end": 43.179
+ },
+ {
+  "id": "w118",
+  "text": "tem",
+  "start": 43.19,
+  "end": 43.339
+ },
+ {
+  "id": "w119",
+  "text": "cantos",
+  "start": 43.35,
+  "end": 43.638
+ },
+ {
+  "id": "w120",
+  "text": "arredondados",
+  "start": 43.649,
+  "end": 44.408
+ },
+ {
+  "id": "w121",
+  "text": "Até",
+  "start": 44.938,
+  "end": 45.247
+ },
+ {
+  "id": "w122",
+  "text": "a",
+  "start": 45.258,
+  "end": 45.322
+ },
+ {
+  "id": "w123",
+  "text": "porta",
+  "start": 45.333,
+  "end": 45.632
+ },
+ {
+  "id": "w124",
+  "text": "tem",
+  "start": 45.643,
+  "end": 45.878
+ },
+ {
+  "id": "w125",
+  "text": "Comenta",
+  "start": 46.408,
+  "end": 46.803
+ },
+ {
+  "id": "w126",
+  "text": "JANELA",
+  "start": 46.814,
+  "end": 47.23
+ },
+ {
+  "id": "w127",
+  "text": "se",
+  "start": 47.241,
+  "end": 47.348
+ },
+ {
+  "id": "w128",
+  "text": "você",
+  "start": 47.359,
+  "end": 47.583
+ },
+ {
+  "id": "w129",
+  "text": "sempre",
+  "start": 47.594,
+  "end": 47.957
+ },
+ {
+  "id": "w130",
+  "text": "briga",
+  "start": 47.968,
+  "end": 48.299
+ },
+ {
+  "id": "w131",
+  "text": "por",
+  "start": 48.309,
+  "end": 48.438
+ },
+ {
+  "id": "w132",
+  "text": "esse",
+  "start": 48.448,
+  "end": 48.641
+ },
+ {
+  "id": "w133",
+  "text": "lugar",
+  "start": 48.651,
+  "end": 48.983
+ }
+]

@@ -11,6 +11,7 @@ pela produção. Vídeos e `.txt` de postagem ficam em
 | --- | --- | --- | --- | --- | --- |
 | **Akylla Studio** ("como funciona por dentro") | 9:16, 45-60 s, YouTube + TikTok, formato "história com gente" | `akylla/` | `akylla/POLITICAS.md` | `akylla/PROCESSO.md` | `akylla/temas/temas.json` |
 | **Tamanho de Tudo** (postado no Akylla) | 9:16, 45-60 s, comparação de escala, formato "história com gente" | `tamanho/` | `tamanho/POLITICAS.md` | `tamanho/PROCESSO.md` | `tamanho/temas/temas.json` |
+| **Por que?** (postado no Akylla, 13/12/2026) | 9:16, 35-50 s, bonecos 2D de cabeça grande, "Por que [coisa] é assim?" com história verdadeira | `porque/` | `porque/POLITICAS.md` | `porque/PROCESSO.md` | `porque/temas/temas.json` |
 | **Lumi Bloquinhos**, série "Lumi na Bíblia" (infantil evangélico) | 16:9, 6-8 min, YouTube | `lumi/` | `lumi/POLITICAS.md` | `lumi/PROCESSO.md` (seção 10) | `lumi/temas/historias.json` |
 
 ## Produção (os `.bat` da raiz do estúdio chamam `fazer-video.ps1`)

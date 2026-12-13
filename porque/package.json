@@ -1,0 +1,25 @@
+{
+  "name": "por-que",
+  "version": "1.0.0",
+  "description": "Formato Por que do Akylla Studio (bonecos 2D). node_modules é um atalho para ../akylla/node_modules (mesmo React)",
+  "license": "UNLICENSED",
+  "private": true,
+  "dependencies": {
+    "@react-three/fiber": "^9",
+    "@remotion/cli": "4.0.540",
+    "@remotion/google-fonts": "4.0.540",
+    "@remotion/media": "4.0.540",
+    "@remotion/three": "4.0.540",
+    "react": "19.3.1",
+    "react-dom": "19.3.1",
+    "remotion": "4.0.540",
+    "three": "^0.170.0"
+  },
+  "devDependencies": {
+    "@types/react": "19.3.0",
+    "@types/three": "^0.170.0",
+    "@types/web": "0.0.166",
+    "typescript": "5.9.3"
+  },
+  "scripts": { "dev": "remotion studio" }
+}

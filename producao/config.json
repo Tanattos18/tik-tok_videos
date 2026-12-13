@@ -8,6 +8,10 @@
     "horarios": [12, 19],
     "pasta_videos": "videos-prontos/akylla"
   },
+  "porque": {
+    "_leia": "Formato Por que? (13/12/2026): bonecos 2D, posta no Akylla Studio nos mesmos horarios (12h e 19h, ate 2 por dia somando Akylla, Tamanho e Por que?).",
+    "pasta_videos": "videos-prontos/porque"
+  },
   "lumi": {
     "horarios": [
       6,
