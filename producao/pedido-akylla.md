@@ -9,12 +9,28 @@ cada 1 a 3 s, kit canais/akylla/base/kit/boneco3d.ts, legenda grande no centro, 
 (programa {{ACE}}\build\ace-synth.exe, modelos em {{ACE_MODELOS}}; gere a trilha logo no começo e, enquanto ela roda, só escreva código: nada de render, remotion still ou Whisper junto, o notebook tem 8 GB), fatos com duas fontes em fontes.md.
 O título do tema na fila é só o assunto: ache a história verdadeira com conflito por trás dele (quem inventou, um acidente, um recorde).
 VISUAL NOVO (25/11/2026, já no modelo): luz e reflexo pelo HDRI (base/ceu.ts usarHdri, nunca o RoomEnvironment), texturas por useTexturas() com o <ThreeCanvas> montado depois; cena de exterior com criarCeu(); fora da cidade terreno e floresta (base/terreno.ts); água (base/agua.ts) só se a cena tiver mar/rio e só nela (FORMATO-HISTORIA.md, seção 2). Céu: use CEU_DIA ou CEU_POR_DO_SOL da base sem trocar os números (valores próprios deixaram o céu branco).
-RECEITA DE RETENÇÃO (26/11/2026, obrigatória, vale acima do resto): leia a seção 0 do FORMATO-HISTORIA.md. Vídeo de 45 a 60 s
-(máximo 65), um corte a cada 1,5 a 2,5 s que mostra uma coisa NOVA e bem enquadrada (nada de zoom brusco, flash branco, tremida
+DIRETRIZES DO YOUTUBE (13/12/2026, vêm da pesquisa em canais/producao/BASE-YOUTUBE.md; valem acima de tudo, inclusive da receita abaixo):
+- GANCHO no quadro 0: uma PERGUNTA ou contradição de 3 a 6 palavras escrita grande na tela, com rosto e movimento já no 1º quadro
+  (fórmulas: "E se...?", número absurdo, contradição, pergunta do dia a dia). Hoje 43,5% deslizam; a meta é 70% continuando.
+- DURAÇÃO 35 a 45 s (máximo 50, mínimo 30): é um teste de 10 vídeos para subir a % assistida (hoje 46%). Corte contexto, nunca o conflito.
+- RESPOSTA NO FIM: o porquê fecha o vídeo e a última frase emenda na pergunta do começo (loop).
+- VARIAÇÃO (política de conteúdo repetitivo do YouTube, que olha o canal inteiro): antes do roteiro, leia o Gancho e o Resumo dos 3
+  .txt mais novos de videos-prontos/akylla e videos-prontos/tamanho e NÃO repita a fórmula do gancho, o cenário de abertura nem a
+  ordem das cenas. A análise tem que ser própria (o porquê, a comparação), não só leitura de fatos.
+- SÉRIE: o vídeo entra numa série fixa (playlist): "Seu carro por dentro" (carro, moto, segurança), "Corpo por dentro" (corpo humano),
+  "Gigantes da engenharia" (construção, aviação, transporte, máquina), "Como é feito" (fabricação, cotidiano, tecnologia),
+  "Natureza por dentro" (natureza, espaço, energia, história) ou "Tamanho de Tudo" (todo vídeo do Tamanho). Escreva a série no .txt.
+  Se o tema render dois vídeos bons, faça a Parte 1 e acrescente a Parte 2 na fila com "relacionado_a".
+- SEO no .txt: título até 50 caracteres com a palavra-chave no começo e SEM hashtag; descrição com 50+ palavras (1ª linha = a
+  pergunta com a palavra-chave, depois o que a pessoa buscaria); hashtags só no fim da descrição; comentário fixado obrigatório,
+  com pergunta de escolha ("X ou Y?"). Gere a legenda videos-prontos/akylla/{{SLUG}}.srt com
+  python -I canais/scripts/srt_de_transcript.py <public/transcript.json do vídeo> videos-prontos/akylla/{{SLUG}}.srt
+RECEITA DE RETENÇÃO (26/11/2026, obrigatória, vale acima do resto): leia a seção 0 do FORMATO-HISTORIA.md. Vídeo de 35 a 45 s
+(máximo 50; ver as diretrizes acima), um corte a cada 1,5 a 2,5 s que mostra uma coisa NOVA e bem enquadrada (nada de zoom brusco, flash branco, tremida
 ou close que não dá para entender: o usuário reprovou em 26/11/2026), legenda em MAIÚSCULAS ~104 px com contorno,
 rosto do boneco em close boa parte do tempo e no 1º quadro, VOZ SEMPRE NA FRENTE: trilha calma nivelada 20 dB abaixo da voz (canais/scripts/nivelar_trilha.py) e tocada com volumeTrilha(t, PALAVRAS) sem números (a música atrapalhava as falas, 30/11/2026), fim com
 pedido de comentário de UMA palavra ligado ao tema e último quadro emendando no primeiro; nunca pedido de inscrição.
-Antes de dar como pronto rode python -I canais/scripts/medir_video.py <o MP4> --conferir --max-dur 65: tem que terminar em "ok"
+Antes de dar como pronto rode python -I canais/scripts/medir_video.py <o MP4> --conferir --min-dur 30 --max-dur 50: tem que terminar em "ok"
 (o .bat confere de novo e só aceita assim). Se falhar, corrija com cortes e luz (nunca zoom ou flash) e renderize de novo; depois
 olhe a folha de contato de 1 quadro por segundo e confira que cada quadro mostra claramente o que a fala diz. Ponha o resultado do medidor nas notas do painel.
 {{CONTINUAR}}

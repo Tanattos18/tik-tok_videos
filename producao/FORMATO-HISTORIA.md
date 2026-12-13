@@ -6,25 +6,27 @@ antigos (peça girando no fundo escuro) seguravam quem assistia (75% de visualiz
 Referências estudadas: "Riram dele por fazer o esgoto 2x maior" (FugaDasClt) e "Um velho trator imobilizou um tanque
 Tiger" (BruuunoBC Clips). Aprender o ritmo e a estrutura; **nunca copiar personagens, desenho ou texto** deles.
 
+**Desde 13/12/2026 as diretrizes de `producao/BASE-YOUTUBE.md` (gancho em pergunta, 35-45 s, série, SEO, variação) valem acima deste arquivo.**
+
 ## 0. Receita de retenção (26/11/2026, vale acima do resto deste arquivo)
 O Akylla travou no mesmo teto (1,2 a 1,8 mil views por vídeo; 59% continuam assistindo, a meta é 80%). O medidor mostrou o porquê
 nos vídeos do formato história: **3,5 a 4,4 mudanças na tela a cada 10 s** (os Shorts que estouram têm 13), trechos parados de até
 18 s e **11 a 13 buracos de som** entre as frases. Regras (receita estudada no vídeo de referência e testada no piloto da vó, canais/jogos):
-1. **Até 60 s** (máximo 65). Roteiro mais enxuto: corte frase de contexto, nunca o conflito nem a reviravolta.
+1. **35 a 45 s** (máximo 50; teste desde 13/12/2026, `BASE-YOUTUBE.md`: com 56-63 s só 46% era assistido). Roteiro mais enxuto: corte frase de contexto, nunca o conflito nem a reviravolta.
 2. **Ritmo que dá para entender** (corrigido em 26/11/2026: o usuário reprovou o zoom brusco e o flash do 1º teste, "não dá pra
    entender nada"): a cada 1,5 a 2,5 s um **corte que mostra uma coisa nova** (outra pessoa, outro lugar, o objeto que a fala
    cita, o número). Cada plano mostra UMA coisa, bem enquadrada, por pelo menos 1,5 s; dentro do plano a câmera fica parada ou
    se aproxima devagar. **Proibido:** zoom de repente, flash branco nos cortes, tremida, close tão perto que não se sabe o que é,
    câmera contra o céu (estoura de branco). Mudanças extras vêm da história: expressão do boneco, chip, número contando.
 3. **Rosto em close boa parte do tempo**: o boneco do kit com a cabeça ocupando ~40% da tela reagindo (surpreso, bravo, tosse).
-   O **1º quadro** tem rosto grande + o gancho escrito.
+   O **1º quadro** tem rosto grande + o gancho escrito como **pergunta ou contradição de 3 a 6 palavras** (13/12/2026).
 4. **Voz sempre na frente** (corrigido em 30/11/2026: o usuário reclamou que a música atrapalhava as falas): trilha calma,
    sem vocal e sem melodia forte; **nivelada 20 dB abaixo da voz** com `python -I canais/scripts/nivelar_trilha.py public/narracao.wav
    public/trilha.mp3` e tocada com `volumeTrilha(t, PALAVRAS)` **sem números** (sobe só até -13 dB nas pausas). Efeito sonoro
    nunca em cima de uma palavra importante. Ouça 10 s do começo antes de entregar: se a música compete com a voz, baixe.
 5. **Final**: pedido de **comentário de uma palavra** ligado ao tema ("Comenta FREIO se já passou por isso") e o último quadro
    emendando no primeiro (loop). Nunca pedido de inscrição.
-6. **Conferência obrigatória** antes de dar o vídeo como pronto: `python -I canais/scripts/medir_video.py VIDEO.mp4 --conferir --max-dur 65`
+6. **Conferência obrigatória** antes de dar o vídeo como pronto: `python -I canais/scripts/medir_video.py VIDEO.mp4 --conferir --min-dur 30 --max-dur 50`
    tem que terminar em `ok` (o .bat confere de novo e só aceita assim): ritmo, trecho parado, buracos de som, duração e **tela
    clara demais** (flash ou cena estourada). Se falhar, corrija **com cortes e luz**, nunca com zoom ou flash, e renderize de novo.
    Depois do medidor, olhe a folha de contato (1 quadro por segundo): cada quadro tem que dizer o que está acontecendo.

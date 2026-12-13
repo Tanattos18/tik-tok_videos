@@ -9,6 +9,9 @@ const t = fs.readFileSync(arq, "utf8").replace(/^﻿/, "");
 const erros = [];
 if (!t.startsWith("####")) erros.push("não começa com o cabeçalho ##### do modelo");
 for (const s of ["Postar em:", "== 1. ARQUIVOS", "== 2.", "== 3.", "TÍTULO", "DESCRIÇÃO", "CONFIGURAÇÃO"]) if (!t.includes(s)) erros.push(`falta "${s}"`);
+// 13/12/2026 (BASE-YOUTUBE.md): hashtag vai no fim da descrição, nunca no título
+const titulo = t.match(/TÍTULO[^\n]*\r?\n([^\r\n]*)/);
+if (titulo && titulo[1].includes("#")) erros.push(`hashtag no título ("${titulo[1].trim()}"): leve para o fim da descrição`);
 const sobra = t.match(/<[^<>\n]{1,80}>/g);
 if (sobra) erros.push(`campos do modelo não preenchidos: ${sobra.slice(0, 5).join(" ")}`);
 // caminho com barra invertida escrito por Python vira caractere de controle (a barra + "a" de "akylla" vira BEL)

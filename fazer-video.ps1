@@ -113,7 +113,7 @@ function DecidirSuporte($cfg) {
   if ($Slug) { $tema = $lista | Where-Object { $_.slug -eq $Slug } | Select-Object -First 1; if (-not $tema) { throw "Tema não encontrado na fila do Suporte de TI: $Slug" } }
   else {
     $tema = $lista | Where-Object { $_.status -eq 'produzindo' } | Select-Object -First 1
-    if (-not $tema) { $tema = $lista | Where-Object { $_.status -eq 'pendente' } | Sort-Object n | Select-Object -First 1 }
+    if (-not $tema) { $tema = $lista | Where-Object { $_.status -eq 'pendente' } | Sort-Object @{ e = { -[int]$_.prioridade } }, n | Select-Object -First 1 }
   }
   if (-not $tema) { throw 'A fila do Suporte de TI acabou: acrescente temas com node scripts/fila.mjs --suporte adicionar.' }
   $s = $tema.slug
@@ -148,13 +148,19 @@ function DecidirAkylla($cfg) {
     msgGit = "Akylla: $s pronto (marcado na fila)" }
 }
 
+# Duração por canal: Suporte 55-65 s; Akylla e Tamanho 30-50 s (teste de 13/12/2026, producao/BASE-YOUTUBE.md)
+function PerfilMedidor {
+  if ($Canal -eq 'suporte') { return @('--min-dur', '55', '--max-dur', '65', '--ritmo-min', '2.6', '--ritmo-max', '4.2', '--parado-max', '4.5') }
+  return @('--min-dur', '30', '--max-dur', '50')
+}
+
 # Receita de retenção (26/11/2026): Akylla e Tamanho só ficam prontos se o medidor der ok (ritmo, trecho parado, buracos de som, duração)
 function MedidorOk($mp4) {
   $py = Join-Path $raiz 'programas\voz\.venv\Scripts\python.exe'
   if (-not (Test-Path $py)) { $py = 'python' }
   # Suporte de TI (07/12/2026): perfil mais calmo, igual em duração aos outros vídeos (55-65 s, corte a cada 2,5-3,5 s)
-  $perfil = if ($Canal -eq 'suporte') { @('--min-dur', '55', '--ritmo-min', '2.6', '--ritmo-max', '4.2', '--parado-max', '4.5') } else { @() }
-  $saida = @(& $py -I (Join-Path $raiz 'canais\scripts\medir_video.py') $mp4 --conferir --max-dur 65 @perfil 2>&1)
+  $perfil = PerfilMedidor
+  $saida = @(& $py -I (Join-Path $raiz 'canais\scripts\medir_video.py') $mp4 --conferir @perfil 2>&1)
   return ($LASTEXITCODE -eq 0) -and ([string]$saida[-1]).Trim() -eq 'ok'
 }
 
@@ -249,7 +255,7 @@ function DecidirTamanho($cfg) {
   if ($Slug) { $tema = $lista | Where-Object { $_.slug -eq $Slug } | Select-Object -First 1; if (-not $tema) { throw "Tema não encontrado na fila do Tamanho de Tudo: $Slug" } }
   else {
     $tema = $lista | Where-Object { $_.status -eq 'produzindo' } | Select-Object -First 1
-    if (-not $tema) { $tema = $lista | Where-Object { $_.status -eq 'pendente' } | Sort-Object n | Select-Object -First 1 }
+    if (-not $tema) { $tema = $lista | Where-Object { $_.status -eq 'pendente' } | Sort-Object @{ e = { -[int]$_.prioridade } }, n | Select-Object -First 1 }
   }
   if (-not $tema) { throw 'A fila do Tamanho de Tudo acabou: acrescente temas com node scripts/fila.mjs --tamanho adicionar.' }
   $s = $tema.slug
@@ -274,7 +280,7 @@ function ReporTemas($cfg) {
   $campos = if ($Canal -eq 'tamanho') { 'slug, titulo, categoria, tipo, angulo (mesmos tipos e categorias que já existem)' } else { 'slug, titulo, categoria, angulo (mesmas categorias que já existem)' }
   $txt = @"
 Tarefa curta, sem perguntas: crie 25 temas NOVOS para a fila do canal $Canal (canais/$Canal/temas/temas.json).
-Leia antes canais/$Canal/POLITICAS.md (nicho, proporção de categorias e o que evitar) e rode, a partir de canais/: node scripts/fila.mjs $($op)status
+Leia antes canais/$Canal/POLITICAS.md (nicho, proporção de categorias e o que evitar). Ponha "prioridade": 2 nos temas de carro/segurança, corpo humano e escala (os campeões do canal, producao/BASE-YOUTUBE.md) e rode, a partir de canais/: node scripts/fila.mjs $($op)status
 Veja todos os temas que já existem e não repita nenhum (nem parecido). Grave um JSON (lista de objetos com $campos)
 em logs/novos-temas-$Canal.json (na raiz do estúdio) e rode, a partir de canais/: node scripts/fila.mjs $($op)adicionar ../logs/novos-temas-$Canal.json
 Se ele recusar algum por ser repetido, troque esse tema e rode de novo até dar OK. Não faça commit: o .bat envia ao git.
@@ -372,7 +378,7 @@ try {
       if ($Canal -ne 'lumi') {
         $py = Join-Path $raiz 'programas\voz\.venv\Scripts\python.exe'; if (-not (Test-Path $py)) { $py = 'python' }
         Get-ChildItem $pastaVideos -Filter *.mp4 | Where-Object { $_.LastWriteTime -gt $inicio } | ForEach-Object {
-          $v = @(& $py -I (Join-Path $raiz 'canais\scripts\medir_video.py') $_.FullName --conferir --max-dur 65 2>&1)[-1]
+          $v = @(& $py -I (Join-Path $raiz 'canais\scripts\medir_video.py') $_.FullName --conferir @(PerfilMedidor) 2>&1)[-1]
           if ("$v".Trim() -ne 'ok') { Write-Host "   Medidor ($($_.Name)): $v" -ForegroundColor Yellow } }
       }
       # O motivo, legível: o resultado final (se houve), o último texto do Claude e a última ferramenta usada

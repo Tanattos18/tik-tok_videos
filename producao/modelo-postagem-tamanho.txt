@@ -9,6 +9,7 @@ Vídeo ........: videos-prontos\tamanho\<slug>.mp4
 Duração ......: <m>min<ss>  |  Formato: 9:16, 1080x1920, 30 fps  |  Tamanho: <NN> MB
 Volume .......: <-14,0> LUFS (medido)
 Capa sugerida : 1º quadro do vídeo (a pergunta já aparece em t=0)
+Legenda .....: videos-prontos\tamanho\<slug>.srt
 
 == 2. TEMA ======================================================================
 Tema .........: <título do tema na fila>
@@ -26,12 +27,12 @@ Contas .......: <cada cálculo, passo a passo, com o arredondamento usado no ví
 Ressalvas ....: <"estimativas variam", "só na imaginação" ou "nenhuma">
 
 == 4. YOUTUBE (Shorts, canal Akylla Studio) ====================================
-TÍTULO (até ~60 caracteres, a pergunta exagerada, sem mentir):
+TÍTULO (até 50 caracteres, a pergunta exagerada com a palavra-chave no começo, SEM hashtag, sem mentir):
 <título>
 
-DESCRIÇÃO:
-<a pergunta do gancho>
-<uma frase de curiosidade, sem entregar a resposta>
+DESCRIÇÃO (50 palavras ou mais antes dos créditos):
+<a pergunta do gancho, com a palavra-chave>
+<3 a 5 frases com os degraus da comparação e o que a pessoa buscaria, sem entregar a revelação>
 
 Sons: <créditos CC0 dos efeitos (autores)> + sons sintetizados. Animação própria.
 Fontes: <fontes dos números, separadas por ponto e vírgula>
@@ -46,7 +47,10 @@ CONFIGURAÇÃO:
 - Conteúdo alterado ou sintético: NÃO (animação, não realista)
 - Categoria: Ciência e tecnologia  |  Idioma do vídeo e do título: Português (Brasil)
 - Visibilidade: Programar para <dd/mm/aaaa> às <HH>:00 (GMT-3) e conferir a hora salva
-- Comentário fixado: <pergunta que puxe o próximo tema, ex.: "qual coisa gigante você quer ver comparada?">
+- Comentário fixado: <pergunta de escolha, "X ou Y?", ou que puxe o próximo tema>
+- Playlist (série): <Seu carro por dentro | Corpo por dentro | Gigantes da engenharia | Como é feito | Natureza por dentro | Tamanho de Tudo>
+- Vídeo relacionado (campo do Short no Studio): <o vídeo longo da mesma série, ou "nenhum ainda">
+- Legenda: enviar videos-prontos/tamanho/<slug>.srt em Legendas, Português (Brasil)
 
 == 5. TIKTOK ===================================================================
 LEGENDA (o TikTok aceita até 4.000 caracteres; use 400 a 900. Só a 1ª linha aparece no feed antes do "mais"):

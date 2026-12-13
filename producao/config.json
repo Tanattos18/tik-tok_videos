@@ -5,12 +5,7 @@
   "tentativas_se_limite": 10,
   "espera_minutos_se_limite": 30,
   "akylla": {
-    "horarios": [
-      9,
-      13,
-      18,
-      21
-    ],
+    "horarios": [12, 19],
     "pasta_videos": "videos-prontos/akylla"
   },
   "lumi": {

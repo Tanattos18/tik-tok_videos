@@ -16,7 +16,7 @@ Detalhes técnicos de cada etapa: `PROCESSO.md`. Estudos antigos (contexto): `es
 - Conflito com pessoa e consequência no 1º segundo (é o título); contexto em 1 frase (ano, lugar, quem); tensão; o "por dentro"
   como solução/reviravolta; número com comparação brasileira; final que volta ao começo. Nada de "hoje vamos ver" nem aula.
 - Só histórias verdadeiras, cada fato com duas fontes em `fontes.md`. Se algo for incerto, dizer no vídeo. Sem raiva, medo ou promessa falsa.
-- 45 a 60 s (máximo 65; receita de retenção de 26/11/2026, FORMATO-HISTORIA.md seção 0: cortes que mostram algo novo a cada 1,5-2,5 s sem zoom brusco nem flash, rosto em close, som sem buracos, comentário de uma palavra e loop, medidor obrigatório). Voz: Antônio do Edge (`falar_natural.py --voz antonio --velocidade +10%`), sem pontos finais nas linhas.
+- 35 a 45 s (máximo 50; teste de 13/12/2026, `producao/BASE-YOUTUBE.md`, que vale acima deste arquivo: gancho em pergunta de 3 a 6 palavras no quadro 0, série, SEO e variação; receita de retenção de 26/11/2026, FORMATO-HISTORIA.md seção 0: cortes que mostram algo novo a cada 1,5-2,5 s sem zoom brusco nem flash, rosto em close, som sem buracos, comentário de uma palavra e loop, medidor obrigatório). Voz: Antônio do Edge (`falar_natural.py --voz antonio --velocidade +10%`), sem pontos finais nas linhas.
 
 ## 3. Visual 3D
 - Um mundo, não uma peça no vazio: cena nova a cada 1 a 3 s, vários lugares, **gente** (kit `base/kit/boneco3d.ts`: boneco
@@ -45,7 +45,7 @@ Detalhes técnicos de cada etapa: `PROCESSO.md`. Estudos antigos (contexto): `es
 ## 7. Publicação
 - Com o formato novo, prefira 1 vídeo melhor por dia a vários (24/11/2026).
 - Akylla publica sem pedir aprovação (exceção autorizada pelo usuário em 06/11/2026); conferir que o canal ativo é Akylla Studio.
-- 4 vídeos por dia, 9h, 13h, 18h e 21h (Brasília), mesmo horário no YouTube e no TikTok, com o agendamento da própria rede.
+- Até 2 vídeos por dia somando Akylla e Tamanho (13/12/2026, `producao/BASE-YOUTUBE.md`: menos volume, mais variação), 12h e 19h (Brasília), mesmo horário no YouTube e no TikTok, com o agendamento da própria rede.
 - TikTok: o envio precisa do clique do usuário em "Selecionar vídeo"; juntar os vídeos e pedir de uma vez.
 - Descrição: pergunta do gancho + "Entre em … e veja o que acontece lá dentro." + `#comofunciona #pordentro #animacao3d #tema`.
 - Registrar na fila (`fila.mjs marcar`), no painel (`programas/painel/registrar.mjs`, na raiz do estúdio) e fazer commit.

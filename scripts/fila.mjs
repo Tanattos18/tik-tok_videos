@@ -77,7 +77,7 @@ if (comando === "status") {
   const conta = Object.fromEntries(STATUS.map((s) => [s, temas.filter((t) => t.status === s).length]));
   console.log(JSON.stringify({ total: ultimo, ...conta, proximoHorario: local(proximoHorario(temas)) }, null, 2));
 } else if (comando === "proximo") {
-  const t = temas.filter((x) => x.status === "pendente").sort((a, b) => a.n - b.n)[0];
+  const t = temas.filter((x) => x.status === "pendente").sort((a, b) => (b.prioridade ?? 0) - (a.prioridade ?? 0) || a.n - b.n)[0]; // prioridade: temas campeões primeiro (13/12/2026)
   if (!t) { console.log(JSON.stringify({ tema: null, repor: true })); process.exit(0); }
   const similares = parecidos(t, temas).filter((o) => o.status !== "pendente");
   console.log(JSON.stringify({ tema: t, repor: t.n >= ultimo - FALTANDO_PARA_REPOR, similaresFeitos: similares, jaUsados: temas.filter((x) => x.gancho).map((x) => ({ slug: x.slug, gancho: x.gancho, cena: x.cena })).slice(-15) }, null, 2));
@@ -103,7 +103,7 @@ if (comando === "status") {
   for (const novo of novos) {
     const e = problemas(novo, lista);
     if (e.length) { erros.push(...e); continue; }
-    lista.push({ n: ++n, slug: novo.slug, titulo: novo.titulo, categoria: novo.categoria, angulo: novo.angulo, status: "pendente", ...(novo.tipo ? { tipo: novo.tipo } : {}), ...(novo.relacionado_a ? { relacionado_a: novo.relacionado_a } : {}) });
+    lista.push({ n: ++n, slug: novo.slug, titulo: novo.titulo, categoria: novo.categoria, angulo: novo.angulo, status: "pendente", ...(novo.tipo ? { tipo: novo.tipo } : {}), ...(novo.relacionado_a ? { relacionado_a: novo.relacionado_a } : {}), ...(novo.prioridade ? { prioridade: novo.prioridade } : {}) });
   }
   if (erros.length) { console.error("Nada foi adicionado:\n- " + erros.join("\n- ")); process.exit(1); }
   salvar(lista);
