@@ -1,0 +1,704 @@
+[
+ {
+  "id": "w0",
+  "text": "Por",
+  "start": 0.2,
+  "end": 0.37
+ },
+ {
+  "id": "w1",
+  "text": "que",
+  "start": 0.382,
+  "end": 0.507
+ },
+ {
+  "id": "w2",
+  "text": "o",
+  "start": 0.518,
+  "end": 0.575
+ },
+ {
+  "id": "w3",
+  "text": "pneu",
+  "start": 0.586,
+  "end": 0.836
+ },
+ {
+  "id": "w4",
+  "text": "não",
+  "start": 0.848,
+  "end": 0.984
+ },
+ {
+  "id": "w5",
+  "text": "derrete",
+  "start": 0.995,
+  "end": 1.427
+ },
+ {
+  "id": "w6",
+  "text": "no",
+  "start": 1.439,
+  "end": 1.507
+ },
+ {
+  "id": "w7",
+  "text": "asfalto",
+  "start": 1.518,
+  "end": 1.961
+ },
+ {
+  "id": "w8",
+  "text": "quente",
+  "start": 1.973,
+  "end": 2.382
+ },
+ {
+  "id": "w9",
+  "text": "Em",
+  "start": 2.912,
+  "end": 3.048
+ },
+ {
+  "id": "w10",
+  "text": "mil",
+  "start": 3.059,
+  "end": 3.173
+ },
+ {
+  "id": "w11",
+  "text": "oitocentos",
+  "start": 3.184,
+  "end": 3.707
+ },
+ {
+  "id": "w12",
+  "text": "e",
+  "start": 3.719,
+  "end": 3.832
+ },
+ {
+  "id": "w13",
+  "text": "trinta",
+  "start": 3.844,
+  "end": 4.025
+ },
+ {
+  "id": "w14",
+  "text": "e",
+  "start": 4.037,
+  "end": 4.059
+ },
+ {
+  "id": "w15",
+  "text": "nove",
+  "start": 4.071,
+  "end": 4.423
+ },
+ {
+  "id": "w16",
+  "text": "a",
+  "start": 4.616,
+  "end": 4.673
+ },
+ {
+  "id": "w17",
+  "text": "borracha",
+  "start": 4.684,
+  "end": 5.162
+ },
+ {
+  "id": "w18",
+  "text": "virava",
+  "start": 5.173,
+  "end": 5.48
+ },
+ {
+  "id": "w19",
+  "text": "gosma",
+  "start": 5.491,
+  "end": 5.866
+ },
+ {
+  "id": "w20",
+  "text": "no",
+  "start": 5.878,
+  "end": 5.969
+ },
+ {
+  "id": "w21",
+  "text": "calor",
+  "start": 5.98,
+  "end": 6.355
+ },
+ {
+  "id": "w22",
+  "text": "Charles",
+  "start": 6.885,
+  "end": 7.294
+ },
+ {
+  "id": "w23",
+  "text": "Goodyear",
+  "start": 7.305,
+  "end": 7.658
+ },
+ {
+  "id": "w24",
+  "text": "gastou",
+  "start": 7.669,
+  "end": 8.021
+ },
+ {
+  "id": "w25",
+  "text": "tudo",
+  "start": 8.033,
+  "end": 8.317
+ },
+ {
+  "id": "w26",
+  "text": "tentando",
+  "start": 8.328,
+  "end": 8.737
+ },
+ {
+  "id": "w27",
+  "text": "resolver",
+  "start": 8.749,
+  "end": 9.18
+ },
+ {
+  "id": "w28",
+  "text": "isso",
+  "start": 9.192,
+  "end": 9.465
+ },
+ {
+  "id": "w29",
+  "text": "e",
+  "start": 9.476,
+  "end": 9.499
+ },
+ {
+  "id": "w30",
+  "text": "foi",
+  "start": 9.51,
+  "end": 9.68
+ },
+ {
+  "id": "w31",
+  "text": "preso",
+  "start": 9.692,
+  "end": 10.01
+ },
+ {
+  "id": "w32",
+  "text": "por",
+  "start": 10.021,
+  "end": 10.18
+ },
+ {
+  "id": "w33",
+  "text": "dívidas",
+  "start": 10.192,
+  "end": 10.76
+ },
+ {
+  "id": "w34",
+  "text": "Até",
+  "start": 11.29,
+  "end": 11.608
+ },
+ {
+  "id": "w35",
+  "text": "que",
+  "start": 11.62,
+  "end": 11.858
+ },
+ {
+  "id": "w36",
+  "text": "diz",
+  "start": 12.051,
+  "end": 12.233
+ },
+ {
+  "id": "w37",
+  "text": "a",
+  "start": 12.245,
+  "end": 12.358
+ },
+ {
+  "id": "w38",
+  "text": "lenda",
+  "start": 12.37,
+  "end": 12.745
+ },
+ {
+  "id": "w39",
+  "text": "derrubou",
+  "start": 12.938,
+  "end": 13.347
+ },
+ {
+  "id": "w40",
+  "text": "borracha",
+  "start": 13.358,
+  "end": 13.835
+ },
+ {
+  "id": "w41",
+  "text": "com",
+  "start": 13.847,
+  "end": 13.995
+ },
+ {
+  "id": "w42",
+  "text": "enxofre",
+  "start": 14.006,
+  "end": 14.415
+ },
+ {
+  "id": "w43",
+  "text": "num",
+  "start": 14.426,
+  "end": 14.529
+ },
+ {
+  "id": "w44",
+  "text": "fogão",
+  "start": 14.54,
+  "end": 14.892
+ },
+ {
+  "id": "w45",
+  "text": "quente",
+  "start": 14.904,
+  "end": 15.29
+ },
+ {
+  "id": "w46",
+  "text": "Ela",
+  "start": 15.82,
+  "end": 16.047
+ },
+ {
+  "id": "w47",
+  "text": "não",
+  "start": 16.059,
+  "end": 16.184
+ },
+ {
+  "id": "w48",
+  "text": "derreteu",
+  "start": 16.195,
+  "end": 16.706
+ },
+ {
+  "id": "w49",
+  "text": "endureceu",
+  "start": 16.877,
+  "end": 17.434
+ },
+ {
+  "id": "w50",
+  "text": "e",
+  "start": 17.445,
+  "end": 17.49
+ },
+ {
+  "id": "w51",
+  "text": "ficou",
+  "start": 17.502,
+  "end": 17.82
+ },
+ {
+  "id": "w52",
+  "text": "elástica",
+  "start": 17.831,
+  "end": 18.343
+ },
+ {
+  "id": "w53",
+  "text": "Agora",
+  "start": 18.873,
+  "end": 19.35
+ },
+ {
+  "id": "w54",
+  "text": "vamos",
+  "start": 19.657,
+  "end": 19.861
+ },
+ {
+  "id": "w55",
+  "text": "abrir",
+  "start": 19.873,
+  "end": 20.225
+ },
+ {
+  "id": "w56",
+  "text": "um",
+  "start": 20.236,
+  "end": 20.316
+ },
+ {
+  "id": "w57",
+  "text": "pneu",
+  "start": 20.327,
+  "end": 20.668
+ },
+ {
+  "id": "w58",
+  "text": "Sob",
+  "start": 21.198,
+  "end": 21.482
+ },
+ {
+  "id": "w59",
+  "text": "a",
+  "start": 21.494,
+  "end": 21.528
+ },
+ {
+  "id": "w60",
+  "text": "borracha",
+  "start": 21.539,
+  "end": 22.039
+ },
+ {
+  "id": "w61",
+  "text": "tem",
+  "start": 22.05,
+  "end": 22.21
+ },
+ {
+  "id": "w62",
+  "text": "cintas",
+  "start": 22.221,
+  "end": 22.607
+ },
+ {
+  "id": "w63",
+  "text": "de",
+  "start": 22.619,
+  "end": 22.71
+ },
+ {
+  "id": "w64",
+  "text": "aço",
+  "start": 22.721,
+  "end": 23.028
+ },
+ {
+  "id": "w65",
+  "text": "lonas",
+  "start": 23.244,
+  "end": 23.539
+ },
+ {
+  "id": "w66",
+  "text": "de",
+  "start": 23.55,
+  "end": 23.641
+ },
+ {
+  "id": "w67",
+  "text": "tecido",
+  "start": 23.653,
+  "end": 24.085
+ },
+ {
+  "id": "w68",
+  "text": "e",
+  "start": 24.096,
+  "end": 24.13
+ },
+ {
+  "id": "w69",
+  "text": "um",
+  "start": 24.141,
+  "end": 24.221
+ },
+ {
+  "id": "w70",
+  "text": "forro",
+  "start": 24.232,
+  "end": 24.573
+ },
+ {
+  "id": "w71",
+  "text": "que",
+  "start": 24.585,
+  "end": 24.664
+ },
+ {
+  "id": "w72",
+  "text": "segura",
+  "start": 24.675,
+  "end": 25.05
+ },
+ {
+  "id": "w73",
+  "text": "o",
+  "start": 25.062,
+  "end": 25.119
+ },
+ {
+  "id": "w74",
+  "text": "ar",
+  "start": 25.13,
+  "end": 25.278
+ },
+ {
+  "id": "w75",
+  "text": "Tudo",
+  "start": 25.808,
+  "end": 26.092
+ },
+ {
+  "id": "w76",
+  "text": "é",
+  "start": 26.103,
+  "end": 26.183
+ },
+ {
+  "id": "w77",
+  "text": "assado",
+  "start": 26.194,
+  "end": 26.581
+ },
+ {
+  "id": "w78",
+  "text": "num",
+  "start": 26.592,
+  "end": 26.728
+ },
+ {
+  "id": "w79",
+  "text": "molde",
+  "start": 26.74,
+  "end": 27.024
+ },
+ {
+  "id": "w80",
+  "text": "a",
+  "start": 27.035,
+  "end": 27.08
+ },
+ {
+  "id": "w81",
+  "text": "mais",
+  "start": 27.092,
+  "end": 27.353
+ },
+ {
+  "id": "w82",
+  "text": "de",
+  "start": 27.365,
+  "end": 27.467
+ },
+ {
+  "id": "w83",
+  "text": "cento",
+  "start": 27.478,
+  "end": 27.808
+ },
+ {
+  "id": "w84",
+  "text": "e",
+  "start": 27.819,
+  "end": 27.853
+ },
+ {
+  "id": "w85",
+  "text": "cinquenta",
+  "start": 27.865,
+  "end": 28.274
+ },
+ {
+  "id": "w86",
+  "text": "graus",
+  "start": 28.285,
+  "end": 28.694
+ },
+ {
+  "id": "w87",
+  "text": "O",
+  "start": 29.224,
+  "end": 29.304
+ },
+ {
+  "id": "w88",
+  "text": "enxofre",
+  "start": 29.315,
+  "end": 29.713
+ },
+ {
+  "id": "w89",
+  "text": "amarra",
+  "start": 29.724,
+  "end": 30.065
+ },
+ {
+  "id": "w90",
+  "text": "a",
+  "start": 30.076,
+  "end": 30.099
+ },
+ {
+  "id": "w91",
+  "text": "borracha",
+  "start": 30.11,
+  "end": 30.588
+ },
+ {
+  "id": "w92",
+  "text": "numa",
+  "start": 30.599,
+  "end": 30.804
+ },
+ {
+  "id": "w93",
+  "text": "teia",
+  "start": 30.815,
+  "end": 31.11
+ },
+ {
+  "id": "w94",
+  "text": "que",
+  "start": 31.122,
+  "end": 31.224
+ },
+ {
+  "id": "w95",
+  "text": "não",
+  "start": 31.235,
+  "end": 31.406
+ },
+ {
+  "id": "w96",
+  "text": "derrete",
+  "start": 31.417,
+  "end": 31.917
+ },
+ {
+  "id": "w97",
+  "text": "Goodyear",
+  "start": 32.447,
+  "end": 32.856
+ },
+ {
+  "id": "w98",
+  "text": "morreu",
+  "start": 32.868,
+  "end": 33.152
+ },
+ {
+  "id": "w99",
+  "text": "devendo",
+  "start": 33.163,
+  "end": 33.55
+ },
+ {
+  "id": "w100",
+  "text": "duzentos",
+  "start": 33.561,
+  "end": 34.05
+ },
+ {
+  "id": "w101",
+  "text": "mil",
+  "start": 34.061,
+  "end": 34.231
+ },
+ {
+  "id": "w102",
+  "text": "dólares",
+  "start": 34.243,
+  "end": 34.652
+ },
+ {
+  "id": "w103",
+  "text": "e",
+  "start": 34.947,
+  "end": 35.061
+ },
+ {
+  "id": "w104",
+  "text": "hoje",
+  "start": 35.072,
+  "end": 35.356
+ },
+ {
+  "id": "w105",
+  "text": "todo",
+  "start": 35.368,
+  "end": 35.64
+ },
+ {
+  "id": "w106",
+  "text": "carro",
+  "start": 35.652,
+  "end": 35.947
+ },
+ {
+  "id": "w107",
+  "text": "roda",
+  "start": 35.959,
+  "end": 36.277
+ },
+ {
+  "id": "w108",
+  "text": "na",
+  "start": 36.288,
+  "end": 36.402
+ },
+ {
+  "id": "w109",
+  "text": "ideia",
+  "start": 36.413,
+  "end": 36.697
+ },
+ {
+  "id": "w110",
+  "text": "dele",
+  "start": 36.709,
+  "end": 37.027
+ },
+ {
+  "id": "w111",
+  "text": "Comenta",
+  "start": 37.557,
+  "end": 38.0
+ },
+ {
+  "id": "w112",
+  "text": "PNEU",
+  "start": 38.011,
+  "end": 38.307
+ },
+ {
+  "id": "w113",
+  "text": "se",
+  "start": 38.318,
+  "end": 38.432
+ },
+ {
+  "id": "w114",
+  "text": "você",
+  "start": 38.443,
+  "end": 38.705
+ },
+ {
+  "id": "w115",
+  "text": "não",
+  "start": 38.716,
+  "end": 38.898
+ },
+ {
+  "id": "w116",
+  "text": "sabia",
+  "start": 38.909,
+  "end": 39.364
+ }
+]
