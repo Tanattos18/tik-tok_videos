@@ -48,7 +48,7 @@
 {"n":46,"slug":"pulmao","titulo":"Como funciona o pulmão por dentro","categoria":"corpo","angulo":"Seguir o ar até os alvéolos, onde o oxigênio troca de lado.","status":"pronto"},
 {"n":47,"slug":"ponte-pensil","titulo":"Como uma ponte pênsil fica de pé","categoria":"construcao","angulo":"Cabos, torres e ancoragens, usando a Golden Gate como exemplo.","status":"pendente"},
 {"n":48,"slug":"estacao-espacial","titulo":"Como funciona a Estação Espacial Internacional por dentro","categoria":"espaco","angulo":"Passeio pelos módulos: ar, água, energia e vida sem gravidade.","status":"pendente"},
-{"n":49,"slug":"pneu","titulo":"Como um pneu é fabricado","categoria":"fabricacao","angulo":"As camadas escondidas sob a borracha e a vulcanização.","status":"produzindo","prioridade":2},
+{"n":49,"slug":"pneu","titulo":"Como um pneu é fabricado","categoria":"fabricacao","angulo":"As camadas escondidas sob a borracha e a vulcanização.","status":"pronto","prioridade":2},
 {"n":50,"slug":"piramide-gize","titulo":"Como a Grande Pirâmide pode ter sido construída","categoria":"historia","angulo":"Câmaras internas e as hipóteses dos arqueólogos, deixando claro o que é incerto.","status":"pendente"},
 {"n":51,"slug":"trem-maglev","titulo":"Como um trem flutua sem encostar nos trilhos","categoria":"transporte","angulo":"Ímãs que levantam, guiam e empurram o maglev.","status":"pendente"},
 {"n":52,"slug":"caixa-preta","titulo":"Como uma caixa-preta de avião sobrevive a um acidente","categoria":"aviacao","angulo":"As camadas de proteção em volta da memória e o sinal de localização.","status":"pendente","prioridade":2},
