@@ -10,7 +10,9 @@ A resposta é uma **história verdadeira com gente** e termina ligando o passado
 Prioridade (campeões do canal, `producao/BASE-YOUTUBE.md`): carro e segurança, avião, corpo humano.
 Evitar: tema que só tem "curiosidade de lista", hipótese sem consenso apresentada como fato, política, religião, tragédia recente.
 
-## 2. Estrutura do roteiro (35 a 60 s; v2 de 13/12/2026: história com protagonista e falas)
+## 2. Estrutura do roteiro (60 a 90 s desde 14/12/2026; referência: "eu te falo", `producao/BASE-YOUTUBE.md` seção 11)
+Fórmula do nicho: **uma coisa estranha que alguém fez → todo mundo estranhou ou riu → "até que..." → o motivo esperto por trás**.
+Título: "Por que [coisa estranha]?" ou "O/A/Ele [pessoa] que [fez algo absurdo]" (até ~55 caracteres, sem hashtag).
 1. **Pergunta** no quadro 0, grande na tela (3 a 6 palavras): "POR QUE A JANELA / É REDONDA?".
 2. **História com gente** (ano, lugar, quem): o problema, o que deu errado, o mistério.
 3. **O porquê** mostrado com desenho simples: setas de força, corte, lupa, comparação com objeto do dia a dia (clipe, balão).
@@ -20,6 +22,9 @@ Cada fato em **duas fontes** em `fontes.md` antes do roteiro; número incerto vi
 Narração: `falar_natural.py --voz antonio --velocidade +10% --pausa 0.22`; falas dos personagens com `[francisca]` e `[brian]` (estrangeiro).
 
 ## 3. Visual (2D, nada de 3D)
+- **Câmera que anda** (14/12/2026, referência "eu te falo"): em pelo menos 1 de cada 3 cenas a câmera viaja com profundidade:
+  `Viagem` (camadas com parallax e borrão de movimento nas de perto) e `EstradaViagem` (estrada em perspectiva vindo na direção
+  de quem assiste) do `src/cenario.tsx` da v2. Mundo rico e detalhado, boneco simples e expressivo. Movimento contínuo e suave (zoom brusco continua proibido).
 - Bonecos de cabeça grande do `src/gente.tsx` do piloto (tipos: passageiro, passageira, engenheiro, piloto, comissária,
   repórter; expressões, piscada, respiração, pulo, tremer). Personagens e desenho **próprios**: nunca copiar os de outro canal.
 - Peças do `src/arte.tsx` (céu, nuvem, avião, janela, linhas de força, manômetro, clipe, lupa, chip de ano, interrogação).
@@ -36,7 +41,7 @@ Narração na frente; trilha própria (ACE-Step ou uma de `tamanho/trilhas/` que
 (`sons/efeitos.py` do piloto) e **um fundo contínuo baixo** (ronco de cabine, rua, oficina) para não haver silêncio morto.
 
 ## 5. Conferência
-`python -I canais/scripts/medir_video.py VIDEO --conferir --min-dur 30 --max-dur 62` tem que dar `ok`; folha de contato de
+`python -I canais/scripts/medir_video.py VIDEO --conferir --min-dur 45 --max-dur 95` tem que dar `ok`; folha de contato de
 1 quadro por segundo: cada quadro diz o que a fala diz e nenhum rosto fica embaixo da palavra grande.
 
 ## 6. Postagem (o usuário posta)
@@ -46,3 +51,5 @@ Narração na frente; trilha própria (ACE-Step ou uma de `tamanho/trilhas/` que
 ## 9. Histórico
 - 13/12/2026: formato criado; piloto "Por que a janela do avião é redonda?" (49,6 s, medidor ok). O usuário achou fraco.
 - 13/12/2026: v2 com protagonista (Arnold Hall), falas com boca sincronizada (voz brian com sotaque inglês), fundo desfocado, luz e vinheta (57,2 s, medidor ok).
+- 14/12/2026: referência "eu te falo" (1,5-2,6 mi views): 60-90 s, fórmula "coisa estranha que alguém fez + motivo esperto", câmera que anda (Viagem, EstradaViagem).
+  História continua verdadeira com 2 fontes; ficção avisada (como eles fazem em 2 de 33) só se o usuário liberar.

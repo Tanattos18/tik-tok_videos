@@ -128,6 +128,36 @@ Fontes no fim.
 6. **Menos volume, mais variação**: preferir 1-2 por dia bem diferentes entre si a 4 parecidos (risco do item 9).
 7. **Medir toda semana**: continuaram × deslizaram, % assistida, inscritos por 1.000 views, espectadores que voltam.
 
+## 11. Referências estudadas (o que funciona no nicho)
+
+### "eu te falo" (@eutefaloo), estudado em 14/12/2026
+Canal criado em 02/12/2026: em 12 dias, 33 Shorts (2 a 4 por dia), 8,2 mil inscritos e ~9,5 milhões de views. Descrição:
+"Bonequinhos explicando coisas que você nunca pensou". Nicho igual ao do Akylla (avião, carro, estrada, ponte, guerra, piratas).
+| Short | Duração | Views |
+| --- | --- | --- |
+| Ele fez 1.000 buracos numa ponte novinha | 92 s | 2,6 mi |
+| Por que pintavam navios de guerra como zebras | 81 s | 2,0 mi |
+| Por que o prefeito odiava esta estrada (ficção avisada) | 81 s | 1,5 mi |
+| Por que colocaram esquis num avião | 88 s | 614 mil |
+| O motorista que apagava o giz do próprio pneu | 78 s | 513 mil |
+| O antigo vaso que alertou um império | 80 s | 505 mil |
+| A maioria dos outros | 65-103 s | 4 mil a 340 mil |
+
+O que eles fazem:
+- **Duração 76-92 s** em quase todos (contra o teste de 35-45 s do Akylla): história boa segura 80 s.
+- **Título** em duas fórmulas: "Por que [coisa estranha]?" e "O/A/Ele [pessoa] que [fez algo absurdo]". Sem hashtag (só 2 antigos têm).
+- **Descrição** em 3 tempos: a situação estranha → "Até que..." → a pergunta. Fecho fixo: "Coisas estranhas que as pessoas faziam, e o motivo
+  esperto por trás delas." Ficção (2 de 33) vem avisada na descrição, com "a ideia por trás é real".
+- **Visual**: boneco simplíssimo (cabeça redonda branca, olhinhos, corpo de palito, expressão exagerada) num **mundo rico** (cenário que parece
+  pintura 3D) e **câmera que anda o tempo todo** (estrada vindo, voo sobre o campo, travelling), com borrão de movimento e fundo desfocado.
+  Os cenários com borrão "derretido" parecem vídeo gerado por IA: nível que só vem com o PC novo (`PC-NOVO.md`).
+- **Legenda dupla**: frase da narração no topo + 1 palavra grande no centro (a mesma do Faturópolis: virou o padrão do nicho).
+- Volume alto e diário; não copiar temas nem personagens deles (aprender a fórmula).
+
+### Faturópolis (13/12/2026)
+578 inscritos, 8 Shorts: 2 estouraram (427 mil e 249 mil) com "Por que rachavam um graveto para anotar dívidas?", e os outros ficaram em
+~1,4 mil, como o Akylla. O que separa mil de 400 mil é o tema e o gancho, não o motor de animação.
+
 ---
 
 ## Fontes

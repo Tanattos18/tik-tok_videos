@@ -152,7 +152,7 @@ function DecidirAkylla($cfg) {
 # Duração por canal: Suporte 55-65 s; Akylla e Tamanho 30-50 s (teste de 13/12/2026, producao/BASE-YOUTUBE.md)
 function PerfilMedidor {
   if ($Canal -eq 'suporte') { return @('--min-dur', '55', '--max-dur', '65', '--ritmo-min', '2.6', '--ritmo-max', '4.2', '--parado-max', '4.5') }
-  if ($Canal -eq 'porque') { return @('--min-dur', '30', '--max-dur', '62') }   # 'Por que?': história com falas, até 60 s (13/12/2026)
+  if ($Canal -eq 'porque') { return @('--min-dur', '45', '--max-dur', '95') }   # 'Por que?': 60-90 s como a referência 'eu te falo' (14/12/2026)
   return @('--min-dur', '30', '--max-dur', '50')
 }
 

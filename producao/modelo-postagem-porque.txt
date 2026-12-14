@@ -23,8 +23,9 @@ TÍTULO (até 50 caracteres, palavra-chave no começo, SEM hashtag):
 <título>
 
 DESCRIÇÃO (50 palavras ou mais antes dos créditos):
-<a pergunta do gancho, com a palavra-chave>
-<3 a 5 frases com o que a pessoa buscaria ("como funciona o ...", o nome da peça, de quem inventou), sem entregar o final>
+<a situação estranha em 1 frase ("Ele fez X...", "Todo mundo riu quando...")> <"Até que..." em 1 frase> <a pergunta que o vídeo responde>
+<2 a 3 frases com o que a pessoa buscaria (o nome da coisa, de quem fez, o lugar), sem entregar o motivo>
+Coisas estranhas que as pessoas faziam, e o motivo esperto por trás delas.
 
 Sons: <créditos CC0 dos efeitos (autores)> + sons sintetizados. Animação 2D própria.
 

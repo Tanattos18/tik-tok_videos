@@ -13,18 +13,21 @@ personagens na narracao.txt ([francisca], [brian] para estrangeiro, [antonio] na
 public/linhas.json). Personagem reagindo na maioria das cenas; explicação feita por gente (balão, lupa, mãos), não só diagrama.
 Profundidade: fundo desfocado (Desfoque), LuzVinheta em toda cena, close de rosto em metade das cenas.
 ROTEIRO (políticas, seção 2): pergunta no quadro 0 (3 a 6 palavras grandes) → história verdadeira com gente → o porquê com desenho
-simples (setas, corte, lupa, objeto do dia a dia) → ligação com hoje → comentário de UMA palavra e loop. 35 a 60 s.
+simples (setas, corte, lupa, objeto do dia a dia) → ligação com hoje → comentário de UMA palavra e loop. 60 a 90 s (referência "eu te falo", BASE-YOUTUBE.md seção 11).
+FÓRMULA DO NICHO: uma coisa estranha que alguém fez → todo mundo estranhou → "até que..." → o motivo esperto. Título "Por que...?" ou
+"O/A/Ele [pessoa] que [fez algo absurdo]". CÂMERA QUE ANDA em pelo menos 1 de cada 3 cenas (Viagem e EstradaViagem do src/cenario.tsx):
+mundo rico, boneco simples, movimento contínuo com profundidade.
 Cada fato em duas fontes em fontes.md ANTES do roteiro; se a explicação for debatida, diga isso no vídeo. Se o tema não tiver história
 verdadeira boa, marque descartado (node scripts/fila.mjs --porque marcar {{SLUG}} descartado), explique e pare.
 VARIAÇÃO: não repita a abertura nem a ordem de cenas dos 3 vídeos mais novos de videos-prontos/porque e videos-prontos/akylla.
 VISUAL: um corte com coisa nova a cada ~2 s; só aproximação lenta dentro da cena; chicote só na troca de bloco; nunca zoom brusco,
 flash ou tremida de câmera. Fundos em tons médios (nada quase branco). Legenda dupla do modelo (frase no topo + palavra grande no
 centro); nenhum rosto embaixo da palavra grande (confira na folha de contato).
-SOM: narração com falar_natural.py --voz antonio --velocidade +10% --pausa 0.22 (para caber em 30-60 s); trilha do ACE-Step (programa {{ACE}}\build\ace-synth.exe,
+SOM: narração com falar_natural.py --voz antonio --velocidade +10% --pausa 0.22 (para dar 60-90 s; sem pressa: a história segura); trilha do ACE-Step (programa {{ACE}}\build\ace-synth.exe,
 modelos em {{ACE_MODELOS}}; gerada SOZINHA, sem render junto, o notebook tem 8 GB) ou uma de canais/tamanho/trilhas/ que não foi usada no
 vídeo anterior, nivelada com canais/scripts/nivelar_trilha.py e tocada com volumeTrilha; efeitos CC0 da biblioteca em cada ação e um
 fundo contínuo baixo (sem silêncio morto).
-Antes de dar como pronto rode python -I canais/scripts/medir_video.py <o MP4> --conferir --min-dur 30 --max-dur 62: tem que terminar em "ok"
+Antes de dar como pronto rode python -I canais/scripts/medir_video.py <o MP4> --conferir --min-dur 45 --max-dur 95: tem que terminar em "ok"
 (o .bat confere de novo e só aceita assim). Se falhar, corrija (cortes, fundo mais escuro, fundo de som) e renderize de novo.
 {{CONTINUAR}}
 Marque o tema como "produzindo" na fila logo no começo (a partir de canais/: node scripts/fila.mjs --porque marcar {{SLUG}} produzindo).

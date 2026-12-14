@@ -6,7 +6,7 @@ import linhas from "../public/linhas.json";
 import { volumeTrilha } from "../../../../akylla/base/ritmo";
 import { Pessoa } from "./gente";
 import { Aviao, Ceu, Chip, Clipe, JanelaPerto, LinhasForca, Lupa, Manometro, Nuvem, TINTA, liso, mola } from "./arte";
-import { Balao, Bandeirinhas, Cabine, Desfoque, Hangar, Jornal, LupaMao, LuzVinheta, MaoGrande, Mar, Remontagem, Vareta, Velocidade } from "./cenario";
+import { Balao, Bandeirinhas, Cabine, Desfoque, Hangar, Jornal, LupaMao, LuzVinheta, MaoGrande, Mar, Remontagem, Vareta, Velocidade, Viagem, EstradaViagem } from "./cenario";
 import { BALOO } from "./fonte";
 
 // "Por que a janela do avião é redonda?" v2 (13/12/2026). O usuário achou a v1 fraca: pouca gente, muito diagrama, visual chapado.
@@ -53,9 +53,9 @@ const CENAS: [number, C][] = [
   [2.5, ({ t }) => (<>
     <Ceu id="c1" cima="#2f6fb6" baixo="#f2c08a" />
     <circle cx={880} cy={430} r={120} fill="#ffe7a8" opacity={0.9} />
-    {[0, 1].map((i) => <Nuvem key={i} x={1200 - ((t * 120 + i * 700) % 1500)} y={700 + i * 500} s={1.4} op={0.7} />)}
-    <Aviao x={470 + t * 45} y={980 + Math.sin(t * 2) * 10} s={0.95} janela="quadrada" cor={FUS} />
-    <Desfoque r={10}>{[0, 1, 2].map((i) => <Nuvem key={i} x={1300 - ((t * 420 + i * 520) % 1700)} y={1500 + i * 140} s={2.2} op={0.95} />)}</Desfoque>
+    <Viagem t={t} vx={420} camadas={[{ prof: 0.25, no: [0, 1, 2].map((i) => <Nuvem key={i} x={200 + i * 700} y={700 + (i % 2) * 450} s={1.4} op={0.7} />) }]} />
+    <Aviao x={540} y={980 + Math.sin(t * 2) * 10} s={0.95} janela="quadrada" cor={FUS} inclina={Math.sin(t * 1.3) * 2} />
+    <Viagem t={t} vx={420} camadas={[{ prof: 1.6, no: [0, 1, 2].map((i) => <Nuvem key={i} x={300 + i * 720} y={1500 + i * 140} s={2.2} op={0.95} />) }]} />
     <Chip x={540} y={560} t={t} txt="1952" />
     <LuzVinheta lx={880} ly={430} cor="#ffe7a8" forca={0.4} vinheta={0.4} />
   </>)],
@@ -263,8 +263,9 @@ const CENAS: [number, C][] = [
   [47.59, ({ t }) => (<>
     <Ceu id="c22" cima="#2a86d8" baixo="#90c8ef" />
     <circle cx={860} cy={420} r={120} fill="#ffe27a" opacity={0.9} />
-    <Desfoque r={6}>{[0, 1, 2].map((i) => <Nuvem key={i} x={1250 - ((t * 240 + i * 520) % 1600)} y={700 + i * 380} s={1.2} />)}</Desfoque>
-    <Aviao x={480 + t * 40} y={1050} s={0.95} janela="oval" cor={FUS} faixa="#8b3dff" />
+    <Viagem t={t} vx={500} camadas={[{ prof: 0.3, no: [0, 1, 2].map((i) => <Nuvem key={i} x={150 + i * 720} y={700 + i * 300} s={1.2} />) }]} />
+    <Aviao x={540} y={1050} s={0.95} janela="oval" cor={FUS} faixa="#8b3dff" inclina={Math.sin(t * 1.3) * 2} />
+    <Viagem t={t} vx={500} camadas={[{ prof: 1.5, no: [0, 1].map((i) => <Nuvem key={i} x={400 + i * 1000} y={1550} s={2.4} />) }]} />
     <Velocidade t={t} />
     <Chip x={540} y={560} t={t} txt="HOJE" cor="#7be3a3" />
     <LuzVinheta lx={860} ly={420} cor="#ffe7a8" forca={0.35} vinheta={0.35} />
@@ -351,6 +352,23 @@ const Video: React.FC = () => {
   );
 };
 
+const KitViagem: React.FC = () => {
+  const t = useCurrentFrame() / FPS;
+  return (
+    <AbsoluteFill>
+      <svg viewBox="0 0 1080 1920" width={1080} height={1920}>
+        <EstradaViagem t={t} />
+        <Pessoa tipo="hall" x={300} y={1700} h={620} t={t} expr="feliz" olhar={1} bracoD={[60, 40]} />
+        <Pessoa tipo="passageira" x={790} y={1720} h={600} t={t} fase={1} expr="surpreso" olhar={-1} flip />
+        <LuzVinheta lx={540} ly={600} forca={0.3} />
+      </svg>
+    </AbsoluteFill>
+  );
+};
+
 export const RemotionRoot: React.FC = () => (
-  <Composition id="Video" component={Video} durationInFrames={Math.round(DURACAO * FPS)} fps={FPS} width={1080} height={1920} />
+  <>
+    <Composition id="Video" component={Video} durationInFrames={Math.round(DURACAO * FPS)} fps={FPS} width={1080} height={1920} />
+    <Composition id="KitViagem" component={KitViagem} durationInFrames={150} fps={FPS} width={1080} height={1920} />
+  </>
 );

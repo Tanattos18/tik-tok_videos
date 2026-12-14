@@ -1,5 +1,5 @@
 import React, { useId } from "react";
-import { TINTA } from "./arte";
+import { Nuvem, TINTA } from "./arte";
 import { BALOO } from "./fonte";
 import { tom } from "./gente";
 
@@ -224,3 +224,64 @@ export const Velocidade: React.FC<{ t: number }> = ({ t }) => (
     })}
   </g>
 );
+
+// ---------- Câmera que viaja (14/12/2026, referência: canal "eu te falo") ----------
+// Mundo rico + boneco simples + câmera andando com profundidade. Camadas com "prof" de 0 (longe, quase parada) a 1 (perto,
+// passa rápido e borra no sentido do movimento). Sem zoom brusco: o movimento é contínuo e suave.
+
+/** Travelling lateral: cada camada anda vx·t·prof px e as de perto ganham borrão horizontal (motion blur). */
+export const Viagem: React.FC<{ t: number; vx: number; camadas: { prof: number; no: React.ReactNode }[] }> = ({ t, vx, camadas }) => {
+  const id = useId().replace(/[^a-zA-Z0-9]/g, "");
+  return (
+    <g>
+      <defs>
+        {camadas.map((c, i) => (
+          <filter key={i} id={`m${id}${i}`} x="-20%" y="-5%" width="140%" height="110%"><feGaussianBlur stdDeviation={`${Math.abs(vx) * c.prof * c.prof * 0.04} 0`} /></filter>
+        ))}
+      </defs>
+      {camadas.map((c, i) => {
+        const dx = -((vx * t * c.prof) % 2160);
+        return (
+          <g key={i} filter={c.prof > 0.4 ? `url(#m${id}${i})` : undefined}>
+            <g transform={`translate(${dx} 0)`}>{c.no}</g>
+            <g transform={`translate(${dx + (vx > 0 ? 2160 : -2160)} 0)`}>{c.no}</g>
+          </g>
+        );
+      })}
+    </g>
+  );
+};
+
+/** Estrada em perspectiva com a câmera andando para a frente: faixas e postes vêm na direção de quem assiste. */
+export const EstradaViagem: React.FC<{ t: number; vel?: number; ceu?: [string, string]; campo?: string }> = ({ t, vel = 1, ceu = ["#3d8fe0", "#cfe6f7"], campo = "#d9b45c" }) => {
+  const [g1, cu] = useDegrade(ceu[0], ceu[1]);
+  const [g2, asf] = useDegrade("#4a4f5a", "#2e323a");
+  const H = 900; // horizonte
+  const fase = (t * vel * 1.4) % 1;
+  const prof = (k: number) => Math.pow(k, 2.2); // 0 = horizonte, 1 = perto da câmera
+  return (
+    <g>
+      <defs>{g1}{g2}</defs>
+      <rect x={-100} y={-100} width={1280} height={H + 100} fill={cu} />
+      {[0, 1, 2].map((i) => <Nuvem key={i} x={((i * 430 + t * 20) % 1400) - 150} y={360 + i * 150} s={1.3 - i * 0.25} op={0.9} />)}
+      <rect x={-100} y={H} width={1280} height={1120} fill={campo} />
+      {Array.from({ length: 8 }, (_, i) => {
+        const k = prof(((i / 8) + fase) % 1), y = H + k * 1100;
+        return <rect key={`c${i}`} x={-100} y={y} width={1280} height={12 + k * 60} fill={tom(campo, -0.12)} opacity={0.5} />;
+      })}
+      <path d={`M528 ${H} L552 ${H} L1010 2020 L70 2020 Z`} fill={asf} />
+      <path d={`M528 ${H} L70 2020 M552 ${H} L1010 2020`} stroke="#f4f1e8" strokeWidth={10} />
+      {Array.from({ length: 7 }, (_, i) => {
+        const k = prof(((i / 7) + fase) % 1), y = H + k * 1100, w = 3 + k * 30, h = 6 + k * 170;
+        return <rect key={`f${i}`} x={540 - w / 2} y={y} width={w} height={h} fill="#f4f1e8" />;
+      })}
+      {Array.from({ length: 6 }, (_, i) => {
+        const k = prof(((i / 6) + fase) % 1), y = H + k * 1100;
+        return [-1, 1].map((l) => {
+          const x = 540 + l * (60 + k * 560), alt = 30 + k * 760;
+          return <g key={`p${i}${l}`} opacity={Math.min(1, k * 4)}><line x1={x} y1={y} x2={x} y2={y - alt} stroke="#3a3f48" strokeWidth={2 + k * 18} /><line x1={x} y1={y - alt} x2={x - l * (8 + k * 90)} y2={y - alt} stroke="#3a3f48" strokeWidth={2 + k * 14} /><circle cx={x - l * (8 + k * 90)} cy={y - alt + 4 + k * 14} r={3 + k * 20} fill="#ffe9a8" /></g>;
+        });
+      })}
+    </g>
+  );
+};
