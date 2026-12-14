@@ -425,6 +425,18 @@ try {
 } finally {
   if (-not $SoDecidir) { Remove-Item $trava -ErrorAction SilentlyContinue }
 }
-Passo "Fim. Nada foi publicado. Vídeos e .txt de postagem em: $pastaVideos"
+# Postagem automática no YouTube do Akylla (14/12/2026): logo depois de produzir, o próprio .bat envia os prontos com a data do .txt
+# (privado + publicação agendada, título, descrição, tags, playlist da série e legenda .srt). Só com "postar_youtube": true no
+# config e o acesso ao canal configurado (canais/producao/POSTAGEM-YOUTUBE.md). O agente noturno faz isso sozinho no fim.
+$postou = $false
+if ($feitos -and $Canal -in 'akylla', 'tamanho', 'porque' -and $cfg.agente.postar_youtube -and -not $env:ESTUDIO_AGENTE) {
+  if (Test-Path 'C:\estudio-video\youtube-akylla\token.json') {
+    Passo 'Enviando ao YouTube do Akylla (agendado na hora do .txt)'
+    & (Join-Path $raiz 'programas\voz\.venv\Scripts\python.exe') (Join-Path $raiz 'canais\scripts\postar_youtube.py') enviar --real 2>&1 |
+      ForEach-Object { "$_" } | Where-Object { $_ -match 'AGENDADO|PULADO|ERRO|TRAVADO|PARADO|NAO_AUTORIZADO|playlist|legenda|Nada para enviar|Limite' } | ForEach-Object { Write-Host "   $_" }
+    $postou = $true
+  } else { Write-Host '   YouTube: postagem automática ainda não configurada (canais/producao/POSTAGEM-YOUTUBE.md). Poste pelo .txt.' -ForegroundColor Yellow }
+}
+Passo $(if ($postou) { "Fim. YouTube: veja acima o que foi agendado (TikTok e comentário fixado continuam à mão). Vídeos e .txt em: $pastaVideos" } else { "Fim. Nada foi publicado. Vídeos e .txt de postagem em: $pastaVideos" })
 $feitos | ForEach-Object { Write-Host "   - $_" }
 if ($feitos -and -not $env:ESTUDIO_AGENTE) { Start-Process explorer.exe "`"$pastaVideos`"" }  # o agente noturno não abre janelas

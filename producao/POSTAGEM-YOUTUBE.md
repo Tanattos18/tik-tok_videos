@@ -1,7 +1,8 @@
 # Postagem automática no YouTube do Akylla Studio (API oficial, grátis)
 
-Autorizada pelo usuário em 30/11/2026. O agente (`Agente diario.bat`) produz de noite e depois envia ao YouTube do Akylla
-os vídeos **prontos** do Akylla e do Tamanho de Tudo, cada um **privado com a data do `.txt`**: o YouTube publica sozinho na hora.
+Autorizada pelo usuário em 30/11/2026 e ampliada em 14/12/2026 ("vamos automatizar o canal"). Envia ao YouTube do Akylla os vídeos
+**prontos** do Akylla, do Tamanho de Tudo e do "Por que?", cada um **privado com a data do `.txt`**: o YouTube publica sozinho na hora.
+Quem envia: o próprio `Fazer video ... .bat`, logo depois de produzir (14/12/2026), e o `Agente diario.bat` no fim da noite.
 O TikTok e o comentário fixado continuam à mão (a API do TikTok exige aprovação do app; a do YouTube não deixa fixar).
 
 ## O que ele copia do `.txt` (seção YouTube)
@@ -14,10 +15,13 @@ O TikTok e o comentário fixado continuam à mão (a API do TikTok exige aprova�
 | Público: NÃO é para crianças | "não é conteúdo para crianças" |
 | Conteúdo alterado ou sintético: NÃO | "não" |
 | Comentário fixado | publicado pelo canal quando o vídeo fica público (**fixe no celular**) |
+| Playlist (série) | põe o vídeo na playlist com esse nome (cria pública se não existir) |
+| `SLUG.srt` ao lado do MP4 | legenda em Português (Brasil) |
 
-Antes de enviar ele confere: MP4 existe, medidor `ok`, `conferir-txt` ok, data pelo menos 30 min no futuro, título até 100
+Antes de enviar ele confere: MP4 existe, medidor `ok` com a duração do canal (61-80 s; Por que? 61-95 s), `conferir-txt` ok, data pelo menos 30 min no futuro, título até 100
 caracteres, tags até 500, nada de `<` `>`, nunca o mesmo vídeo duas vezes. Depois: escreve o link no `.txt`, marca
-`agendado` na fila e manda ao git. Até 5 envios por dia (a cota grátis da API dá uns 6).
+`agendado` na fila e manda ao git. Até 5 envios por dia (a cota grátis da API dá uns 6; cada vídeo gasta ~1.600 do envio + 400 da legenda + 50 da playlist, de 10.000).
+O que a API **não** faz: vídeo relacionado do Short, fixar comentário e capa de Short (o YouTube escolhe o quadro): continuam no celular.
 
 ## Configurar (uma vez, no notebook pessoal)
 1. **Projeto no Google Cloud** (console.cloud.google.com, com a conta dona do canal Akylla). Pode ser o mesmo projeto que o

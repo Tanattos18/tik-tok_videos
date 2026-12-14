@@ -1,9 +1,9 @@
-"""Postagem automática no YouTube do Akylla Studio (vídeos do Akylla e do Tamanho de Tudo) pela API oficial do YouTube.
+"""Postagem automática no YouTube do Akylla Studio (vídeos do Akylla, do Tamanho de Tudo e do "Por que?") pela API oficial do YouTube.
 Autorizada pelo usuário em 30/11/2026 (exceção da Regra nº 1 do CLAUDE.md). Grátis; o TikTok continua manual.
 
 Lê a seção YouTube do .txt de cada vídeo pronto (videos-prontos/akylla e videos-prontos/tamanho) e preenche tudo:
 título, descrição, tags, categoria, idioma, "não é para crianças", "não é conteúdo sintético" e a data de publicação
-(o vídeo sobe privado e o YouTube publica sozinho na hora do .txt). O comentário vai depois que o vídeo fica público
+(o vídeo sobe privado e o YouTube publica sozinho na hora do .txt), a playlist da série (cria se não existir) e a legenda .srt. O comentário vai depois que o vídeo fica público
 (a API não deixa fixar: fixe no celular).
 
 Uso (Python da venv de voz, a partir da raiz do estúdio):
@@ -28,7 +28,9 @@ DADOS = Path(os.environ.get("ESTUDIO_FERRAMENTAS", r"C:\estudio-video")) / "yout
 TOKEN, SEGREDO, CONF, ENVIADOS, LOG = (DADOS / n for n in ("token.json", "client_secret.json", "config.json", "enviados.json", "log.txt"))
 ESCOPOS = ["https://www.googleapis.com/auth/youtube.upload", "https://www.googleapis.com/auth/youtube.force-ssl"]
 BRT = timezone(timedelta(hours=-3))  # Brasília sem horário de verão
-CANAIS = {"akylla": "", "tamanho": "--tamanho"}  # os dois postam no canal Akylla Studio
+CANAIS = {"akylla": "", "tamanho": "--tamanho", "porque": "--porque"}  # os três postam no canal Akylla Studio (Por que? desde 14/12/2026)
+# duração aceita por canal: tudo acima de 60 s (o TikTok só paga vídeo de mais de 1 minuto, 14/12/2026); igual ao PerfilMedidor do motor
+DURACAO = {"akylla": ("61", "80"), "tamanho": ("61", "80"), "porque": ("61", "95")}
 CATEGORIAS = {"ciência e tecnologia": "28", "educação": "27", "entretenimento": "24", "comédia": "23", "autos e veículos": "2",
               "pessoas e blogs": "22", "filme e animação": "1"}
 ENVIOS_POR_DIA = 5  # a cota grátis da API dá uns 6 envios por dia; folga para os comentários
@@ -87,12 +89,14 @@ def ler_txt(arq):
     categoria = CATEGORIAS.get((cat[1].strip().lower() if cat else ""), "28")
     com = re.search(r"Comentário fixado[^:]*:\s*(.+)", conf)
     comentario = com[1].strip().strip('"“”').strip() if com else ""
-    return {"quando": quando, "titulo": titulo, "descricao": descricao, "tags": tags, "categoria": categoria,
+    pl = re.search(r"Playlist[^:]*:\s*(.+)", conf)
+    playlist = pl[1].strip() if pl and "<" not in pl[1] else ""
+    return {"playlist": playlist, "quando": quando, "titulo": titulo, "descricao": descricao, "tags": tags, "categoria": categoria,
             "comentario": comentario, "infantil": "NÃO é conteúdo para crianças" not in conf,
             "sintetico": not re.search(r"sintético:\s*NÃO", conf)}
 
 
-def problemas(dados, mp4, txt):
+def problemas(dados, mp4, txt, canal):
     p = []
     if not mp4.exists():
         p.append("MP4 não existe")
@@ -115,7 +119,7 @@ def problemas(dados, mp4, txt):
     if not r.stdout.strip().startswith("ok"):
         p.append("conferir-txt reprovou o .txt")
     if mp4.exists():
-        r = subprocess.run([py, "-I", str(RAIZ / "canais" / "scripts" / "medir_video.py"), str(mp4), "--conferir", "--max-dur", "65"],
+        r = subprocess.run([py, "-I", str(RAIZ / "canais" / "scripts" / "medir_video.py"), str(mp4), "--conferir", "--min-dur", DURACAO[canal][0], "--max-dur", DURACAO[canal][1]],
                            capture_output=True, text=True, encoding="utf-8", errors="replace")
         if r.returncode != 0:
             p.append("medidor reprovou o vídeo: " + (r.stdout.strip().splitlines() or ["?"])[-1])
@@ -124,7 +128,7 @@ def problemas(dados, mp4, txt):
 
 # ------------------------------------------------------------------ fila (git)
 def prontos():
-    """Temas 'pronto' do Akylla e do Tamanho que têm .txt em videos-prontos."""
+    """Temas 'pronto' de cada canal (CANAIS) que têm .txt em videos-prontos."""
     out = []
     for canal in CANAIS:
         temas = ler_json(RAIZ / "canais" / canal / "temas" / "temas.json", [])
@@ -224,7 +228,7 @@ def cmd_enviar(real):
     feitos = 0
     for canal, slug, txt, mp4 in sorted(fila, key=lambda x: ler_txt(x[2])["quando"] or datetime.max.replace(tzinfo=BRT)):
         d = ler_txt(txt)
-        p = problemas(d, mp4, txt)
+        p = problemas(d, mp4, txt, canal)
         if p:
             log(f"PULADO {canal}/{slug}: " + "; ".join(p))
             continue
@@ -240,6 +244,7 @@ def cmd_enviar(real):
             print(f"  Tags ......: {len(d['tags'])} ({sum(len(x) + 1 for x in d['tags'])} caracteres)")
             print(f"  Categoria .: {d['categoria']}  |  idioma pt-BR  |  para crianças: não  |  sintético: {'sim' if d['sintetico'] else 'não'}")
             print(f"  Comentário : {d['comentario'] or '(nenhum)'}  (vai quando ficar público; fixar é à mão)")
+            print(f"  Playlist ..: {d['playlist'] or '(nenhuma)'}  |  legenda .srt: {'sim' if mp4.with_suffix('.srt').exists() else 'não'}")
             continue
         if feitos >= ENVIOS_POR_DIA:
             log(f"Limite de {ENVIOS_POR_DIA} envios por dia: o resto vai na próxima vez.")
@@ -268,6 +273,7 @@ def cmd_enviar(real):
         enviar_git([f"{canal}/temas/temas.json"], [f"videos-prontos/{canal}/{slug}.txt"], f"YouTube: {canal}/{slug} agendado para {d['quando']:%d/%m %H:%M} ({link})")
         feitos += 1
         log(f"AGENDADO {canal}/{slug} -> {link} (publica {d['quando']:%d/%m %H:%M})")
+        extras(yt, conf, vid, d["playlist"], mp4.with_suffix(".srt"), slug)
         if st.get("privacyStatus") == "private" and not st.get("publishAt"):
             # projeto sem auditoria do Google: o YouTube trava o vídeo em privado e descarta a data
             conf["travado"] = f"o YouTube travou {slug} em privado (projeto da API sem auditoria) em {datetime.now(BRT):%d/%m %H:%M}."
@@ -276,6 +282,45 @@ def cmd_enviar(real):
             break
     if not real:
         print("\nIsso foi um TESTE: nada foi enviado. Para enviar de verdade: enviar --real")
+
+
+def playlist_id(yt, conf, nome):
+    """Id da playlist com esse nome no canal (guardado no config.json); cria pública se não existir."""
+    cache = conf.setdefault("playlists", {})
+    if nome in cache:
+        return cache[nome]
+    pedido = yt.playlists().list(part="snippet", mine=True, maxResults=50)
+    while pedido:
+        r = pedido.execute()
+        for it in r.get("items", []):
+            cache[it["snippet"]["title"]] = it["id"]
+        pedido = yt.playlists().list_next(pedido, r)
+    if nome not in cache:
+        r = yt.playlists().insert(part="snippet,status", body={"snippet": {"title": nome, "defaultLanguage": "pt-BR"},
+                                                                 "status": {"privacyStatus": "public"}}).execute()
+        cache[nome] = r["id"]
+        log(f"playlist criada: {nome}")
+    gravar_json(CONF, conf)
+    return cache[nome]
+
+
+def extras(yt, conf, vid, playlist, srt, slug):
+    """Playlist da série e legenda .srt. Se algo falhar o vídeo já está agendado: só avisa no log."""
+    from googleapiclient.http import MediaFileUpload
+    if playlist:
+        try:
+            yt.playlistItems().insert(part="snippet", body={"snippet": {"playlistId": playlist_id(yt, conf, playlist),
+                                                                        "resourceId": {"kind": "youtube#video", "videoId": vid}}}).execute()
+            log(f"   playlist: {playlist}")
+        except Exception as e:
+            log(f"   não deu para pôr {slug} na playlist {playlist}: {e}")
+    if srt.exists():
+        try:
+            yt.captions().insert(part="snippet", body={"snippet": {"videoId": vid, "language": "pt-BR", "name": "Português"}},
+                                 media_body=MediaFileUpload(str(srt), mimetype="application/octet-stream")).execute()
+            log("   legenda .srt enviada")
+        except Exception as e:
+            log(f"   não deu para enviar a legenda de {slug}: {e}")
 
 
 def cmd_conferir():
