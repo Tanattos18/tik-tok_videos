@@ -15,9 +15,11 @@ Se o tema não for uma máquina que se mexe, adapte o ângulo para a peça que s
   e "BANG!" (ou a palavra do mecanismo: CLAC, TSSS, VRUM) na tela junto. Narração curta e opcional (falar_natural.py --voz antonio),
   nunca por cima dos estouros. Trilha baixa do ACE-Step (programa {{ACE}}\build\ace-synth.exe, modelos em {{ACE_MODELOS}}; gerada
   SOZINHA, sem render junto: o notebook tem 8 GB) ou uma de canais/tamanho/trilhas/, só onde a máquina está quieta; nada de silêncio morto.
-- VISUAL: TelaPixel escala 4, cores da marca, etiquetas curtas no topo, conta-giros no canto, TROCA DE CÂMERA A CADA 3-4 s
+- QUALIDADE (o usuário comparou com o 8Bit e achou "420p"): TelaPixel escala 2 (nunca 4), contornar(grupo) em todo o modelo,
+  máquina com 30+ peças de detalhe (parafusos, aletas, anéis, contrapeso, tubos, cabos), render final com --crf 16.
+- VISUAL: TelaPixel escala 2, cores da marca, etiquetas curtas no topo, conta-giros no canto, TROCA DE CÂMERA A CADA 3-4 s
   (lado em corte, close, de cima, de frente, conjunto, comparação). Nada de zoom brusco, flash ou tremida.
-- O render em pixel é rápido (8 s de demo em 26 s): use --gl=angle e confira a folha de contato antes do render final.
+- O render em pixel é rápido (8 s de demo em 26 s, mesmo com escala 2): use --gl=angle --crf 16 e confira a folha de contato antes do render final.
 Antes de dar como pronto rode python -I canais/scripts/medir_video.py <o MP4> --conferir --min-dur 61 --max-dur 80 --ritmo-min 2.5 --parado-max 5:
 tem que terminar em "ok" (o .bat confere de novo com esse perfil e só aceita assim). Ponha o resultado do medidor nas notas do painel.
 DIRETRIZES DO YOUTUBE (BASE-YOUTUBE.md): título até 50 caracteres com a palavra-chave no começo e SEM hashtag (🔊 ou ⚙️ no fim pode);

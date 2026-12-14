@@ -7,12 +7,13 @@ import { loadFont } from "@remotion/google-fonts/Silkscreen";
 // sincronizado). Estilo PRÓPRIO: paleta escura com o degradê da marca (roxo → azul → ciano), fonte Silkscreen; nunca a
 // paleta azul de planta nem a fonte deles.
 // O 3D é renderizado em 1/ESCALA da resolução e ampliado sem suavizar: vira pixel de verdade e renderiza ~ESCALA² vezes mais rápido.
+// Use ESCALA 2 (540×960): com 4 o usuário achou o vídeo com cara de 420p (14/12/2026); o pixel tem que ser fino e o modelo detalhado.
 
 export const PIXEL = loadFont("normal", { weights: ["400", "700"], subsets: ["latin", "latin-ext"] }).fontFamily; // Silkscreen: a Pixelify desenhava o C igual ao O
 export const COR8 = { fundo: "#0b0d12", fundo2: "#151a2e", roxo: "#8b3dff", azul: "#3b6bff", ciano: "#12d6ff", amarelo: "#ffd23f", fogo: "#ff6b2c", texto: "#f4f1e8" };
 
 /** Canvas 3D pixelado: desenha em (1080/escala × 1920/escala) e amplia com image-rendering: pixelated. */
-export const TelaPixel: React.FC<{ escala?: number; children: React.ReactNode }> = ({ escala = 4, children }) => (
+export const TelaPixel: React.FC<{ escala?: number; children: React.ReactNode }> = ({ escala = 2, children }) => (
   <div style={{ position: "absolute", left: 0, top: 0, width: 1080 / escala, height: 1920 / escala, transform: `scale(${escala})`, transformOrigin: "0 0", imageRendering: "pixelated" }}>
     <ThreeCanvas width={1080 / escala} height={1920 / escala} gl={{ antialias: false }} style={{ imageRendering: "pixelated" }}>
       {children}
@@ -29,6 +30,13 @@ const degraus = (() => {
   return t;
 })();
 export const mat8 = (cor: string | number, brilho = 0) => new THREE.MeshToonMaterial({ color: cor, gradientMap: degraus, emissive: new THREE.Color(cor), emissiveIntensity: brilho });
+
+/** Contorno escuro de pixel art em todas as malhas do grupo (as arestas vivas viram linhas de 1 pixel do 3D). */
+export const contornar = (raiz: THREE.Object3D, cor = 0x0b0d12, angulo = 30) => {
+  const malhas: THREE.Mesh[] = [];
+  raiz.traverse((o) => { const m = o as THREE.Mesh; if (m.isMesh && !(m.material as THREE.MeshBasicMaterial).isMeshBasicMaterial) malhas.push(m); });
+  for (const m of malhas) m.add(new THREE.LineSegments(new THREE.EdgesGeometry(m.geometry, angulo), new THREE.LineBasicMaterial({ color: cor })));
+};
 
 /** Fundo da cena: grade de pixels escura com o degradê da marca embaixo (div, atrás do canvas). */
 export const Fundo8: React.FC<{ t: number }> = ({ t }) => (

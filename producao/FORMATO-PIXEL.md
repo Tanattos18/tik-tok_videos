@@ -22,7 +22,10 @@ Narração curta e opcional (Antônio do Edge, frases curtas entre as etiquetas)
 os "BANG!". Fatos e números com duas fontes em `fontes.md`; na descrição, as fontes e "o som é uma recriação ilustrativa".
 
 ## 3. Visual
-- 3D do three.js dentro de `<TelaPixel escala={4}>` (renderiza em 270×480 e amplia sem suavizar: pixel de verdade e render ~16x mais rápido).
+- 3D do three.js dentro de `<TelaPixel escala={2}>` (renderiza em 540×960 e amplia sem suavizar). **Nunca escala 4**: o usuário achou
+  "420p" perto do 8Bit (14/12/2026). A nitidez vem de pixel fino + `contornar(grupo)` (linha escura em toda aresta) + **modelo detalhado**:
+  cada máquina com 30+ peças (parafusos, aletas, anéis, contrapesos, cárter, tubos, cabos), nada de peça principal só como caixa lisa.
+  Exporte com `--crf 16` (o 8Bit chega ao YouTube a ~4 Mbps em 1080p).
 - Materiais `mat8(cor)` (sombras em degraus), peças em corte, cores da marca: roxo `#8b3dff`, azul `#3b6bff`, ciano `#12d6ff`, fogo `#ff6b2c`,
   peças de metal em cinza claro; fundo `Fundo8` (escuro com grade). **Nunca** a paleta azul de planta nem a fonte de outro canal.
 - Etiquetas `Etiqueta8` (fonte Silkscreen) no topo (y 180-330), `Bang` no quadro exato da explosão, `ContaGiros` no canto de baixo.
