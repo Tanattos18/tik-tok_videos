@@ -38,7 +38,7 @@ CONFIGURAÇÃO:
 - Categoria: Ciência e tecnologia  |  Idioma do vídeo e do título: Português (Brasil)
 - Visibilidade: Programar para <dd/mm/aaaa> às <HH>:00 (GMT-3) e conferir a hora salva
 - Comentário fixado: <pergunta de escolha, "X ou Y?", ligada ao tema>
-- Playlist (série): <Seu carro por dentro | Corpo por dentro | Gigantes da engenharia | Como é feito | Natureza por dentro | Tamanho de Tudo>
+- Playlist (série): Máquinas por dentro
 - Vídeo relacionado (campo do Short no Studio): <o vídeo longo da mesma série, ou "nenhum ainda">
 - Legenda: enviar videos-prontos/akylla/<slug>.srt em Legendas, Português (Brasil)
 

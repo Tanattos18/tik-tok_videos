@@ -1,38 +1,31 @@
-Use a skill canal-por-dentro. Antes de tudo rode, a partir de canais/: node scripts/politicas.mjs
-e siga as políticas (nicho, visual 3D completo, tela limpa, som), menos a parte de publicar: quem posta é o usuário.
+Akylla Studio, formato "PIXEL POR DENTRO" (padrão desde 14/12/2026, pedido do usuário; vale acima da skill canal-por-dentro,
+do FORMATO-HISTORIA.md e de vídeos antigos). Antes de tudo rode, a partir de canais/: node scripts/politicas.mjs
+e siga as políticas (nicho, tela limpa, som), menos a parte de publicar e menos o formato antigo de história com gente.
 
 Produza o vídeo do tema "{{SLUG}}": {{TITULO}}. Ângulo: {{ANGULO}}.
-FORMATO NOVO (padrão desde 24/11/2026, aprovado pelo usuário; vale acima do que a skill ou vídeos antigos fizerem):
-leia canais/producao/FORMATO-HISTORIA.md e copie o modelo canais/akylla/videos/catalisador-historia (src/Root.tsx, src/tempo.ts,
-src/camera.ts, src/mundo.ts, sons/trilha.py, sons/efeitos.py). História verdadeira com gente e conflito no 1º segundo, cena nova a
-cada 1 a 3 s, kit canais/akylla/base/kit/boneco3d.ts, legenda grande no centro, chicote nos cortes, trilha própria do ACE-Step
-(programa {{ACE}}\build\ace-synth.exe, modelos em {{ACE_MODELOS}}; gere a trilha logo no começo e, enquanto ela roda, só escreva código: nada de render, remotion still ou Whisper junto, o notebook tem 8 GB), fatos com duas fontes em fontes.md.
-O título do tema na fila é só o assunto: ache a história verdadeira com conflito por trás dele (quem inventou, um acidente, um recorde).
-VISUAL NOVO (25/11/2026, já no modelo): luz e reflexo pelo HDRI (base/ceu.ts usarHdri, nunca o RoomEnvironment), texturas por useTexturas() com o <ThreeCanvas> montado depois; cena de exterior com criarCeu(); fora da cidade terreno e floresta (base/terreno.ts); água (base/agua.ts) só se a cena tiver mar/rio e só nela (FORMATO-HISTORIA.md, seção 2). Céu: use CEU_DIA ou CEU_POR_DO_SOL da base sem trocar os números (valores próprios deixaram o céu branco).
-DIRETRIZES DO YOUTUBE (13/12/2026, vêm da pesquisa em canais/producao/BASE-YOUTUBE.md; valem acima de tudo, inclusive da receita abaixo):
-- GANCHO no quadro 0: uma PERGUNTA ou contradição de 3 a 6 palavras escrita grande na tela, com rosto e movimento já no 1º quadro
-  (fórmulas: "E se...?", número absurdo, contradição, pergunta do dia a dia). Hoje 43,5% deslizam; a meta é 70% continuando.
-- DURAÇÃO 62 a 75 s (mínimo 61, máximo 80): acima de 60 s porque o TikTok só paga vídeo de mais de 1 minuto (pedido do usuário, 14/12/2026). Nunca encha linguiça: o tempo a mais vem de mais história e mais cenas.
-- RESPOSTA NO FIM: o porquê fecha o vídeo e a última frase emenda na pergunta do começo (loop).
-- VARIAÇÃO (política de conteúdo repetitivo do YouTube, que olha o canal inteiro): antes do roteiro, leia o Gancho e o Resumo dos 3
-  .txt mais novos de videos-prontos/akylla e videos-prontos/tamanho e NÃO repita a fórmula do gancho, o cenário de abertura nem a
-  ordem das cenas. A análise tem que ser própria (o porquê, a comparação), não só leitura de fatos.
-- SÉRIE: o vídeo entra numa série fixa (playlist): "Seu carro por dentro" (carro, moto, segurança), "Corpo por dentro" (corpo humano),
-  "Gigantes da engenharia" (construção, aviação, transporte, máquina), "Como é feito" (fabricação, cotidiano, tecnologia),
-  "Natureza por dentro" (natureza, espaço, energia, história) ou "Tamanho de Tudo" (todo vídeo do Tamanho). Escreva a série no .txt.
-  Se o tema render dois vídeos bons, faça a Parte 1 e acrescente a Parte 2 na fila com "relacionado_a".
-- SEO no .txt: título até 50 caracteres com a palavra-chave no começo e SEM hashtag; descrição com 50+ palavras (1ª linha = a
-  pergunta com a palavra-chave, depois o que a pessoa buscaria); hashtags só no fim da descrição; comentário fixado obrigatório,
-  com pergunta de escolha ("X ou Y?"). Gere a legenda videos-prontos/akylla/{{SLUG}}.srt com
-  python -I canais/scripts/srt_de_transcript.py <public/transcript.json do vídeo> videos-prontos/akylla/{{SLUG}}.srt
-RECEITA DE RETENÇÃO (26/11/2026, obrigatória, vale acima do resto): leia a seção 0 do FORMATO-HISTORIA.md. Vídeo de 62 a 75 s
-(mínimo 61; ver as diretrizes acima), um corte a cada 1,5 a 2,5 s que mostra uma coisa NOVA e bem enquadrada (nada de zoom brusco, flash branco, tremida
-ou close que não dá para entender: o usuário reprovou em 26/11/2026), legenda em MAIÚSCULAS ~104 px com contorno,
-rosto do boneco em close boa parte do tempo e no 1º quadro, VOZ SEMPRE NA FRENTE: trilha calma nivelada 20 dB abaixo da voz (canais/scripts/nivelar_trilha.py) e tocada com volumeTrilha(t, PALAVRAS) sem números (a música atrapalhava as falas, 30/11/2026), fim com
-pedido de comentário de UMA palavra ligado ao tema e último quadro emendando no primeiro; nunca pedido de inscrição.
-Antes de dar como pronto rode python -I canais/scripts/medir_video.py <o MP4> --conferir --min-dur 61 --max-dur 80: tem que terminar em "ok"
-(o .bat confere de novo e só aceita assim). Se falhar, corrija com cortes e luz (nunca zoom ou flash) e renderize de novo; depois
-olhe a folha de contato de 1 quadro por segundo e confira que cada quadro mostra claramente o que a fala diz. Ponha o resultado do medidor nas notas do painel.
+LEIA canais/producao/FORMATO-PIXEL.md inteiro (é o formato) e canais/producao/BASE-YOUTUBE.md seção 11 (referência 8BitEngineering).
+MODELO TÉCNICO: copie canais/akylla/videos/demo-pixel (src/Root.tsx, src/index.ts, sons/sintetizar.py, public/etapas.json) para
+canais/akylla/videos/{{SLUG}} e use as peças de canais/akylla/base/pixel.tsx (TelaPixel, mat8, Fundo8, Etiqueta8, Bang, ContaGiros,
+voltas, rpmEm). A máquina do tema em 3D, em corte, com as peças certas e se mexendo do jeito certo (conferir em 2 fontes).
+Se o tema não for uma máquina que se mexe, adapte o ângulo para a peça que se mexe dentro dele (ex.: celular → motor de vibração).
+- DURAÇÃO 62 a 75 s (mínimo 61: o TikTok só paga vídeo de mais de 1 minuto). Estrutura: pergunta + máquina mexendo no quadro 0 →
+  câmera lenta com cada etapa → velocidade real com o número que impressiona → escalada (2x, 4x, o limite) → comparação/curiosidade →
+  comentário de UMA palavra e loop (volta à câmera lenta). Nunca pedido de inscrição.
+- SOM É O PROTAGONISTA: imagem e som saem do mesmo public/etapas.json; cada explosão/estalo/clique da máquina tem som no quadro exato
+  e "BANG!" (ou a palavra do mecanismo: CLAC, TSSS, VRUM) na tela junto. Narração curta e opcional (falar_natural.py --voz antonio),
+  nunca por cima dos estouros. Trilha baixa do ACE-Step (programa {{ACE}}\build\ace-synth.exe, modelos em {{ACE_MODELOS}}; gerada
+  SOZINHA, sem render junto: o notebook tem 8 GB) ou uma de canais/tamanho/trilhas/, só onde a máquina está quieta; nada de silêncio morto.
+- VISUAL: TelaPixel escala 4, cores da marca, etiquetas curtas no topo, conta-giros no canto, TROCA DE CÂMERA A CADA 3-4 s
+  (lado em corte, close, de cima, de frente, conjunto, comparação). Nada de zoom brusco, flash ou tremida.
+- O render em pixel é rápido (8 s de demo em 26 s): use --gl=angle e confira a folha de contato antes do render final.
+Antes de dar como pronto rode python -I canais/scripts/medir_video.py <o MP4> --conferir --min-dur 61 --max-dur 80 --ritmo-min 2.5 --parado-max 5:
+tem que terminar em "ok" (o .bat confere de novo com esse perfil e só aceita assim). Ponha o resultado do medidor nas notas do painel.
+DIRETRIZES DO YOUTUBE (BASE-YOUTUBE.md): título até 50 caracteres com a palavra-chave no começo e SEM hashtag (🔊 ou ⚙️ no fim pode);
+descrição de 50+ palavras com a explicação em passos numerados, os números, as fontes no fim e a frase "O som é uma recriação
+ilustrativa."; hashtags só no fim; comentário fixado com pergunta de escolha; série/playlist "Máquinas por dentro". Variação: não repita
+a máquina, o ângulo de câmera de abertura nem a ordem das etapas dos 3 vídeos mais novos de videos-prontos/akylla.
+Legenda: python -I canais/scripts/srt_de_transcript.py canais/akylla/videos/{{SLUG}}/public/transcript.json videos-prontos/akylla/{{SLUG}}.srt
+(se não houver narração, pule a legenda e escreva "sem narração" no campo Legenda do .txt).
 {{CONTINUAR}}
 Marque o tema como "produzindo" na fila logo no começo (a partir de canais/: node scripts/fila.mjs marcar {{SLUG}} produzindo).
 Siga canais/akylla/PROCESSO.md até o render e a conferência (folha de quadros, duração, -14 LUFS). Pule as partes de agendar e postar.

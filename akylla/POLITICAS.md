@@ -1,5 +1,9 @@
 # Políticas do canal Akylla Studio ("como funciona por dentro")
 
+**Desde 14/12/2026 o formato do Akylla é o "pixel por dentro" (`canais/producao/FORMATO-PIXEL.md`, modelo `videos/demo-pixel`):**
+máquina em 3D pixelado, som sincronizado com cada explosão, escalada de velocidade, 62-75 s. Ele vale acima das regras de
+"história com gente" deste arquivo (que continuam valendo para o Tamanho de Tudo).
+
 Lido **antes de criar qualquer vídeo** (`node scripts/politicas.mjs`, a partir de `canais/`). Toda ideia ou correção nova do usuário entra
 aqui (`node scripts/politicas.mjs adicionar SEÇÃO "regra"`) e passa a valer para todos os vídeos seguintes.
 Se uma regra nova contradiz uma antiga, a nova vale: atualize ou remova a antiga.

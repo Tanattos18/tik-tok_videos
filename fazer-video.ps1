@@ -153,6 +153,7 @@ function DecidirAkylla($cfg) {
 function PerfilMedidor {
   if ($Canal -eq 'suporte') { return @('--min-dur', '61', '--max-dur', '80', '--ritmo-min', '2.6', '--ritmo-max', '4.2', '--parado-max', '4.5') }
   if ($Canal -eq 'porque') { return @('--min-dur', '61', '--max-dur', '95') }   # 'Por que?': 62-90 s (referência 'eu te falo')
+  if ($Canal -eq 'akylla') { return @('--min-dur', '61', '--max-dur', '80', '--ritmo-min', '2.5', '--parado-max', '5') }   # pixel por dentro: troca de câmera a cada 3-4 s (14/12/2026)
   return @('--min-dur', '61', '--max-dur', '80')
 }
 

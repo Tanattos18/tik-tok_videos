@@ -30,7 +30,8 @@ ESCOPOS = ["https://www.googleapis.com/auth/youtube.upload", "https://www.google
 BRT = timezone(timedelta(hours=-3))  # Brasília sem horário de verão
 CANAIS = {"akylla": "", "tamanho": "--tamanho", "porque": "--porque"}  # os três postam no canal Akylla Studio (Por que? desde 14/12/2026)
 # duração aceita por canal: tudo acima de 60 s (o TikTok só paga vídeo de mais de 1 minuto, 14/12/2026); igual ao PerfilMedidor do motor
-DURACAO = {"akylla": ("61", "80"), "tamanho": ("61", "80"), "porque": ("61", "95")}
+PERFIL = {"akylla": ["--min-dur", "61", "--max-dur", "80", "--ritmo-min", "2.5", "--parado-max", "5"],  # pixel por dentro
+          "tamanho": ["--min-dur", "61", "--max-dur", "80"], "porque": ["--min-dur", "61", "--max-dur", "95"]}
 CATEGORIAS = {"ciência e tecnologia": "28", "educação": "27", "entretenimento": "24", "comédia": "23", "autos e veículos": "2",
               "pessoas e blogs": "22", "filme e animação": "1"}
 ENVIOS_POR_DIA = 5  # a cota grátis da API dá uns 6 envios por dia; folga para os comentários
@@ -119,7 +120,7 @@ def problemas(dados, mp4, txt, canal):
     if not r.stdout.strip().startswith("ok"):
         p.append("conferir-txt reprovou o .txt")
     if mp4.exists():
-        r = subprocess.run([py, "-I", str(RAIZ / "canais" / "scripts" / "medir_video.py"), str(mp4), "--conferir", "--min-dur", DURACAO[canal][0], "--max-dur", DURACAO[canal][1]],
+        r = subprocess.run([py, "-I", str(RAIZ / "canais" / "scripts" / "medir_video.py"), str(mp4), "--conferir", *PERFIL[canal]],
                            capture_output=True, text=True, encoding="utf-8", errors="replace")
         if r.returncode != 0:
             p.append("medidor reprovou o vídeo: " + (r.stdout.strip().splitlines() or ["?"])[-1])
