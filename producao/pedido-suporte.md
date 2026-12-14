@@ -6,13 +6,14 @@ Visual 3D: use a skill canal-por-dentro só como referência técnica (base 3D d
 Produza o vídeo do tema "{{SLUG}}" ({{TITULO}}). Ideia de cena: {{ANGULO}}.
 FORMATO "DICA QUE RESOLVE" (políticas, seção 2): problema com gente no 1º segundo (o título é o problema), o "por dentro" em 3D,
 a solução em 3 passos numerados com a ação mostrada, e um fecho neutro de 2 a 3 s ("Salva esse vídeo e manda pra quem cuida da TI
-da empresa" ou uma pergunta para comentar). SEM MARCA E SEM CONTATO (pedido do usuário, 07/12/2026): nada de "Akylla Studio", logo,
-WhatsApp ou telefone no vídeo nem no .txt. Nunca pedido de inscrição. Cada passo conferido em duas fontes confiáveis em fontes.md ANTES do roteiro;
+da empresa" ou uma pergunta para comentar). SEM MARCA E SEM CONTATO (pedido do usuário, 07/12/2026, repetido em 14/12/2026): só um vídeo animado que resolve um problema.
+Nada de "Akylla Studio", logo, site, @, WhatsApp de contato ou telefone no vídeo, na narração nem no .txt. Os vídeos antigos
+tinham um fecho "A Akylla Studio resolve pra você" + WhatsApp: NUNCA copie esse fecho (o .bat recusa o vídeo se achar marca ou número). Nunca pedido de inscrição. Cada passo conferido em duas fontes confiáveis em fontes.md ANTES do roteiro;
 nada que ensine a burlar segurança ou que apague dados sem falar de backup.
 RITMO CALMO E DURAÇÃO IGUAL AOS OUTROS VÍDEOS (07/12/2026, o usuário reprovou os primeiros: rápidos demais e com 50 s):
-vídeo de 55 a 65 s; um corte a cada 2,5 a 3,5 s (cerca de 3 a cada 10 s), cada passo na tela tempo bastante para ler e fazer;
+vídeo de 62 a 75 s (acima de 60 s porque o TikTok só paga vídeo de mais de 1 minuto (pedido do usuário, 14/12/2026)); um corte a cada 2,5 a 3,5 s (cerca de 3 a cada 10 s), cada passo na tela tempo bastante para ler e fazer;
 o "chicote" do modelo SÓ na troca de bloco (problema → por dentro → solução → fecho), nos outros cortes corte seco ou fusão curta;
-voz com falar_natural.py --velocidade +5% (não +10%). Para chegar a 55 s, o "por dentro" ganha uma explicação a mais.
+voz com falar_natural.py --velocidade +5% (não +10%). Para passar de 61 s, o "por dentro" ganha uma explicação a mais e cada passo mostra o antes e o depois.
 MODELO: leia canais/producao/FORMATO-HISTORIA.md (seção 0, receita de retenção, MENOS o ritmo, que aqui é o de cima; seção 2, visual) e copie
 canais/akylla/videos/catalisador-historia (src/Root.tsx, src/tempo.ts, src/camera.ts, src/mundo.ts, sons/trilha.py, sons/efeitos.py)
 para canais/suporte/videos/{{SLUG}}. Cenários de escritório, loja, recepção ou caixa com o kit canais/akylla/base/kit/boneco3d.ts,
@@ -21,7 +22,7 @@ Visual novo da base: HDRI (base/ceu.ts usarHdri, nunca o RoomEnvironment), useTe
 Trilha calma do ACE-Step (programa {{ACE}}\build\ace-synth.exe, modelos em {{ACE_MODELOS}}) gerada logo no começo e SOZINHA (enquanto
 ela roda, só escreva código: nada de render, remotion still ou Whisper junto; o notebook tem 8 GB), nivelada 20 dB abaixo da voz
 (canais/scripts/nivelar_trilha.py) e tocada com volumeTrilha(t, PALAVRAS).
-Antes de dar como pronto rode python -I canais/scripts/medir_video.py <o MP4> --conferir --max-dur 65 --min-dur 55 --ritmo-min 2.6 --ritmo-max 4.2 --parado-max 4.5:
+Antes de dar como pronto rode python -I canais/scripts/medir_video.py <o MP4> --conferir --max-dur 80 --min-dur 61 --ritmo-min 2.6 --ritmo-max 4.2 --parado-max 4.5:
 tem que terminar em "ok" (o .bat confere de novo com esse perfil e só aceita assim). Se falhar por ritmo alto, junte cenas ou tire chicotes;
 por duração curta, alongue o "por dentro"; nunca zoom ou flash. Renderize de novo depois de corrigir.
 {{CONTINUAR}}

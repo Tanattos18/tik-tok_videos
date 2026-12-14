@@ -16,7 +16,7 @@ Categoria ....: <categoria da fila>   |  Nº na fila: <n>   |  Formato: Por que?
 Gancho (1º s) : <a pergunta ou contradição de 3 a 6 palavras escrita no quadro 0> (fórmula: <E se | número absurdo | contradição | pergunta do dia a dia>)
 Resumo .......: <3 a 5 linhas: o que o vídeo mostra, na ordem das cenas>
 Fatos usados .: <cada fato do roteiro com as 2 fontes de fontes.md (nome + link)>
-Medidor ......: <resultado de medir_video.py --conferir --min-dur 30 --max-dur 50 (a linha final ok e os números)>
+Medidor ......: <resultado de medir_video.py --conferir --min-dur 61 --max-dur 95 (a linha final ok e os números)>
 
 == 3. YOUTUBE (Shorts) =========================================================
 TÍTULO (até 50 caracteres, palavra-chave no começo, SEM hashtag):

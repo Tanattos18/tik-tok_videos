@@ -1,6 +1,6 @@
 # Suporte de TI
 
-Dicas rápidas de suporte de TI para pequenas empresas, em vídeo vertical (9:16, 55-65 s, como os outros vídeos do estúdio), para
+Dicas rápidas de suporte de TI para pequenas empresas, em vídeo vertical (9:16, 62-75 s, acima de 1 minuto por causa do TikTok), para
 **Instagram Reels**, **Facebook Reels** e **YouTube Shorts**. Cada vídeo mostra o problema, o que acontece por dentro e a solução em
 3 passos, com cortes calmos (a cada 2,5-3,5 s) e um fecho neutro, sem marca e sem contato (07/12/2026). Criado em 04/12/2026.
 

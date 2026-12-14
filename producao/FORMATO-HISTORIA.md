@@ -6,13 +6,13 @@ antigos (peça girando no fundo escuro) seguravam quem assistia (75% de visualiz
 Referências estudadas: "Riram dele por fazer o esgoto 2x maior" (FugaDasClt) e "Um velho trator imobilizou um tanque
 Tiger" (BruuunoBC Clips). Aprender o ritmo e a estrutura; **nunca copiar personagens, desenho ou texto** deles.
 
-**Desde 13/12/2026 as diretrizes de `producao/BASE-YOUTUBE.md` (gancho em pergunta, 35-45 s, série, SEO, variação) valem acima deste arquivo.**
+**Desde 13/12/2026 as diretrizes de `producao/BASE-YOUTUBE.md` (gancho em pergunta, 62-75 s, série, SEO, variação) valem acima deste arquivo.**
 
 ## 0. Receita de retenção (26/11/2026, vale acima do resto deste arquivo)
 O Akylla travou no mesmo teto (1,2 a 1,8 mil views por vídeo; 59% continuam assistindo, a meta é 80%). O medidor mostrou o porquê
 nos vídeos do formato história: **3,5 a 4,4 mudanças na tela a cada 10 s** (os Shorts que estouram têm 13), trechos parados de até
 18 s e **11 a 13 buracos de som** entre as frases. Regras (receita estudada no vídeo de referência e testada no piloto da vó, canais/jogos):
-1. **35 a 45 s** (máximo 50; teste desde 13/12/2026, `BASE-YOUTUBE.md`: com 56-63 s só 46% era assistido). Roteiro mais enxuto: corte frase de contexto, nunca o conflito nem a reviravolta.
+1. **62 a 75 s** (mínimo 61, máximo 80; acima de 60 s porque o TikTok só paga vídeo de mais de 1 minuto (pedido do usuário, 14/12/2026)). Roteiro mais enxuto: corte frase de contexto, nunca o conflito nem a reviravolta.
 2. **Ritmo que dá para entender** (corrigido em 26/11/2026: o usuário reprovou o zoom brusco e o flash do 1º teste, "não dá pra
    entender nada"): a cada 1,5 a 2,5 s um **corte que mostra uma coisa nova** (outra pessoa, outro lugar, o objeto que a fala
    cita, o número). Cada plano mostra UMA coisa, bem enquadrada, por pelo menos 1,5 s; dentro do plano a câmera fica parada ou
@@ -26,7 +26,7 @@ nos vídeos do formato história: **3,5 a 4,4 mudanças na tela a cada 10 s** (o
    nunca em cima de uma palavra importante. Ouça 10 s do começo antes de entregar: se a música compete com a voz, baixe.
 5. **Final**: pedido de **comentário de uma palavra** ligado ao tema ("Comenta FREIO se já passou por isso") e o último quadro
    emendando no primeiro (loop). Nunca pedido de inscrição.
-6. **Conferência obrigatória** antes de dar o vídeo como pronto: `python -I canais/scripts/medir_video.py VIDEO.mp4 --conferir --min-dur 30 --max-dur 50`
+6. **Conferência obrigatória** antes de dar o vídeo como pronto: `python -I canais/scripts/medir_video.py VIDEO.mp4 --conferir --min-dur 61 --max-dur 80`
    tem que terminar em `ok` (o .bat confere de novo e só aceita assim): ritmo, trecho parado, buracos de som, duração e **tela
    clara demais** (flash ou cena estourada). Se falhar, corrija **com cortes e luz**, nunca com zoom ou flash, e renderize de novo.
    Depois do medidor, olhe a folha de contato (1 quadro por segundo): cada quadro tem que dizer o que está acontecendo.
@@ -44,7 +44,7 @@ nos vídeos do formato história: **3,5 a 4,4 mudanças na tela a cada 10 s** (o
 6. **Final que fecha**: pedido de comentário de uma palavra e volta ao começo (loop); nada de "se inscreva".
 - **Só histórias verdadeiras**, cada fato com **duas fontes** em `fontes.md` (WebSearch/WebFetch liberados). Ficção, se um dia
   houver, só marcada como "história ficcional" na tela.
-- **45 a 60 s** (seção 0); frases curtas, tom de quem conta um caso, humor leve quando couber. Voz Antônio do Edge, `--velocidade +10%`.
+- **62 a 75 s** (seção 0); frases curtas, tom de quem conta um caso, humor leve quando couber. Voz Antônio do Edge, `--velocidade +10%`.
 
 ## 2. Visual: um mundo, não uma peça no vazio
 - **Plano novo a cada 1,5 a 2,5 s**, cada um mostrando uma coisa (seção 0; sem zoom brusco nem flash) e **vários lugares** (rua, cidade, oficina, fábrica, o carro na estrada, o close por dentro).

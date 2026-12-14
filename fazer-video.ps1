@@ -122,7 +122,7 @@ function DecidirFila($cfg, $canal, $nome, $slot) {
   if (Test-Path "canais\$canal\videos\$s") { $continuar = "ATENÇÃO: canais/$canal/videos/$s já existe (produção interrompida): continue de onde parou, sem refazer o que já está bom." }
   $pedido = (Ler "canais\producao\pedido-$canal.md").Replace('{{SLUG}}', $s).Replace('{{TITULO}}', $tema.titulo).Replace('{{ANGULO}}', $tema.angulo).Replace('{{CONTINUAR}}', $continuar).Replace('{{QUANDO}}', (Quando $slot)).Replace('{{ACE_MODELOS}}', $aceModelos).Replace('{{ACE}}', $ace)
   return @{ nome = "$($nome): $s - $($tema.titulo), para $(Quando $slot)" + $(if ($continuar) { ' (retomando)' } else { '' }); pedido = $pedido
-    pronto = { (Test-Path "$pastaVideos\$s.mp4") -and [bool]((cmd /c "node canais\scripts\conferir-txt.mjs `"$pastaVideos\$s.txt`" 2>&1") -match '^ok') -and (MedidorOk "$pastaVideos\$s.mp4") }.GetNewClosure()
+    pronto = { (Test-Path "$pastaVideos\$s.mp4") -and [bool]((cmd /c "node canais\scripts\conferir-txt.mjs `"$pastaVideos\$s.txt`" 2>&1") -match '^ok') -and (MedidorOk "$pastaVideos\$s.mp4") -and (SemMarca $s) }.GetNewClosure()
     inicio = { cmd /c "cd canais && node scripts\fila.mjs --$canal marcar $s produzindo 2>&1" | Out-Null }.GetNewClosure()
     concluir = { cmd /c "cd canais && node scripts\fila.mjs --$canal marcar $s pronto 2>&1" | Out-Null; Write-Host "   tema $s marcado como pronto" }.GetNewClosure()
     msgGit = "$($nome): $s pronto (marcado na fila)" }
@@ -149,18 +149,28 @@ function DecidirAkylla($cfg) {
     msgGit = "Akylla: $s pronto (marcado na fila)" }
 }
 
-# Duração por canal: Suporte 55-65 s; Akylla e Tamanho 30-50 s (teste de 13/12/2026, producao/BASE-YOUTUBE.md)
+# Duração por canal: tudo acima de 60 s (o TikTok só paga vídeo de mais de 1 minuto, pedido do usuário em 14/12/2026)
 function PerfilMedidor {
-  if ($Canal -eq 'suporte') { return @('--min-dur', '55', '--max-dur', '65', '--ritmo-min', '2.6', '--ritmo-max', '4.2', '--parado-max', '4.5') }
-  if ($Canal -eq 'porque') { return @('--min-dur', '45', '--max-dur', '95') }   # 'Por que?': 60-90 s como a referência 'eu te falo' (14/12/2026)
-  return @('--min-dur', '30', '--max-dur', '50')
+  if ($Canal -eq 'suporte') { return @('--min-dur', '61', '--max-dur', '80', '--ritmo-min', '2.6', '--ritmo-max', '4.2', '--parado-max', '4.5') }
+  if ($Canal -eq 'porque') { return @('--min-dur', '61', '--max-dur', '95') }   # 'Por que?': 62-90 s (referência 'eu te falo')
+  return @('--min-dur', '61', '--max-dur', '80')
+}
+
+# Suporte de TI sem marca e sem número (pedido do usuário, 07/12 e 14/12/2026): recusa o vídeo se a narração, o código ou o .txt citarem
+# a Akylla, um telefone ou o WhatsApp de contato (WhatsApp como assunto, ex.: golpe do WhatsApp, pode)
+function SemMarca($s) {
+  if ($Canal -ne 'suporte') { return $true }
+  $arqs = @("canais\suporte\videos\$s\narracao.txt", "$pastaVideos\$s.txt") + @(Get-ChildItem "canais\suporte\videos\$s\src" -Filter *.tsx -ErrorAction SilentlyContinue | ForEach-Object { $_.FullName })
+  $achou = Select-String -Path ($arqs | Where-Object { Test-Path $_ }) -Pattern 'akylla ?studio|99165|\(62\)|\d{4,5}-\d{4}|whats ?app[^\n]{0,12}\(?\d{2}' -ErrorAction SilentlyContinue | Select-Object -First 1
+  if ($achou) { Write-Host "   Marca ou número no Suporte (proibido): $($achou.Filename) linha $($achou.LineNumber)" -ForegroundColor Yellow; return $false }
+  return $true
 }
 
 # Receita de retenção (26/11/2026): Akylla e Tamanho só ficam prontos se o medidor der ok (ritmo, trecho parado, buracos de som, duração)
 function MedidorOk($mp4) {
   $py = Join-Path $raiz 'programas\voz\.venv\Scripts\python.exe'
   if (-not (Test-Path $py)) { $py = 'python' }
-  # Suporte de TI (07/12/2026): perfil mais calmo, igual em duração aos outros vídeos (55-65 s, corte a cada 2,5-3,5 s)
+  # Suporte de TI (07/12/2026): perfil mais calmo, igual em duração aos outros vídeos (62-75 s, corte a cada 2,5-3,5 s)
   $perfil = PerfilMedidor
   $saida = @(& $py -I (Join-Path $raiz 'canais\scripts\medir_video.py') $mp4 --conferir @perfil 2>&1)
   return ($LASTEXITCODE -eq 0) -and ([string]$saida[-1]).Trim() -eq 'ok'

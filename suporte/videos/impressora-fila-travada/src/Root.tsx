@@ -14,7 +14,7 @@ import { CORTES, distanciaFoco, posicionarCamera } from "./camera";
 import { construirMundo } from "./mundo";
 import { CENAS, DURACAO, PALAVRAS, cenaEm } from "./tempo";
 
-// Suporte de TI: "dica que resolve" (problema com gente, o "por dentro" em 3D, 3 passos numerados, fecho Akylla Studio).
+// Suporte de TI: "dica que resolve" (problema com gente, o "por dentro" em 3D, 3 passos numerados, fecho neutro).
 const CEU = ["#cfe3f2", "#101828", "#cfe3f2", "#cfe3f2", "#cfe3f2", "#cfe3f2", "#cfe3f2", "#cfe3f2", "#cfe3f2", "#cfe3f2", "#cfe3f2", "#cfe3f2"];
 const Cena3D: React.FC<{ t: number; tx: Texturas }> = ({ t, tx }) => {
   const { gl, scene, camera, size } = useThree();
@@ -90,19 +90,15 @@ const Passo: React.FC<{ t: number }> = ({ t }) => {
     </div>
   );
 };
-// Fecho: Akylla Studio + WhatsApp
+// Fecho neutro (07/12/2026, pedido do usuário: sem marca e sem número)
 const Fecho: React.FC<{ t: number }> = ({ t }) => {
   const a = C[10];
   if (t < a) return null;
   const op = liso(t, a, a + 0.25);
-  const zap = t >= C[11] - 0.3;
   return (
     <div style={{ position: "absolute", top: 190, left: 30, right: 30, textAlign: "center", opacity: op }}>
-      <div style={{ fontFamily: SPACE, fontWeight: 700, fontSize: 72, color: "#fff", textShadow: contorno }}>NÃO RESOLVEU?</div>
-      <div style={{ fontFamily: SPACE, fontWeight: 700, fontSize: 56, color: "#12d6ff", background: "rgba(11,13,18,.85)", borderRadius: 24, padding: "6px 24px", display: "inline-block", marginTop: 8 }}>A AKYLLA STUDIO RESOLVE PRA VOCÊ</div>
-      {zap && (
-        <div style={{ marginTop: 18, fontFamily: SPACE, fontWeight: 700, fontSize: 64, whiteSpace: "nowrap", color: "#3fdc66", background: "rgba(11,13,18,.85)", borderRadius: 28, padding: "8px 24px", display: "inline-block" }}>WhatsApp (62) 99165-7619</div>
-      )}
+      <div style={{ fontFamily: SPACE, fontWeight: 700, fontSize: 72, color: "#fff", textShadow: contorno }}>SALVA ESSE VÍDEO</div>
+      <div style={{ fontFamily: SPACE, fontWeight: 700, fontSize: 52, color: "#12d6ff", background: "rgba(11,13,18,.85)", borderRadius: 24, padding: "6px 24px", display: "inline-block", marginTop: 8 }}>E MANDA PRA QUEM CUIDA DA TI</div>
     </div>
   );
 };

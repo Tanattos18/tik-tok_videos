@@ -12,7 +12,7 @@ Passo a passo técnico: `PROCESSO.md`. Visão geral: `README.md`.
   e não têm WhatsApp ou telefone. Cores e fontes podem seguir o padrão do estúdio (degradê `#8b3dff → #3b6bff → #12d6ff`,
   Space Grotesk + Inter), sem nome.
 
-## 2. Formato "dica que resolve" (9:16, 55 a 65 s, igual aos outros vídeos do estúdio)
+## 2. Formato "dica que resolve" (9:16, 62 a 75 s: acima de 60 s por causa do TikTok, 14/12/2026)
 1. **Problema no 1º segundo, com gente**: o dono da loja ou a funcionária na frente do problema ("A impressora parou de novo?").
    O título do vídeo é esse problema.
 2. **Por dentro (o diferencial do canal)**: em 3D, o que está acontecendo de verdade (a fila de papéis travada, o sinal do
@@ -26,9 +26,9 @@ Passo a passo técnico: `PROCESSO.md`. Visão geral: `README.md`.
   por dentro → solução → fecho), nunca em todo corte; nos outros, corte seco ou fusão curta. Nada de zoom brusco ou flash.
 - Rosto do boneco em close, legenda em MAIÚSCULAS grande, voz sempre na frente da trilha (receita do `FORMATO-HISTORIA.md`, seção 0,
   menos o ritmo, que aqui é o de cima). Medidor com o perfil do canal (o `.bat` confere de novo):
-  `python -I canais/scripts/medir_video.py VIDEO --conferir --max-dur 65 --min-dur 55 --ritmo-min 2.6 --ritmo-max 4.2 --parado-max 4.5`.
+  `python -I canais/scripts/medir_video.py VIDEO --conferir --max-dur 80 --min-dur 61 --ritmo-min 2.6 --ritmo-max 4.2 --parado-max 4.5`.
 - Voz: Antônio do Edge (`falar_natural.py`, `--velocidade +5%`, mais calmo que os Shorts do Akylla), tom de quem ajuda um
-  cliente, sem termo técnico sem explicar. Para chegar a 55-65 s, o "por dentro" ganha uma explicação a mais; nunca encher linguiça.
+  cliente, sem termo técnico sem explicar. Para passar de 61 s, o "por dentro" ganha uma explicação a mais; nunca encher linguiça.
 
 ## 3. Conteúdo certo e seguro
 - Cada passo e cada número conferidos em **duas fontes confiáveis** (Microsoft, fabricante, CERT.br, Febraban, Banco Central,

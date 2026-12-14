@@ -10,7 +10,7 @@ A resposta é uma **história verdadeira com gente** e termina ligando o passado
 Prioridade (campeões do canal, `producao/BASE-YOUTUBE.md`): carro e segurança, avião, corpo humano.
 Evitar: tema que só tem "curiosidade de lista", hipótese sem consenso apresentada como fato, política, religião, tragédia recente.
 
-## 2. Estrutura do roteiro (60 a 90 s desde 14/12/2026; referência: "eu te falo", `producao/BASE-YOUTUBE.md` seção 11)
+## 2. Estrutura do roteiro (62 a 90 s, nunca menos de 61 por causa do TikTok; referência: "eu te falo", `producao/BASE-YOUTUBE.md` seção 11)
 Fórmula do nicho: **uma coisa estranha que alguém fez → todo mundo estranhou ou riu → "até que..." → o motivo esperto por trás**.
 Título: "Por que [coisa estranha]?" ou "O/A/Ele [pessoa] que [fez algo absurdo]" (até ~55 caracteres, sem hashtag).
 1. **Pergunta** no quadro 0, grande na tela (3 a 6 palavras): "POR QUE A JANELA / É REDONDA?".
@@ -41,7 +41,7 @@ Narração na frente; trilha própria (ACE-Step ou uma de `tamanho/trilhas/` que
 (`sons/efeitos.py` do piloto) e **um fundo contínuo baixo** (ronco de cabine, rua, oficina) para não haver silêncio morto.
 
 ## 5. Conferência
-`python -I canais/scripts/medir_video.py VIDEO --conferir --min-dur 45 --max-dur 95` tem que dar `ok`; folha de contato de
+`python -I canais/scripts/medir_video.py VIDEO --conferir --min-dur 61 --max-dur 95` tem que dar `ok`; folha de contato de
 1 quadro por segundo: cada quadro diz o que a fala diz e nenhum rosto fica embaixo da palavra grande.
 
 ## 6. Postagem (o usuário posta)

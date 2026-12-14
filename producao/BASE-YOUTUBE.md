@@ -60,7 +60,7 @@ Fontes no fim.
 - Os estudos se contradizem: um (108 mil Shorts) acha o melhor em 11-20 s; outro (5.400 Shorts) acha 50-60 s melhor;
   a média do mercado fica perto de 30-35 s. Conclusão das fontes: **a duração certa é a que o conteúdo precisa**,
   e passar de 60 s só quando o contexto vale.
-- Para o Akylla: com 46% assistido em vídeos de 56-63 s, **testar 35-45 s** nos mesmos temas e comparar a % assistida.
+- Para o Akylla: o teste de 35-45 s foi trocado em 14/12/2026 por **62-75 s** (acima de 60 s porque o TikTok só paga vídeo de mais de 1 minuto (pedido do usuário, 14/12/2026)). Segurar o público vem da história e dos cortes, não de encurtar.
   Decidir pelo número do canal, não pelo estudo.
 
 ## 5. SEO (título, descrição, tags)
@@ -121,7 +121,7 @@ Fontes no fim.
 ## 10. Plano para o Akylla (ordem de impacto)
 
 1. **Gancho**: pergunta de 3-6 palavras na tela no quadro 0 + movimento + rosto. Meta: "continuaram" de 56% → 70%.
-2. **Duração 35-45 s** nos próximos 10 vídeos e comparar a % assistida (meta 46% → 60%).
+2. **Duração 62-75 s** (acima de 60 s porque o TikTok só paga vídeo de mais de 1 minuto (pedido do usuário, 14/12/2026)); medir a % assistida (meta 46% → 60%).
 3. **Título limpo** (palavra-chave no começo, sem hashtag) + **descrição de 50+ palavras** + `.srt`.
 4. **Fila pelos campeões** (carro/segurança, corpo, escala) e **séries** com playlist.
 5. **Coletâneas longas** de 8-12 min por série, ligadas aos Shorts pelo "vídeo relacionado" (horas para monetizar).
@@ -144,7 +144,7 @@ Canal criado em 02/12/2026: em 12 dias, 33 Shorts (2 a 4 por dia), 8,2 mil inscr
 | A maioria dos outros | 65-103 s | 4 mil a 340 mil |
 
 O que eles fazem:
-- **Duração 76-92 s** em quase todos (contra o teste de 35-45 s do Akylla): história boa segura 80 s.
+- **Duração 76-92 s** em quase todos (o estúdio passou a fazer tudo acima de 60 s em 14/12/2026): história boa segura 80 s.
 - **Título** em duas fórmulas: "Por que [coisa estranha]?" e "O/A/Ele [pessoa] que [fez algo absurdo]". Sem hashtag (só 2 antigos têm).
 - **Descrição** em 3 tempos: a situação estranha → "Até que..." → a pergunta. Fecho fixo: "Coisas estranhas que as pessoas faziam, e o motivo
   esperto por trás delas." Ficção (2 de 33) vem avisada na descrição, com "a ideia por trás é real".

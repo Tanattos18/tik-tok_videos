@@ -124,13 +124,13 @@ export const Pessoa: React.FC<{
           {/* sombra da cabeça no corpo */}
           <ellipse cx={0} cy={-39 * u} rx={14 * u} ry={3.5 * u} fill="#000" opacity={0.18} />
           {/* cabelo de trás */}
-          {tipo === "passageira" || tipo === "comissaria" ? <circle cx={0} cy={cabY + 2 * u} r={R * 1.08} fill={`url(#c${id})`} stroke={TINTA} strokeWidth={2.4 * u} /> : null}
+          {tipo === "passageira" || tipo === "comissaria" ? <path d={`M${-R * 1.1} ${cabY + R * 0.25} A${R * 1.1} ${R * 1.1} 0 0 1 ${R * 1.1} ${cabY + R * 0.25} Z`} fill={`url(#c${id})`} stroke={TINTA} strokeWidth={2.2 * u} strokeLinejoin="round" /> : null}
           {tipo === "passageira" ? <circle cx={0} cy={cabY - R * 1.05} r={10 * u} fill={`url(#c${id})`} stroke={TINTA} strokeWidth={2.4 * u} /> : null}
           {tipo === "senhora" ? <circle cx={0} cy={cabY - R * 0.95} r={12 * u} fill={`url(#c${id})`} stroke={TINTA} strokeWidth={2.4 * u} /> : null}
           {/* rosto com luz e sombra */}
           <ellipse cx={-R * 0.98} cy={cabY + 2 * u} rx={4.2 * u} ry={6.2 * u} fill={tom(st.pele, -0.12)} stroke={TINTA} strokeWidth={2 * u} />
           <ellipse cx={R * 0.98} cy={cabY + 2 * u} rx={4.2 * u} ry={6.2 * u} fill={tom(st.pele, -0.12)} stroke={TINTA} strokeWidth={2 * u} />
-          <circle cx={0} cy={cabY} r={R} fill={`url(#p${id})`} stroke={TINTA} strokeWidth={2.6 * u} />
+          <circle cx={0} cy={cabY} r={R} fill={`url(#p${id})`} stroke={TINTA} strokeWidth={2.1 * u} />
           <ellipse cx={-R * 0.42} cy={cabY - R * 0.5} rx={R * 0.28} ry={R * 0.16} fill="#fff" opacity={0.18} transform={`rotate(-25 ${-R * 0.42} ${cabY - R * 0.5})`} />
           {/* cabelo da frente / chapéu */}
           {tipo === "passageiro" ? <path d={`M${-R} ${cabY - 4 * u} Q${-R} ${cabY - R * 1.15} ${2 * u} ${cabY - R * 1.05} Q${R * 1.05} ${cabY - R} ${R} ${cabY - 6 * u} Q${10 * u} ${cabY - 20 * u} ${-4 * u} ${cabY - 16 * u} Q${-16 * u} ${cabY - 14 * u} ${-R} ${cabY - 4 * u} Z`} fill={`url(#c${id})`} stroke={TINTA} strokeWidth={2 * u} /> : null}
@@ -174,7 +174,7 @@ export const Pessoa: React.FC<{
                       <circle cx={l * 10 * u + ol - 1 * u} cy={cabY + 2.2 * u} r={0.5 * u} fill="#fff" />
                     </g>
                   ) : null}
-                  {piscar > 0.3 || expr === "determinado" ? <path d={`M${l * 10 * u - 6.5 * u} ${cabY - oh * 0.6} Q${l * 10 * u} ${cabY - oh - 1.5 * u} ${l * 10 * u + 6.5 * u} ${cabY - oh * 0.6}`} fill={`url(#p${id})`} stroke={TINTA} strokeWidth={1.8 * u} /> : null}
+                  {piscar > 0.3 || expr === "determinado" ? <path d={`M${l * 10 * u - 6.5 * u} ${cabY - oh * 0.6} Q${l * 10 * u} ${cabY - oh - 1.5 * u} ${l * 10 * u + 6.5 * u} ${cabY - oh * 0.6}`} fill={`url(#p${id})`} stroke={TINTA} strokeWidth={1.2 * u} /> : null}
                 </g>
               )}
               <path d={sobrancelha(l as 1 | -1)} stroke={tipo === "engenheiro" || tipo === "senhora" ? "#9a958c" : tom(st.cabelo, -0.2)} strokeWidth={2.8 * u} strokeLinecap="round" fill="none" />
@@ -182,10 +182,11 @@ export const Pessoa: React.FC<{
             </g>
           ))}
           {tipo === "engenheiro" || tipo === "hall" || tipo === "senhora" ? (
-            <g fill="none" stroke={TINTA} strokeWidth={1.6 * u}>
-              <rect x={-17.5 * u} y={cabY - 7 * u} width={15 * u} height={13 * u} rx={5 * u} />
-              <rect x={2.5 * u} y={cabY - 7 * u} width={15 * u} height={13 * u} rx={5 * u} />
-              <path d={`M${-2.5 * u} ${cabY - 2 * u} L${2.5 * u} ${cabY - 2 * u}`} />
+            <g fill="none" stroke={TINTA} strokeWidth={1.25 * u}>
+              <circle cx={-10 * u} cy={cabY + 0.5 * u} r={8.6 * u} fill="#dff1ff" fillOpacity={0.15} />
+              <circle cx={10 * u} cy={cabY + 0.5 * u} r={8.6 * u} fill="#dff1ff" fillOpacity={0.15} />
+              <path d={`M${-1.4 * u} ${cabY - 1 * u} Q0 ${cabY - 2.6 * u} ${1.4 * u} ${cabY - 1 * u}`} />
+              <path d={`M${-15 * u} ${cabY - 4 * u} L${-12 * u} ${cabY - 6 * u} M${5 * u} ${cabY - 4 * u} L${8 * u} ${cabY - 6 * u}`} stroke="#fff" strokeOpacity={0.7} strokeWidth={1.1 * u} strokeLinecap="round" />
             </g>
           ) : null}
           {tipo === "hall" ? <path d={`M${-7 * u} ${cabY + 11.5 * u} Q0 ${cabY + 9 * u} ${7 * u} ${cabY + 11.5 * u} Q0 ${cabY + 13 * u} ${-7 * u} ${cabY + 11.5 * u} Z`} fill={tom(st.cabelo, -0.1)} /> : null}

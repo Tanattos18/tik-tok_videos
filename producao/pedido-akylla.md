@@ -12,7 +12,7 @@ VISUAL NOVO (25/11/2026, já no modelo): luz e reflexo pelo HDRI (base/ceu.ts us
 DIRETRIZES DO YOUTUBE (13/12/2026, vêm da pesquisa em canais/producao/BASE-YOUTUBE.md; valem acima de tudo, inclusive da receita abaixo):
 - GANCHO no quadro 0: uma PERGUNTA ou contradição de 3 a 6 palavras escrita grande na tela, com rosto e movimento já no 1º quadro
   (fórmulas: "E se...?", número absurdo, contradição, pergunta do dia a dia). Hoje 43,5% deslizam; a meta é 70% continuando.
-- DURAÇÃO 35 a 45 s (máximo 50, mínimo 30): é um teste de 10 vídeos para subir a % assistida (hoje 46%). Corte contexto, nunca o conflito.
+- DURAÇÃO 62 a 75 s (mínimo 61, máximo 80): acima de 60 s porque o TikTok só paga vídeo de mais de 1 minuto (pedido do usuário, 14/12/2026). Nunca encha linguiça: o tempo a mais vem de mais história e mais cenas.
 - RESPOSTA NO FIM: o porquê fecha o vídeo e a última frase emenda na pergunta do começo (loop).
 - VARIAÇÃO (política de conteúdo repetitivo do YouTube, que olha o canal inteiro): antes do roteiro, leia o Gancho e o Resumo dos 3
   .txt mais novos de videos-prontos/akylla e videos-prontos/tamanho e NÃO repita a fórmula do gancho, o cenário de abertura nem a
@@ -25,12 +25,12 @@ DIRETRIZES DO YOUTUBE (13/12/2026, vêm da pesquisa em canais/producao/BASE-YOUT
   pergunta com a palavra-chave, depois o que a pessoa buscaria); hashtags só no fim da descrição; comentário fixado obrigatório,
   com pergunta de escolha ("X ou Y?"). Gere a legenda videos-prontos/akylla/{{SLUG}}.srt com
   python -I canais/scripts/srt_de_transcript.py <public/transcript.json do vídeo> videos-prontos/akylla/{{SLUG}}.srt
-RECEITA DE RETENÇÃO (26/11/2026, obrigatória, vale acima do resto): leia a seção 0 do FORMATO-HISTORIA.md. Vídeo de 35 a 45 s
-(máximo 50; ver as diretrizes acima), um corte a cada 1,5 a 2,5 s que mostra uma coisa NOVA e bem enquadrada (nada de zoom brusco, flash branco, tremida
+RECEITA DE RETENÇÃO (26/11/2026, obrigatória, vale acima do resto): leia a seção 0 do FORMATO-HISTORIA.md. Vídeo de 62 a 75 s
+(mínimo 61; ver as diretrizes acima), um corte a cada 1,5 a 2,5 s que mostra uma coisa NOVA e bem enquadrada (nada de zoom brusco, flash branco, tremida
 ou close que não dá para entender: o usuário reprovou em 26/11/2026), legenda em MAIÚSCULAS ~104 px com contorno,
 rosto do boneco em close boa parte do tempo e no 1º quadro, VOZ SEMPRE NA FRENTE: trilha calma nivelada 20 dB abaixo da voz (canais/scripts/nivelar_trilha.py) e tocada com volumeTrilha(t, PALAVRAS) sem números (a música atrapalhava as falas, 30/11/2026), fim com
 pedido de comentário de UMA palavra ligado ao tema e último quadro emendando no primeiro; nunca pedido de inscrição.
-Antes de dar como pronto rode python -I canais/scripts/medir_video.py <o MP4> --conferir --min-dur 30 --max-dur 50: tem que terminar em "ok"
+Antes de dar como pronto rode python -I canais/scripts/medir_video.py <o MP4> --conferir --min-dur 61 --max-dur 80: tem que terminar em "ok"
 (o .bat confere de novo e só aceita assim). Se falhar, corrija com cortes e luz (nunca zoom ou flash) e renderize de novo; depois
 olhe a folha de contato de 1 quadro por segundo e confira que cada quadro mostra claramente o que a fala diz. Ponha o resultado do medidor nas notas do painel.
 {{CONTINUAR}}
