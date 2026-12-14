@@ -154,6 +154,26 @@ O que eles fazem:
 - **Legenda dupla**: frase da narração no topo + 1 palavra grande no centro (a mesma do Faturópolis: virou o padrão do nicho).
 - Volume alto e diário; não copiar temas nem personagens deles (aprender a fórmula).
 
+### 8BitEngineering (YouTube, Instagram e TikTok; estudado em 14/12/2026)
+**O mesmo nicho original do Akylla ("como funciona por dentro"), em pixel art 3D.** YouTube: 21 Shorts desde 26/10/2026, 34,6 mil inscritos,
+~11,8 mi de views; Instagram 275 mil seguidores. Os maiores: motor Wankel 3,6 mi (36 s), motor radial 2,5 mi (24 s), 2 tempos 1,1 mi (36 s),
+motor de carro 636 mil, minigun 623 mil, V8 503 mil, Subaru boxer 434 mil. Os de foguete e física geral ficam em 77-135 mil: **motor e
+mecanismo que faz barulho é o que estoura**.
+O que eles fazem:
+- **Visual**: o mecanismo em 3D renderizado em baixa resolução e ampliado sem suavizar (pixels grandes, pontilhado), fundo azul-escuro de
+  planta, etiquetas em fonte de pixel dentro de caixas ("REAL SPEED", "IDLE: 33 BANGS A SECOND", "BANG!", "X2"), conta-giros no canto.
+  Uma peça só, de perto, girando o vídeo inteiro: nada de cenário nem gente.
+- **Som é o protagonista**: o ronco do motor sincronizado com cada explosão ("BANG!" na tela no mesmo quadro), e a rotação subindo:
+  câmera lenta → velocidade real → 2x → "dobra de novo". Avisam na descrição: "o som é uma recriação ilustrativa". Títulos com 🔊
+  ("Why does a V8 sound like THAT?").
+- **Curtos**: 24-43 s quase todos (os melhores 24-36 s). Sem narração falada pesada: texto curto na tela + som.
+- **Descrição**: explicação em passos numerados, números ("9.000 RPM = 300 explosões por segundo") e **fontes no fim** (Mazda, Haynes, artigo).
+- **Negócio em volta**: site com quadro de votação da próxima ideia, lista de e-mail, minijogos e trilhas para membros pagantes,
+  animação sob encomenda e publicidade. O canal vende a marca, não só o anúncio.
+Para o estúdio: o projeto `projetos-avulsos/remotion/motor-por-dentro` (todo o movimento e o som saem do mesmo ângulo `theta(t)`) já faz
+o principal; falta o visual pixelado (render baixo + ampliação "pixelada" + paleta reduzida), o som sincronizado com cada explosão e o
+corte curto em escalada de velocidade. Não copiar a marca, a paleta azul nem a fonte deles: estilo de pixel próprio do Akylla.
+
 ### Faturópolis (13/12/2026)
 578 inscritos, 8 Shorts: 2 estouraram (427 mil e 249 mil) com "Por que rachavam um graveto para anotar dívidas?", e os outros ficaram em
 ~1,4 mil, como o Akylla. O que separa mil de 400 mil é o tema e o gancho, não o motor de animação.
