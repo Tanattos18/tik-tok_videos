@@ -1,0 +1,1304 @@
+[
+ {
+  "id": "w0",
+  "text": "Por",
+  "start": 0.16,
+  "end": 0.342
+ },
+ {
+  "id": "w1",
+  "text": "que",
+  "start": 0.353,
+  "end": 0.501
+ },
+ {
+  "id": "w2",
+  "text": "o",
+  "start": 0.512,
+  "end": 0.58
+ },
+ {
+  "id": "w3",
+  "text": "pneu",
+  "start": 0.592,
+  "end": 0.876
+ },
+ {
+  "id": "w4",
+  "text": "é",
+  "start": 0.887,
+  "end": 0.944
+ },
+ {
+  "id": "w5",
+  "text": "preto",
+  "start": 0.955,
+  "end": 1.342
+ },
+ {
+  "id": "w6",
+  "text": "Os",
+  "start": 1.792,
+  "end": 1.974
+ },
+ {
+  "id": "w7",
+  "text": "primeiros",
+  "start": 1.985,
+  "end": 2.394
+ },
+ {
+  "id": "w8",
+  "text": "pneus",
+  "start": 2.405,
+  "end": 2.633
+ },
+ {
+  "id": "w9",
+  "text": "eram",
+  "start": 2.644,
+  "end": 2.905
+ },
+ {
+  "id": "w10",
+  "text": "claros",
+  "start": 2.917,
+  "end": 3.36
+ },
+ {
+  "id": "w11",
+  "text": "quase",
+  "start": 3.576,
+  "end": 3.905
+ },
+ {
+  "id": "w12",
+  "text": "brancos",
+  "start": 3.917,
+  "end": 4.428
+ },
+ {
+  "id": "w13",
+  "text": "Era",
+  "start": 4.878,
+  "end": 5.06
+ },
+ {
+  "id": "w14",
+  "text": "a",
+  "start": 5.071,
+  "end": 5.117
+ },
+ {
+  "id": "w15",
+  "text": "cor",
+  "start": 5.128,
+  "end": 5.333
+ },
+ {
+  "id": "w16",
+  "text": "da",
+  "start": 5.344,
+  "end": 5.424
+ },
+ {
+  "id": "w17",
+  "text": "borracha",
+  "start": 5.435,
+  "end": 5.878
+ },
+ {
+  "id": "w18",
+  "text": "pura",
+  "start": 5.89,
+  "end": 6.185
+ },
+ {
+  "id": "w19",
+  "text": "com",
+  "start": 6.435,
+  "end": 6.628
+ },
+ {
+  "id": "w20",
+  "text": "zinco",
+  "start": 6.64,
+  "end": 6.98
+ },
+ {
+  "id": "w21",
+  "text": "misturado",
+  "start": 6.992,
+  "end": 7.526
+ },
+ {
+  "id": "w22",
+  "text": "O",
+  "start": 7.976,
+  "end": 8.078
+ },
+ {
+  "id": "w23",
+  "text": "problema",
+  "start": 8.09,
+  "end": 8.601
+ },
+ {
+  "id": "w24",
+  "text": "é",
+  "start": 8.612,
+  "end": 8.669
+ },
+ {
+  "id": "w25",
+  "text": "que",
+  "start": 8.68,
+  "end": 8.817
+ },
+ {
+  "id": "w26",
+  "text": "eles",
+  "start": 8.828,
+  "end": 9.01
+ },
+ {
+  "id": "w27",
+  "text": "se",
+  "start": 9.021,
+  "end": 9.09
+ },
+ {
+  "id": "w28",
+  "text": "gastavam",
+  "start": 9.101,
+  "end": 9.578
+ },
+ {
+  "id": "w29",
+  "text": "rápido",
+  "start": 9.59,
+  "end": 9.953
+ },
+ {
+  "id": "w30",
+  "text": "demais",
+  "start": 9.965,
+  "end": 10.465
+ },
+ {
+  "id": "w31",
+  "text": "Outro",
+  "start": 10.915,
+  "end": 11.21
+ },
+ {
+  "id": "w32",
+  "text": "pneu",
+  "start": 11.221,
+  "end": 11.471
+ },
+ {
+  "id": "w33",
+  "text": "careca",
+  "start": 11.483,
+  "end": 12.005
+ },
+ {
+  "id": "w34",
+  "text": "Troquei",
+  "start": 12.24,
+  "end": 12.58
+ },
+ {
+  "id": "w35",
+  "text": "esse",
+  "start": 12.592,
+  "end": 12.762
+ },
+ {
+  "id": "w36",
+  "text": "mês",
+  "start": 12.774,
+  "end": 13.183
+ },
+ {
+  "id": "w37",
+  "text": "Sem",
+  "start": 13.633,
+  "end": 13.905
+ },
+ {
+  "id": "w38",
+  "text": "aditivo",
+  "start": 13.917,
+  "end": 14.462
+ },
+ {
+  "id": "w39",
+  "text": "um",
+  "start": 14.678,
+  "end": 14.803
+ },
+ {
+  "id": "w40",
+  "text": "pneu",
+  "start": 14.815,
+  "end": 15.076
+ },
+ {
+  "id": "w41",
+  "text": "podia",
+  "start": 15.087,
+  "end": 15.371
+ },
+ {
+  "id": "w42",
+  "text": "durar",
+  "start": 15.383,
+  "end": 15.655
+ },
+ {
+  "id": "w43",
+  "text": "menos",
+  "start": 15.667,
+  "end": 16.042
+ },
+ {
+  "id": "w44",
+  "text": "de",
+  "start": 16.053,
+  "end": 16.155
+ },
+ {
+  "id": "w45",
+  "text": "oito",
+  "start": 16.167,
+  "end": 16.405
+ },
+ {
+  "id": "w46",
+  "text": "mil",
+  "start": 16.417,
+  "end": 16.587
+ },
+ {
+  "id": "w47",
+  "text": "quilômetros",
+  "start": 16.599,
+  "end": 17.258
+ },
+ {
+  "id": "w48",
+  "text": "Enquanto",
+  "start": 17.708,
+  "end": 18.196
+ },
+ {
+  "id": "w49",
+  "text": "isso",
+  "start": 18.208,
+  "end": 18.469
+ },
+ {
+  "id": "w50",
+  "text": "nos",
+  "start": 18.696,
+  "end": 18.776
+ },
+ {
+  "id": "w51",
+  "text": "Estados",
+  "start": 18.787,
+  "end": 19.219
+ },
+ {
+  "id": "w52",
+  "text": "Unidos",
+  "start": 19.23,
+  "end": 19.674
+ },
+ {
+  "id": "w53",
+  "text": "um",
+  "start": 19.992,
+  "end": 20.128
+ },
+ {
+  "id": "w54",
+  "text": "homem",
+  "start": 20.14,
+  "end": 20.39
+ },
+ {
+  "id": "w55",
+  "text": "chamado",
+  "start": 20.401,
+  "end": 20.855
+ },
+ {
+  "id": "w56",
+  "text": "Edwin",
+  "start": 20.867,
+  "end": 21.117
+ },
+ {
+  "id": "w57",
+  "text": "Binney",
+  "start": 21.128,
+  "end": 21.435
+ },
+ {
+  "id": "w58",
+  "text": "vendia",
+  "start": 21.446,
+  "end": 21.81
+ },
+ {
+  "id": "w59",
+  "text": "fuligem",
+  "start": 21.821,
+  "end": 22.287
+ },
+ {
+  "id": "w60",
+  "text": "Isso",
+  "start": 22.737,
+  "end": 23.021
+ },
+ {
+  "id": "w61",
+  "text": "mesmo",
+  "start": 23.033,
+  "end": 23.374
+ },
+ {
+  "id": "w62",
+  "text": "um",
+  "start": 23.578,
+  "end": 23.715
+ },
+ {
+  "id": "w63",
+  "text": "pó",
+  "start": 23.726,
+  "end": 23.828
+ },
+ {
+  "id": "w64",
+  "text": "preto",
+  "start": 23.839,
+  "end": 24.203
+ },
+ {
+  "id": "w65",
+  "text": "feito",
+  "start": 24.476,
+  "end": 24.714
+ },
+ {
+  "id": "w66",
+  "text": "de",
+  "start": 24.726,
+  "end": 24.805
+ },
+ {
+  "id": "w67",
+  "text": "gás",
+  "start": 24.817,
+  "end": 25.021
+ },
+ {
+  "id": "w68",
+  "text": "queimado",
+  "start": 25.033,
+  "end": 25.544
+ },
+ {
+  "id": "w69",
+  "text": "o",
+  "start": 25.749,
+  "end": 25.817
+ },
+ {
+  "id": "w70",
+  "text": "negro",
+  "start": 25.828,
+  "end": 26.158
+ },
+ {
+  "id": "w71",
+  "text": "de",
+  "start": 26.169,
+  "end": 26.249
+ },
+ {
+  "id": "w72",
+  "text": "fumo",
+  "start": 26.26,
+  "end": 26.601
+ },
+ {
+  "id": "w73",
+  "text": "Ele",
+  "start": 27.051,
+  "end": 27.199
+ },
+ {
+  "id": "w74",
+  "text": "usava",
+  "start": 27.21,
+  "end": 27.551
+ },
+ {
+  "id": "w75",
+  "text": "o",
+  "start": 27.562,
+  "end": 27.596
+ },
+ {
+  "id": "w76",
+  "text": "pó",
+  "start": 27.608,
+  "end": 27.767
+ },
+ {
+  "id": "w77",
+  "text": "em",
+  "start": 27.778,
+  "end": 27.88
+ },
+ {
+  "id": "w78",
+  "text": "tinta",
+  "start": 27.892,
+  "end": 28.165
+ },
+ {
+  "id": "w79",
+  "text": "de",
+  "start": 28.176,
+  "end": 28.244
+ },
+ {
+  "id": "w80",
+  "text": "impressão",
+  "start": 28.255,
+  "end": 28.744
+ },
+ {
+  "id": "w81",
+  "text": "e",
+  "start": 29.062,
+  "end": 29.153
+ },
+ {
+  "id": "w82",
+  "text": "a",
+  "start": 29.165,
+  "end": 29.187
+ },
+ {
+  "id": "w83",
+  "text": "empresa",
+  "start": 29.199,
+  "end": 29.619
+ },
+ {
+  "id": "w84",
+  "text": "dele",
+  "start": 29.63,
+  "end": 29.88
+ },
+ {
+  "id": "w85",
+  "text": "fazia",
+  "start": 29.892,
+  "end": 30.267
+ },
+ {
+  "id": "w86",
+  "text": "os",
+  "start": 30.278,
+  "end": 30.358
+ },
+ {
+  "id": "w87",
+  "text": "giz",
+  "start": 30.369,
+  "end": 30.585
+ },
+ {
+  "id": "w88",
+  "text": "de",
+  "start": 30.596,
+  "end": 30.687
+ },
+ {
+  "id": "w89",
+  "text": "cera",
+  "start": 30.699,
+  "end": 30.926
+ },
+ {
+  "id": "w90",
+  "text": "Crayola",
+  "start": 30.937,
+  "end": 31.392
+ },
+ {
+  "id": "w91",
+  "text": "Se",
+  "start": 31.842,
+  "end": 32.08
+ },
+ {
+  "id": "w92",
+  "text": "a",
+  "start": 32.092,
+  "end": 32.16
+ },
+ {
+  "id": "w93",
+  "text": "fuligem",
+  "start": 32.171,
+  "end": 32.705
+ },
+ {
+  "id": "w94",
+  "text": "é",
+  "start": 32.717,
+  "end": 32.762
+ },
+ {
+  "id": "w95",
+  "text": "tão",
+  "start": 32.774,
+  "end": 32.955
+ },
+ {
+  "id": "w96",
+  "text": "fina",
+  "start": 32.967,
+  "end": 33.376
+ },
+ {
+  "id": "w97",
+  "text": "ela",
+  "start": 33.739,
+  "end": 33.933
+ },
+ {
+  "id": "w98",
+  "text": "gruda",
+  "start": 33.944,
+  "end": 34.24
+ },
+ {
+  "id": "w99",
+  "text": "bem",
+  "start": 34.251,
+  "end": 34.478
+ },
+ {
+  "id": "w100",
+  "text": "na",
+  "start": 34.489,
+  "end": 34.58
+ },
+ {
+  "id": "w101",
+  "text": "borracha",
+  "start": 34.592,
+  "end": 35.183
+ },
+ {
+  "id": "w102",
+  "text": "Alguém",
+  "start": 35.633,
+  "end": 35.962
+ },
+ {
+  "id": "w103",
+  "text": "misturou",
+  "start": 35.974,
+  "end": 36.326
+ },
+ {
+  "id": "w104",
+  "text": "o",
+  "start": 36.337,
+  "end": 36.383
+ },
+ {
+  "id": "w105",
+  "text": "pó",
+  "start": 36.394,
+  "end": 36.519
+ },
+ {
+  "id": "w106",
+  "text": "preto",
+  "start": 36.53,
+  "end": 36.871
+ },
+ {
+  "id": "w107",
+  "text": "na",
+  "start": 36.883,
+  "end": 36.962
+ },
+ {
+  "id": "w108",
+  "text": "borracha",
+  "start": 36.974,
+  "end": 37.496
+ },
+ {
+  "id": "w109",
+  "text": "e",
+  "start": 37.712,
+  "end": 37.792
+ },
+ {
+  "id": "w110",
+  "text": "o",
+  "start": 37.803,
+  "end": 37.837
+ },
+ {
+  "id": "w111",
+  "text": "pneu",
+  "start": 37.849,
+  "end": 38.11
+ },
+ {
+  "id": "w112",
+  "text": "mudou",
+  "start": 38.121,
+  "end": 38.474
+ },
+ {
+  "id": "w113",
+  "text": "O",
+  "start": 38.924,
+  "end": 39.026
+ },
+ {
+  "id": "w114",
+  "text": "desgaste",
+  "start": 39.037,
+  "end": 39.583
+ },
+ {
+  "id": "w115",
+  "text": "caiu",
+  "start": 39.594,
+  "end": 39.844
+ },
+ {
+  "id": "w116",
+  "text": "a",
+  "start": 39.855,
+  "end": 39.901
+ },
+ {
+  "id": "w117",
+  "text": "cerca",
+  "start": 39.912,
+  "end": 40.264
+ },
+ {
+  "id": "w118",
+  "text": "de",
+  "start": 40.276,
+  "end": 40.389
+ },
+ {
+  "id": "w119",
+  "text": "um",
+  "start": 40.401,
+  "end": 40.514
+ },
+ {
+  "id": "w120",
+  "text": "décimo",
+  "start": 40.526,
+  "end": 41.003
+ },
+ {
+  "id": "w121",
+  "text": "Uma",
+  "start": 41.453,
+  "end": 41.692
+ },
+ {
+  "id": "w122",
+  "text": "fábrica",
+  "start": 41.703,
+  "end": 42.078
+ },
+ {
+  "id": "w123",
+  "text": "americana",
+  "start": 42.09,
+  "end": 42.635
+ },
+ {
+  "id": "w124",
+  "text": "a",
+  "start": 42.817,
+  "end": 42.885
+ },
+ {
+  "id": "w125",
+  "text": "Goodrich",
+  "start": 42.896,
+  "end": 43.453
+ },
+ {
+  "id": "w126",
+  "text": "encomendou",
+  "start": 43.635,
+  "end": 44.18
+ },
+ {
+  "id": "w127",
+  "text": "o",
+  "start": 44.192,
+  "end": 44.237
+ },
+ {
+  "id": "w128",
+  "text": "pó",
+  "start": 44.249,
+  "end": 44.43
+ },
+ {
+  "id": "w129",
+  "text": "em",
+  "start": 44.442,
+  "end": 44.544
+ },
+ {
+  "id": "w130",
+  "text": "toneladas",
+  "start": 44.555,
+  "end": 45.214
+ },
+ {
+  "id": "w131",
+  "text": "Quem",
+  "start": 45.664,
+  "end": 45.88
+ },
+ {
+  "id": "w132",
+  "text": "pensou",
+  "start": 45.892,
+  "end": 46.278
+ },
+ {
+  "id": "w133",
+  "text": "nisso",
+  "start": 46.289,
+  "end": 46.562
+ },
+ {
+  "id": "w134",
+  "text": "primeiro",
+  "start": 46.574,
+  "end": 46.983
+ },
+ {
+  "id": "w135",
+  "text": "e",
+  "start": 47.187,
+  "end": 47.255
+ },
+ {
+  "id": "w136",
+  "text": "em",
+  "start": 47.267,
+  "end": 47.38
+ },
+ {
+  "id": "w137",
+  "text": "que",
+  "start": 47.392,
+  "end": 47.539
+ },
+ {
+  "id": "w138",
+  "text": "ano",
+  "start": 47.551,
+  "end": 47.801
+ },
+ {
+  "id": "w139",
+  "text": "os",
+  "start": 48.039,
+  "end": 48.119
+ },
+ {
+  "id": "w140",
+  "text": "historiadores",
+  "start": 48.13,
+  "end": 48.744
+ },
+ {
+  "id": "w141",
+  "text": "ainda",
+  "start": 48.755,
+  "end": 49.108
+ },
+ {
+  "id": "w142",
+  "text": "discutem",
+  "start": 49.119,
+  "end": 49.653
+ },
+ {
+  "id": "w143",
+  "text": "Entre",
+  "start": 50.103,
+  "end": 50.399
+ },
+ {
+  "id": "w144",
+  "text": "mil",
+  "start": 50.41,
+  "end": 50.524
+ },
+ {
+  "id": "w145",
+  "text": "novecentos",
+  "start": 50.535,
+  "end": 51.024
+ },
+ {
+  "id": "w146",
+  "text": "e",
+  "start": 51.035,
+  "end": 51.149
+ },
+ {
+  "id": "w147",
+  "text": "doze",
+  "start": 51.16,
+  "end": 51.455
+ },
+ {
+  "id": "w148",
+  "text": "e",
+  "start": 51.467,
+  "end": 51.489
+ },
+ {
+  "id": "w149",
+  "text": "dezessete",
+  "start": 51.501,
+  "end": 52.103
+ },
+ {
+  "id": "w150",
+  "text": "os",
+  "start": 52.376,
+  "end": 52.489
+ },
+ {
+  "id": "w151",
+  "text": "pneus",
+  "start": 52.501,
+  "end": 52.819
+ },
+ {
+  "id": "w152",
+  "text": "ficaram",
+  "start": 52.83,
+  "end": 53.171
+ },
+ {
+  "id": "w153",
+  "text": "pretos",
+  "start": 53.183,
+  "end": 53.683
+ },
+ {
+  "id": "w154",
+  "text": "Então",
+  "start": 54.133,
+  "end": 54.417
+ },
+ {
+  "id": "w155",
+  "text": "o",
+  "start": 54.428,
+  "end": 54.474
+ },
+ {
+  "id": "w156",
+  "text": "preto",
+  "start": 54.485,
+  "end": 54.78
+ },
+ {
+  "id": "w157",
+  "text": "é",
+  "start": 54.792,
+  "end": 54.849
+ },
+ {
+  "id": "w158",
+  "text": "de",
+  "start": 54.86,
+  "end": 54.939
+ },
+ {
+  "id": "w159",
+  "text": "propósito",
+  "start": 54.951,
+  "end": 55.61
+ },
+ {
+  "id": "w160",
+  "text": "Não",
+  "start": 56.055,
+  "end": 56.396
+ },
+ {
+  "id": "w161",
+  "text": "O",
+  "start": 56.737,
+  "end": 56.817
+ },
+ {
+  "id": "w162",
+  "text": "preto",
+  "start": 56.828,
+  "end": 57.169
+ },
+ {
+  "id": "w163",
+  "text": "veio",
+  "start": 57.18,
+  "end": 57.43
+ },
+ {
+  "id": "w164",
+  "text": "de",
+  "start": 57.442,
+  "end": 57.521
+ },
+ {
+  "id": "w165",
+  "text": "brinde",
+  "start": 57.533,
+  "end": 57.964
+ },
+ {
+  "id": "w166",
+  "text": "o",
+  "start": 58.328,
+  "end": 58.396
+ },
+ {
+  "id": "w167",
+  "text": "que",
+  "start": 58.408,
+  "end": 58.499
+ },
+ {
+  "id": "w168",
+  "text": "importa",
+  "start": 58.51,
+  "end": 59.112
+ },
+ {
+  "id": "w169",
+  "text": "é",
+  "start": 59.124,
+  "end": 59.203
+ },
+ {
+  "id": "w170",
+  "text": "a",
+  "start": 59.214,
+  "end": 59.271
+ },
+ {
+  "id": "w171",
+  "text": "força",
+  "start": 59.283,
+  "end": 59.783
+ },
+ {
+  "id": "w172",
+  "text": "Os",
+  "start": 60.233,
+  "end": 60.403
+ },
+ {
+  "id": "w173",
+  "text": "pneus",
+  "start": 60.414,
+  "end": 60.71
+ },
+ {
+  "id": "w174",
+  "text": "de",
+  "start": 60.721,
+  "end": 60.801
+ },
+ {
+  "id": "w175",
+  "text": "faixa",
+  "start": 60.812,
+  "end": 61.142
+ },
+ {
+  "id": "w176",
+  "text": "branca",
+  "start": 61.153,
+  "end": 61.471
+ },
+ {
+  "id": "w177",
+  "text": "antigos",
+  "start": 61.483,
+  "end": 61.88
+ },
+ {
+  "id": "w178",
+  "text": "são",
+  "start": 61.892,
+  "end": 62.073
+ },
+ {
+  "id": "w179",
+  "text": "só",
+  "start": 62.085,
+  "end": 62.267
+ },
+ {
+  "id": "w180",
+  "text": "uma",
+  "start": 62.278,
+  "end": 62.437
+ },
+ {
+  "id": "w181",
+  "text": "sobra",
+  "start": 62.449,
+  "end": 62.812
+ },
+ {
+  "id": "w182",
+  "text": "dessa",
+  "start": 62.824,
+  "end": 63.085
+ },
+ {
+  "id": "w183",
+  "text": "época",
+  "start": 63.096,
+  "end": 63.471
+ },
+ {
+  "id": "w184",
+  "text": "Hoje",
+  "start": 63.921,
+  "end": 64.285
+ },
+ {
+  "id": "w185",
+  "text": "uma",
+  "start": 64.444,
+  "end": 64.648
+ },
+ {
+  "id": "w186",
+  "text": "parte",
+  "start": 64.66,
+  "end": 64.933
+ },
+ {
+  "id": "w187",
+  "text": "enorme",
+  "start": 64.944,
+  "end": 65.285
+ },
+ {
+  "id": "w188",
+  "text": "da",
+  "start": 65.296,
+  "end": 65.387
+ },
+ {
+  "id": "w189",
+  "text": "receita",
+  "start": 65.398,
+  "end": 65.808
+ },
+ {
+  "id": "w190",
+  "text": "do",
+  "start": 65.819,
+  "end": 65.91
+ },
+ {
+  "id": "w191",
+  "text": "pneu",
+  "start": 65.921,
+  "end": 66.251
+ },
+ {
+  "id": "w192",
+  "text": "é",
+  "start": 66.262,
+  "end": 66.364
+ },
+ {
+  "id": "w193",
+  "text": "esse",
+  "start": 66.376,
+  "end": 66.626
+ },
+ {
+  "id": "w194",
+  "text": "pó",
+  "start": 66.637,
+  "end": 66.887
+ },
+ {
+  "id": "w195",
+  "text": "Na",
+  "start": 67.337,
+  "end": 67.519
+ },
+ {
+  "id": "w196",
+  "text": "próxima",
+  "start": 67.53,
+  "end": 67.939
+ },
+ {
+  "id": "w197",
+  "text": "vez",
+  "start": 67.951,
+  "end": 68.189
+ },
+ {
+  "id": "w198",
+  "text": "que",
+  "start": 68.201,
+  "end": 68.28
+ },
+ {
+  "id": "w199",
+  "text": "olhar",
+  "start": 68.292,
+  "end": 68.462
+ },
+ {
+  "id": "w200",
+  "text": "um",
+  "start": 68.474,
+  "end": 68.542
+ },
+ {
+  "id": "w201",
+  "text": "pneu",
+  "start": 68.553,
+  "end": 68.883
+ },
+ {
+  "id": "w202",
+  "text": "repare",
+  "start": 69.087,
+  "end": 69.53
+ },
+ {
+  "id": "w203",
+  "text": "é",
+  "start": 69.758,
+  "end": 69.837
+ },
+ {
+  "id": "w204",
+  "text": "fuligem",
+  "start": 69.849,
+  "end": 70.292
+ },
+ {
+  "id": "w205",
+  "text": "segurando",
+  "start": 70.303,
+  "end": 70.769
+ },
+ {
+  "id": "w206",
+  "text": "o",
+  "start": 70.78,
+  "end": 70.814
+ },
+ {
+  "id": "w207",
+  "text": "carro",
+  "start": 70.826,
+  "end": 71.178
+ },
+ {
+  "id": "w208",
+  "text": "Comenta",
+  "start": 71.628,
+  "end": 72.06
+ },
+ {
+  "id": "w209",
+  "text": "FULIGEM",
+  "start": 72.071,
+  "end": 72.503
+ },
+ {
+  "id": "w210",
+  "text": "se",
+  "start": 72.514,
+  "end": 72.628
+ },
+ {
+  "id": "w211",
+  "text": "você",
+  "start": 72.639,
+  "end": 72.901
+ },
+ {
+  "id": "w212",
+  "text": "achava",
+  "start": 72.912,
+  "end": 73.333
+ },
+ {
+  "id": "w213",
+  "text": "que",
+  "start": 73.344,
+  "end": 73.458
+ },
+ {
+  "id": "w214",
+  "text": "era",
+  "start": 73.469,
+  "end": 73.639
+ },
+ {
+  "id": "w215",
+  "text": "só",
+  "start": 73.651,
+  "end": 73.81
+ },
+ {
+  "id": "w216",
+  "text": "tinta",
+  "start": 73.821,
+  "end": 74.276
+ }
+]

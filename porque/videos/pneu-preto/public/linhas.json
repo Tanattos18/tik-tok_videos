@@ -1,0 +1,170 @@
+[
+ {
+  "voz": "antonio",
+  "texto": "Por que o pneu é preto?",
+  "start": 0.16,
+  "end": 1.342,
+  "p0": 0,
+  "p1": 6
+ },
+ {
+  "voz": "antonio",
+  "texto": "Os primeiros pneus eram claros, quase brancos",
+  "start": 1.792,
+  "end": 4.428,
+  "p0": 6,
+  "p1": 13
+ },
+ {
+  "voz": "antonio",
+  "texto": "Era a cor da borracha pura, com zinco misturado",
+  "start": 4.878,
+  "end": 7.526,
+  "p0": 13,
+  "p1": 22
+ },
+ {
+  "voz": "antonio",
+  "texto": "O problema é que eles se gastavam rápido demais",
+  "start": 7.976,
+  "end": 10.465,
+  "p0": 22,
+  "p1": 31
+ },
+ {
+  "voz": "francisca",
+  "texto": "Outro pneu careca? Troquei esse mês!",
+  "start": 10.915,
+  "end": 13.183,
+  "p0": 31,
+  "p1": 37
+ },
+ {
+  "voz": "antonio",
+  "texto": "Sem aditivo, um pneu podia durar menos de oito mil quilômetros",
+  "start": 13.633,
+  "end": 17.258,
+  "p0": 37,
+  "p1": 48
+ },
+ {
+  "voz": "antonio",
+  "texto": "Enquanto isso, nos Estados Unidos, um homem chamado Edwin Binney vendia fuligem",
+  "start": 17.708,
+  "end": 22.287,
+  "p0": 48,
+  "p1": 60
+ },
+ {
+  "voz": "antonio",
+  "texto": "Isso mesmo: um pó preto, feito de gás queimado, o negro de fumo",
+  "start": 22.737,
+  "end": 26.601,
+  "p0": 60,
+  "p1": 73
+ },
+ {
+  "voz": "antonio",
+  "texto": "Ele usava o pó em tinta de impressão, e a empresa dele fazia os giz de cera Crayola",
+  "start": 27.051,
+  "end": 31.392,
+  "p0": 73,
+  "p1": 91
+ },
+ {
+  "voz": "brian",
+  "texto": "Se a fuligem é tão fina, ela gruda bem na borracha?",
+  "start": 31.842,
+  "end": 35.183,
+  "p0": 91,
+  "p1": 102
+ },
+ {
+  "voz": "antonio",
+  "texto": "Alguém misturou o pó preto na borracha, e o pneu mudou",
+  "start": 35.633,
+  "end": 38.474,
+  "p0": 102,
+  "p1": 113
+ },
+ {
+  "voz": "antonio",
+  "texto": "O desgaste caiu a cerca de um décimo",
+  "start": 38.924,
+  "end": 41.003,
+  "p0": 113,
+  "p1": 121
+ },
+ {
+  "voz": "antonio",
+  "texto": "Uma fábrica americana, a Goodrich, encomendou o pó em toneladas",
+  "start": 41.453,
+  "end": 45.214,
+  "p0": 121,
+  "p1": 131
+ },
+ {
+  "voz": "antonio",
+  "texto": "Quem pensou nisso primeiro, e em que ano, os historiadores ainda discutem",
+  "start": 45.664,
+  "end": 49.653,
+  "p0": 131,
+  "p1": 143
+ },
+ {
+  "voz": "antonio",
+  "texto": "Entre mil novecentos e doze e dezessete, os pneus ficaram pretos",
+  "start": 50.103,
+  "end": 53.683,
+  "p0": 143,
+  "p1": 154
+ },
+ {
+  "voz": "francisca",
+  "texto": "Então o preto é de propósito?",
+  "start": 54.133,
+  "end": 55.61,
+  "p0": 154,
+  "p1": 160
+ },
+ {
+  "voz": "brian",
+  "texto": "Não. O preto veio de brinde, o que importa é a força",
+  "start": 56.055,
+  "end": 59.783,
+  "p0": 160,
+  "p1": 172
+ },
+ {
+  "voz": "antonio",
+  "texto": "Os pneus de faixa branca antigos são só uma sobra dessa época",
+  "start": 60.233,
+  "end": 63.471,
+  "p0": 172,
+  "p1": 184
+ },
+ {
+  "voz": "antonio",
+  "texto": "Hoje, uma parte enorme da receita do pneu é esse pó",
+  "start": 63.921,
+  "end": 66.887,
+  "p0": 184,
+  "p1": 195
+ },
+ {
+  "voz": "antonio",
+  "texto": "Na próxima vez que olhar um pneu, repare: é fuligem segurando o carro",
+  "start": 67.337,
+  "end": 71.178,
+  "p0": 195,
+  "p1": 208
+ },
+ {
+  "voz": "antonio",
+  "texto": "Comenta FULIGEM se você achava que era só tinta",
+  "start": 71.628,
+  "end": 74.276,
+  "p0": 208,
+  "p1": 217
+ }
+]
