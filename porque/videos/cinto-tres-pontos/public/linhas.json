@@ -1,0 +1,178 @@
+[
+ {
+  "voz": "antonio",
+  "texto": "Por que o cinto do carro tem três pontos?",
+  "start": 0.16,
+  "end": 2.285,
+  "p0": 0,
+  "p1": 9
+ },
+ {
+  "voz": "antonio",
+  "texto": "Em 1958, a Volvo contratou um engenheiro sueco chamado Nils Bohlin",
+  "start": 2.735,
+  "end": 7.394,
+  "p0": 9,
+  "p1": 19
+ },
+ {
+  "voz": "antonio",
+  "texto": "Ele vinha da indústria de aviões, onde ajudou a criar assentos ejetáveis",
+  "start": 7.844,
+  "end": 11.787,
+  "p0": 19,
+  "p1": 31
+ },
+ {
+  "voz": "antonio",
+  "texto": "Mas nos carros, o cinto era só uma faixa na cintura",
+  "start": 12.237,
+  "end": 15.124,
+  "p0": 31,
+  "p1": 42
+ },
+ {
+  "voz": "francisca",
+  "texto": "Isso aperta a barriga! Eu não uso",
+  "start": 15.574,
+  "end": 17.592,
+  "p0": 42,
+  "p1": 49
+ },
+ {
+  "voz": "antonio",
+  "texto": "Numa batida, o corpo dobrava por cima da faixa, e quase nada o segurava",
+  "start": 18.042,
+  "end": 22.496,
+  "p0": 49,
+  "p1": 63
+ },
+ {
+  "voz": "antonio",
+  "texto": "Bohlin queria um cinto que qualquer pessoa prendesse em um segundo",
+  "start": 22.946,
+  "end": 25.912,
+  "p0": 63,
+  "p1": 74
+ },
+ {
+  "voz": "brian",
+  "texto": "Preciso segurar o peito e o quadril ao mesmo tempo",
+  "start": 26.362,
+  "end": 29.499,
+  "p0": 74,
+  "p1": 84
+ },
+ {
+  "voz": "antonio",
+  "texto": "Ele desenhou, testou e refez, até achar o jeito",
+  "start": 29.949,
+  "end": 32.835,
+  "p0": 84,
+  "p1": 93
+ },
+ {
+  "voz": "antonio",
+  "texto": "Uma faixa só, em diagonal, presa em três pontos",
+  "start": 33.285,
+  "end": 36.33,
+  "p0": 93,
+  "p1": 102
+ },
+ {
+  "voz": "antonio",
+  "texto": "No quadril, dos dois lados, e no ombro",
+  "start": 36.78,
+  "end": 39.315,
+  "p0": 102,
+  "p1": 110
+ },
+ {
+  "voz": "antonio",
+  "texto": "Na batida, a força se divide entre o peito e a bacia",
+  "start": 39.765,
+  "end": 42.742,
+  "p0": 110,
+  "p1": 122
+ },
+ {
+  "voz": "antonio",
+  "texto": "Os ossos mais fortes do corpo",
+  "start": 43.192,
+  "end": 44.874,
+  "p0": 122,
+  "p1": 128
+ },
+ {
+  "voz": "antonio",
+  "texto": "Em 1959, o primeiro carro de série com esse cinto saiu da fábrica, um Volvo PV544",
+  "start": 45.324,
+  "end": 51.949,
+  "p0": 128,
+  "p1": 143
+ },
+ {
+  "voz": "antonio",
+  "texto": "Aí veio a decisão mais estranha",
+  "start": 52.399,
+  "end": 54.183,
+  "p0": 143,
+  "p1": 149
+ },
+ {
+  "voz": "francisca",
+  "texto": "Vai vender a ideia só para você?",
+  "start": 54.633,
+  "end": 56.28,
+  "p0": 149,
+  "p1": 156
+ },
+ {
+  "voz": "brian",
+  "texto": "Não. O cinto só salva se estiver em todos os carros",
+  "start": 56.726,
+  "end": 60.287,
+  "p0": 156,
+  "p1": 167
+ },
+ {
+  "voz": "antonio",
+  "texto": "A Volvo abriu a patente e deixou todo mundo usar de graça",
+  "start": 60.737,
+  "end": 63.624,
+  "p0": 167,
+  "p1": 179
+ },
+ {
+  "voz": "antonio",
+  "texto": "Hoje a Volvo estima que ele já salvou mais de um milhão de vidas",
+  "start": 64.074,
+  "end": 67.153,
+  "p0": 179,
+  "p1": 193
+ },
+ {
+  "voz": "antonio",
+  "texto": "Repare na próxima viagem: a faixa sempre cruza do ombro ao quadril",
+  "start": 67.603,
+  "end": 71.421,
+  "p0": 193,
+  "p1": 205
+ },
+ {
+  "voz": "francisca",
+  "texto": "Cinto colocado, vamos!",
+  "start": 71.871,
+  "end": 73.292,
+  "p0": 205,
+  "p1": 208
+ },
+ {
+  "voz": "antonio",
+  "texto": "Comenta CINTO se você já deu bronca em quem esquece dele",
+  "start": 73.742,
+  "end": 76.571,
+  "p0": 208,
+  "p1": 219
+ }
+]
